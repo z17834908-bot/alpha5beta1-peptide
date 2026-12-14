@@ -1,0 +1,82 @@
+{
+  "audit_completed": true,
+  "diagnostic_only": true,
+  "native_answer_used": true,
+  "native_reference_models": 3,
+  "distinct_native_completion_coordinate_sets": 1,
+  "native_AIR_unsatisfied": 11,
+  "native_AIR_max_effective_distance_A": 3.238966226577759,
+  "native_AIR_energy_at_actual_final_settings": 115.035,
+  "native_AIR_weighted_score_penalty": 11.5035,
+  "archived_wrong_pose_AIR_energy_range": [
+    26.9114,
+    83.9578
+  ],
+  "maximum_reproduction_absolute_error": {
+    "vdw": 0.1203000000000003,
+    "elec": 0.10900000000000887
+  },
+  "maximum_AIR_reproduction_absolute_error": 0.012299999999996203,
+  "ligand_atom_count": 56,
+  "ligand_charge_sum_e": -0.08499999999999952,
+  "oxygen_partial_charges": {
+    "3:OD1": -0.8,
+    "3:OD2": -0.8,
+    "4:OD1": -0.5,
+    "5:O": -0.8,
+    "5:OXT": -0.8
+  },
+  "isolated_pair_sampled_minima": [
+    {
+      "resid": 3,
+      "atom": "OD1",
+      "distance_A": 1.4,
+      "vdw": 50.153,
+      "elec": -271.072,
+      "sum": -220.919
+    },
+    {
+      "resid": 4,
+      "atom": "OD1",
+      "distance_A": 1.5,
+      "vdw": 21.2146,
+      "elec": -147.584,
+      "sum": -126.3694
+    },
+    {
+      "resid": 5,
+      "atom": "O",
+      "distance_A": 1.4,
+      "vdw": 50.153,
+      "elec": -271.072,
+      "sum": -220.919
+    },
+    {
+      "resid": 5,
+      "atom": "OXT",
+      "distance_A": 1.4,
+      "vdw": 50.153,
+      "elec": -271.072,
+      "sum": -220.919
+    }
+  ],
+  "new_docking_or_annealing_runs": 0,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "candidate_rank_updated": false,
+  "calibration_status": "still_not_passed",
+  "completion_not_an_independent_redocking_or_validation": true,
+  "checks": {
+    "all_static_energy_checks": true,
+    "all_198_effective_distances_match_CNS": true,
+    "all_native_completions_pass_original_pose_gate": true,
+    "native_completions_preserve_every_receptor_atom": true,
+    "all_completed_and_archived_peptide_bonds_trans": true,
+    "actual_archived_weights_match": true,
+    "actual_archived_final_soft_potential_matches": true,
+    "all_actual_PSF_atom_charge_type_and_bond_tables_match": true,
+    "all_actual_runtime_ion_patches_match": true,
+    "Asp_and_terminal_oxygen_isolated_potentials_identical": true
+  },
+  "final_audit_script_sha256": "1388fafa39df47a41fa77d062aa4ec171d22478b517d4c31ede0a109ce246477"
+}

@@ -1,0 +1,1302 @@
+{
+  "sequences": {
+    "reserve_3": "ACRDGYSGGLLGAGT",
+    "original_4": "ARRPSKLLEGLACKK",
+    "reserve_2": "ADAPEYYLRGLGLDD",
+    "original_6": "DDRKDYSAGLYAACK",
+    "reserve_1": "TQWGHLSLAKQSADT",
+    "reserve_4": "GVTPVYLAARHHCAC",
+    "Vi_WT": "THGRGFI",
+    "Vi_H46A": "TAGRGFI",
+    "Vi_R48A": "THGAGFI"
+  },
+  "viability_controls": {
+    "7NXD": {
+      "3719": {
+        "scores": {
+          "Vi_WT": -38.7954,
+          "Vi_H46A": -35.563500000000005,
+          "Vi_R48A": -29.515700000000002
+        },
+        "correct": {
+          "Vi_H46A": true,
+          "Vi_R48A": true
+        }
+      },
+      "7021": {
+        "scores": {
+          "Vi_WT": -31.6944,
+          "Vi_H46A": -31.897150000000003,
+          "Vi_R48A": -31.598
+        },
+        "correct": {
+          "Vi_H46A": false,
+          "Vi_R48A": true
+        }
+      },
+      "9817": {
+        "scores": {
+          "Vi_WT": -32.2052,
+          "Vi_H46A": -30.2367,
+          "Vi_R48A": -46.64735
+        },
+        "correct": {
+          "Vi_H46A": true,
+          "Vi_R48A": false
+        }
+      }
+    },
+    "4WK2": {
+      "3719": {
+        "scores": {
+          "Vi_WT": -27.6784,
+          "Vi_H46A": -32.2682,
+          "Vi_R48A": -31.5823
+        },
+        "correct": {
+          "Vi_H46A": false,
+          "Vi_R48A": false
+        }
+      },
+      "7021": {
+        "scores": {
+          "Vi_WT": -25.705199999999998,
+          "Vi_H46A": -27.8877,
+          "Vi_R48A": -39.30155
+        },
+        "correct": {
+          "Vi_H46A": false,
+          "Vi_R48A": false
+        }
+      },
+      "9817": {
+        "scores": {
+          "Vi_WT": -29.62695,
+          "Vi_H46A": -27.6724,
+          "Vi_R48A": -44.69645
+        },
+        "correct": {
+          "Vi_H46A": true,
+          "Vi_R48A": false
+        }
+      }
+    }
+  },
+  "regions": {
+    "reserve_3": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s2_7021_alpha5_glycan",
+              "b": "reserve_3_s3_7021_alpha5_glycan",
+              "rmsd_A": 10.261244857724146,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s1_7021_alpha5_glycan",
+              "b": "reserve_3_s4_9817_alpha5_glycan",
+              "rmsd_A": 12.592274327312099,
+              "jaccard": 0.07142857142857142,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_3_s2_3719_alpha5_glycan",
+          "b": "reserve_3_s2_9817_alpha5_glycan",
+          "rmsd_A": 7.898899669711288,
+          "jaccard": 0.2777777777777778,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s3_7021_beta1_glycan",
+              "b": "reserve_3_s3_9817_beta1_glycan",
+              "rmsd_A": 11.18725232540903,
+              "jaccard": 0.07547169811320754,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s1_3719_beta1_glycan",
+              "b": "reserve_3_s1_9817_beta1_glycan",
+              "rmsd_A": 8.555560712068273,
+              "jaccard": 0.09090909090909091,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_3_s4_9817_beta1_glycan",
+          "b": "reserve_3_s4_7021_beta1_glycan",
+          "rmsd_A": 9.166506071900313,
+          "jaccard": 0.0851063829787234,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s2_9817_head_interface",
+              "b": "reserve_3_s3_3719_head_interface",
+              "rmsd_A": 8.288844821280541,
+              "jaccard": 0.03125,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_3_s3_7021_head_interface",
+              "b": "reserve_3_s3_9817_head_interface",
+              "rmsd_A": 7.754736039216544,
+              "jaccard": 0.04081632653061224,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_3_s3_3719_head_interface",
+          "b": "reserve_3_s2_7021_head_interface",
+          "rmsd_A": 5.041193719208911,
+          "jaccard": 0.0625,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      }
+    },
+    "original_4": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s3_3719_alpha5_glycan",
+              "b": "original_4_s3_7021_alpha5_glycan",
+              "rmsd_A": 8.643758951821061,
+              "jaccard": 0.4,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s1_3719_alpha5_glycan",
+              "b": "original_4_s1_7021_alpha5_glycan",
+              "rmsd_A": 8.855353064373718,
+              "jaccard": 0.030303030303030304,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_4_s1_7021_alpha5_glycan",
+          "b": "original_4_s1_9817_alpha5_glycan",
+          "rmsd_A": 8.700278356118337,
+          "jaccard": 0.07692307692307693,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s1_9817_beta1_glycan",
+              "b": "original_4_s2_9817_beta1_glycan",
+              "rmsd_A": 12.057240639401721,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s2_7021_beta1_glycan",
+              "b": "original_4_s3_9817_beta1_glycan",
+              "rmsd_A": 4.571648769944604,
+              "jaccard": 0.19444444444444445,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_4_s4_9817_beta1_glycan",
+          "b": "original_4_s1_7021_beta1_glycan",
+          "rmsd_A": 10.944533337906686,
+          "jaccard": 0.14285714285714285,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s1_9817_head_interface",
+              "b": "original_4_s4_9817_head_interface",
+              "rmsd_A": 10.23937625909224,
+              "jaccard": 0.047619047619047616,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 10,
+            "tested": 45,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_4_s2_7021_head_interface",
+              "b": "original_4_s3_9817_head_interface",
+              "rmsd_A": 9.713423587250446,
+              "jaccard": 0.05555555555555555,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 110,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_4_s3_3719_head_interface",
+          "b": "original_4_s3_7021_head_interface",
+          "rmsd_A": 8.295680331690415,
+          "jaccard": 0.1935483870967742,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "reserve_2": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 1,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s1_3719_alpha5_glycan",
+              "b": "reserve_2_s1_7021_alpha5_glycan",
+              "rmsd_A": 1.8406786559543311,
+              "jaccard": 0.45,
+              "match": true,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s1_9817_alpha5_glycan",
+              "b": "reserve_2_s2_3719_alpha5_glycan",
+              "rmsd_A": 9.995939920441371,
+              "jaccard": 0.13333333333333333,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_2_s3_3719_alpha5_glycan",
+          "b": "reserve_2_s3_7021_alpha5_glycan",
+          "rmsd_A": 7.036481554476221,
+          "jaccard": 0.0425531914893617,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s1_9817_beta1_glycan",
+              "b": "reserve_2_s3_3719_beta1_glycan",
+              "rmsd_A": 10.348256513753531,
+              "jaccard": 0.19230769230769232,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s3_7021_beta1_glycan",
+              "b": "reserve_2_s3_9817_beta1_glycan",
+              "rmsd_A": 10.89215041407394,
+              "jaccard": 0.17391304347826086,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_2_s2_7021_beta1_glycan",
+          "b": "reserve_2_s2_7021_beta1_glycan",
+          "rmsd_A": 5.7011541424393375,
+          "jaccard": 0.0,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s1_3719_head_interface",
+              "b": "reserve_2_s3_3719_head_interface",
+              "rmsd_A": 7.937365016660294,
+              "jaccard": 0.14285714285714285,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_2_s2_9817_head_interface",
+              "b": "reserve_2_s3_9817_head_interface",
+              "rmsd_A": 6.25630557551921,
+              "jaccard": 0.14285714285714285,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_2_s2_3719_head_interface",
+          "b": "reserve_2_s2_3719_head_interface",
+          "rmsd_A": 9.003699379597668,
+          "jaccard": 0.0,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "original_6": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s1_3719_alpha5_glycan",
+              "b": "original_6_s1_7021_alpha5_glycan",
+              "rmsd_A": 8.963921600397587,
+              "jaccard": 0.10344827586206896,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s2_3719_alpha5_glycan",
+              "b": "original_6_s2_9817_alpha5_glycan",
+              "rmsd_A": 10.448531036996206,
+              "jaccard": 0.038461538461538464,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_6_s1_9817_alpha5_glycan",
+          "b": "original_6_s1_3719_alpha5_glycan",
+          "rmsd_A": 4.688370394947647,
+          "jaccard": 0.3448275862068966,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s1_3719_beta1_glycan",
+              "b": "original_6_s4_7021_beta1_glycan",
+              "rmsd_A": 9.870462730779344,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s2_7021_beta1_glycan",
+              "b": "original_6_s2_9817_beta1_glycan",
+              "rmsd_A": 10.833063329486244,
+              "jaccard": 0.030303030303030304,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_6_s4_3719_beta1_glycan",
+          "b": "original_6_s2_3719_beta1_glycan",
+          "rmsd_A": 9.979100518555214,
+          "jaccard": 0.0,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s1_3719_head_interface",
+              "b": "original_6_s4_7021_head_interface",
+              "rmsd_A": 10.71512464881474,
+              "jaccard": 0.037037037037037035,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "original_6_s1_7021_head_interface",
+              "b": "original_6_s4_7021_head_interface",
+              "rmsd_A": 6.795411254448248,
+              "jaccard": 0.16666666666666666,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "original_6_s1_7021_head_interface",
+          "b": "original_6_s1_3719_head_interface",
+          "rmsd_A": 6.848869944555308,
+          "jaccard": 0.10714285714285714,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "reserve_1": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s1_3719_alpha5_glycan",
+              "b": "reserve_1_s3_9817_alpha5_glycan",
+              "rmsd_A": 12.673197250505112,
+              "jaccard": 0.075,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s2_9817_alpha5_glycan",
+              "b": "reserve_1_s3_9817_alpha5_glycan",
+              "rmsd_A": 7.45090412553604,
+              "jaccard": 0.23076923076923078,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_1_s1_9817_alpha5_glycan",
+          "b": "reserve_1_s1_3719_alpha5_glycan",
+          "rmsd_A": 9.455480290613208,
+          "jaccard": 0.06451612903225806,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s1_3719_beta1_glycan",
+              "b": "reserve_1_s1_7021_beta1_glycan",
+              "rmsd_A": 6.099665434642189,
+              "jaccard": 0.5652173913043478,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s1_9817_beta1_glycan",
+              "b": "reserve_1_s4_7021_beta1_glycan",
+              "rmsd_A": 10.39308860645351,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_1_s4_7021_beta1_glycan",
+          "b": "reserve_1_s2_9817_beta1_glycan",
+          "rmsd_A": 10.64833468433752,
+          "jaccard": 0.022727272727272728,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s1_7021_head_interface",
+              "b": "reserve_1_s4_9817_head_interface",
+              "rmsd_A": 9.03319460388208,
+              "jaccard": 0.16216216216216217,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_1_s2_3719_head_interface",
+              "b": "reserve_1_s4_3719_head_interface",
+              "rmsd_A": 10.954712150836942,
+              "jaccard": 0.05263157894736842,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_1_s4_7021_head_interface",
+          "b": "reserve_1_s1_7021_head_interface",
+          "rmsd_A": 9.327073412430229,
+          "jaccard": 0.2,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "reserve_4": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s4_3719_alpha5_glycan",
+              "b": "reserve_4_s4_7021_alpha5_glycan",
+              "rmsd_A": 9.936015155630331,
+              "jaccard": 0.12903225806451613,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s3_7021_alpha5_glycan",
+              "b": "reserve_4_s3_9817_alpha5_glycan",
+              "rmsd_A": 12.55215150669712,
+              "jaccard": 0.05970149253731343,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_4_s2_9817_alpha5_glycan",
+          "b": "reserve_4_s3_3719_alpha5_glycan",
+          "rmsd_A": 10.74088449672476,
+          "jaccard": 0.12,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s1_7021_beta1_glycan",
+              "b": "reserve_4_s1_9817_beta1_glycan",
+              "rmsd_A": 8.500153914902757,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s2_7021_beta1_glycan",
+              "b": "reserve_4_s3_7021_beta1_glycan",
+              "rmsd_A": 8.794794329797046,
+              "jaccard": 0.07407407407407407,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_4_s1_9817_beta1_glycan",
+          "b": "reserve_4_s3_9817_beta1_glycan",
+          "rmsd_A": 8.53324184332319,
+          "jaccard": 0.13333333333333333,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s3_7021_head_interface",
+              "b": "reserve_4_s3_9817_head_interface",
+              "rmsd_A": 7.613793671742948,
+              "jaccard": 0.7142857142857143,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "reserve_4_s1_7021_head_interface",
+              "b": "reserve_4_s1_9817_head_interface",
+              "rmsd_A": 4.862100860196823,
+              "jaccard": 0.02702702702702703,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "reserve_4_s3_7021_head_interface",
+          "b": "reserve_4_s2_7021_head_interface",
+          "rmsd_A": 7.1822303038877715,
+          "jaccard": 0.058823529411764705,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "Vi_WT": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s1_9817_alpha5_glycan",
+              "b": "Vi_WT_s2_7021_alpha5_glycan",
+              "rmsd_A": 6.539776980351498,
+              "jaccard": 0.22727272727272727,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s2_3719_alpha5_glycan",
+              "b": "Vi_WT_s3_9817_alpha5_glycan",
+              "rmsd_A": 4.120917053481741,
+              "jaccard": 0.25806451612903225,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_WT_s4_3719_alpha5_glycan",
+          "b": "Vi_WT_s4_7021_alpha5_glycan",
+          "rmsd_A": 4.926688813080015,
+          "jaccard": 0.43478260869565216,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s2_3719_beta1_glycan",
+              "b": "Vi_WT_s2_7021_beta1_glycan",
+              "rmsd_A": 6.468280558006971,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s1_9817_beta1_glycan",
+              "b": "Vi_WT_s2_3719_beta1_glycan",
+              "rmsd_A": 6.712532626404924,
+              "jaccard": 0.2,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_WT_s3_7021_beta1_glycan",
+          "b": "Vi_WT_s2_9817_beta1_glycan",
+          "rmsd_A": 5.144112800656735,
+          "jaccard": 0.09090909090909091,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 10,
+            "tested": 45,
+            "matches": 1,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s2_3719_head_interface",
+              "b": "Vi_WT_s3_7021_head_interface",
+              "rmsd_A": 3.6339632858991875,
+              "jaccard": 0.3333333333333333,
+              "match": true,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 10,
+            "tested": 45,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_WT_s1_7021_head_interface",
+              "b": "Vi_WT_s4_3719_head_interface",
+              "rmsd_A": 6.46656282728719,
+              "jaccard": 0.0,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 100,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_WT_s3_9817_head_interface",
+          "b": "Vi_WT_s1_9817_head_interface",
+          "rmsd_A": 4.799338210474451,
+          "jaccard": 0.45454545454545453,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "Vi_H46A": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s1_7021_alpha5_glycan",
+              "b": "Vi_H46A_s3_3719_alpha5_glycan",
+              "rmsd_A": 7.250948538719322,
+              "jaccard": 0.1,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s1_3719_alpha5_glycan",
+              "b": "Vi_H46A_s2_7021_alpha5_glycan",
+              "rmsd_A": 5.757728884651319,
+              "jaccard": 0.46153846153846156,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_H46A_s1_3719_alpha5_glycan",
+          "b": "Vi_H46A_s4_7021_alpha5_glycan",
+          "rmsd_A": 6.093372334592475,
+          "jaccard": 0.4,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s4_3719_beta1_glycan",
+              "b": "Vi_H46A_s4_9817_beta1_glycan",
+              "rmsd_A": 5.629314304921414,
+              "jaccard": 0.2916666666666667,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 10,
+            "tested": 45,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s2_3719_beta1_glycan",
+              "b": "Vi_H46A_s2_9817_beta1_glycan",
+              "rmsd_A": 6.211248717023025,
+              "jaccard": 0.125,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 120,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_H46A_s3_7021_beta1_glycan",
+          "b": "Vi_H46A_s2_3719_beta1_glycan",
+          "rmsd_A": 7.24762602998952,
+          "jaccard": 0.14634146341463414,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s2_3719_head_interface",
+              "b": "Vi_H46A_s2_9817_head_interface",
+              "rmsd_A": 6.668128525097199,
+              "jaccard": 0.2857142857142857,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_H46A_s1_9817_head_interface",
+              "b": "Vi_H46A_s4_9817_head_interface",
+              "rmsd_A": 8.296705430697987,
+              "jaccard": 0.06666666666666667,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [
+          {
+            "a": "Vi_H46A_s3_3719_head_interface",
+            "b": "Vi_H46A_s3_7021_head_interface",
+            "rmsd_A": 3.288193576176748,
+            "jaccard": 0.4090909090909091,
+            "match": true,
+            "distinct_seed_and_shape": false
+          }
+        ],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_H46A_s3_3719_head_interface",
+          "b": "Vi_H46A_s3_7021_head_interface",
+          "rmsd_A": 3.288193576176748,
+          "jaccard": 0.4090909090909091,
+          "match": true,
+          "distinct_seed_and_shape": false
+        }
+      }
+    },
+    "Vi_R48A": {
+      "alpha5_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s1_3719_alpha5_glycan",
+              "b": "Vi_R48A_s1_9817_alpha5_glycan",
+              "rmsd_A": 6.545345972920473,
+              "jaccard": 0.07692307692307693,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s2_9817_alpha5_glycan",
+              "b": "Vi_R48A_s4_3719_alpha5_glycan",
+              "rmsd_A": 5.131485132003127,
+              "jaccard": 0.13043478260869565,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 144,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_R48A_s4_7021_alpha5_glycan",
+          "b": "Vi_R48A_s1_3719_alpha5_glycan",
+          "rmsd_A": 5.931287247508711,
+          "jaccard": 0.21739130434782608,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "beta1_glycan": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s1_3719_beta1_glycan",
+              "b": "Vi_R48A_s4_3719_beta1_glycan",
+              "rmsd_A": 4.725695535132114,
+              "jaccard": 0.36363636363636365,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          },
+          "4WK2": {
+            "qualified": 10,
+            "tested": 45,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s1_3719_beta1_glycan",
+              "b": "Vi_R48A_s1_7021_beta1_glycan",
+              "rmsd_A": 5.664685901665702,
+              "jaccard": 0.1111111111111111,
+              "match": false,
+              "distinct_seed_and_shape": false
+            }
+          }
+        },
+        "cross_tested": 120,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_R48A_s2_9817_beta1_glycan",
+          "b": "Vi_R48A_s1_3719_beta1_glycan",
+          "rmsd_A": 7.349410088639746,
+          "jaccard": 0.17647058823529413,
+          "match": false,
+          "distinct_seed_and_shape": true
+        }
+      },
+      "head_interface": {
+        "within": {
+          "7NXD": {
+            "qualified": 12,
+            "tested": 66,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s3_9817_head_interface",
+              "b": "Vi_R48A_s4_7021_head_interface",
+              "rmsd_A": 6.949695366276325,
+              "jaccard": 0.1111111111111111,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          },
+          "4WK2": {
+            "qualified": 11,
+            "tested": 55,
+            "matches": 0,
+            "triples": [],
+            "closest": {
+              "a": "Vi_R48A_s3_7021_head_interface",
+              "b": "Vi_R48A_s4_3719_head_interface",
+              "rmsd_A": 7.566012928855809,
+              "jaccard": 0.08333333333333333,
+              "match": false,
+              "distinct_seed_and_shape": true
+            }
+          }
+        },
+        "cross_tested": 132,
+        "cross_matches": [],
+        "cross_independent": 0,
+        "cross_connecting_triples": 0,
+        "closest_cross": {
+          "a": "Vi_R48A_s4_7021_head_interface",
+          "b": "Vi_R48A_s1_7021_head_interface",
+          "rmsd_A": 5.951876808884295,
+          "jaccard": 0.2222222222222222,
+          "match": false,
+          "distinct_seed_and_shape": false
+        }
+      }
+    }
+  }
+}

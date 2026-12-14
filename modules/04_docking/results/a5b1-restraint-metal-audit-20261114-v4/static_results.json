@@ -1,0 +1,3368 @@
+[
+  {
+    "name": "native_completion_1",
+    "reference_completion": true,
+    "geometry": {
+      "file": "native_completion_1.pdb",
+      "checks": {
+        "full_sequence_and_numbering": true,
+        "all_full_ligand_heavy_atoms": true,
+        "finite_coordinates": true,
+        "peptide_CN_geometry": true,
+        "proline_ring_closed": true,
+        "L_amino_acid_chirality": true,
+        "no_heavy_atom_overlap_below_0_95A": true
+      },
+      "passed": true
+    },
+    "core_max_error_A": 0.0,
+    "energies": {
+      "FULL_AIR": [
+        191.879
+      ],
+      "INTER": [
+        -6.3355,
+        -175.342
+      ],
+      "MG_ALL": [
+        0.73923,
+        -138.617
+      ],
+      "MG_ASP": [
+        0.741583,
+        -135.491
+      ],
+      "MG_ASN": [
+        -0.001232971,
+        -1.86216
+      ],
+      "MG_CTERM": [
+        0.0,
+        0.0
+      ],
+      "OTHER_METALS": [
+        -0.0914993,
+        -14.8086
+      ],
+      "NO_METALS": [
+        -6.98323,
+        -21.9165
+      ],
+      "SITE": [
+        191.872
+      ],
+      "SITE_159": [
+        1.21258
+      ],
+      "SITE_186": [
+        2.13666
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        1.64628
+      ],
+      "SITE_221": [
+        0.0
+      ],
+      "SITE_222": [
+        43.1056
+      ],
+      "SITE_223": [
+        37.6236
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        2.67549
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        73.8966
+      ],
+      "SITE_1224": [
+        0.662386
+      ],
+      "SITE_1225": [
+        8.91346
+      ],
+      "SITE_1226": [
+        16.527
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        3.47185
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1557295322418213,
+        "upper_violation_A": 0.1557295322418213,
+        "CNS_energy_scale50": 1.21258
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2067201137542725,
+        "upper_violation_A": 0.20672011375427246,
+        "CNS_energy_scale50": 2.13666
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9241502285003662,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1814534664154053,
+        "upper_violation_A": 0.18145346641540527,
+        "CNS_energy_scale50": 1.64628
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.848806381225586,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.9285004138946533,
+        "upper_violation_A": 0.9285004138946533,
+        "CNS_energy_scale50": 43.1056
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.8674511909484863,
+        "upper_violation_A": 0.8674511909484863,
+        "CNS_energy_scale50": 37.6236
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8602795600891113,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9520339965820312,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.231321096420288,
+        "upper_violation_A": 0.23132109642028809,
+        "CNS_energy_scale50": 2.67549
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9281492233276367,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5693994760513306,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 3.238966226577759,
+        "upper_violation_A": 1.2389662265777588,
+        "CNS_energy_scale50": 73.8966
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.115098714828491,
+        "upper_violation_A": 0.11509871482849121,
+        "CNS_energy_scale50": 0.662386
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.422219753265381,
+        "upper_violation_A": 0.42221975326538086,
+        "CNS_energy_scale50": 8.91346
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5749261379241943,
+        "upper_violation_A": 0.5749261379241943,
+        "CNS_energy_scale50": 16.527
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.916466474533081,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.26350998878479,
+        "upper_violation_A": 0.26350998878479004,
+        "CNS_energy_scale50": 3.47185
+      }
+    ],
+    "AIR_violations_above_zero": 11,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 1.9104630947113037
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 3.9042088985443115
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 5.708077907562256
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 6.049252986907959
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 7.326514720916748
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 8.851099967956543
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 8.918560028076172
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 10.344368934631348
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 11.090590476989746
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true
+    }
+  },
+  {
+    "name": "native_completion_2",
+    "reference_completion": true,
+    "geometry": {
+      "file": "native_completion_2.pdb",
+      "checks": {
+        "full_sequence_and_numbering": true,
+        "all_full_ligand_heavy_atoms": true,
+        "finite_coordinates": true,
+        "peptide_CN_geometry": true,
+        "proline_ring_closed": true,
+        "L_amino_acid_chirality": true,
+        "no_heavy_atom_overlap_below_0_95A": true
+      },
+      "passed": true
+    },
+    "core_max_error_A": 0.0,
+    "energies": {
+      "FULL_AIR": [
+        191.879
+      ],
+      "INTER": [
+        -6.3355,
+        -175.342
+      ],
+      "MG_ALL": [
+        0.73923,
+        -138.617
+      ],
+      "MG_ASP": [
+        0.741583,
+        -135.491
+      ],
+      "MG_ASN": [
+        -0.001232971,
+        -1.86216
+      ],
+      "MG_CTERM": [
+        0.0,
+        0.0
+      ],
+      "OTHER_METALS": [
+        -0.0914993,
+        -14.8086
+      ],
+      "NO_METALS": [
+        -6.98323,
+        -21.9165
+      ],
+      "SITE": [
+        191.872
+      ],
+      "SITE_159": [
+        1.21258
+      ],
+      "SITE_186": [
+        2.13666
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        1.64628
+      ],
+      "SITE_221": [
+        0.0
+      ],
+      "SITE_222": [
+        43.1056
+      ],
+      "SITE_223": [
+        37.6236
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        2.67549
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        73.8966
+      ],
+      "SITE_1224": [
+        0.662386
+      ],
+      "SITE_1225": [
+        8.91346
+      ],
+      "SITE_1226": [
+        16.527
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        3.47185
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1557295322418213,
+        "upper_violation_A": 0.1557295322418213,
+        "CNS_energy_scale50": 1.21258
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2067201137542725,
+        "upper_violation_A": 0.20672011375427246,
+        "CNS_energy_scale50": 2.13666
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9241502285003662,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1814534664154053,
+        "upper_violation_A": 0.18145346641540527,
+        "CNS_energy_scale50": 1.64628
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.848806381225586,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.9285004138946533,
+        "upper_violation_A": 0.9285004138946533,
+        "CNS_energy_scale50": 43.1056
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.8674511909484863,
+        "upper_violation_A": 0.8674511909484863,
+        "CNS_energy_scale50": 37.6236
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8602795600891113,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9520339965820312,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.231321096420288,
+        "upper_violation_A": 0.23132109642028809,
+        "CNS_energy_scale50": 2.67549
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9281492233276367,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5693994760513306,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 3.238966226577759,
+        "upper_violation_A": 1.2389662265777588,
+        "CNS_energy_scale50": 73.8966
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.115098714828491,
+        "upper_violation_A": 0.11509871482849121,
+        "CNS_energy_scale50": 0.662386
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.422219753265381,
+        "upper_violation_A": 0.42221975326538086,
+        "CNS_energy_scale50": 8.91346
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5749261379241943,
+        "upper_violation_A": 0.5749261379241943,
+        "CNS_energy_scale50": 16.527
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.916466474533081,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.26350998878479,
+        "upper_violation_A": 0.26350998878479004,
+        "CNS_energy_scale50": 3.47185
+      }
+    ],
+    "AIR_violations_above_zero": 11,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 1.9104630947113037
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 3.9042088985443115
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 5.708077907562256
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 6.049252986907959
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 7.326514720916748
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 8.851099967956543
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 8.918560028076172
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 10.344368934631348
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 11.090590476989746
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true
+    }
+  },
+  {
+    "name": "native_completion_3",
+    "reference_completion": true,
+    "geometry": {
+      "file": "native_completion_3.pdb",
+      "checks": {
+        "full_sequence_and_numbering": true,
+        "all_full_ligand_heavy_atoms": true,
+        "finite_coordinates": true,
+        "peptide_CN_geometry": true,
+        "proline_ring_closed": true,
+        "L_amino_acid_chirality": true,
+        "no_heavy_atom_overlap_below_0_95A": true
+      },
+      "passed": true
+    },
+    "core_max_error_A": 0.0,
+    "energies": {
+      "FULL_AIR": [
+        191.879
+      ],
+      "INTER": [
+        -6.3355,
+        -175.342
+      ],
+      "MG_ALL": [
+        0.73923,
+        -138.617
+      ],
+      "MG_ASP": [
+        0.741583,
+        -135.491
+      ],
+      "MG_ASN": [
+        -0.001232971,
+        -1.86216
+      ],
+      "MG_CTERM": [
+        0.0,
+        0.0
+      ],
+      "OTHER_METALS": [
+        -0.0914993,
+        -14.8086
+      ],
+      "NO_METALS": [
+        -6.98323,
+        -21.9165
+      ],
+      "SITE": [
+        191.872
+      ],
+      "SITE_159": [
+        1.21258
+      ],
+      "SITE_186": [
+        2.13666
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        1.64628
+      ],
+      "SITE_221": [
+        0.0
+      ],
+      "SITE_222": [
+        43.1056
+      ],
+      "SITE_223": [
+        37.6236
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        2.67549
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        73.8966
+      ],
+      "SITE_1224": [
+        0.662386
+      ],
+      "SITE_1225": [
+        8.91346
+      ],
+      "SITE_1226": [
+        16.527
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        3.47185
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1557295322418213,
+        "upper_violation_A": 0.1557295322418213,
+        "CNS_energy_scale50": 1.21258
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2067201137542725,
+        "upper_violation_A": 0.20672011375427246,
+        "CNS_energy_scale50": 2.13666
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9241502285003662,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1814534664154053,
+        "upper_violation_A": 0.18145346641540527,
+        "CNS_energy_scale50": 1.64628
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.848806381225586,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.9285004138946533,
+        "upper_violation_A": 0.9285004138946533,
+        "CNS_energy_scale50": 43.1056
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.8674511909484863,
+        "upper_violation_A": 0.8674511909484863,
+        "CNS_energy_scale50": 37.6236
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8602795600891113,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9520339965820312,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.231321096420288,
+        "upper_violation_A": 0.23132109642028809,
+        "CNS_energy_scale50": 2.67549
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9281492233276367,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5693994760513306,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 3.238966226577759,
+        "upper_violation_A": 1.2389662265777588,
+        "CNS_energy_scale50": 73.8966
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.115098714828491,
+        "upper_violation_A": 0.11509871482849121,
+        "CNS_energy_scale50": 0.662386
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.422219753265381,
+        "upper_violation_A": 0.42221975326538086,
+        "CNS_energy_scale50": 8.91346
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5749261379241943,
+        "upper_violation_A": 0.5749261379241943,
+        "CNS_energy_scale50": 16.527
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.916466474533081,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.26350998878479,
+        "upper_violation_A": 0.26350998878479004,
+        "CNS_energy_scale50": 3.47185
+      }
+    ],
+    "AIR_violations_above_zero": 11,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 1.9104630947113037
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 3.9042088985443115
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 5.708077907562256
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 6.049252986907959
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 7.326514720916748
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 8.851099967956543
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 8.918560028076172
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 10.344368934631348
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 11.090590476989746
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true
+    }
+  },
+  {
+    "name": "CD_site_seed48271_flexref_flexref_1",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_1.pdb",
+    "source_sha256": "07045bf66c80e4b5430aa9f98a97aed46845b17205732cdde1bc16cb74aef2dc",
+    "original": {
+      "score": -161.13,
+      "vdw": -17.8799,
+      "elec": -136.834,
+      "air": 36.6311,
+      "desolv": -1.57212,
+      "bsa": 850.664,
+      "score_reconstructed": -161.12955000000002
+    },
+    "energies": {
+      "FULL_AIR": [
+        36.6413
+      ],
+      "INTER": [
+        -17.874,
+        -136.838
+      ],
+      "MG_ALL": [
+        -0.06656663,
+        -23.5291
+      ],
+      "MG_ASP": [
+        0.0,
+        0.0
+      ],
+      "MG_ASN": [
+        -0.001034761,
+        2.27265
+      ],
+      "MG_CTERM": [
+        -0.004056226,
+        -44.1249
+      ],
+      "OTHER_METALS": [
+        -0.216587,
+        -9.70518
+      ],
+      "NO_METALS": [
+        -17.5908,
+        -103.604
+      ],
+      "SITE": [
+        36.3281
+      ],
+      "SITE_159": [
+        4.17543
+      ],
+      "SITE_186": [
+        0.0316589
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.560185
+      ],
+      "SITE_222": [
+        0.0
+      ],
+      "SITE_223": [
+        2.25693
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        1.5774
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.722796
+      ],
+      "SITE_1223": [
+        5.17504
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        0.380944
+      ],
+      "SITE_1226": [
+        9.06644
+      ],
+      "SITE_1227": [
+        3.10457
+      ],
+      "SITE_1229": [
+        9.27675
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2889788150787354,
+        "upper_violation_A": 0.28897881507873535,
+        "CNS_energy_scale50": 4.17543
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.025162696838379,
+        "upper_violation_A": 0.025162696838378906,
+        "CNS_energy_scale50": 0.0316589
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6459221839904785,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4718862771987915,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1058473587036133,
+        "upper_violation_A": 0.10584735870361328,
+        "CNS_energy_scale50": 0.560185
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8880418539047241,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.212458848953247,
+        "upper_violation_A": 0.21245884895324707,
+        "CNS_energy_scale50": 2.25693
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9395819902420044,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.953347086906433,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1776177883148193,
+        "upper_violation_A": 0.17761778831481934,
+        "CNS_energy_scale50": 1.5774
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9062561988830566,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1202330589294434,
+        "upper_violation_A": 0.12023305892944336,
+        "CNS_energy_scale50": 0.722796
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3217155933380127,
+        "upper_violation_A": 0.3217155933380127,
+        "CNS_energy_scale50": 5.17504
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4320379495620728,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0872862339019775,
+        "upper_violation_A": 0.08728623390197754,
+        "CNS_energy_scale50": 0.380944
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.4258272647857666,
+        "upper_violation_A": 0.4258272647857666,
+        "CNS_energy_scale50": 9.06644
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2491817474365234,
+        "upper_violation_A": 0.24918174743652344,
+        "CNS_energy_scale50": 3.10457
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.4307382106781006,
+        "upper_violation_A": 0.4307382106781006,
+        "CNS_energy_scale50": 9.27675
+      }
+    ],
+    "AIR_violations_above_zero": 11,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 4.348991394042969
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 5.756359577178955
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 6.626192569732666
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 9.773334503173828
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 10.71238899230957
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 10.788276672363281
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 11.165946006774902
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 12.8451509475708
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 14.334033966064453
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": true
+    }
+  },
+  {
+    "name": "CD_site_seed48271_flexref_flexref_2",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_2.pdb",
+    "source_sha256": "3d74bff85d0c3c8cd291a6255e68e107e804d476842e2199cfe6e96f6fa91e1e",
+    "original": {
+      "score": -191.8,
+      "vdw": 0.443414,
+      "elec": -194.368,
+      "air": 61.4,
+      "desolv": 3.74506,
+      "bsa": 776.11,
+      "score_reconstructed": -191.80062600000002
+    },
+    "energies": {
+      "FULL_AIR": [
+        69.3947
+      ],
+      "INTER": [
+        0.410696,
+        -194.356
+      ],
+      "MG_ALL": [
+        13.8217,
+        -125.835
+      ],
+      "MG_ASP": [
+        -0.01238244,
+        -33.9626
+      ],
+      "MG_ASN": [
+        13.8356,
+        -88.0405
+      ],
+      "MG_CTERM": [
+        0.0,
+        0.0
+      ],
+      "OTHER_METALS": [
+        -0.142843,
+        -13.1121
+      ],
+      "NO_METALS": [
+        -13.2681,
+        -55.4084
+      ],
+      "SITE": [
+        69.0234
+      ],
+      "SITE_159": [
+        28.7799
+      ],
+      "SITE_186": [
+        0.01966234
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        1.91236
+      ],
+      "SITE_222": [
+        1.92037
+      ],
+      "SITE_223": [
+        6.38393
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        8.70138
+      ],
+      "SITE_1133": [
+        1.42808
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        16.4231
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        0.644692
+      ],
+      "SITE_1226": [
+        2.80987
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        0.0
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.7586820125579834,
+        "upper_violation_A": 0.7586820125579834,
+        "CNS_energy_scale50": 28.7799
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0198307037353516,
+        "upper_violation_A": 0.019830703735351562,
+        "CNS_energy_scale50": 0.01966234
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7893197536468506,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5341105461120605,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1955692768096924,
+        "upper_violation_A": 0.19556927680969238,
+        "CNS_energy_scale50": 1.91236
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.195978879928589,
+        "upper_violation_A": 0.19597887992858887,
+        "CNS_energy_scale50": 1.92037
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3573217391967773,
+        "upper_violation_A": 0.35732173919677734,
+        "CNS_energy_scale50": 6.38393
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9275599718093872,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9382319450378418,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.417166233062744,
+        "upper_violation_A": 0.41716623306274414,
+        "CNS_energy_scale50": 8.70138
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.169002056121826,
+        "upper_violation_A": 0.16900205612182617,
+        "CNS_energy_scale50": 1.42808
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8045834302902222,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5731167793273926,
+        "upper_violation_A": 0.5731167793273926,
+        "CNS_energy_scale50": 16.4231
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5270729064941406,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.113551139831543,
+        "upper_violation_A": 0.11355113983154297,
+        "CNS_energy_scale50": 0.644692
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.237060308456421,
+        "upper_violation_A": 0.2370603084564209,
+        "CNS_energy_scale50": 2.80987
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5952295064926147,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6779462099075317,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      }
+    ],
+    "AIR_violations_above_zero": 10,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 1.5527350902557373
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 3.9972469806671143
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 5.339772701263428
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 5.67238187789917
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 6.718507766723633
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 8.32114028930664
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 9.061397552490234
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 9.94411563873291
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 12.209981918334961
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  },
+  {
+    "name": "CD_site_seed48271_flexref_flexref_3",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_3.pdb",
+    "source_sha256": "6b8fd61414f7b8d7b5f4e81e09adcb40b8ca8e23bd6b9fe4d4c461bf79b9a4bc",
+    "original": {
+      "score": -212.427,
+      "vdw": 19.7307,
+      "elec": -232.618,
+      "air": 84.3458,
+      "desolv": -0.447109,
+      "bsa": 752.8,
+      "score_reconstructed": -212.42782899999997
+    },
+    "energies": {
+      "FULL_AIR": [
+        139.791
+      ],
+      "INTER": [
+        19.7833,
+        -232.671
+      ],
+      "MG_ALL": [
+        7.9474,
+        -191.47
+      ],
+      "MG_ASP": [
+        -1.560552e-05,
+        -0.52907
+      ],
+      "MG_ASN": [
+        -0.007014727,
+        4.54692
+      ],
+      "MG_CTERM": [
+        8.00983,
+        -248.83
+      ],
+      "OTHER_METALS": [
+        -0.183187,
+        -35.7748
+      ],
+      "NO_METALS": [
+        12.019,
+        -5.42605
+      ],
+      "SITE": [
+        139.407
+      ],
+      "SITE_159": [
+        13.6195
+      ],
+      "SITE_186": [
+        0.0
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.779388
+      ],
+      "SITE_222": [
+        0.485782
+      ],
+      "SITE_223": [
+        3.59772
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.009936067
+      ],
+      "SITE_1132": [
+        5.48712
+      ],
+      "SITE_1133": [
+        1.6982
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        84.6478
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        18.8748
+      ],
+      "SITE_1226": [
+        10.2065
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        0.0
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.521909713745117,
+        "upper_violation_A": 0.5219097137451172,
+        "CNS_energy_scale50": 13.6195
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9091464281082153,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8226858377456665,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4865803718566895,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1248512268066406,
+        "upper_violation_A": 0.12485122680664062,
+        "CNS_energy_scale50": 0.779388
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0985684394836426,
+        "upper_violation_A": 0.09856843948364258,
+        "CNS_energy_scale50": 0.485782
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2682435512542725,
+        "upper_violation_A": 0.26824355125427246,
+        "CNS_energy_scale50": 3.59772
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9324263334274292,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.014096975326538,
+        "upper_violation_A": 0.014096975326538086,
+        "CNS_energy_scale50": 0.009936067
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3312740325927734,
+        "upper_violation_A": 0.33127403259277344,
+        "CNS_energy_scale50": 5.48712
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.184293031692505,
+        "upper_violation_A": 0.18429303169250488,
+        "CNS_energy_scale50": 1.6982
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4661325216293335,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 3.3464787006378174,
+        "upper_violation_A": 1.3464787006378174,
+        "CNS_energy_scale50": 84.6478
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8940417766571045,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.6144073009490967,
+        "upper_violation_A": 0.6144073009490967,
+        "CNS_energy_scale50": 18.8748
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.4518086910247803,
+        "upper_violation_A": 0.4518086910247803,
+        "CNS_energy_scale50": 10.2065
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7201390266418457,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9734147787094116,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      }
+    ],
+    "AIR_violations_above_zero": 10,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 1.6187387704849243
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 3.3960225582122803
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 5.582051753997803
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 6.490754127502441
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 8.083827018737793
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 11.179831504821777
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 11.190990447998047
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 12.8341646194458
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 14.087502479553223
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  },
+  {
+    "name": "CD_site_seed48271_flexref_flexref_4",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_4.pdb",
+    "source_sha256": "85429fed7a9faa7096c9aa04c418f30ab8627a7b7c644892614005ef2ec0a773",
+    "original": {
+      "score": -195.664,
+      "vdw": -0.157176,
+      "elec": -195.711,
+      "air": 54.8595,
+      "desolv": 2.57994,
+      "bsa": 786.191,
+      "score_reconstructed": -195.664196
+    },
+    "energies": {
+      "FULL_AIR": [
+        72.0474
+      ],
+      "INTER": [
+        -0.217494,
+        -195.602
+      ],
+      "MG_ALL": [
+        -0.116333,
+        -60.6952
+      ],
+      "MG_ASP": [
+        -0.0001897501,
+        -0.008666803
+      ],
+      "MG_ASN": [
+        -0.006982225,
+        -0.134829
+      ],
+      "MG_CTERM": [
+        -0.04002122,
+        -96.5972
+      ],
+      "OTHER_METALS": [
+        -0.276472,
+        -13.6184
+      ],
+      "NO_METALS": [
+        0.175312,
+        -121.288
+      ],
+      "SITE": [
+        71.5323
+      ],
+      "SITE_159": [
+        16.3135
+      ],
+      "SITE_186": [
+        0.196234
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.433019
+      ],
+      "SITE_222": [
+        0.08615976
+      ],
+      "SITE_223": [
+        1.19659
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        0.752723
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        41.1649
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        2.19212
+      ],
+      "SITE_1226": [
+        4.2138
+      ],
+      "SITE_1227": [
+        0.47718
+      ],
+      "SITE_1229": [
+        4.50614
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.571199655532837,
+        "upper_violation_A": 0.5711996555328369,
+        "CNS_energy_scale50": 16.3135
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.062647581100464,
+        "upper_violation_A": 0.06264758110046387,
+        "CNS_energy_scale50": 0.196234
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.690466284751892,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5179556608200073,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0930612087249756,
+        "upper_violation_A": 0.09306120872497559,
+        "CNS_energy_scale50": 0.433019
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0415115356445312,
+        "upper_violation_A": 0.04151153564453125,
+        "CNS_energy_scale50": 0.08615976
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1546990871429443,
+        "upper_violation_A": 0.15469908714294434,
+        "CNS_energy_scale50": 1.19659
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.778660535812378,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5011900663375854,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1226963996887207,
+        "upper_violation_A": 0.1226963996887207,
+        "CNS_energy_scale50": 0.752723
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9978443384170532,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.3641953468322754,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.907357692718506,
+        "upper_violation_A": 0.9073576927185059,
+        "CNS_energy_scale50": 41.1649
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7127302885055542,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.209385871887207,
+        "upper_violation_A": 0.20938587188720703,
+        "CNS_energy_scale50": 2.19212
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2903032302856445,
+        "upper_violation_A": 0.29030323028564453,
+        "CNS_energy_scale50": 4.2138
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.097691297531128,
+        "upper_violation_A": 0.09769129753112793,
+        "CNS_energy_scale50": 0.47718
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3002047538757324,
+        "upper_violation_A": 0.3002047538757324,
+        "CNS_energy_scale50": 4.50614
+      }
+    ],
+    "AIR_violations_above_zero": 11,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 2.783336877822876
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 4.354846954345703
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 4.481268882751465
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 7.545548439025879
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 8.512507438659668
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 10.069404602050781
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 10.277721405029297
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 10.693549156188965
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 11.730755805969238
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  },
+  {
+    "name": "CD_site_seed917_flexref_flexref_1",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_1.pdb",
+    "source_sha256": "0dae17c0320149f5def2c178cd0f58b777e5e4dbba02b4268d4d38b27f3e66d8",
+    "original": {
+      "score": -214.663,
+      "vdw": 23.1357,
+      "elec": -238.591,
+      "air": 61.8979,
+      "desolv": 2.63662,
+      "bsa": 803.434,
+      "score_reconstructed": -214.66323000000006
+    },
+    "energies": {
+      "FULL_AIR": [
+        74.4458
+      ],
+      "INTER": [
+        23.0154,
+        -238.498
+      ],
+      "MG_ALL": [
+        15.3663,
+        -123.255
+      ],
+      "MG_ASP": [
+        -0.0008508033,
+        -5.47891
+      ],
+      "MG_ASN": [
+        15.381,
+        -88.2755
+      ],
+      "MG_CTERM": [
+        -0.002815755,
+        -41.464
+      ],
+      "OTHER_METALS": [
+        -0.170045,
+        -21.0866
+      ],
+      "NO_METALS": [
+        7.8191,
+        -94.1562
+      ],
+      "SITE": [
+        73.9717
+      ],
+      "SITE_159": [
+        34.8056
+      ],
+      "SITE_186": [
+        0.06337515
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.689664
+      ],
+      "SITE_222": [
+        0.0
+      ],
+      "SITE_223": [
+        2.71783
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        7.78131
+      ],
+      "SITE_1133": [
+        0.317679
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        17.1155
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        6.41021
+      ],
+      "SITE_1226": [
+        4.07047
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        0.0
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.834333896636963,
+        "upper_violation_A": 0.8343338966369629,
+        "CNS_energy_scale50": 34.8056
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.035601854324341,
+        "upper_violation_A": 0.03560185432434082,
+        "CNS_energy_scale50": 0.06337515
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6302305459976196,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.545039176940918,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1174447536468506,
+        "upper_violation_A": 0.11744475364685059,
+        "CNS_energy_scale50": 0.689664
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9532382488250732,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.233144998550415,
+        "upper_violation_A": 0.23314499855041504,
+        "CNS_energy_scale50": 2.71783
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8600068092346191,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4935258626937866,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3944950103759766,
+        "upper_violation_A": 0.39449501037597656,
+        "CNS_energy_scale50": 7.78131
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.07970929145813,
+        "upper_violation_A": 0.07970929145812988,
+        "CNS_energy_scale50": 0.317679
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7652848958969116,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5850725173950195,
+        "upper_violation_A": 0.5850725173950195,
+        "CNS_energy_scale50": 17.1155
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4718096256256104,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.3580563068389893,
+        "upper_violation_A": 0.35805630683898926,
+        "CNS_energy_scale50": 6.41021
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.285323143005371,
+        "upper_violation_A": 0.2853231430053711,
+        "CNS_energy_scale50": 4.07047
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6317087411880493,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.591115117073059,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      }
+    ],
+    "AIR_violations_above_zero": 9,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 1.5387691259384155
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 4.891091823577881
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 5.2528977394104
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 5.327823638916016
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 6.575194835662842
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 7.496593952178955
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 9.1941499710083
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 9.374792098999023
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 9.622233390808105
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  },
+  {
+    "name": "CD_site_seed917_flexref_flexref_2",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_2.pdb",
+    "source_sha256": "1b98feda93f787d503dc34708035a96bdca6763a9b191dfda16b8f4616e722e3",
+    "original": {
+      "score": -242.009,
+      "vdw": 6.45699,
+      "elec": -243.136,
+      "air": 27.3681,
+      "desolv": 0.379779,
+      "bsa": 844.704,
+      "score_reconstructed": -242.009461
+    },
+    "energies": {
+      "FULL_AIR": [
+        27.5964
+      ],
+      "INTER": [
+        6.51773,
+        -243.062
+      ],
+      "MG_ALL": [
+        4.11863,
+        -127.352
+      ],
+      "MG_ASP": [
+        -0.0002577658,
+        0.152619
+      ],
+      "MG_ASN": [
+        4.15604,
+        -71.4445
+      ],
+      "MG_CTERM": [
+        -0.02160695,
+        -75.1424
+      ],
+      "OTHER_METALS": [
+        -0.221565,
+        -11.2396
+      ],
+      "NO_METALS": [
+        2.62066,
+        -104.471
+      ],
+      "SITE": [
+        27.1347
+      ],
+      "SITE_159": [
+        14.6311
+      ],
+      "SITE_186": [
+        0.0
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.255414
+      ],
+      "SITE_222": [
+        0.118684
+      ],
+      "SITE_223": [
+        2.73768
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        0.06473939
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        5.20977
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        4.09189
+      ],
+      "SITE_1226": [
+        0.02543781
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        0.0
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5409457683563232,
+        "upper_violation_A": 0.5409457683563232,
+        "CNS_energy_scale50": 14.6311
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8393197059631348,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.771209478378296,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.50825834274292,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.071472406387329,
+        "upper_violation_A": 0.0714724063873291,
+        "CNS_energy_scale50": 0.255414
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0487208366394043,
+        "upper_violation_A": 0.0487208366394043,
+        "CNS_energy_scale50": 0.118684
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.233994960784912,
+        "upper_violation_A": 0.2339949607849121,
+        "CNS_energy_scale50": 2.73768
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8774549961090088,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8199827671051025,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.035983085632324,
+        "upper_violation_A": 0.03598308563232422,
+        "CNS_energy_scale50": 0.06473939
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7179479598999023,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5854549407958984,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.322793483734131,
+        "upper_violation_A": 0.32279348373413086,
+        "CNS_energy_scale50": 5.20977
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5048855543136597,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2860732078552246,
+        "upper_violation_A": 0.2860732078552246,
+        "CNS_energy_scale50": 4.09189
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0225555896759033,
+        "upper_violation_A": 0.02255558967590332,
+        "CNS_energy_scale50": 0.02543781
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5821236371994019,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5422180891036987,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      }
+    ],
+    "AIR_violations_above_zero": 8,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 1.6996023654937744
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 3.1847941875457764
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 4.8314409255981445
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 5.1936140060424805
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 7.414783954620361
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 8.51347827911377
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 10.96573257446289
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 11.177939414978027
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 11.9352445602417
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": true
+    }
+  },
+  {
+    "name": "CD_site_seed917_flexref_flexref_3",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_3.pdb",
+    "source_sha256": "d899eb3eec18de91a80ab1a6845b2a8e4327e74be953ed43b7ffa15283b78040",
+    "original": {
+      "score": -157.242,
+      "vdw": 2.94367,
+      "elec": -159.92,
+      "air": 83.9521,
+      "desolv": -1.53796,
+      "bsa": 712.303,
+      "score_reconstructed": -157.24211
+    },
+    "energies": {
+      "FULL_AIR": [
+        122.969
+      ],
+      "INTER": [
+        2.91976,
+        -159.825
+      ],
+      "MG_ALL": [
+        -0.102652,
+        -55.2738
+      ],
+      "MG_ASP": [
+        0.0,
+        0.0
+      ],
+      "MG_ASN": [
+        -0.002958617,
+        2.30872
+      ],
+      "MG_CTERM": [
+        -0.03658308,
+        -92.4248
+      ],
+      "OTHER_METALS": [
+        -0.263352,
+        -12.3894
+      ],
+      "NO_METALS": [
+        3.28577,
+        -92.162
+      ],
+      "SITE": [
+        122.496
+      ],
+      "SITE_159": [
+        32.8687
+      ],
+      "SITE_186": [
+        10.3537
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.001759737
+      ],
+      "SITE_221": [
+        0.0
+      ],
+      "SITE_222": [
+        0.02534094
+      ],
+      "SITE_223": [
+        4.72066
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        2.08269
+      ],
+      "SITE_1133": [
+        0.0935548
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        56.0245
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        2.29603
+      ],
+      "SITE_1226": [
+        4.23405
+      ],
+      "SITE_1227": [
+        0.807328
+      ],
+      "SITE_1229": [
+        8.98817
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.810786485671997,
+        "upper_violation_A": 0.8107864856719971,
+        "CNS_energy_scale50": 32.8687
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.4550530910491943,
+        "upper_violation_A": 0.45505309104919434,
+        "CNS_energy_scale50": 10.3537
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9325624704360962,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0059328079223633,
+        "upper_violation_A": 0.005932807922363281,
+        "CNS_energy_scale50": 0.001759737
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6028382778167725,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.022512435913086,
+        "upper_violation_A": 0.022512435913085938,
+        "CNS_energy_scale50": 0.02534094
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.307267427444458,
+        "upper_violation_A": 0.307267427444458,
+        "CNS_energy_scale50": 4.72066
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.6470409631729126,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9863152503967285,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.204092502593994,
+        "upper_violation_A": 0.20409250259399414,
+        "CNS_energy_scale50": 2.08269
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0432562828063965,
+        "upper_violation_A": 0.043256282806396484,
+        "CNS_energy_scale50": 0.0935548
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.3347827196121216,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 3.0602450370788574,
+        "upper_violation_A": 1.0602450370788574,
+        "CNS_energy_scale50": 56.0245
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8103420734405518,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2142913341522217,
+        "upper_violation_A": 0.21429133415222168,
+        "CNS_energy_scale50": 2.29603
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2910006046295166,
+        "upper_violation_A": 0.2910006046295166,
+        "CNS_energy_scale50": 4.23405
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.1270692348480225,
+        "upper_violation_A": 0.12706923484802246,
+        "CNS_energy_scale50": 0.807328
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.423985242843628,
+        "upper_violation_A": 0.42398524284362793,
+        "CNS_energy_scale50": 8.98817
+      }
+    ],
+    "AIR_violations_above_zero": 12,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 2.845423698425293
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 4.452234268188477
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 5.296370506286621
+      },
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 9.102971076965332
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 9.212646484375
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 11.025419235229492
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 11.331212997436523
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 12.583187103271484
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 14.505227088928223
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  },
+  {
+    "name": "CD_site_seed917_flexref_flexref_4",
+    "reference_completion": false,
+    "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_4.pdb",
+    "source_sha256": "3b423a1eed2b5ee551573d11d14e3b94fe0697f578b7cf8b7e729a9f86d2b347",
+    "original": {
+      "score": -129.969,
+      "vdw": -20.7268,
+      "elec": -107.885,
+      "air": 61.1807,
+      "desolv": 1.30029,
+      "bsa": 877.577,
+      "score_reconstructed": -129.96921
+    },
+    "energies": {
+      "FULL_AIR": [
+        71.5885
+      ],
+      "INTER": [
+        -20.7677,
+        -107.862
+      ],
+      "MG_ALL": [
+        0.773534,
+        -72.3916
+      ],
+      "MG_ASP": [
+        -0.005336636,
+        -5.17844
+      ],
+      "MG_ASN": [
+        0.779276,
+        -62.924
+      ],
+      "MG_CTERM": [
+        0.0,
+        0.0
+      ],
+      "OTHER_METALS": [
+        -0.09653418,
+        -0.928225
+      ],
+      "NO_METALS": [
+        -21.4447,
+        -34.5422
+      ],
+      "SITE": [
+        71.2897
+      ],
+      "SITE_159": [
+        29.6983
+      ],
+      "SITE_186": [
+        0.23196
+      ],
+      "SITE_187": [
+        0.0
+      ],
+      "SITE_189": [
+        0.0
+      ],
+      "SITE_221": [
+        0.799286
+      ],
+      "SITE_222": [
+        0.0
+      ],
+      "SITE_223": [
+        3.10891
+      ],
+      "SITE_224": [
+        0.0
+      ],
+      "SITE_227": [
+        0.0
+      ],
+      "SITE_1132": [
+        0.0
+      ],
+      "SITE_1133": [
+        0.0
+      ],
+      "SITE_1134": [
+        0.0
+      ],
+      "SITE_1223": [
+        19.5188
+      ],
+      "SITE_1224": [
+        0.0
+      ],
+      "SITE_1225": [
+        0.221567
+      ],
+      "SITE_1226": [
+        15.979
+      ],
+      "SITE_1227": [
+        0.0
+      ],
+      "SITE_1229": [
+        1.73186
+      ]
+    },
+    "AIRs": [
+      {
+        "receptor_resid": 159,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.7706918716430664,
+        "upper_violation_A": 0.7706918716430664,
+        "CNS_energy_scale50": 29.6983
+      },
+      {
+        "receptor_resid": 186,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.0681118965148926,
+        "upper_violation_A": 0.06811189651489258,
+        "CNS_energy_scale50": 0.23196
+      },
+      {
+        "receptor_resid": 187,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.7684799432754517,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 189,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.4952293634414673,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 221,
+        "receptor_atom_count": 13,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.126434803009033,
+        "upper_violation_A": 0.1264348030090332,
+        "CNS_energy_scale50": 0.799286
+      },
+      {
+        "receptor_resid": 222,
+        "receptor_atom_count": 7,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8991007804870605,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 223,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.2493555545806885,
+        "upper_violation_A": 0.24935555458068848,
+        "CNS_energy_scale50": 3.10891
+      },
+      {
+        "receptor_resid": 224,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8926429748535156,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 227,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9218478202819824,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1132,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.9337825775146484,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1133,
+        "receptor_atom_count": 15,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.84989333152771,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1134,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.5973674058914185,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1223,
+        "receptor_atom_count": 5,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.6248013973236084,
+        "upper_violation_A": 0.6248013973236084,
+        "CNS_energy_scale50": 19.5188
+      },
+      {
+        "receptor_resid": 1224,
+        "receptor_atom_count": 12,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.613312840461731,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1225,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.06656813621521,
+        "upper_violation_A": 0.06656813621520996,
+        "CNS_energy_scale50": 0.221567
+      },
+      {
+        "receptor_resid": 1226,
+        "receptor_atom_count": 10,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.5653140544891357,
+        "upper_violation_A": 0.5653140544891357,
+        "CNS_energy_scale50": 15.979
+      },
+      {
+        "receptor_resid": 1227,
+        "receptor_atom_count": 9,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 1.8477588891983032,
+        "upper_violation_A": 0,
+        "CNS_energy_scale50": 0.0
+      },
+      {
+        "receptor_resid": 1229,
+        "receptor_atom_count": 11,
+        "ligand_atom_count": 56,
+        "SUM_rminus6_A": 2.186110734939575,
+        "upper_violation_A": 0.1861107349395752,
+        "CNS_energy_scale50": 1.73186
+      }
+    ],
+    "AIR_violations_above_zero": 8,
+    "Mg_oxygen_distances": [
+      {
+        "resid": 4,
+        "atom": "OD1",
+        "distance_A": 1.9046872854232788
+      },
+      {
+        "resid": 3,
+        "atom": "O",
+        "distance_A": 4.427350997924805
+      },
+      {
+        "resid": 4,
+        "atom": "O",
+        "distance_A": 6.123456001281738
+      },
+      {
+        "resid": 2,
+        "atom": "O",
+        "distance_A": 8.504500389099121
+      },
+      {
+        "resid": 3,
+        "atom": "OD2",
+        "distance_A": 8.689763069152832
+      },
+      {
+        "resid": 5,
+        "atom": "OXT",
+        "distance_A": 9.130928993225098
+      },
+      {
+        "resid": 5,
+        "atom": "O",
+        "distance_A": 9.794163703918457
+      },
+      {
+        "resid": 3,
+        "atom": "OD1",
+        "distance_A": 9.882990837097168
+      },
+      {
+        "resid": 1,
+        "atom": "O",
+        "distance_A": 11.736445426940918
+      }
+    ],
+    "checks": {
+      "site_energy_equals_sum_of_individual_AIRs": true,
+      "inter_equals_metal_and_nonmetal_sum": true,
+      "static_inter_matches_archived_vdw_elec_within_2kcal": true,
+      "archived_score_formula_matches": true,
+      "static_full_AIR_matches_archived_within_1kcal": false
+    }
+  }
+]

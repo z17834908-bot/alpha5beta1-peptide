@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "ed30443e8f202bfe3be015ebeb2f6353753cfb4a46e2be862ff9c1945f10bfb7",
+  "script_sha256": "9e4f8751359e389d3653e768b7cdcc84d5827f4e04393ddfd9611e679ddd2f18",
+  "common": {
+    "geometry_OD1.tbl": "cdbe686d17f8e60c40d6f9464a1846fc130c7dbb0ec8ee8f4c9d55e0cec04ec9",
+    "geometry_OD2.tbl": "6545f82139ccdcc0192fccaf942cf07d322b6f8dd3b8b960d504aa5d9a72ccff",
+    "source_zero_MD.inp": "465617fb8519b911e8bab9a84c7501eb7923edf0248e7d551653f3efc8734f46",
+    "0_topoaa/peptide_ensemble_1_haddock.psf": "ca927ec1f650bca9ff52aefac8587901dde0ee641a5dbc25ae3da5cd5aed127e",
+    "0_topoaa/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+    "data/3_flexref/receptor_internal.tbl": "8ae42748c24c7a31e5b84faab184dae63642df35edec9490a8199032093d9f2c",
+    "data/3_flexref/site_prior.tbl": "a8a5a62fbf1d9403be17c7dd857ab4f66f956e02fb7c69efa939f25615467c0e"
+  },
+  "poses_sha256": "e529f0a97452de24a271232b20b1cfd6d494e9695c4b4ac3b7a3392972d66235",
+  "starting_shapes_sha256": "0958131bc27f84d337be8919f56408061d9100ab4cfcf985eb89d95987dba1ec"
+}

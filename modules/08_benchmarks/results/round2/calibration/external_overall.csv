@@ -1,0 +1,10 @@
+﻿a,b,method,7NXD,4WK2,prediction
+X01,X02,legacy_median,X01,X01,X01
+X01,X02,geometry_pass,X02,X02,X02
+X01,X02,geometry_selected,X01,X02,abstain
+X01,X03,legacy_median,X01,X01,X01
+X01,X03,geometry_pass,abstain,X03,abstain
+X01,X03,geometry_selected,abstain,abstain,abstain
+L08,L09,legacy_median,L08,L08,L08
+L08,L09,geometry_pass,L09,L08,abstain
+L08,L09,geometry_selected,abstain,abstain,abstain

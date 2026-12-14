@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-12",
+  "timezone": "Asia/Shanghai",
+  "status": "passed",
+  "unit_and_regression_tests": {
+    "passed": 53,
+    "failed": 0
+  },
+  "files_verified_by_sha256": 199,
+  "source_copies_verified_byte_for_byte": 192,
+  "python_files_parsed": 11,
+  "independent_portable_reproduction_completed": true,
+  "portable_output_files_identical": 15,
+  "portable_summary_equal_except_execution_timestamp": true,
+  "existing_output_overwrite_rejected": true,
+  "original_input_files_unchanged": 159,
+  "candidate_accounting": {
+    "reviewed": 65,
+    "extracellular_eligible": 27,
+    "conditional_reserve": 12,
+    "properties_hold": 16,
+    "intracellular_hold": 10,
+    "primary_representatives": 9,
+    "conditional_representatives": 4
+  },
+  "model_inference_executed": false,
+  "prediction_status": "Solubility/aggregation/toxicity/hemolysis/affinity/structure/activity not performed; null/NA retained",
+  "repository_branch": "codex/a5b1-stage2-screen-20261112"
+}

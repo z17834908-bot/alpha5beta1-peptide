@@ -1,0 +1,6222 @@
+{
+  "poses": [
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 317,
+      "rms_A": 2.484483714122853,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "C",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6281398565511291
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9497759202029998
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6659942145570195
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2848476345469972
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.2449010542064724
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6264641347824655
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7211555472481435
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.612528282841037
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 3945,
+      "rms_A": 2.3134461364587717,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6304915784552856
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 266,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.691818602703605
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3465949198288976
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 266,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6774288805525418
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 266,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5437977098705404
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5932986813709271
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.689517606026717
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1468000822246434
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0095453421130192
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1249,
+          "rec_atom": "OE1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3959868166571354
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 1.4364020287666646
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7667313777389524
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 1.1525039087653972
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 3978,
+      "rms_A": 2.4743608419193563,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7051729247253502
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.274236720501147
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6678085663270934
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5869447736647828
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1247,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5073665131134237
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5397698587762211
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.454445709337131
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 4923,
+      "rms_A": 2.1155468821698515,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CB",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.539760262373369
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3584668231353936
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7646668944337596
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5046226536831109
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2663112724877914
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5849854642474437
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 200,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.798945319394207
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7173225563004277
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4534445579120758
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 5566,
+      "rms_A": 2.3628389286932805,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 198,
+          "rec_atom": "CZ3",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6847753252881539
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1154,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3339724304705376
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 1.6855425489548366
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 5890,
+      "rms_A": 2.4851861178046732,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.483162309149749
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0283641144325713
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4605177204735624
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 198,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7623208875278105
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6109481417778726
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2341884013450228
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7603428203325768
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1154,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.01187753527538
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 6398,
+      "rms_A": 2.458183827068588,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "C",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.649160437267221
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2948920247420712
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6449611325791296
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4674557447919088
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.2862499189817746
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.57213787722019
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7311710872590673
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "CD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0098134596137045
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 7774,
+      "rms_A": 2.3301475758851433,
+      "clashes": [
+        {
+          "lig_res": 4,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4705973030367412
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7100167206411918
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.770948678591874
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2892723794972754
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.911596497612049
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4368400060423467
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3224557965549673
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0405437813463472
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3507093172563782
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1246,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7364120343443523
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3891137769187716
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1247,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5241469219571804
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4326851452907554
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6566932957019846
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7112222828218505
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.350968076675041
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 1,
+      "draw": 8164,
+      "rms_A": 2.4709880045727517,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.62993625872442
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7505603067538656
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6886048388337893
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.749853810140226
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9244256304287262
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 265,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7658076142038243
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.576792360619552
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7877614908514439
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4048670567980874
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7683289656053112
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1735495476227416
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4306350020234488
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5982128103033937
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6466521149336317
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1247,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7048908572457355
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "CD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.774748507444773
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7551326667632638
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1280,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7575973754883163
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3197090230506663
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 1.7602082203718439
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 0.8866939078430329
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 0.6974127750571302
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1249,
+          "rec_atom": "OE1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0106808058813959
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 1,
+      "draw": 4273,
+      "rms_A": 2.2049592179288138,
+      "clashes": [
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1399110738953537
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1247,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7938783099820386
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 1,
+      "draw": 5108,
+      "rms_A": 2.3513175536866506,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1280,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.210963706592898
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1934257662275136
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8531088555851805
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.682694031765077
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1248,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.82440288360635
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4432236128691436
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2954453178405279
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7056326114346723
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4726458969846945
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2685299238102297
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6014340981995037
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6260176212543458
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3585519845766625
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.4681086412027071
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4512093686355878
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1249,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.642254928909748
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 1,
+      "draw": 5149,
+      "rms_A": 2.3934468356540033,
+      "clashes": [
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 1.65171058229893
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": true,
+          "receptor_type": "metal",
+          "distance_A": 0.9069922459210517
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 1,
+      "draw": 5757,
+      "rms_A": 2.382490450852054,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3929500940662847
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6211280577516374
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1279,
+          "rec_atom": "OD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7865994482258991
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1279,
+          "rec_atom": "OD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6049148213962816
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1279,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2683566264964743
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1279,
+          "rec_atom": "OD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.5969962977537646
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 285,
+      "rms_A": 2.290890636955936,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 265,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6147646737011743
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 265,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6305310961719486
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1154,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2172612207826288
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1154,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9222439755461712
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1154,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.6324074294172841
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 625,
+      "rms_A": 2.4474977306937458,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1279,
+          "rec_atom": "OD1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5620620134128487
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1280,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1602809605885274
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1247,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2588482178434484
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1280,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5940965460627796
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1150,
+          "rec_atom": "OD2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.300761328761452
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1249,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4513661581884991
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1249,
+          "rec_atom": "CD",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3818896385863817
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1249,
+          "rec_atom": "OE1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3060413838141602
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 1074,
+      "rms_A": 2.1451505540087195,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.656842417622443
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1092113464993436
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8794001247482344
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 5170,
+      "rms_A": 2.4442174486048627,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3456777520597931
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7819979549075753
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9984876704827496
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.76897817578559
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2105748849585103
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1247,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3744666861839638
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1248,
+          "rec_atom": "CD",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3084446634205618
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5738121287236668
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1247,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.6246894785133226
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1248,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5534416959446435
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1248,
+          "rec_atom": "CD",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7727119593105398
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.55070365677561
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1248,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5208554655826284
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1248,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1009927559949682
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1248,
+          "rec_atom": "CD",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7734711573488944
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1248,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.744523043628605
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1248,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7760696628260111
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1247,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6134402779872614
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1248,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8782367738131138
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1248,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7170581913422729
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1248,
+          "rec_atom": "CD",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7532583727741329
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 5602,
+      "rms_A": 2.315533406817994,
+      "clashes": [
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6844903054276779
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.653744823440936
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1154,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.486103375202235
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1153,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5625207771623417
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1154,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6352618114004209
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1154,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.736686645541208
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1154,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.255036021807722
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "draw": 7376,
+      "rms_A": 2.366999451897996,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.526597472862542
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.064869421038906
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6567337756910967
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2261633799234615
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8365044348043115
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7731045858095
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.75871334549683
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7570910357145417
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4496970253800288
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4958725140871694
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1247,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6954264067631066
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1252685748453435
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7576794934889333
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7906438377969394
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3492174735919533
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3505436558130746
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6276668969846364
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1246,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6752263011210942
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3612546047176164
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.3168460953395744
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4314882865728855
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1246,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3963147608582898
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2155937788966982
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.20130910823186
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6863130822400152
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7138380586215403
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0075637109596742
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7207449400564299
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8392075061074289
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.693451317276852
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.876950162990849
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.670527345771573
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4514219899758662
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7341446681007848
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5287707259299939
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6215419298718665
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 322,
+      "rms_A": 2.353380558147857,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4326710976023636
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5689604269905697
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6936523672177777
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0862607613988056
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6861520201051832
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4646690459147373
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.734582917215643
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5229807676045906
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1152,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.673972453987249
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 358,
+      "rms_A": 1.7004418852432133,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4718321643866876
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 268,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3156525394618883
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5024896347572576
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.10886438759926742
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.472087749536178
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8731920623625972
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3409416714643894
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6167477925617175
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7261054808013305
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5960469680906912
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7955904869982664
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4047645157150215
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2740179419430635
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7289772597531412
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.724519826349963
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6709965855707998
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1206,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7485297308583634
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6860697793657373
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 998,
+      "rms_A": 2.287411930543268,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 199,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7260705712379933
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 199,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9814494156853828
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 199,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0587830496497783
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 199,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8357634297392368
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 199,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5203062833950838
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 199,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3850076666740598
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 199,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3165594322937477
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 199,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9535839561435879
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 199,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.193782614439258
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6711811459002366
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5123596085455036
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1456873107506975
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1883899090433387
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4400812324230265
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.897216564961942
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3126494810646068
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6075405401071843
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8257848353507988
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4274010573707765
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7667434679347394
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7098769906936944
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9305672175882929
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.76209284489916
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2983782315822525
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4353099859276208
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9111719312632249
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2128308442782954
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5669071834192954
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0521715572042099
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5408413445544757
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 1362,
+      "rms_A": 2.166497315938785,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4078893500772927
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1359731699240523
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6510085271628223
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 269,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2821787695685716
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.5343475797980441
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2748472045333998
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.257927830882836
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4194396821749722
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 269,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7337433015868793
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 269,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6242653418676096
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1457550381747716
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.700012545862255
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4965724699242222
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5864977482779878
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.5674371450958733
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.695872905241564
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.012490466131941
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6150547460672064
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.668037181456215
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7548456977768128
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.582813884363696
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.788921082453109
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3176853640297783
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.460506162786575
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6622403477012127
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.017141405733381
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 1564,
+      "rms_A": 2.328938162922421,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.617632620477711
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5214957723947833
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7597875140610255
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0268498030576132
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.060508507596531
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3997044557468645
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5602068797335187
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.056601252984502
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.416254126300834
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6761338784274886
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7296389514885078
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4457209433444176
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8845846714049815
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6490650401691886
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 2402,
+      "rms_A": 2.4469126199823443,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4751851705177457
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3423511882544867
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.773695381791138
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7747951652744012
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5132264712211911
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.438921921283508
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 3009,
+          "rec_atom": "CA+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.1631563363817001
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4014797027949961
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0480460747745444
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2680456112893879
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7097522557375842
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0838532532805238
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1301229283805965
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0945825510056044
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4888520551514484
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6400529195202485
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8001593005720283
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4032671569109396
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5760476304048228
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2418050185897849
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.391973584278144
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1196,
+          "rec_atom": "CG2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2183278421814656
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 2724,
+      "rms_A": 2.3594904291657266,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.715947525871891
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5646023577276793
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.003117814252446
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8964578516160737
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7987108519535024
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7450489658161024
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.757207580255276
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1898037210072614
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2504687061332154
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1249,
+          "rec_atom": "OE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3672435962653076
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1188,
+          "rec_atom": "CG1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6731051175562859
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 3200,
+      "rms_A": 1.8955687777631767,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7913039971309803
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6557089488794643
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.7971292753988333
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5869102653577225
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.6480077303800102
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4451217587454375
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8699614294201048
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2356223173711187
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.147656728817145
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9288270563563064
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7402335986015
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5756353701926243
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7404935469704848
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6815395833270947
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 4051,
+      "rms_A": 2.0583604333226306,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.548632100018816
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7433910069922631
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.542191474010758
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4831249193747702
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4676363576469402
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1487975333542841
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1130608953669534
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5411303918543813
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7690113558494203
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7181523988431842
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1155352088603945
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1207,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3060897296612297
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 4898,
+      "rms_A": 2.325659661870162,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "O",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4485071214341632
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "O",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.761691703087837
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "N",
+          "rec_res": 198,
+          "rec_atom": "CE3",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4371471116308219
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6543326551759858
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7774798015557658
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1315381665972977
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 228,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3292959834513676
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "CG",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5122348871168725
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2017184586330747
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD1",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.273525992379611
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "OD2",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.601519726323209
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6335370457484713
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.573002250562575
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5056178653105856
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6555893653624025
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2004115404961748
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5879124910185511
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1152,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6398902530179376
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1745239917881272
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1152,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0615459986317546
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1152,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5123459590235857
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1152,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5633502501076824
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6140573964709741
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9009388760088242
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6284742936151473
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7013867618392016
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1152,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8279156525897582
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1152,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5253605771829813
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7641903637247234
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 5037,
+      "rms_A": 2.147907911211656,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8885520492100242
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7252012605546314
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7335378693841362
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6275386573407589
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6904167382709123
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.270570698489674
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9652620527678805
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4704057095198129
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5432458114616505
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2668654187775703
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3110278474527082
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9214328540945035
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2770655369149062
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6061630355601257
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7542339236668376
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7510410411822184
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0350590239478137
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.064313275870156
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1433942640021162
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9454413198879714
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9575472020370563
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4624999302885127
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.620389266836012
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5860395581461197
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5892723313126724
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.412088508791745
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0878840347644048
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9639703269368656
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 5706,
+      "rms_A": 2.3257694373886353,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.698686007703887
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3445276545644287
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.5196455293492342
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 265,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.78261965284374
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5544451840500013
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9385760546011044
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1249,
+          "rec_atom": "OE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7674374102715158
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.263739488066221
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7342376314803623
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3266204841556322
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1390766460337503
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2861863072534978
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4612180560143833
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.449704801931945
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9406221754430528
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3386436912641555
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.91205473039099
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.518892935566258
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "OD1",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6036188331189065
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4687518809059301
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 6190,
+      "rms_A": 2.392013994908014,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5551718598885027
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 268,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3697024690876733
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 268,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9910794875971223
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 268,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6022404707278042
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 268,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.3074402085213188
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 268,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.992024668678809
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.471289272992155
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 264,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6432072139528644
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4328037369899693
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.791489928126128
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.166704620909798
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3764516463160457
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6697268589040006
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7471681284560407
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1289649101739483
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4520541744894717
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9850051719140782
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1120988584489575
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.770847048623359
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3720870013872546
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0989917403448348
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4087115447684613
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1246,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6665407200800844
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.398084785202671
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1329494086496648
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1245,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7929118584880437
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.762360854129008
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 6696,
+      "rms_A": 1.9839499952957333,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.742072568834967
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1538840924379894
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.770685931350011
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8944780925457588
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6662696221712432
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6971356127511774
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6114064131135948
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3406969297279776
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4104196991426168
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5494743406540334
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.646186505093713
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.387800471370194
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.2874310764342487
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.531949704919643
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2375626697411912
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6755051097968352
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "OG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7642932047551505
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.525292120514836
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2539780136934082
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7654373607983669
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3819008863549511
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.138809740560186
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3853461470249147
+        }
+      ]
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "draw": 7632,
+      "rms_A": 2.1919438835796883,
+      "clashes": [
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5269621046168613
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5012235877381102
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7776096862509907
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7225363774802993
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8805545302271988
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9411983910080636
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5685106039616472
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7999379069877608
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4932310029362752
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2946792487895913
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4148374042280423
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5464914096270899
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6974377703602304
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5573026531372065
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1152,
+          "rec_atom": "OG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9251427079353473
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.428620897841778
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1061697313610004
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "draw": 361,
+      "rms_A": 2.036010727646993,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "C",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.294099022521536
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "O",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5750592130352405
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "N",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4992015838978836
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CB",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6715054898636807
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 228,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6273320610527284
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CG",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7260199824429574
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5381272613239239
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2971295046210958
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 228,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2070057606978113
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 228,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8937037819516361
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 228,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.975986689704406
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 228,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6778738153807125
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7658109187809443
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.7617623498682045
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5514079564137053
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1242,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6412132274313886
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8521890872353113
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.8131760632017451
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3043126321648448
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "draw": 1468,
+      "rms_A": 2.2561500157832457,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5898605481386523
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.200835901839827
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 269,
+          "rec_atom": "OD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6841325622496797
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "draw": 3822,
+      "rms_A": 2.308704884449306,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4908677735424445
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6801134342029918
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7558945393205978
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7457711415003148
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6944934495261894
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.4528388961606794
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1354163462954991
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0785787906784952
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5980422677525838
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6810910161595989
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3150686926282582
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4495820967380681
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "draw": 6426,
+      "rms_A": 2.4699583149708966,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.206107521592002
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4344252868692693
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9678099953725785
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6175116151855553
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3707561281168232
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 229,
+          "rec_atom": "CH2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3919874840650042
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.4331645022097703
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.8411553255016623
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.739097427110421
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7461476003675045
+        }
+      ]
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "draw": 7747,
+      "rms_A": 2.1382417130235907,
+      "clashes": [
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4559838057970909
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9222329834928494
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7464428283420712
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1242,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3211315496805593
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6604619395931504
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6344185859676732
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1321424119999655
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6980039478503577
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 2,
+      "draw": 1799,
+      "rms_A": 2.4989221232932888,
+      "clashes": [
+        {
+          "lig_res": 1,
+          "lig_atom": "O",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6722232911233486
+        },
+        {
+          "lig_res": 1,
+          "lig_atom": "CA",
+          "rec_res": 198,
+          "rec_atom": "CZ3",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7560527389764056
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2141629847295354
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6087871804211045
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.471845686873241
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 229,
+          "rec_atom": "CH2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9769338944841519
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3901938271196277
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 229,
+          "rec_atom": "CH2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2207601842178644
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5921350782059398
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5864447233516468
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CE3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6038653020515174
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CZ2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.655510773179773
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CZ3",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5983585178822741
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 229,
+          "rec_atom": "CH2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.623050796980054
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 3007,
+          "rec_atom": "MG+2",
+          "ligand_backbone": false,
+          "receptor_type": "metal",
+          "distance_A": 1.540430527096217
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7310136369571731
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3379371135733353
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1153,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6938336033614296
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1153,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1894897156157342
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1153,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9926669283067175
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1153,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2506144375948682
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1153,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3968168585473018
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6307267166988384
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1153,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1536543370236676
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1153,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0143878343212287
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1154,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.7180447266921175
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0298395545273187
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1152,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3088010152298568
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1153,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.150342974061244
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1153,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6456962034096903
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1153,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0916611590656367
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1153,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5067520869861732
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1154,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5191554463519474
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 2,
+      "draw": 3236,
+      "rms_A": 2.488748079433012,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CD",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.725559336574384
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7282484052119371
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.697591477311507
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CE2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0782468838464807
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NE",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0558037407864405
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 228,
+          "rec_atom": "CD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2380686603411433
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.7409957795778949
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1955664482533945
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7978119740513776
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 228,
+          "rec_atom": "CD1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9492398826405182
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9126255449183495
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "C",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5897314489692473
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1988164466583902
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1245,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1464966960342495
+        },
+        {
+          "lig_res": 3,
+          "lig_atom": "O",
+          "rec_res": 1246,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.645589007823427
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7133076136381453
+        },
+        {
+          "lig_res": 4,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.463550536283648
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1030222492181796
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "N",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9334179834278999
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.27511240592472
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0278428374809885
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3293822198340608
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7103528006041374
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.492972976862352
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5329959446439292
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1244,
+          "rec_atom": "ND2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.651714869541657
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1245,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5779114484939065
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1720699894459228
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "N",
+          "rec_res": 1243,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4953801622908056
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.650111495216456
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1243,
+          "rec_atom": "N",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2551202174038696
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CG",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9796988186194339
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.585571010443109
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CD",
+          "rec_res": 1243,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9568502433323068
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.2483026383044036
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6437926391092916
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.359313604328577
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "CG",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7829603951152946
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 2,
+      "draw": 4303,
+      "rms_A": 2.2148217291998935,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "CZ",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5922754787818483
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CB",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.6388555829124085
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "CG",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.33396550256555
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH2",
+          "rec_res": 268,
+          "rec_atom": "OD2",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 0.9272613746188634
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CB",
+          "rec_res": 1207,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9842847908821688
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5866991093587623
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.5184431658699741
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9505586599994352
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1207,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3183373607407627
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2183526130566
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1206,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.9209817361559763
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1206,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.0141747674888195
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "OXT",
+          "rec_res": 1207,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.7343625401616938
+        }
+      ]
+    },
+    {
+      "seed": 3943,
+      "shape": 2,
+      "draw": 7844,
+      "rms_A": 2.422473935546547,
+      "clashes": [
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CE1",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.0485391546584606
+        },
+        {
+          "lig_res": 2,
+          "lig_atom": "NH1",
+          "rec_res": 228,
+          "rec_atom": "CZ",
+          "ligand_backbone": false,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.3455821024904817
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CA",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.4658634814301756
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6791649050968094
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "CB",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 0.6396410362929486
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1246,
+          "rec_atom": "CA",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5292138990098751
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1246,
+          "rec_atom": "C",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.3407858416443956
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "OG",
+          "rec_res": 1246,
+          "rec_atom": "O",
+          "ligand_backbone": false,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.2722364977894767
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "C",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1915020540693246
+        },
+        {
+          "lig_res": 5,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "O",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.6967334646102459
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "N",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.1244607475530102
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "CA",
+          "ligand_backbone": true,
+          "receptor_type": "protein_backbone",
+          "distance_A": 1.5604775186821351
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "CA",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.7250552043919325
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "C",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.1678515201308572
+        },
+        {
+          "lig_res": 6,
+          "lig_atom": "O",
+          "rec_res": 1244,
+          "rec_atom": "CB",
+          "ligand_backbone": true,
+          "receptor_type": "protein_sidechain",
+          "distance_A": 1.5715353187363652
+        }
+      ]
+    }
+  ],
+  "pose_count_by_receptor_type": {
+    "protein_backbone": 37,
+    "protein_sidechain": 39,
+    "metal": 9
+  },
+  "n_with_protein_peptide_backbone_clash": 31
+}

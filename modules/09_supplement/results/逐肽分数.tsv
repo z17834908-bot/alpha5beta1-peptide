@@ -1,0 +1,15 @@
+id	sequence	length	n_acetyl	c_amide	alpha5	beta1	array_grade
+P2_capped	IRTPKISKPIKFELSG	16	True	True	5.334	7.396	
+P5_capped	GVCTDGR	7	True	True	4.996	7.486	
+P2_free	IRTPKISKPIKFELSG	16	False	False	5.218	7.208	
+P5_free	GVCTDGR	7	False	False	4.866	6.897	
+AV3	RYYRITY	7	True	False	6.480	9.000	
+AV3.3	RYYRATY	7	True	False	6.232	8.476	
+nAV2	YYRITYGETGGN	12	False	False	5.956	8.790	
+array_L01	GDSPASSKPISI	12	False	False	5.289	6.142	3
+array_L02	ITANSFTVHWIA	12	False	False	4.934	6.847	2
+array_L03	SIELTNLLVRYS	12	False	False	5.157	7.639	3
+array_L04	TNLLVRYSPVKN	12	False	False	5.342	7.378	3
+array_L05	TTVRYYRITYGE	12	False	False	6.275	9.336	4
+array_L06	VALNGREESPLL	12	False	False	5.324	6.955	1
+array_L07	YYRITYGETGGN	12	False	False	5.956	8.790	5

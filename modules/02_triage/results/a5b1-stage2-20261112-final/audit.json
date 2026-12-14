@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "raw_input_files_unchanged": true,
+  "input_files_hashed": 159,
+  "all_formal_occurrences_reconciled": true,
+  "source_manifest_sha256": "be2c64313df331334eeeaf5aa9e65aa7b9124441cf5a91cc555686f99172ced2",
+  "protocol_sha256": "12df41033ea76cf8038857be691905b4a7323836dd16f7453d92d66c34e0bf98",
+  "no_candidate_deleted_or_modified": true,
+  "method_demo_excluded": true,
+  "no_global_PPL_ranking": true,
+  "missing_predictions_preserved_as_null": true
+}

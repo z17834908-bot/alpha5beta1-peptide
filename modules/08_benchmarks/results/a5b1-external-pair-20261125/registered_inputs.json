@@ -1,0 +1,58 @@
+{
+  "source": "10.1074/jbc.M512311200, Fig. 1D",
+  "sequences": {
+    "pair_A": "CALGQDLC",
+    "pair_B": "GCATASMCQ"
+  },
+  "chemical_assumption": "free termini, reduced linear all-L monomers",
+  "dependencies": {
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/config/a5b1_external_pair_20261125.md": "a551d4f00e047c0e7ae15904c8aa3fadac863e3dda9062efb01d04fa05661d1a",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/config/a5b1_nonrgd_recurrence_20261122.json": "efbb3b95f7ddc122f925ade3672cc812b3a7e13f94537692cb84ef351ac74c80",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/run_a5b1_external_pair.py": "e4a655cd4e64a631b32b4e26a3ea1ef5eda4a19eea1ceed06aeff168b09ef551",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/run_a5b1_nonrgd_recurrence.py": "d1d39a9528cb2a88d0cf9328086b87218c4b835db0092b5d03f2cc44b86d01bf",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/repair_a5b1_pose_recovery.py": "2d4b7ed18b11c0b3a49a4c141bcfdee8674e08c119e46251439c97b606e382d4",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/a5b1_7nxd_control_pilot.py": "d93660daf8e55f3f5042bca5abe8131a1766282cf08046bf5c42b3e78da82c93"
+  },
+  "settings": {
+    "seeds": [
+      3719,
+      7021,
+      9817
+    ],
+    "regions": [
+      "alpha5_glycan",
+      "beta1_glycan",
+      "head_interface"
+    ],
+    "shape_phi_psi": [
+      [
+        -60,
+        -40
+      ],
+      [
+        -75,
+        145
+      ],
+      [
+        -120,
+        130
+      ],
+      [
+        -95,
+        135
+      ]
+    ],
+    "shape4_center_turn": [
+      [
+        -60,
+        -30
+      ],
+      [
+        -90,
+        0
+      ]
+    ],
+    "search": "The original peptide-1 three region centers and local receptor alignment. For each receptor, sequence, shape, region and seed, draw 4096 uniform orientations and translations within a 20 A ball. Use the previous geometric preselection and retain one valid pose per group. Require 1.8 A heavy atom clearance and exclude existing 7NXD masked contacts.",
+    "refinement": "Fixed receptor, archived generic CNS force field, two 100-step minimizations, no ligand restraints or metal-specific selection. Geometry >=1.6 A minimum inter-heavy distance, no masked contacts and at least three protein contact pairs within 5 A."
+  }
+}

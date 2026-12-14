@@ -1,0 +1,276 @@
+{
+  "source": "/mnt/e/生物信息学/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/4WK0.cif",
+  "sha256": "2fa91d4eaa08255cf55186980fc69cff16dd5e3093263a225473ae962cb75c42",
+  "previously_seen_design_datum": true,
+  "full_redocking": false,
+  "branches": [
+    {
+      "branch": "OD1",
+      "all_resolved_pairs_within_guidance": true,
+      "pairs": [
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            1,
+            "O"
+          ],
+          "distance_A": 8.146267890930176,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            2,
+            "O"
+          ],
+          "distance_A": 5.491376876831055,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "O"
+          ],
+          "distance_A": 5.5414652824401855,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 2.041954278945923,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 4.14766263961792,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            1132,
+            "OG"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 2.8474977016448975,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            1134,
+            "OG"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 4.422877311706543,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            1229,
+            "OE1"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 2.958775520324707,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        }
+      ]
+    },
+    {
+      "branch": "OD2",
+      "all_resolved_pairs_within_guidance": false,
+      "pairs": [
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            1,
+            "O"
+          ],
+          "distance_A": 8.146267890930176,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            2,
+            "O"
+          ],
+          "distance_A": 5.491376876831055,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "O"
+          ],
+          "distance_A": 5.5414652824401855,
+          "lower_A": 2.8,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 2.041954278945923,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.9580457210540771
+        },
+        {
+          "left": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 4.14766263961792,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 1.74766263961792
+        },
+        {
+          "left": [
+            "A",
+            1132,
+            "OG"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 4.154453754425049,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            1134,
+            "OG"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 5.909143924713135,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        },
+        {
+          "left": [
+            "A",
+            1229,
+            "OE1"
+          ],
+          "right": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 4.5254364013671875,
+          "lower_A": 2.2,
+          "upper_A": 1000.0,
+          "violation_A": 0.0
+        }
+      ]
+    }
+  ]
+}

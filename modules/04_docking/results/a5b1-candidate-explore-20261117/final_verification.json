@@ -1,0 +1,968 @@
+{
+  "checks": {
+    "total_completed": true,
+    "unique_jobs": true,
+    "equal_twelve_per_candidate": true,
+    "fixed_protocol": true,
+    "fixed_starts": true,
+    "fixed_execution_source": true,
+    "fixed_common": true,
+    "original_sources_unchanged": true,
+    "preserved_26": true,
+    "method_not_validated": true,
+    "all_18_topologies_passed": true,
+    "zero_peptide_disulfides": true,
+    "fourteen_bonds_each": true,
+    "all_108_runtime_checks": true
+  },
+  "all_passed": true,
+  "source_checks": {
+    "/mnt/e/生物信息学/Script/docs/a5b1_candidate_handoff_manifest_20261117.json": true,
+    "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preservation_hashes.json": true,
+    "/mnt/e/生物信息学/Script/config/a5b1_retained_candidates_20261114.fasta": true,
+    "/mnt/e/生物信息学/Script/config/a5b1_screening_gate_20261114.json": true,
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/inputs/input_manifest.json": true,
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.pdb": true,
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.psf": true,
+    "/mnt/e/生物信息学/peptide_runs/a5b1-relax-before-rank-20261117/summary.json": true
+  },
+  "runtime": [
+    {
+      "job": "c01_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.033740022000018,
+      "score_recomputed": -2.24634,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.661080954999989,
+      "score_recomputed": -9.34401,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.688597541999997,
+      "score_recomputed": -7.755192,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.689113429000002,
+      "score_recomputed": -2.240399,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.660567684,
+      "score_recomputed": 1.5223399999999998,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.53859550300001,
+      "score_recomputed": -6.2363040000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.036060988000003,
+      "score_recomputed": -16.320439999999998,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.606900005,
+      "score_recomputed": -6.671231,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.605950465000006,
+      "score_recomputed": -0.5042020000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.710033871000007,
+      "score_recomputed": -0.9253030000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.608300839999998,
+      "score_recomputed": -2.6315500000000007,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c01_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.630005937999982,
+      "score_recomputed": -2.9409570000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.097794069000003,
+      "score_recomputed": -1.2115799999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.661770497999981,
+      "score_recomputed": 1.1417020000000002,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.534361106000006,
+      "score_recomputed": 0.5667570000000002,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.54147457000002,
+      "score_recomputed": -5.044856000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 12.096245704999973,
+      "score_recomputed": -12.40287,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.541656179,
+      "score_recomputed": 1.0592919999999997,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.701244195999976,
+      "score_recomputed": -4.40448,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.661948965000022,
+      "score_recomputed": -16.954379,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.536023993000015,
+      "score_recomputed": -3.1691100000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.64240369800001,
+      "score_recomputed": -0.20778000000000008,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.616783318999978,
+      "score_recomputed": 0.045036000000000076,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c02_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.61429986600001,
+      "score_recomputed": -5.2555162,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.54591005399999,
+      "score_recomputed": -0.31771999999999956,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.639636316999997,
+      "score_recomputed": -1.6559800000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.655889975000036,
+      "score_recomputed": -10.793200000000002,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.655281215999992,
+      "score_recomputed": -5.110272,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.582083799000031,
+      "score_recomputed": -1.4853300000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.494724597000015,
+      "score_recomputed": -11.859720000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.624892235999994,
+      "score_recomputed": -1.3319779999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.53953278299997,
+      "score_recomputed": -6.170340000000002,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.624669041999994,
+      "score_recomputed": -12.53438,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.55957319600003,
+      "score_recomputed": -5.538910000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 12.116936382999995,
+      "score_recomputed": -1.4655880000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c03_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.582039380000026,
+      "score_recomputed": -15.585472,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.581827031999978,
+      "score_recomputed": -0.522190000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.795023943999979,
+      "score_recomputed": -7.8639600000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.534977604000005,
+      "score_recomputed": -4.241661,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.807090377000009,
+      "score_recomputed": -5.193739000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.772103442999992,
+      "score_recomputed": 0.7991300000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 12.142483962000028,
+      "score_recomputed": -18.0126,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.110153226999955,
+      "score_recomputed": -8.43349,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.67276777799998,
+      "score_recomputed": -16.14929,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.673081670999977,
+      "score_recomputed": -5.230652,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.130442783999968,
+      "score_recomputed": -4.174703,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.625317285000051,
+      "score_recomputed": -4.055948000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c04_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.641016950999983,
+      "score_recomputed": -5.523897999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.641307681,
+      "score_recomputed": -25.038500000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.664418050999984,
+      "score_recomputed": -16.44412409,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.625857996000036,
+      "score_recomputed": -3.4258880000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.699803621000001,
+      "score_recomputed": -1.611628433,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.701944566999998,
+      "score_recomputed": -11.39387,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.616769825999995,
+      "score_recomputed": -6.709924,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.627203500000007,
+      "score_recomputed": -6.34325,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.60473497800001,
+      "score_recomputed": -11.973528,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.607264769999972,
+      "score_recomputed": -3.815005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.621564949999993,
+      "score_recomputed": -5.265142,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.619661713000028,
+      "score_recomputed": -9.300133,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c05_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.736740820000023,
+      "score_recomputed": -11.488402,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.736291109000035,
+      "score_recomputed": -9.05981,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.13467082599999,
+      "score_recomputed": -11.45100616,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.64362296600001,
+      "score_recomputed": -4.215984,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.036480636999954,
+      "score_recomputed": -5.350639,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.54093702099999,
+      "score_recomputed": -2.973401,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 12.123279547000038,
+      "score_recomputed": -5.29848,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 13.102106089000017,
+      "score_recomputed": -16.041439999999998,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.588308623999978,
+      "score_recomputed": -11.534521,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.597596504000023,
+      "score_recomputed": -0.47204820000000003,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.065306600999975,
+      "score_recomputed": -15.17507,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.613360177999994,
+      "score_recomputed": -4.382620000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c06_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 12.098734924000041,
+      "score_recomputed": -4.495343999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.09665456199997,
+      "score_recomputed": -27.006819999999998,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.587639720000027,
+      "score_recomputed": -13.350150000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.625756172999957,
+      "score_recomputed": -7.795897999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.533728358000019,
+      "score_recomputed": -4.490917,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 12.033271057999968,
+      "score_recomputed": -9.81611,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.534624694000001,
+      "score_recomputed": -11.980080000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.581393590000005,
+      "score_recomputed": -16.08586,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.034508871000014,
+      "score_recomputed": -22.47785,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.533703631000037,
+      "score_recomputed": -10.773945000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.531871825999986,
+      "score_recomputed": -14.864741,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.544376997000029,
+      "score_recomputed": -11.150220000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c07_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 12.03479193000004,
+      "score_recomputed": -7.364270000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.032798516000014,
+      "score_recomputed": -9.392762000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.033335684000008,
+      "score_recomputed": -10.464212,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.531259687999977,
+      "score_recomputed": -9.723944999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.53308273700003,
+      "score_recomputed": -5.052529,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 12.034178150000002,
+      "score_recomputed": -33.986602000000005,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.532611232000022,
+      "score_recomputed": -13.004630000000002,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.03126475700003,
+      "score_recomputed": -6.160170000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.043189139999981,
+      "score_recomputed": -4.00836521,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.058460943,
+      "score_recomputed": -4.106874,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.116825900000038,
+      "score_recomputed": -12.402043,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 12.092057369000031,
+      "score_recomputed": -0.5174099999999999,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c08_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 12.126554633000012,
+      "score_recomputed": -10.53514,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.03504786000002,
+      "score_recomputed": -14.74768,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.533190196000021,
+      "score_recomputed": -8.5861,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.606636399999957,
+      "score_recomputed": -3.27244,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.12372773200002,
+      "score_recomputed": -0.6861959999999998,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.632589099999961,
+      "score_recomputed": -0.17629000000000072,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s1_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.531770214999995,
+      "score_recomputed": 3.12162,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 12.036197779999952,
+      "score_recomputed": -10.1808,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 12.124159188000021,
+      "score_recomputed": -6.814530000000001,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r0",
+      "passed": true,
+      "elapsed_seconds": 11.585220558999936,
+      "score_recomputed": -1.8286819999999997,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r1",
+      "passed": true,
+      "elapsed_seconds": 11.636758738000026,
+      "score_recomputed": -3.0944520000000004,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_head_interface_r0",
+      "passed": true,
+      "elapsed_seconds": 11.618939108000063,
+      "score_recomputed": -11.45153,
+      "initial_ligand_topology_residues": 15
+    },
+    {
+      "job": "c09_s2_head_interface_r1",
+      "passed": true,
+      "elapsed_seconds": 11.12420142399992,
+      "score_recomputed": -1.3492200000000003,
+      "initial_ligand_topology_residues": 15
+    }
+  ],
+  "cif_metadata": {
+    "_struct.title": [
+      "Metal Ion and Ligand Binding of Integrin"
+    ],
+    "_struct_ref.id": [
+      "1",
+      "2",
+      "3"
+    ],
+    "_struct_ref.db_name": [
+      "UNP",
+      "UNP",
+      "PDB"
+    ],
+    "_struct_ref.db_code": [
+      "ITA5_HUMAN",
+      "ITB1_HUMAN",
+      "4WK2"
+    ],
+    "_struct_ref.pdbx_db_accession": [
+      "P08648",
+      "P05556",
+      "4WK2"
+    ],
+    "_struct_ref.pdbx_db_isoform": [
+      "?",
+      "?",
+      "?"
+    ],
+    "_struct_ref.entity_id": [
+      "1",
+      "2",
+      "3"
+    ],
+    "_struct_ref.pdbx_seq_one_letter_code": [
+      "FNLDAEAPAVLSGPPGSFFGFSVEFYRPGTDGVSVLVGAPKANTSQPGVLQGGAVYLCPWGASPTQCTPIEFDSKGSRLL\nESSLSSSEGEEPVEYKSLQWFGATVRAHGSSILACAPLYSWRTEKEPLSDPVGTCYLSTDNFTRILEYAPCRSDFSWAAG\nQGYCQGGFSAEFTKTGRVVLGGPGSYFWQGQILSATQEQIAESYYPEYLINLVQGQLQTRQASSIYDDSYLGYSVAVGEF\nSGDDTEDFVAGVPKGNLTYGYVTILNGSDIRSLYNFSGEQMASYFGYAVAATDVNGDGLDDLLVGAPLLMDRTPDGRPQE\nVGRVYVYLQHPAGIEPTPTLTLTGHDEFGRFGSSLTPLGDLDQDGYNDVAIGAPFGGETQQGVVFVFPGGPGGLGSKPSQ\nVLQPLWAASHTPDFFGSALRGGRDLDGNGYPDLIVGSFGVDKAVVYRGRPIV",
+      "QTDENRCLKANAKSCGECIQAGPNCGWCTNSTFLQEGMPTSARCDDLEALKKKGCPPDDIENPRGSKDIKKNKNVTNRSK\nGTAEKLKPEDITQIQPQQLVLRLRSGEPQTFTLKFKRAEDYPIDLYYLMDLSYSMKDDLENVKSLGTDLMNEMRRITSDF\nRIGFGSFVEKTVMPYISTTPAKLRNPCTSEQNCTSPFSYKNVLSLTNKGEVFNELVGKQRISGNLDSPEGGFDAIMQVAV\nCGSLIGWRNVTRLLVFSTDAGFHFAGDGKLGGIVLPNDGQCHLENNMYTMSHYYDYPSIAHLVQKLSENNIQTIFAVTEE\nFQPVYKELKNLIPKSAVGTLSANSSNVIQLIIDAYNSLSSEVILENGKLSEGVTISYKSYCKNGVNGTGENGRKCSNISI\nGDEVQFEISITSNKCPKKDSDSFKIRPLGFTEEVEVILQYICECE",
+      "?"
+    ],
+    "_struct_ref.pdbx_align_begin": [
+      "42",
+      "21",
+      "1"
+    ],
+    "_struct_ref_seq.align_id": [
+      "1",
+      "2",
+      "3"
+    ],
+    "_struct_ref_seq.ref_id": [
+      "1",
+      "2",
+      "3"
+    ],
+    "_struct_ref_seq.pdbx_PDB_id_code": [
+      "4WK2",
+      "4WK2",
+      "4WK2"
+    ],
+    "_struct_ref_seq.pdbx_strand_id": [
+      "A",
+      "B",
+      "C"
+    ],
+    "_struct_ref_seq.seq_align_beg": [
+      "1",
+      "1",
+      "1"
+    ],
+    "_struct_ref_seq.pdbx_seq_align_beg_ins_code": [
+      "?",
+      "?",
+      "?"
+    ],
+    "_struct_ref_seq.seq_align_end": [
+      "452",
+      "445",
+      "6"
+    ],
+    "_struct_ref_seq.pdbx_seq_align_end_ins_code": [
+      "?",
+      "?",
+      "?"
+    ],
+    "_struct_ref_seq.pdbx_db_accession": [
+      "P08648",
+      "P05556",
+      "4WK2"
+    ],
+    "_struct_ref_seq.db_align_beg": [
+      "42",
+      "21",
+      "5000"
+    ],
+    "_struct_ref_seq.pdbx_db_align_beg_ins_code": [
+      "?",
+      "?",
+      "?"
+    ],
+    "_struct_ref_seq.db_align_end": [
+      "493",
+      "465",
+      "5005"
+    ],
+    "_struct_ref_seq.pdbx_db_align_end_ins_code": [
+      "?",
+      "?",
+      "?"
+    ],
+    "_struct_ref_seq.pdbx_auth_seq_align_beg": [
+      "1",
+      "1",
+      "5000"
+    ],
+    "_struct_ref_seq.pdbx_auth_seq_align_end": [
+      "452",
+      "445",
+      "5005"
+    ]
+  },
+  "resources": {
+    "total_active_job_seconds": 1270.2967544,
+    "peak_RSS_bytes": 94425088
+  },
+  "reference_readonly_check": {
+    "source": "archived summary, no new reference computation",
+    "top1": {
+      "file": "repair_125_1.pdb",
+      "branch": "OD1",
+      "score": -92.2403,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7349097728729248,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06509022712707524
+        },
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 2.992732048034668,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.007267951965332031
+        }
+      ],
+      "core_RMSD_A": 2.264075044055229,
+      "contacts_recovered": 21,
+      "contacts_total": 22,
+      "contact_recall": 0.9545454545454546,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7349097728729248,
+      "local_receptor_CA_RMSD_A": 0.0005009644486837761,
+      "metal_max_shift_A": 0.000566042225635196,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": true,
+      "joint_passed": true
+    },
+    "source_sha256": "8dc822787a2a6ab8a3133b950528b0f2c2f758cd3953571f83dca9a9fc34dbf9"
+  },
+  "production_outputs": 108,
+  "interrupted_preoutput_attempts": 107
+}

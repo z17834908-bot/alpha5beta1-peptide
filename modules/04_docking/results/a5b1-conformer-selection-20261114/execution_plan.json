@@ -1,0 +1,38 @@
+{
+  "selection_manifest": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/frozen_diverse_selection.json",
+  "selection_manifest_sha256": "1a7da3ec3091fa1d65cc3f2d6daf43c24e9fd1b355a4ac0dce2c92ffe8d97275",
+  "parent": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917",
+  "new_starting_models": [
+    "rigidbody_48.pdb",
+    "rigidbody_64.pdb",
+    "rigidbody_29.pdb"
+  ],
+  "reused_starting_models": [
+    "rigidbody_1.pdb"
+  ],
+  "new_inherited_seeds": [
+    965,
+    981,
+    946
+  ],
+  "reused_result": {
+    "starting_pose": "rigidbody_1.pdb",
+    "seed": 918,
+    "pose": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref/run/3_flexref/flexref_1.pdb",
+    "pose_sha256": "2e821017a95c54bedd093b030a964cb9718aa09014baa2302454e64bc0e621ed",
+    "CNS_input": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref/run/3_flexref/flexref_1.inp",
+    "CNS_input_sha256": "57f3e4dd3517c265aa26b97ba6a218485a7d31fd7ebe0a3350251e12d62ae4eb",
+    "CNS_log": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref/run/3_flexref/flexref_1.out.gz",
+    "CNS_log_sha256": "baca0e1c5d4494d660fbb5efc36ec63afed97a241df9446a4e2b0f0ac1221c3c",
+    "completed_job": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref"
+  },
+  "new_rigidbody_sampling": 0,
+  "actual_new_flexible_models": 3,
+  "reused_flexible_models": 1,
+  "total_selected_comparison_slots": 4,
+  "all_physical_parameters_unchanged": true,
+  "native_answer_used_for_selection": false,
+  "extra_sampling_authorized_by_new_contrast_protocol_only": true,
+  "previous_protocol_stop_remains_unchanged": true,
+  "new_candidate_runs": 0
+}

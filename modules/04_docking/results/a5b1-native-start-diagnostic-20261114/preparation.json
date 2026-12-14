@@ -1,0 +1,452 @@
+{
+  "scratch": "/tmp/a5b1_native_start_2ftko_gr",
+  "stage": "/tmp/a5b1_native_start_2ftko_gr/run/3_flexref",
+  "source_job": "/mnt/e/生物信息学/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref",
+  "source_input_sha256": "57f3e4dd3517c265aa26b97ba6a218485a7d31fd7ebe0a3350251e12d62ae4eb",
+  "prepared_input_sha256": "e28b044320dad27dbee2c9cbd61f73337274dc3168e9daf3859a6abfa8fce371",
+  "native_start": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/native_completion_1.pdb",
+  "native_start_sha256": "1ca1f4802c27b4cb321a335dec1abc1c938e59c409440c4a8ddb8469e4a6f33f",
+  "inputs": "/mnt/e/生物信息学/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/inputs_CD_rgd_mechanism_v1",
+  "initial_evaluation": {
+    "file": "native_completion_1.pdb",
+    "score": null,
+    "native_core_backbone_rmsd_A": 1.1172658182932072e-05,
+    "native_protein_residue_pair_contact_recall": 1.0,
+    "native_contact_pairs": 25,
+    "recovered_contact_pairs": 25,
+    "severe_overlap_count": 0,
+    "severe_overlaps": [],
+    "metal_oxygen_contacts": [
+      {
+        "metal": [
+          "A",
+          3010,
+          "MG+2"
+        ],
+        "ligand": [
+          "B",
+          3,
+          "OD1"
+        ],
+        "distance_A": 1.9104630947113037
+      }
+    ],
+    "Mg_Asp_OD_min_A": 1.9104630947113037,
+    "local_receptor_CA_rmsd_A": 1.1172658190181745e-05,
+    "metal_max_displacement_A": 1.117265823878539e-05,
+    "context_retained": true,
+    "passed": true
+  },
+  "initial_ligand_geometry": {
+    "file": "native_completion_1.pdb",
+    "checks": {
+      "full_sequence_and_numbering": true,
+      "all_full_ligand_heavy_atoms": true,
+      "finite_coordinates": true,
+      "peptide_CN_geometry": true,
+      "proline_ring_closed": true,
+      "L_amino_acid_chirality": true,
+      "no_heavy_atom_overlap_below_0_95A": true
+    },
+    "passed": true
+  },
+  "topology": {
+    "checks": {
+      "all_native_heavy_atoms_present": true,
+      "ion_count_and_charge": true,
+      "glycosidic_edges_exact": true,
+      "polymer_edges_exact": true,
+      "disulfide_edges_match_observed_geometry": true,
+      "local_receptor_CA_rmsd_le_1A": true,
+      "metal_displacement_le_0_5A": true,
+      "independent_full_ligands_present_and_valid": true,
+      "coordinates_finite": true
+    },
+    "passed": true,
+    "missing_atoms": [],
+    "added_heavy_atoms": [
+      [
+        "A",
+        597,
+        "CD"
+      ],
+      [
+        "A",
+        597,
+        "CE"
+      ],
+      [
+        "A",
+        597,
+        "NZ"
+      ],
+      [
+        "A",
+        597,
+        "C"
+      ],
+      [
+        "A",
+        597,
+        "O"
+      ]
+    ],
+    "expected_glycosidic_edges": 13,
+    "missing_glycosidic_edges": [],
+    "extra_glycosidic_edges": [],
+    "missing_peptide_edges": [],
+    "extra_peptide_edges": [],
+    "expected_disulfides": 13,
+    "actual_disulfides": 13,
+    "local_CA_count": 69,
+    "local_CA_rmsd_A": 1.1172658190181745e-05,
+    "metal_displacements_A": [
+      1.1172658196686091e-05,
+      1.1172658213140814e-05,
+      1.117265823269398e-05,
+      1.117265823878539e-05,
+      1.1172658195741177e-05,
+      1.1172658191715395e-05
+    ],
+    "peptide_topology_reports": [
+      {
+        "file": "peptide_ensemble_10_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3300237655639648,
+          1.3308218717575073,
+          1.3313668966293335,
+          1.331147313117981
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_11_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.330967664718628,
+          1.3309646844863892,
+          1.331900715827942,
+          1.3309270143508911
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_12_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3307819366455078,
+          1.3303110599517822,
+          1.3306361436843872,
+          1.330843210220337
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_13_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3312015533447266,
+          1.3303898572921753,
+          1.3300200700759888,
+          1.3305315971374512
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_14_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3312506675720215,
+          1.3306903839111328,
+          1.3302898406982422,
+          1.3314313888549805
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_15_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3307819366455078,
+          1.3302770853042603,
+          1.3307863473892212,
+          1.3309326171875
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_16_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3305963277816772,
+          1.3308675289154053,
+          1.3308384418487549,
+          1.3306080102920532
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_1_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3304201364517212,
+          1.330909013748169,
+          1.330697774887085,
+          1.3310155868530273
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_2_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3309969902038574,
+          1.3307952880859375,
+          1.33141028881073,
+          1.3310539722442627
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_3_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.330208420753479,
+          1.329694151878357,
+          1.3311203718185425,
+          1.3305413722991943
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_4_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3304513692855835,
+          1.3302221298217773,
+          1.3308560848236084,
+          1.33073890209198
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_5_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3302638530731201,
+          1.3303388357162476,
+          1.3306628465652466,
+          1.3301175832748413
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_6_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3303334712982178,
+          1.3299388885498047,
+          1.3311721086502075,
+          1.3310295343399048
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_7_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3313074111938477,
+          1.330751895904541,
+          1.3311283588409424,
+          1.3314149379730225
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_8_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3309158086776733,
+          1.330680012702942,
+          1.3311330080032349,
+          1.3312783241271973
+        ],
+        "passed": true
+      },
+      {
+        "file": "peptide_ensemble_9_haddock.pdb",
+        "checks": {
+          "sequence": true,
+          "charged_N_terminus": true,
+          "charged_C_terminus": true,
+          "peptide_CN_geometry": true,
+          "finite_coordinates": true
+        },
+        "total_force_field_partial_charge": -0.08499999999999952,
+        "peptide_CN_A": [
+          1.3308805227279663,
+          1.3309468030929565,
+          1.331022024154663,
+          1.3307464122772217
+        ],
+        "passed": true
+      }
+    ],
+    "largest_native_atom_displacement_A": 0.0
+  },
+  "all_physical_assignments_match_source": true,
+  "script_sha256": "833a8c2fbf97448eb6a280d8383347db639bfbd06cd0c25a8d90a6d6a8edc127",
+  "CNS_executable": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/bin/x86_64-linux.bin",
+  "CNS_sha256": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927",
+  "installed_sources_sha256": {
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/ion.param": "86fd006434fdfb5a0d6bc9903759d127a0aa92de603f0d57deefd0c2715593ee",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/protein-allhdg5-4.param": "b3bc627a77019634180ad397259464b54b2d85ddf12934a3652284e47b162647",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/calc_free-ene.cns": "a225c98d84a71b6de78b304cbf50fa61b788f9ce240dd41a851b2eab4ae7db0d",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/charge-beads-interactions.cns": "18635b66a5bb3b0078125265d1ff41f1708641e030d8a76bc93babd5e6b084d3",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/check-homomers.cns": "b74acf4d25d4e3810fc19f90e80bfbdd0c845e3698be3cc01d79bb146210666b",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/check_coordinates.cns": "7622d4673dd7c4c31bd6da3039a79694646248d87bd9d801e685fab55e7bb458",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/cm-restraints.cns": "df5651f0cfa49798b856825c8a180c0994f18f0be56b7c9f8bb8165d8814489e",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/contactairs.cns": "ea028f38a6b9aacf94f7f03e85174164ce76b6f919136fe9ad8465d4c5844ec1",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/covalions.cns": "99ac3e09d68c32421277a5a78a6e09e22a9a8fc092f3d53b2483db04637d7b7a",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/def_solv_param.cns": "851c8b5f06e79bbce80a2762fc47b3b6af8dbc18d28962097f1a3d597711ccfa",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/dna-rna_restraints.cns": "b5bad29d122e998b49ddae68fab5aa6fa53d747a947b76aa502ec68236477148",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flexauto-neighbors.cns": "4f2b0c8e7d7dedb359d603d2b72f9fd37e35b797c773e2be238684bdf136f830",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flexref.cns": "df5fa21d596df37001e98a7c7e0c3582cd967195982acec6696dc2dbcf552744",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flex_segment.cns": "90c03922640cd678d0437c53953e15c6a2f6159c88c1494567bcca251d1cc9c8",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flex_segment_back.cns": "65c5111559a51085c7c3de8f499f863e633f232ac28af1b903ff002a8b6e490c",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flex_segment_side.cns": "b4e7490635936fed7b34cd0b0b12972c2f623486ab79a1171cd024ac67c7ab87",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/numtrees.cns": "bc9dd356abd1b86cd102704ae6be85085a203b122c6ef6decf2935c737cef261",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/print_coorheader.cns": "01d46e002099e53216c013ee4955d5bd0843ebbdbcac8531870b4de3288b5a6c",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/protein-ss-restraints-all.cns": "360ee4fd1a12ace4488fbec415420fb90e712f0a8c91c4f0f1bc8317a7adb3bd",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/protein-ss-restraints-alpha-beta.cns": "eaddf1878fc19d858d16b82dd1cbb14eb55958cfbdb9a54694f4d09c95b7f87f",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/protein-ss-restraints-alpha.cns": "91b33c2347480934fa6d92cb6a706705c5cea71b3ac6afb22d6a98f45ba12599",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/random_rotations.cns": "b8395c968a9e5e08cb790cc898afb85c0c66efd411c0ba0d9f9c7b506d36b03b",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_data.cns": "e6d8a60e330f779fdc4c0f1d8d08ee2f1a0804184e03079f76514e8fe044ea6b",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_noes.cns": "9cb0030057158db27e58df19cdae6681864592f64d95d2fd7de5227504553752",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_param.cns": "5d69840af5872f44226deee2ee689e0494cc965d865458abd3facd3cea690374",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/restrain-ions.cns": "ed581cd49fffc4a2438b7b24a1e884cc63727cd7ad548ef0d504c5584c1e6579",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/sa_ltad_cool1.cns": "fd6847aedb405255941c6e0a48449f4483e472f0319bb0a9666f423808735b40",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/sa_ltad_cool2.cns": "1cf36f819ee7d331e33f3f387f324821ecb32ff55e954f3ff52a005683e3204d",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/sa_ltad_cool3.cns": "9f7e4c5518e96b494a487b4573e28af4f6c25ceafab5d4b9196ac50aaafd849d",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/sa_ltad_hightemp.cns": "f644798e2f1e862e1e21a7d3821f14f059e736cb9ab94d367687593a5c445c63",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter.cns": "98a209ed1eb9b41f43baa00c08e7c00cf5b6bd96396859c5be8f979318f1cbfc",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter_final.cns": "58f9dc67fd51a7be7b1b23992fd605a7438d01fa48cd5ed65ba2efae1cb82cd4",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter_only.cns": "31f270898b1df159fc47e41b6a2ab4da668023a13cf720be160d3b137ad2d83f",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_intra_only.cns": "ec810447a3a895aa8fddd5948a48de0fea9b583b06415551a01b33bef9639081",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/separate.cns": "3af7d343ddd174d464b421fccdae85fd2ba88c16393e62b191496584484efd6e",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/setflags.cns": "825960406b8f3eab421f29887ee188cef4bc320950cc070fcd944d151e8ef732",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/symmultimer.cns": "ccb44eb5abe88c4ca4532dac5b35c4073376f75af230c8e1f7716c4e4ea06313",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/torsiontop.cns": "e468af55024ea5457a785a9863f08c2bfc84a83310a786cb4fbb47410c053ace"
+  },
+  "table_sha256": {
+    "site_prior.tbl": "d82146cc065875d5de9f6f212fea112bd454bf551c141e8aa69374452e00fec9",
+    "receptor_internal.tbl": "82a35598da37f80b990d56ee14752f6400037c3ef33dafe25635aee95c3018b5",
+    "metal_lower_bounds.tbl": "10b72689966073fc45cf06a70dac45d7684ae394ff5a34a13889962d25b2ced6"
+  }
+}

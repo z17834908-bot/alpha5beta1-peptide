@@ -1,0 +1,9 @@
+seq,ic50_nM,n_seeds,median_score,development_sequence
+RGD,335,3,-31.4779,False
+RGDS,181,3,-34.7036,False
+GRGD,137,3,-34.4551,False
+GRGDS,77,3,-32.5966,False
+GRGDSP,51,3,-36.0906,True
+GRGDSPK,66,3,-38.0571,False
+GRGDNP,34,3,-35.5156,False
+GRGDTP,84,3,-36.5661,False

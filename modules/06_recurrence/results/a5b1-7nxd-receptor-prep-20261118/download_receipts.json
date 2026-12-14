@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_ALA.cif",
+    "url": "https://files.rcsb.org/ligands/download/ALA.cif",
+    "sha256": "6d32b34d4f7b3ddf0cd3dff3f98ddaf7649bc5303ff9a8bd95ba62283f47a1ca",
+    "retrieved_UTC": "2026-11-18T15:55:43.204148+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_ARG.cif",
+    "url": "https://files.rcsb.org/ligands/download/ARG.cif",
+    "sha256": "191c437cfa501e0a87d275ca3d39974a1a9c8dc704df61bfc442a4c314e196ac",
+    "retrieved_UTC": "2026-11-18T15:55:42.701616+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_ASN.cif",
+    "url": "https://files.rcsb.org/ligands/download/ASN.cif",
+    "sha256": "81491bbdb49f96e2945192c07510324d206298d3479029b76defba2ed6ab2dc7",
+    "retrieved_UTC": "2026-11-18T15:55:42.697025+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_ASP.cif",
+    "url": "https://files.rcsb.org/ligands/download/ASP.cif",
+    "sha256": "82c4a2d0b5eda0a32c36f106f0bb00edbc5bc51172db414fdc494025b7b8c858",
+    "retrieved_UTC": "2026-11-18T15:55:42.655959+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_BMA.cif",
+    "url": "https://files.rcsb.org/ligands/download/BMA.cif",
+    "sha256": "3663ac87ab4fbdab73c7c80915c1e0d15cac7e61f3f43f14df9eb3d5261974b8",
+    "retrieved_UTC": "2026-11-18T15:55:42.895898+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_CA.cif",
+    "url": "https://files.rcsb.org/ligands/download/CA.cif",
+    "sha256": "5713e078d7604837c4169d281dd40da4dfa21e96340f239776cf32bd3946d65d",
+    "retrieved_UTC": "2026-11-18T15:55:43.176831+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_CYS.cif",
+    "url": "https://files.rcsb.org/ligands/download/CYS.cif",
+    "sha256": "b28c79381f9f41fe57a9e97468fc8101d5fd1064272a22da1eed6d05d27a24cc",
+    "retrieved_UTC": "2026-11-18T15:55:43.037870+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_GLN.cif",
+    "url": "https://files.rcsb.org/ligands/download/GLN.cif",
+    "sha256": "b542ea5c013fbe0c7acee8e3f42d5dc4e392bd16c0aa545edbf6cb3c335ca30f",
+    "retrieved_UTC": "2026-11-18T15:55:43.176705+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_GLU.cif",
+    "url": "https://files.rcsb.org/ligands/download/GLU.cif",
+    "sha256": "99fa19054d31b07e7101b33ad9cc847cc6a209da60de279aed5e6a9236bb6da4",
+    "retrieved_UTC": "2026-11-18T15:55:43.274617+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_GLY.cif",
+    "url": "https://files.rcsb.org/ligands/download/GLY.cif",
+    "sha256": "c49458946b0ebc057db6ad0a4e1557a1caaed4c80a203accd458efddccbf92ff",
+    "retrieved_UTC": "2026-11-18T15:55:43.373086+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_HIS.cif",
+    "url": "https://files.rcsb.org/ligands/download/HIS.cif",
+    "sha256": "89355e09d9c622dd514738e559d7a75ab0a1659df9a179978e88e1a44704a46f",
+    "retrieved_UTC": "2026-11-18T15:55:44.014331+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_ILE.cif",
+    "url": "https://files.rcsb.org/ligands/download/ILE.cif",
+    "sha256": "8166adcc6acb4661f4a167b0a4295879612dfad3f1a6b6f1b7bd0589c5bded93",
+    "retrieved_UTC": "2026-11-18T15:55:44.073918+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_LEU.cif",
+    "url": "https://files.rcsb.org/ligands/download/LEU.cif",
+    "sha256": "fc56e022bc8baa25dc6e543b2c46664e365779aa1dda9831576fdf10b30ab84b",
+    "retrieved_UTC": "2026-11-18T15:55:44.082702+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_LYS.cif",
+    "url": "https://files.rcsb.org/ligands/download/LYS.cif",
+    "sha256": "318a0f6fa8f98682b35e1793517d5b683b9045c1e6174bc564b7d43e07e4c07c",
+    "retrieved_UTC": "2026-11-18T15:55:43.865326+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_MAN.cif",
+    "url": "https://files.rcsb.org/ligands/download/MAN.cif",
+    "sha256": "79bc85094a794dfccdb827470fed9124e2dcaac2266d366d120d242d3d7aa8d5",
+    "retrieved_UTC": "2026-11-18T15:55:44.494228+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_MET.cif",
+    "url": "https://files.rcsb.org/ligands/download/MET.cif",
+    "sha256": "a89adea8738d069b0a7bb0c3efc26b362dcc624ef9abd3b3f4bfaedd785f3afd",
+    "retrieved_UTC": "2026-11-18T15:55:44.311587+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_MG.cif",
+    "url": "https://files.rcsb.org/ligands/download/MG.cif",
+    "sha256": "b7d9dd418bc6c6faad45284c27a54c9bee13b2d9a249db31f78284b9a61b2296",
+    "retrieved_UTC": "2026-11-18T15:55:44.252555+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_NAG.cif",
+    "url": "https://files.rcsb.org/ligands/download/NAG.cif",
+    "sha256": "eada750ebb20e7abd76ef486c0a8278e461309e1cdde415545bb1c63c09bfb0f",
+    "retrieved_UTC": "2026-11-18T15:55:45.328949+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_PHE.cif",
+    "url": "https://files.rcsb.org/ligands/download/PHE.cif",
+    "sha256": "002c626d24aec78fd622459d4f4470c682c7c3f9f97d32414fec4313d780496e",
+    "retrieved_UTC": "2026-11-18T15:55:44.458066+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_PRO.cif",
+    "url": "https://files.rcsb.org/ligands/download/PRO.cif",
+    "sha256": "08674e4d60bc40ad5702b8de6e5e4abb66c2bbb603832c021c31194f4b4e593c",
+    "retrieved_UTC": "2026-11-18T15:55:45.547504+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_SER.cif",
+    "url": "https://files.rcsb.org/ligands/download/SER.cif",
+    "sha256": "46db0296a07732854d2c3ca67ed0f74f4c82ddc5698d0e59f433039a5d7c88a0",
+    "retrieved_UTC": "2026-11-18T15:55:45.717205+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_THR.cif",
+    "url": "https://files.rcsb.org/ligands/download/THR.cif",
+    "sha256": "feb75dfac5bfcc7045de7a75a31575f3bf3e5b411716a06e92712924759dd554",
+    "retrieved_UTC": "2026-11-18T15:55:45.043175+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_TRP.cif",
+    "url": "https://files.rcsb.org/ligands/download/TRP.cif",
+    "sha256": "4cea7e281ee404f3e72fc20d3ba98064373cdd9309a7f5c75479a04c4b6e36d6",
+    "retrieved_UTC": "2026-11-18T15:55:45.288837+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_TYR.cif",
+    "url": "https://files.rcsb.org/ligands/download/TYR.cif",
+    "sha256": "fa0ef32f9d623e087a527b0a146c0494a5a656037c6448d956072dd2406fa554",
+    "retrieved_UTC": "2026-11-18T15:55:45.465072+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/CCD_VAL.cif",
+    "url": "https://files.rcsb.org/ligands/download/VAL.cif",
+    "sha256": "9c3c807970c817b1e1a4b43164db91a5bf1e7bf438b3269c5649f6ce84d4c0ed",
+    "retrieved_UTC": "2026-11-18T15:55:45.587561+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/sources/7nxd_validation.xml.gz",
+    "url": "https://files.rcsb.org/pub/pdb/validation_reports/nx/7nxd/7nxd_validation.xml.gz",
+    "sha256": "198a6e54c760978db4871cd661830e3080917b876927a9c20d49142202e58050",
+    "retrieved_UTC": "2026-11-18T15:55:46.668478+00:00"
+  }
+]

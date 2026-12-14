@@ -1,0 +1,20 @@
+{
+  "file_integrity_passed": true,
+  "format_issue_in_screenshot": "literal Markdown emphasis markers; no evidence of data encoding corruption",
+  "checks_passed": 90,
+  "checks_failed": 0,
+  "candidate_count_preserved": 9,
+  "historical_peptide_chains_exported": 18,
+  "candidate_sequences_equal_all_three_historical_sources": true,
+  "candidate_rank_updated": false,
+  "new_simulations": 0,
+  "environments_reinstalled": 0,
+  "old_results_deleted": 0,
+  "scientific_calibration_passed": false,
+  "old_configuration_approved_for_candidate_ranking": false,
+  "restart_decision": "preserve sequences, historical structures, source data and environment; rebuild and validate the docking guidance and evaluation rules before candidate ranking",
+  "new_method_implemented": false,
+  "new_method_validated": false,
+  "source_audit": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5",
+  "checker_sha256": "5da1b355ca732b70bb64243163e5320969c1a4d9c402492d7d802fe9864f9fb9"
+}

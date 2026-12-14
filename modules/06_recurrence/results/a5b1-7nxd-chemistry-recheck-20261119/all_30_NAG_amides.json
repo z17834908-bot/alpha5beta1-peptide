@@ -1,0 +1,842 @@
+[
+  {
+    "residue": {
+      "source": "A:1106::NAG",
+      "output_chain": "G",
+      "output_number": 2006,
+      "name": "NAG",
+      "source_chain": "A",
+      "source_author_number": 1106,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3006,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 3.2576576205970715,
+      "trans_deviation_deg": 176.70001879570913,
+      "amide_plane_RMS_A": 0.016832207493004358,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008183112676937995
+    },
+    "after": {
+      "amide_dihedral_deg": 179.21965177446026,
+      "trans_deviation_deg": 0.7380246418459251,
+      "amide_plane_RMS_A": 0.004284138114654621,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.015065798696604673
+    }
+  },
+  {
+    "residue": {
+      "source": "C:1::NAG",
+      "output_chain": "G",
+      "output_number": 2010,
+      "name": "NAG",
+      "source_chain": "C",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3010,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 134.87373690236345,
+      "trans_deviation_deg": 45.08393951394274,
+      "amide_plane_RMS_A": 0.21664972640091165,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008546369951422968
+    },
+    "after": {
+      "amide_dihedral_deg": 178.00796926596226,
+      "trans_deviation_deg": 1.9497071503439258,
+      "amide_plane_RMS_A": 0.012701912443126745,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010348073359687238
+    }
+  },
+  {
+    "residue": {
+      "source": "C:2::NAG",
+      "output_chain": "G",
+      "output_number": 2011,
+      "name": "NAG",
+      "source_chain": "C",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3011,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 106.25518853064607,
+      "trans_deviation_deg": 73.70248788566012,
+      "amide_plane_RMS_A": 0.29221736185055613,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008252215248172746
+    },
+    "after": {
+      "amide_dihedral_deg": 177.48677516575913,
+      "trans_deviation_deg": 2.4709012505470582,
+      "amide_plane_RMS_A": 0.016966797006865222,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010539886120935154
+    }
+  },
+  {
+    "residue": {
+      "source": "D:1::NAG",
+      "output_chain": "G",
+      "output_number": 2013,
+      "name": "NAG",
+      "source_chain": "D",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3013,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -164.76782016381745,
+      "trans_deviation_deg": 15.274503419876396,
+      "amide_plane_RMS_A": 0.07895280845791466,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009659980367622755
+    },
+    "after": {
+      "amide_dihedral_deg": -179.25245784778585,
+      "trans_deviation_deg": 0.789865735907938,
+      "amide_plane_RMS_A": 0.005777568840265946,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01727641009338474
+    }
+  },
+  {
+    "residue": {
+      "source": "D:2::NAG",
+      "output_chain": "G",
+      "output_number": 2014,
+      "name": "NAG",
+      "source_chain": "D",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3014,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -75.11373207924277,
+      "trans_deviation_deg": 104.92859150445105,
+      "amide_plane_RMS_A": 0.2907201738773879,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008501606834976198
+    },
+    "after": {
+      "amide_dihedral_deg": -177.72426847099237,
+      "trans_deviation_deg": 2.3180551127014724,
+      "amide_plane_RMS_A": 0.013655668556424253,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.017662204368422706
+    }
+  },
+  {
+    "residue": {
+      "source": "E:1::NAG",
+      "output_chain": "G",
+      "output_number": 2017,
+      "name": "NAG",
+      "source_chain": "E",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3017,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 92.27420841816917,
+      "trans_deviation_deg": 87.68346799813702,
+      "amide_plane_RMS_A": 0.30354789767790613,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00850909790376198
+    },
+    "after": {
+      "amide_dihedral_deg": 177.24746824752566,
+      "trans_deviation_deg": 2.7102081687805253,
+      "amide_plane_RMS_A": 0.01847599351141156,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01106624926198675
+    }
+  },
+  {
+    "residue": {
+      "source": "E:2::NAG",
+      "output_chain": "G",
+      "output_number": 2018,
+      "name": "NAG",
+      "source_chain": "E",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3018,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -104.09045673969727,
+      "trans_deviation_deg": 75.95186684399653,
+      "amide_plane_RMS_A": 0.2901207868927766,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00896497691831045
+    },
+    "after": {
+      "amide_dihedral_deg": -178.13944620357566,
+      "trans_deviation_deg": 1.9028773801181842,
+      "amide_plane_RMS_A": 0.010940329362582499,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.016193297232256428
+    }
+  },
+  {
+    "residue": {
+      "source": "F:1::NAG",
+      "output_chain": "G",
+      "output_number": 2020,
+      "name": "NAG",
+      "source_chain": "F",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3020,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 82.1936241792992,
+      "trans_deviation_deg": 97.76405223700698,
+      "amide_plane_RMS_A": 0.3034423132322046,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009224401240508216
+    },
+    "after": {
+      "amide_dihedral_deg": 176.94213851626088,
+      "trans_deviation_deg": 3.0155379000453024,
+      "amide_plane_RMS_A": 0.021025500684603737,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.018412472038276523
+    }
+  },
+  {
+    "residue": {
+      "source": "F:2::NAG",
+      "output_chain": "G",
+      "output_number": 2021,
+      "name": "NAG",
+      "source_chain": "F",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3021,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 119.34529368084021,
+      "trans_deviation_deg": 60.61238273546597,
+      "amide_plane_RMS_A": 0.26461493280582166,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008202391056719783
+    },
+    "after": {
+      "amide_dihedral_deg": 177.9483494404246,
+      "trans_deviation_deg": 2.009326975881578,
+      "amide_plane_RMS_A": 0.013546545525727269,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01224784756660934
+    }
+  },
+  {
+    "residue": {
+      "source": "G:1::NAG",
+      "output_chain": "G",
+      "output_number": 2022,
+      "name": "NAG",
+      "source_chain": "G",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3022,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -86.16954638970253,
+      "trans_deviation_deg": 93.87277719399128,
+      "amide_plane_RMS_A": 0.3036355426305612,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009085866978303773
+    },
+    "after": {
+      "amide_dihedral_deg": -177.99986391637825,
+      "trans_deviation_deg": 2.0424596673155975,
+      "amide_plane_RMS_A": 0.011592027095909114,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.013422759643151991
+    }
+  },
+  {
+    "residue": {
+      "source": "G:2::NAG",
+      "output_chain": "G",
+      "output_number": 2023,
+      "name": "NAG",
+      "source_chain": "G",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3023,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 19.871285158589686,
+      "trans_deviation_deg": 160.0863912577165,
+      "amide_plane_RMS_A": 0.09995135158893508,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00835443256099999
+    },
+    "after": {
+      "amide_dihedral_deg": 179.16255939274401,
+      "trans_deviation_deg": 0.7951170235621703,
+      "amide_plane_RMS_A": 0.0044994370212195385,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.015570845547906222
+    }
+  },
+  {
+    "residue": {
+      "source": "G:5::NAG",
+      "output_chain": "G",
+      "output_number": 2026,
+      "name": "NAG",
+      "source_chain": "G",
+      "source_author_number": 5,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3026,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 117.91056672527752,
+      "trans_deviation_deg": 62.047109691028666,
+      "amide_plane_RMS_A": 0.26895746298740236,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008354287258408196
+    },
+    "after": {
+      "amide_dihedral_deg": 178.10145371659215,
+      "trans_deviation_deg": 1.8562226997140385,
+      "amide_plane_RMS_A": 0.01273924168262769,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.012475683611730841
+    }
+  },
+  {
+    "residue": {
+      "source": "H:1::NAG",
+      "output_chain": "G",
+      "output_number": 2028,
+      "name": "NAG",
+      "source_chain": "H",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3028,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -111.83291046336973,
+      "trans_deviation_deg": 68.20941312032409,
+      "amide_plane_RMS_A": 0.28196359544610805,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008211697941179912
+    },
+    "after": {
+      "amide_dihedral_deg": -178.7538685502905,
+      "trans_deviation_deg": 1.288455033403352,
+      "amide_plane_RMS_A": 0.006680334510219528,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.018826413659571415
+    }
+  },
+  {
+    "residue": {
+      "source": "H:2::NAG",
+      "output_chain": "G",
+      "output_number": 2029,
+      "name": "NAG",
+      "source_chain": "H",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3029,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 89.126192323818,
+      "trans_deviation_deg": 90.83148409248818,
+      "amide_plane_RMS_A": 0.3030190424891359,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008237818232492788
+    },
+    "after": {
+      "amide_dihedral_deg": 177.0395541405104,
+      "trans_deviation_deg": 2.918122275795781,
+      "amide_plane_RMS_A": 0.019881628094825285,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.0124380668014433
+    }
+  },
+  {
+    "residue": {
+      "source": "I:1::NAG",
+      "output_chain": "G",
+      "output_number": 2030,
+      "name": "NAG",
+      "source_chain": "I",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3030,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -78.88380930799019,
+      "trans_deviation_deg": 101.15851427570362,
+      "amide_plane_RMS_A": 0.29799014677047636,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009538886967021112
+    },
+    "after": {
+      "amide_dihedral_deg": -172.627827707991,
+      "trans_deviation_deg": 7.414495875702812,
+      "amide_plane_RMS_A": 0.0458005320119737,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.0227160204863661
+    }
+  },
+  {
+    "residue": {
+      "source": "I:2::NAG",
+      "output_chain": "G",
+      "output_number": 2031,
+      "name": "NAG",
+      "source_chain": "I",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3031,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -117.62499032581154,
+      "trans_deviation_deg": 62.41733325788226,
+      "amide_plane_RMS_A": 0.2687809469057473,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008178546531704432
+    },
+    "after": {
+      "amide_dihedral_deg": -178.79422904097635,
+      "trans_deviation_deg": 1.2480945427174674,
+      "amide_plane_RMS_A": 0.006901614774967038,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010466914912346761
+    }
+  },
+  {
+    "residue": {
+      "source": "J:1::NAG",
+      "output_chain": "G",
+      "output_number": 2032,
+      "name": "NAG",
+      "source_chain": "J",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3032,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 31.441550809470904,
+      "trans_deviation_deg": 148.5161256068353,
+      "amide_plane_RMS_A": 0.15313359181342906,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009014852765684011
+    },
+    "after": {
+      "amide_dihedral_deg": 179.23505963991423,
+      "trans_deviation_deg": 0.7226167763919591,
+      "amide_plane_RMS_A": 0.0038718134111651245,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01599672777976176
+    }
+  },
+  {
+    "residue": {
+      "source": "J:2::NAG",
+      "output_chain": "G",
+      "output_number": 2033,
+      "name": "NAG",
+      "source_chain": "J",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3033,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -175.4466532070921,
+      "trans_deviation_deg": 4.595670376601674,
+      "amide_plane_RMS_A": 0.0238287430611732,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008325456011032196
+    },
+    "after": {
+      "amide_dihedral_deg": -179.89371011564958,
+      "trans_deviation_deg": 0.14861346804423192,
+      "amide_plane_RMS_A": 0.0009776876894046103,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010581627986446096
+    }
+  },
+  {
+    "residue": {
+      "source": "K:1::NAG",
+      "output_chain": "G",
+      "output_number": 2034,
+      "name": "NAG",
+      "source_chain": "K",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3034,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -64.49549806355773,
+      "trans_deviation_deg": 115.54682552013605,
+      "amide_plane_RMS_A": 0.27166776586182734,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008016362437233042
+    },
+    "after": {
+      "amide_dihedral_deg": -177.06794778825815,
+      "trans_deviation_deg": 2.9743757954356624,
+      "amide_plane_RMS_A": 0.017440524240127632,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.014535183835743752
+    }
+  },
+  {
+    "residue": {
+      "source": "K:2::NAG",
+      "output_chain": "G",
+      "output_number": 2035,
+      "name": "NAG",
+      "source_chain": "K",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3035,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 134.730100254791,
+      "trans_deviation_deg": 45.227576161515174,
+      "amide_plane_RMS_A": 0.21675591060678193,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00850290082929788
+    },
+    "after": {
+      "amide_dihedral_deg": 178.32048514941582,
+      "trans_deviation_deg": 1.637191266890369,
+      "amide_plane_RMS_A": 0.011020957121263587,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.011840771031095399
+    }
+  },
+  {
+    "residue": {
+      "source": "L:1::NAG",
+      "output_chain": "G",
+      "output_number": 2036,
+      "name": "NAG",
+      "source_chain": "L",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3036,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 113.54007484072734,
+      "trans_deviation_deg": 66.41760157557884,
+      "amide_plane_RMS_A": 0.27906702039128356,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008461701176108019
+    },
+    "after": {
+      "amide_dihedral_deg": 177.46870663077686,
+      "trans_deviation_deg": 2.4889697855293207,
+      "amide_plane_RMS_A": 0.016691775315499913,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.012935248102970915
+    }
+  },
+  {
+    "residue": {
+      "source": "L:2::NAG",
+      "output_chain": "G",
+      "output_number": 2037,
+      "name": "NAG",
+      "source_chain": "L",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3037,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 157.47668851548727,
+      "trans_deviation_deg": 22.480987900818917,
+      "amide_plane_RMS_A": 0.11385625798047147,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00841224548807478
+    },
+    "after": {
+      "amide_dihedral_deg": 179.40876252416822,
+      "trans_deviation_deg": 0.5489138921379606,
+      "amide_plane_RMS_A": 0.0039400286333544894,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010414526775948344
+    }
+  },
+  {
+    "residue": {
+      "source": "M:1::NAG",
+      "output_chain": "G",
+      "output_number": 2038,
+      "name": "NAG",
+      "source_chain": "M",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3038,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -69.7736961816082,
+      "trans_deviation_deg": 110.2686274020856,
+      "amide_plane_RMS_A": 0.28594093832495926,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00833378363561503
+    },
+    "after": {
+      "amide_dihedral_deg": -177.76806195884205,
+      "trans_deviation_deg": 2.2742616248517606,
+      "amide_plane_RMS_A": 0.01250345263629877,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.015536657410512964
+    }
+  },
+  {
+    "residue": {
+      "source": "M:2::NAG",
+      "output_chain": "G",
+      "output_number": 2039,
+      "name": "NAG",
+      "source_chain": "M",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3039,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 117.7509058214747,
+      "trans_deviation_deg": 62.20677059483148,
+      "amide_plane_RMS_A": 0.270021117654615,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008503060995247082
+    },
+    "after": {
+      "amide_dihedral_deg": 177.67352526028665,
+      "trans_deviation_deg": 2.284151156019533,
+      "amide_plane_RMS_A": 0.015367964679103773,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01215254376151628
+    }
+  },
+  {
+    "residue": {
+      "source": "N:1::NAG",
+      "output_chain": "G",
+      "output_number": 2041,
+      "name": "NAG",
+      "source_chain": "N",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3041,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 82.32156486583732,
+      "trans_deviation_deg": 97.63611155046887,
+      "amide_plane_RMS_A": 0.2968575596678726,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008605958226790235
+    },
+    "after": {
+      "amide_dihedral_deg": 176.9346136124363,
+      "trans_deviation_deg": 3.023062803869891,
+      "amide_plane_RMS_A": 0.020459606973414327,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.011060173715646335
+    }
+  },
+  {
+    "residue": {
+      "source": "N:2::NAG",
+      "output_chain": "G",
+      "output_number": 2042,
+      "name": "NAG",
+      "source_chain": "N",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3042,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -114.54489191936607,
+      "trans_deviation_deg": 65.49743166432773,
+      "amide_plane_RMS_A": 0.27698723871822806,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008551743334319814
+    },
+    "after": {
+      "amide_dihedral_deg": -177.62347675982102,
+      "trans_deviation_deg": 2.418846823872798,
+      "amide_plane_RMS_A": 0.015904286881974535,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00921370937625379
+    }
+  },
+  {
+    "residue": {
+      "source": "O:1::NAG",
+      "output_chain": "G",
+      "output_number": 2043,
+      "name": "NAG",
+      "source_chain": "O",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3043,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 91.733728384411,
+      "trans_deviation_deg": 88.22394803189519,
+      "amide_plane_RMS_A": 0.3095156712926779,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008571005965082694
+    },
+    "after": {
+      "amide_dihedral_deg": 176.99536508934906,
+      "trans_deviation_deg": 2.9623113269571206,
+      "amide_plane_RMS_A": 0.02017334144488606,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01028278048622705
+    }
+  },
+  {
+    "residue": {
+      "source": "O:2::NAG",
+      "output_chain": "G",
+      "output_number": 2044,
+      "name": "NAG",
+      "source_chain": "O",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3044,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": -111.34733543808174,
+      "trans_deviation_deg": 68.69498814561206,
+      "amide_plane_RMS_A": 0.28512019985408044,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008408387913086363
+    },
+    "after": {
+      "amide_dihedral_deg": -177.60864292133175,
+      "trans_deviation_deg": 2.4336806623620646,
+      "amide_plane_RMS_A": 0.016371861575506196,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.009275217894562919
+    }
+  },
+  {
+    "residue": {
+      "source": "P:1::NAG",
+      "output_chain": "G",
+      "output_number": 2046,
+      "name": "NAG",
+      "source_chain": "P",
+      "source_author_number": 1,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3046,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 156.05981719380074,
+      "trans_deviation_deg": 23.897859222505446,
+      "amide_plane_RMS_A": 0.12249870871564647,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.008465059151314914
+    },
+    "after": {
+      "amide_dihedral_deg": 179.1476146324273,
+      "trans_deviation_deg": 0.8100617838788935,
+      "amide_plane_RMS_A": 0.005179478837019518,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.010870015011563495
+    }
+  },
+  {
+    "residue": {
+      "source": "P:2::NAG",
+      "output_chain": "G",
+      "output_number": 2047,
+      "name": "NAG",
+      "source_chain": "P",
+      "source_author_number": 2,
+      "canonical": null,
+      "polymer": false,
+      "cns_number": 3047,
+      "cns_name": "NAG",
+      "atom_renames": {}
+    },
+    "CCD_ideal_trans_deg": 179.95767641630619,
+    "before": {
+      "amide_dihedral_deg": 173.90486501387122,
+      "trans_deviation_deg": 6.052811402434969,
+      "amide_plane_RMS_A": 0.03187790270745173,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.00815897001794017
+    },
+    "after": {
+      "amide_dihedral_deg": 179.56139442750955,
+      "trans_deviation_deg": 0.39628198879663046,
+      "amide_plane_RMS_A": 0.0037328294045680614,
+      "bond_length_RMS_difference_from_CCD_ideal_A": 0.01294717014053701
+    }
+  }
+]

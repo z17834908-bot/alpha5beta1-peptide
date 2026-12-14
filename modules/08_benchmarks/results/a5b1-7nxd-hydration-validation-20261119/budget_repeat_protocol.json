@@ -1,0 +1,7 @@
+{
+  "trigger": "Initial fresh seeds passed cross-structure pose recovery, but one seed lacked a qualified negative and another reversed the energy ranking. The seven independent Kapp linear peptides did not pass the exact permutation criterion.",
+  "seeds": [53917,53923,53927],
+  "quota": 6,
+  "design": "Keep the 240 proposals per peptide and seed, template, waters, physical terms and acceptance unchanged. Extend diverse refinement quota from two to six. Include the original two in the six, comparing the quotas within each fresh seed. For pose output use the lowest score among chemically qualified poses, identical to the initial rule. To test sensitivity to extreme scores also prespecify the median of qualified endpoints (at least two required for an ensemble score). No parameter fitting to IC50. Secondary comparisons to the Kapp panel would be reused-data sensitivity only.",
+  "go": "Apply to GRGDSP/GRGESP first. Run the larger ranking panel only if all three paired differences favor the positive with both first-choice poses qualified. Unqualified negatives are abstentions. If this still fails, do not release screening or tune against the same labels. For attribution separately run an entirely free peptide minimization on the six primary selected positives (GRGDSP and RGDNP) after stripping all peptide restraints, retaining the two waters/metal coefficients."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "rgd_single_oxygen_geometry_v2",
+  "design_after_previous_results_inspected": true,
+  "RGD_specific_mechanism_prior": true,
+  "installed_forcefield_modified": false,
+  "geometry_bounds_A": {
+    "near": [
+      1.8,
+      2.4
+    ],
+    "other_Asp_min": 3.0,
+    "other_oxygen_min": 2.8,
+    "receptor_oxygen_separation_min": 2.2
+  },
+  "hbon_force_scale": 1000,
+  "weights_not_searched": true,
+  "equivalent_oxygen_branches": [
+    "OD1",
+    "OD2"
+  ],
+  "branch_selection": "lowest final HADDOCK score, filename breaks ties; never experimental RMSD",
+  "coordinates_of_experimental_peptide_used_in_controls": true,
+  "independent_blind_validation": false,
+  "4WK0_role": "Previously inspected independent experimental geometry used as a compatibility check; not held-out validation.",
+  "direction_model": "minimum O--O separations from 3 receptor-site oxygens; excludes occupied regions, not a complete angular/water model",
+  "local_control_sources": [
+    "native_reference",
+    "v1_local_metal_lost",
+    "wrong_dual_oxygen_score_first"
+  ],
+  "maximum_new_local_minimum_controls": 6,
+  "new_dynamics_steps": 0,
+  "new_rigidbody_sampling": 0,
+  "stop": "Static control failure stops refinement. Otherwise one batch of three starts times two equivalent-oxygen branches only; no new seeds or weight search.",
+  "original_acceptance_gates_unchanged": true,
+  "candidate_count_retained": 9,
+  "new_candidate_runs": 0,
+  "candidate_ranking_approved": false,
+  "source_reference_paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317794/"
+}

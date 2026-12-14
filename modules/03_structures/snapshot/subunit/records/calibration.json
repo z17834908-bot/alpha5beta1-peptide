@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "known official 3G5O input; not validation of novel-peptide binding",
+  "known_control_mean_plddt": 93.92077777777777,
+  "known_control_iptm": 0.88,
+  "control_score_sha256": "4ec11f4e83869aabfe372a7816fe50fe560f3f4123b472188ed80445330e9091",
+  "production_settings": {
+    "max_msa": "64:128",
+    "use_bfloat16": true,
+    "use_fuse": false,
+    "use_fast_kernels": false
+  },
+  "contrast": "same input/model/seed/unfused kernels at 16:32 gave mean pLDDT 20.5; no candidate excluded using shallow-MSA runs"
+}

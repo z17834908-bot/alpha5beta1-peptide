@@ -1,0 +1,16 @@
+{
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/starts.json": "33ba666956429be3407eace3e05d2c75baa0568d05b29163cc848267cecfee02",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/ranked.json": "189b6e54abea43738971d2a5420ac77f615b1781504c494cb79b286fe81935a2",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/summary.json": "76253ca93af106f797550d59e105f2a5f79056ab78c2de46e70f300fd0c69814",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/all_poses.csv": "31f181cf588d123823374577b121c8fc24fb8acbb8f5209f192f7be28fd9956f",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/near_reference_clashes.json": "2b09e238dae95f927bbc12657ab153608e5c48a1868c23b594d3723f7280143e",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/positive_sampling_diagnostic.json": "90d6e3760a1e991e04c0ee43e78c3cf8b1d3560178ee97c24918b1d376bad702",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/refine.inp": "b18fba10ea3fe7b03ea5a78eae8b7b8649a7a42c979bee0126908133aec27fca",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/protocol.json": "2dea1f702e3b046937c5e6d78e4e557ea7326d65a9857a7ca3164eec3d178217",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_control_pilot.py": "d93660daf8e55f3f5042bca5abe8131a1766282cf08046bf5c42b3e78da82c93",
+  "/mnt/e/生物信息学/Script/scripts/evaluate_7nxd_control_pilot.py": "72815e239dfa14b425054cb3e47a5d4d1aa2ce448885c3fa6092433cf8c2e204",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_backbone_coverage.py": "07d65e69c0dad8e6244b32897294525ed6bc46ab9562eee9bcd3b8d2c0204308",
+  "/mnt/e/生物信息学/Script/config/7nxd_backbone_coverage.json": "c76389c02fa89c5bf8c815ef4b3e6628b6a3df9965ab4a3f71d4ee66968cd9c7",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-chemistry-recheck-20261119/bundle/receptor_7NXD_reviewed_cns.pdb": "8106d3a2565814c38c26dc0709cdcd64757b2faa9901e2ab103019020a8547aa",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-chemistry-recheck-20261119/bundle/receptor_7NXD.psf": "a2ce488eb4b174a9afda964554933b00c0bbaa896869fe479794a6421583c510"
+}

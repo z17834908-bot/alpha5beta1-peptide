@@ -1,0 +1,20 @@
+{
+  "diagnostic_only": true,
+  "native_answer_used": true,
+  "new_docking_or_annealing_runs": 0,
+  "new_candidate_runs": 0,
+  "candidate_rank_updated": false,
+  "native_completion_templates": [
+    1,
+    2,
+    3
+  ],
+  "completion_fixed": "all receptor atoms and 31 resolved ligand heavy atoms",
+  "completion_forces": "ligand internal bonded and nonbonded only; no AIR or receptor-ligand energy",
+  "score_coordinates": "frozen after completion or archived outputs",
+  "same_archived_PSF_and_package_parameters": true,
+  "scale_ambi": 50,
+  "w_air": 0.1,
+  "reference_completions_do_not_exhaust_missing_Pro_uncertainty": true,
+  "scratch": "/tmp/a5b1_static_audit_8eyx5h_y"
+}

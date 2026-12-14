@@ -1,0 +1,18 @@
+{
+  "positive": "GRGDSP",
+  "negative": "GRGESP",
+  "experimental_control_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2132721/#F5",
+  "reference_structure": "https://www.rcsb.org/structure/4WK2",
+  "chemistry": "Linear L peptides with charged free termini, charged Arg and Asp/Glu. The short-peptide Pro terminal patch is common to both controls.",
+  "seeds": [
+    1711,
+    2819,
+    3943
+  ],
+  "search": "Sample a target for one acid oxygen at 2.0-2.4 A from receptor Mg. Find the circle satisfying the fixed ligand N-O span and a 2.7-3.6 A Arg N to receptor Asp268 O distance. Random circle azimuth and whole-ligand twist. Sample equivalent atom names. Require other ligand oxygens at least 2.8 A from Mg, all inter-heavy distances at least 1.8 A, and at least three distinct protein-peptide residue pairs within 5 A for eligible hits.",
+  "refinement": "Per peptide and seed choose four eligible poses by parent pilot coarse contact/repulsion score, in ascending order, requiring 2 A full-backbone separation. Use the unchanged parent fixed-receptor, restraint-free refinement and HADDOCK ranking. Archive all eligible placements before looking at the reference. Equal attempt budgets for the two peptides. This proposal budget exceeds the eight-backbone pilot.",
+  "primary": "Per seed compare each control's raw lowest-score pose among four starts. Discrimination requires positive strictly lower than negative in all three paired seeds and both leading poses physically qualified in each pair. Report every pair.",
+  "pose_check": "For each positive winner, compare residues 2-4 backbone N,CA,C,O to 4WK2 after fitting identical aligned receptor CA residues within 12 A of its ligand heavy atoms. Pose recovery requires RMSD <=2.5 A, min Asp4 carboxylate O to Mg in [1.6,3.0] A, min Arg2 guanidinium NH1/2 to receptor Asp268 carboxylate O <=4.0 A, and qualified geometry. Require >=2 of 3 positive winners. Apply identical distance readouts to Glu in negative. The reference coordinates only enter after ranking.",
+  "qualified": "Standard peptide atom inventory, stereochemistry, trans bonds, Pro closure and internal clash criteria from a5b1_candidate_explore.geometry. Minimum inter-heavy separation >=1.6 A; at least three distinct peptide-protein residue pairs within 5 A.",
+  "interpretation": "Exploratory pilot criteria defined before sampling. Overall success requires both discrimination and pose recovery. Only one experimental pair and one receptor conformation."
+}

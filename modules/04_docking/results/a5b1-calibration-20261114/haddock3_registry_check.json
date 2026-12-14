@@ -1,0 +1,51 @@
+{
+  "name": "haddock3",
+  "version": "2026.10.1",
+  "requires_python": "<3.15,>=3.10",
+  "requires_dist": [
+    "pdb-tools>=2.5.0",
+    "biopython==1.*",
+    "jsonpickle>=2.1.0",
+    "numpy==2.*",
+    "pyyaml>=6.0",
+    "scipy>=1.10.0",
+    "toml>=0.10.2",
+    "pandas==2.*",
+    "prodigy-prot==2.3.0",
+    "prodigy-lig==1.1.4",
+    "plotly==7.0.0",
+    "freesasa>=2.2.1",
+    "psutil>=7.2.2",
+    "gdock>=0.5.0",
+    "coverage==7.16.2; extra == \"dev\"",
+    "pytest==9.1.1; extra == \"dev\"",
+    "pytest-cov==7.1.0; extra == \"dev\"",
+    "hypothesis==6.168.2; extra == \"dev\"",
+    "pytest-mock==3.16.0; extra == \"dev\"",
+    "fastapi==0.141.1; extra == \"dev\"",
+    "httpx==0.28.1; extra == \"dev\"",
+    "kaleido==1.4.0; extra == \"dev\"",
+    "pytest-random-order==1.2.0; extra == \"dev\"",
+    "ruff>=0.14; extra == \"dev\"",
+    "sphinx>=7; extra == \"docs\"",
+    "sphinx-argparse>=0.4.0; extra == \"docs\"",
+    "sphinx_rtd_theme>=3.0.1; extra == \"docs\"",
+    "CommonMark>=0.9.1; extra == \"docs\"",
+    "myst-parser>=3.0.1; extra == \"docs\"",
+    "mpi4py>=4.0.2; extra == \"mpi\"",
+    "py3Dmol>=2.5.2; extra == \"notebooks\"",
+    "marimo>=0.17.6; extra == \"notebooks\"",
+    "jupyter; extra == \"notebooks\"",
+    "deeprank-gnn-esm==1.1.0; extra == \"deeprank-gnn-esm\""
+  ],
+  "files": {
+    "filename": "haddock3-2026.10.1.tar.gz",
+    "size": 14478875,
+    "url": "https://files.pythonhosted.org/packages/61/3f/47189715348ecb7d8d45499aa3c16044768a8cd8e3492b6072392dc7020d/haddock3-2026.10.1.tar.gz",
+    "digests": {
+      "blake2b_256": "613f47189715348ecb7d8d45499aa3c16044768a8cd8e3492b6072392dc7020d",
+      "md5": "2a318735fce252d22ebe5cb412c62df6",
+      "sha256": "2edf1f7efef5d9d76217f0c378c14781461a5f729c56ad4b91b1926f0d15421c"
+    }
+  }
+}

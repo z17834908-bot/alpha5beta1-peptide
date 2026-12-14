@@ -1,0 +1,60 @@
+{
+  "id": "a5b1-flexible-reference-20261114-v1",
+  "scope": "Known RGDNP calibration only. No candidate jobs, synthesis, wet lab or paid cloud.",
+  "prior_results_known": true,
+  "purpose": "Test explicit fully flexible peptide torsion-angle annealing against the failed local-minimization condition. Exploratory parameter-development evidence, not independent discovery validation.",
+  "parent_rigidbody_jobs": [
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-haddock-native-20261114/CD_site_seed917",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-haddock-native-20261114/CD_site_seed48271"
+  ],
+  "score_only_preselection": {
+    "917": [
+      {
+        "file": "rigidbody_37.pdb",
+        "score": -18.1013
+      },
+      {
+        "file": "rigidbody_20.pdb",
+        "score": -17.0284
+      },
+      {
+        "file": "rigidbody_18.pdb",
+        "score": -16.8392
+      },
+      {
+        "file": "rigidbody_14.pdb",
+        "score": -16.8165
+      }
+    ],
+    "48271": [
+      {
+        "file": "rigidbody_37.pdb",
+        "score": -17.8362
+      },
+      {
+        "file": "rigidbody_30.pdb",
+        "score": -17.411
+      },
+      {
+        "file": "rigidbody_18.pdb",
+        "score": -17.0748
+      },
+      {
+        "file": "rigidbody_17.pdb",
+        "score": -16.9571
+      }
+    ]
+  },
+  "selection_count_per_parent": 4,
+  "new_rigidbody_sampling": false,
+  "receptor_and_inputs": "Reuse identical mapped CD receptor, Ca5/Mg1, glycans, PSF, independent full RGDNP conformers, site and internal restraints. No native peptide coordinate file supplied.",
+  "new_sampling": "\n[seletop]\nselect = 4\nsort_ascending = true\n\n[flexref]\nnseg1 = 0\nnseg2 = 1\nseg_sta_2_1 = 1\nseg_end_2_1 = 5\nsampling_factor = 1\niniseed = 917\nunambig_fname = \"receptor_internal.tbl\"\nnfle = 1\nfle_seg_1 = \"B\"\nfle_sta_1 = 1\nfle_end_1 = 5\nmdsteps_rigid = 2000\nmdsteps_cool1 = 2000\nmdsteps_cool2 = 4000\nmdsteps_cool3 = 4000\ndebug = true\n",
+  "CPU_cores": 4,
+  "concurrent_jobs": 1,
+  "deadline_minutes_per_job": 30,
+  "stage_order": "First seed917 top4 as resource pilot; if completed successfully, run seed48271 top4 under identical settings. Do not change settings using native RMSD. If pilot times out or is technically invalid, report incomplete; do not call a biological negative.",
+  "gate": "Retain previous exploratory core RMSD<=2.5A, native contact recall>=0.5, no overlap<1.6A, full ligand geometry, receptor local CA RMSD<=1A, metal displacement<=0.5A, intact native topology. Report top1 and any top4 by score separately.",
+  "post_gate": "Both CD seeds must have a score-preselected acceptable pose before proceeding to AB or any candidate work. CD copies alone cannot establish Gal3 activity, affinity, activation, or generality.",
+  "seed_semantics": "flexref inherits parent model.seed; 917/48271 requested seeds remain distinct in the previously probed ranges.",
+  "ion_restraint_source_check": "Installed restrain-ions.cns adds coordinate-distance restraints only when ion and partner atom segids are equal. Receptor ions in A therefore do not automatically restrain peptide B oxygen atoms."
+}

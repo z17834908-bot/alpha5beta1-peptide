@@ -1,0 +1,29 @@
+{
+  "versions": {
+    "haddock3": "2026.10.1",
+    "biopython": "1.88",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "script_sha256": {
+    "run_a5b1_haddock_native.py": "62f79dcd3199ee9554831ff77b6b155f47aa91c9d4894b390f84917973a2fef7",
+    "summarize_a5b1_flexible_reference.py": "6b583300b5d3c8a520faa2e5b59210b9eef033d4a00523bbca8ac12dd53b4ffe",
+    "evaluate_a5b1_haddock_native.py": "52bf4e705909465b56c2c95ac0e5dd39f7fb87351ec9271b9eb33fde103ad34a",
+    "audit_a5b1_haddock_native.py": "63bafe52757ced0dfe5871b9f6927fa96dd315e07853abb1a0ba297f04cccaf2"
+  },
+  "launch_code_hash_matches": {
+    "CD_site_seed48271_flexref": {
+      "run_a5b1_haddock_native.py": true,
+      "audit_a5b1_haddock_native.py": true
+    },
+    "CD_site_seed917_flexref": {
+      "run_a5b1_haddock_native.py": true,
+      "audit_a5b1_haddock_native.py": true
+    }
+  },
+  "protocol_sha256": "0bd44c7d44b45842114f83dc60253f22c11945c92706fc33457d9bbe82c9ada1",
+  "coordination_check_sha256": "750ff6a8f7ff891ed343c1eaaae58ad507fa2f4029e7ea508653a7ba77517837",
+  "tests_log_sha256": "97ef1b3baa19047da7896846467900d55a6c5b460d116cf6defe6e7ab66d5628",
+  "test_script_sha256": "630b3e9877d632b572c1a29fc0cabacfcb7df3ff6ade0c455ae6ae7fa97b6aec",
+  "test_result": "OK"
+}

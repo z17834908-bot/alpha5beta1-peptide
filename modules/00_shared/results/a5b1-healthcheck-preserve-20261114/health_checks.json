@@ -1,0 +1,556 @@
+[
+  {
+    "name": "previously_recorded_code_report_results_and_test_hashes_match",
+    "passed": true,
+    "details": [
+      {
+        "file": "/mnt/e/生物信息学/Script/scripts/audit_a5b1_restraint_metal.py",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/Script/scripts/evaluate_a5b1_haddock_native.py",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/Script/tests/test_a5b1_restraint_metal.py",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/Script/tests/test_a5b1_haddock_native.py",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/Script/docs/a5b1_restraint_metal_audit_20261114.md",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/audit_summary.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/verification.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/tests_audit.log",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/tests_native.log",
+        "matches": true
+      }
+    ]
+  },
+  {
+    "name": "installed_parameters_equal_previous_record",
+    "passed": true,
+    "details": [
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_noes.cns",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_param.cns",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/restrain-ions.cns",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/covalions.cns",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter_final.cns",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/ion.param",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/protein-allhdg5-4.param",
+        "matches": true
+      }
+    ]
+  },
+  {
+    "name": "CNS_binary_equal_previous_record",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "original_diagnostic_inputs_equal_previous_record",
+    "passed": true,
+    "details": [
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/receptor_haddock.psf",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/peptide_ensemble_1_haddock.psf",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/receptor_haddock.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/1_rigidbody/rigidbody_37.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/site_prior.tbl",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/receptor_internal.tbl",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/native_peptide_EVALUATION_ONLY.pdb",
+        "matches": true
+      }
+    ]
+  },
+  {
+    "name": "text_encoding_audit_summary.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_candidate_status.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_final_verification_provenance.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_isolated_Mg_oxygen_profile.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_ligand_charge_table.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_protocol.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_provenance.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_runtime_ion_patches.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_static_results.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_verification.json",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_prepare_a5b1_haddock_native.py",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_run_a5b1_haddock_native.py",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_audit_a5b1_haddock_native.py",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_evaluate_a5b1_haddock_native.py",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_audit_a5b1_restraint_metal.py",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "text_encoding_a5b1_restraint_metal_audit_20261114.md",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "UTF8_JSON_and_Python_syntax_valid",
+    "passed": true,
+    "details": {
+      "files": 16
+    }
+  },
+  {
+    "name": "experimental_3VI4_source_unchanged",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "candidate_sequences_equal_earlier_screen",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "candidate_sequences_equal_later_evidence",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "candidate_sequences_equal_frozen_full_chain_inputs",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "original_peptide_input_chain_C_intact",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "additional_historical_queue_not_promoted_to_current_candidates",
+    "passed": true,
+    "details": {
+      "manifest_entries": 13,
+      "selected_current_candidates": 9,
+      "other_entries_preserved_in_original": 4
+    }
+  },
+  {
+    "name": "two_existing_prediction_chains_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_1_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_1_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_2_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_2_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_3_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_3_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_4_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_4_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_5",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_5_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_5_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_6",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_6_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_6_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_7",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_7_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_7_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_8",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_8_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_8_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "two_existing_prediction_chains_9",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_9_20261113",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "historical_model_hash_9_20261112",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_native_completion_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_native_completion_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_native_completion_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_native_completion_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_native_completion_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_native_completion_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed48271_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed48271_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed48271_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed48271_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed48271_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed48271_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed48271_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed48271_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed48271_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed48271_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed48271_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed48271_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed917_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed917_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed917_flexref_flexref_1",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed917_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed917_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed917_flexref_flexref_2",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed917_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed917_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed917_flexref_flexref_3",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "archived_pose_CD_site_seed917_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "complete_CNS_static_log_CD_site_seed917_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "recorded_energy_matches_original_CNS_log_CD_site_seed917_flexref_flexref_4",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "independent_198_distance_recalculation",
+    "passed": true,
+    "details": {
+      "count": 198,
+      "max_absolute_error_A": 1.1634053147524526e-06
+    }
+  },
+  {
+    "name": "complete_Mg_pair_log",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "all_60_pair_energies_match_CNS_log",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "scientific_status_has_not_been_mislabeled_success",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "exactly_nine_sequences_and_eighteen_chains_preserved",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "preservation_files_match_after_write",
+    "passed": true,
+    "details": null
+  }
+]

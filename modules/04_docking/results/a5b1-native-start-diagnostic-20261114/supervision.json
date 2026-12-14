@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 455.514273704,
+  "sampled_process_tree_RSS_peak_bytes": 124907520,
+  "new_dynamics_requested": 12000,
+  "new_candidate_runs": 0
+}

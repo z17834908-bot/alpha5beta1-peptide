@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/P08648.json",
+    "retrieved_date": "2026-11-06",
+    "entry_version": 253,
+    "sequence_version": 2,
+    "sequence_matches_20261104": true,
+    "sha256": "af3dce707fec0ef035845bd74cb6e907885dbedd104191d02aa4f3f7b3a6ce43"
+  },
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/P05556.json",
+    "retrieved_date": "2026-11-06",
+    "entry_version": 278,
+    "sequence_version": 2,
+    "sequence_matches_20261104": true,
+    "sha256": "df3a5b1c3f84b9b6c08ca22099f53886fbcaddb3ab4ddf45efa1628fb76b830b"
+  }
+]

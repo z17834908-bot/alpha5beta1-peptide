@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "checks": {
+    "all_execution_checks_passed": true,
+    "first_result_and_gate_agree": true,
+    "pass_counts_and_gate_agree": true,
+    "independent_validation_and_ranking_still_pending": true,
+    "candidate_rows_and_order_unchanged": true,
+    "all_199_paired_records_present": true,
+    "paired_first_matches_result": true,
+    "full_report_completed": true,
+    "interactive_plot_present": true
+  },
+  "all_checks_passed": true,
+  "simulations_repeated": 0
+}

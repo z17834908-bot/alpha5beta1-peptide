@@ -1,0 +1,28 @@
+{
+  "recorded_after": "Original target seed 20261112 failed to restore native peptide geometry; peptide pLDDT 20.542, native-core backbone RMSD 13.394 to 14.042 A.",
+  "recorded_before_followup_inference": true,
+  "purpose": "Bounded precision and recycle diagnostics; not a search for a favorable-looking model.",
+  "target_conditions": [
+    {
+      "name": "trace-original-target-float32",
+      "seed": 20261112,
+      "model": 1,
+      "num_recycle": 3,
+      "bfloat16": false,
+      "other_numerical_settings": "same original path and frozen input"
+    },
+    {
+      "name": "trace-original-target-10recycles",
+      "seed": 20261112,
+      "model": 1,
+      "num_recycle": 10,
+      "recycle_early_stop_tolerance": 0.0,
+      "bfloat16": true,
+      "reason_for_disabling_early_stop": "The original target already stops after recycle 3 at tolerance 0.381; only increasing the cap would not test additional refinement."
+    }
+  ],
+  "native_ions_or_glycans_added": false,
+  "input_receptor_or_peptide_changed": false,
+  "select_best_intermediate_as_hit": false,
+  "no_additional_parameter_search_without_new_scientific_rationale": true
+}

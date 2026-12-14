@@ -1,0 +1,138 @@
+{
+  "coverage": [
+    {
+      "source_chain": "A",
+      "observed_count": 905,
+      "observed": "42-801,821-881,905-988",
+      "deposited_missing": "802-820,882-904,989-1049",
+      "deposited_missing_count": 103,
+      "ectodomain_missing": "802-820,882-904,989-995",
+      "ectodomain_missing_count": 49
+    },
+    {
+      "source_chain": "B",
+      "observed_count": 690,
+      "observed": "23-657,661-679,688-723",
+      "deposited_missing": "21-22,658-660,680-687,724-798",
+      "deposited_missing_count": 88,
+      "ectodomain_missing": "21-22,658-660,680-687,724-728",
+      "ectodomain_missing_count": 18
+    }
+  ],
+  "segments": [
+    {
+      "output_chain": "A",
+      "source_chain": "A",
+      "canonical_start": 42,
+      "canonical_end": 801,
+      "residue_count": 760
+    },
+    {
+      "output_chain": "B",
+      "source_chain": "A",
+      "canonical_start": 821,
+      "canonical_end": 881,
+      "residue_count": 61
+    },
+    {
+      "output_chain": "C",
+      "source_chain": "A",
+      "canonical_start": 905,
+      "canonical_end": 988,
+      "residue_count": 84
+    },
+    {
+      "output_chain": "D",
+      "source_chain": "B",
+      "canonical_start": 23,
+      "canonical_end": 657,
+      "residue_count": 635
+    },
+    {
+      "output_chain": "E",
+      "source_chain": "B",
+      "canonical_start": 661,
+      "canonical_end": 679,
+      "residue_count": 19
+    },
+    {
+      "output_chain": "F",
+      "source_chain": "B",
+      "canonical_start": 688,
+      "canonical_end": 723,
+      "residue_count": 36
+    }
+  ],
+  "breaks": [
+    {
+      "chain": "A",
+      "left": 801,
+      "right": 821,
+      "CN_A": 21.66900634765625,
+      "missing": "802-820",
+      "inferred_bond": false
+    },
+    {
+      "chain": "A",
+      "left": 881,
+      "right": 905,
+      "CN_A": 33.59147644042969,
+      "missing": "882-904",
+      "inferred_bond": false
+    },
+    {
+      "chain": "B",
+      "left": 657,
+      "right": 661,
+      "CN_A": 5.606171607971191,
+      "missing": "658-660",
+      "inferred_bond": false
+    },
+    {
+      "chain": "B",
+      "left": 679,
+      "right": 688,
+      "CN_A": 7.04728364944458,
+      "missing": "680-687",
+      "inferred_bond": false
+    }
+  ],
+  "sequence_differences": [
+    {
+      "chain": "B",
+      "canonical": 112,
+      "deposited": "H",
+      "canonical_aa": "T"
+    },
+    {
+      "chain": "B",
+      "canonical": 215,
+      "deposited": "T",
+      "canonical_aa": "S"
+    }
+  ],
+  "connection_counts": {
+    "disulf": 37,
+    "covale": 40,
+    "metalc": 41
+  },
+  "atom_count": 12805,
+  "coordinate_maximum_change_A": 0.0,
+  "geometry_reference_ready": true,
+  "docking_ready": false,
+  "readiness_reasons": [
+    "Unresolved sequence gaps and artificial segment termini need explicit treatment.",
+    "Official validation clashes require reviewed repair/relaxation and revalidation.",
+    "New topology must represent 7NXD disulfides, branched glycans and metal coordination; no reuse of 4WK2 PSF.",
+    "Unobserved glycan extensions and membrane are not represented."
+  ],
+  "method_validated": false,
+  "official_validation": {
+    "clashscore": "64.73",
+    "percent-rama-outliers": "0.06",
+    "percent-rota-outliers": "1.03",
+    "XMLcreationDate": "Mar 27, 2026 -- 02:28 AM UTC"
+  },
+  "severe_heavy_contact_count": 0,
+  "audit_path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-receptor-prep-20261118/receptor_audit.json"
+}

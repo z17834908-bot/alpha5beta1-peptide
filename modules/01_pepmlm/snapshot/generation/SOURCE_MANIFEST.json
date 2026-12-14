@@ -1,0 +1,311 @@
+{
+  "scope": "exact source copies; model weights and Python environment excluded",
+  "source_files": [
+    {
+      "path": "README.md",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\docs\\pepmlm_core_code_guide\\README.md",
+      "sha256": "78ce4882063adeb6ca88ef9d61e32d9962da64d451f1c76ef51327398ed87171",
+      "size_bytes": 3958
+    },
+    {
+      "path": "01_核心代码导读.md",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\docs\\pepmlm_core_code_guide\\01_核心代码导读.md",
+      "sha256": "c8eecb6bfe19cbae5a740364ab7ecc7b1d61f09d926fcde59b71616c2ee5f9ee",
+      "size_bytes": 7926
+    },
+    {
+      "path": "02_参数与运行说明.md",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\docs\\pepmlm_core_code_guide\\02_参数与运行说明.md",
+      "sha256": "fa5e6bcd4886930b6d4395be90f3d793aa9bc597700076b3a9b586cdbce71102",
+      "size_bytes": 5634
+    },
+    {
+      "path": "prepare_campaign.py",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\docs\\pepmlm_core_code_guide\\prepare_campaign.py",
+      "sha256": "f7a8e6afe481c828bb614d7f2dcb8d8e8411732074302a016154e73078e3d8f8",
+      "size_bytes": 2032
+    },
+    {
+      "path": "scripts/run_a5b1_pepmlm_campaign.py",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\scripts\\run_a5b1_pepmlm_campaign.py",
+      "sha256": "306012d4954258430e78b15a53b911653f143e789c08ce7e16a43a1ac49831d1",
+      "size_bytes": 7782
+    },
+    {
+      "path": "scripts/summarize_a5b1_pepmlm_campaign.py",
+      "source": "E:\\生物信息学\\.codex_tmp\\pepmlm-a5b1-20261112\\scripts\\summarize_a5b1_pepmlm_campaign.py",
+      "sha256": "1a890abf44ce9adc53acd31a8bcbe7b1d4a1d9a521c5425f74172acafef0abcd",
+      "size_bytes": 11760
+    },
+    {
+      "path": "shared/code/run_generation.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\run_generation.py",
+      "sha256": "15e4a38d0a04c26f8fd975ce9143374a8e765ff3315b4afa2118c3ae562e0f63",
+      "size_bytes": 5780
+    },
+    {
+      "path": "shared/code/LICENSE",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\LICENSE",
+      "sha256": "cfd8b70e3740a419789804a63e94b54fe28c00caf4f98413c1548ca0d2f31143",
+      "size_bytes": 1073
+    },
+    {
+      "path": "shared/code/src/peptide_design/__init__.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\__init__.py",
+      "sha256": "454119e9603ae1d58d4f9f6e9927d7adf5e033a493eb0c3ae752cd6bae9d3ed5",
+      "size_bytes": 78
+    },
+    {
+      "path": "shared/code/src/peptide_design/candidates.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\candidates.py",
+      "sha256": "74d5e3d063f44b7aaad421d4bc57851fc7ca389e16fdaf374d50a2ea3aacf573",
+      "size_bytes": 45797
+    },
+    {
+      "path": "shared/code/src/peptide_design/filters.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\filters.py",
+      "sha256": "3afee6a41477cadbbd11e1185db690a10914e3840d60fa0e66769d388e3bd97a",
+      "size_bytes": 5800
+    },
+    {
+      "path": "shared/code/src/peptide_design/schemas.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\schemas.py",
+      "sha256": "2460828eff1f64a0214542a7db25ba6baba246c7f1f99a23eed533038c9dc4e7",
+      "size_bytes": 9677
+    },
+    {
+      "path": "shared/code/src/peptide_design/state.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\state.py",
+      "sha256": "ae1b3f3b1e3d0a3c79a7d5f98ede91ff8936be185d7af3eb72878d0bd33134fa",
+      "size_bytes": 14768
+    },
+    {
+      "path": "shared/code/src/peptide_design/generators/__init__.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\generators\\__init__.py",
+      "sha256": "a466f004d0b7ea0d213c01122e5193778298088d71a96977899a0b03e6414077",
+      "size_bytes": 60
+    },
+    {
+      "path": "shared/code/src/peptide_design/generators/pepmlm.py",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\generators\\pepmlm.py",
+      "sha256": "c3699439894ace99d7a91e501a26f94275077e3f8f50e7413904319ea54fbbb1",
+      "size_bytes": 10651
+    },
+    {
+      "path": "shared/code/src/peptide_design/schema_defs/peptide_config.schema.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\schema_defs\\peptide_config.schema.json",
+      "sha256": "82f51a2982c25494386b6d780992bf5da03d9360b82d2bec166ae3268b06c2ac",
+      "size_bytes": 6047
+    },
+    {
+      "path": "shared/code/src/peptide_design/schema_defs/peptide_records.schema.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\src\\peptide_design\\schema_defs\\peptide_records.schema.json",
+      "sha256": "ce61642cd10370b9a37d5a9e8061d5cbcc811a789ec802eac9f5a26e07256655",
+      "size_bytes": 37143
+    },
+    {
+      "path": "shared/demo/target.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\demo\\target.fasta",
+      "sha256": "fdadf57586a514b696218c4f1aab2bc350e465f24ad72ddb0949f125c4ff9685",
+      "size_bytes": 129
+    },
+    {
+      "path": "shared/demo/target_source.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\demo\\target_source.json",
+      "sha256": "21b14eb76c540874e6fde6bf52d553647580b0fc0f8265ff137c8d730e473364",
+      "size_bytes": 541
+    },
+    {
+      "path": "shared/demo/历史_generation_config.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\demo\\历史_generation_config.json",
+      "sha256": "c13c7f5dd7de38c1c8c67c44c3565f4ca6c55bc21be47a58913d92702d4d32cc",
+      "size_bytes": 1045
+    },
+    {
+      "path": "shared/inputs_20261106/input_catalog.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\input_catalog.json",
+      "sha256": "8a7b7b7ae03f87279144310b8d49ce4d95196b53c6c141d52500292bc2720b46",
+      "size_bytes": 8344
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_cytotail.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_cytotail.fasta",
+      "sha256": "a05beaa3eaa25f0258b673590223e4c539ed9e8b71c7f965157a22043669f82d",
+      "size_bytes": 77
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_ecto.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_ecto.fasta",
+      "sha256": "83d5ffc9ecac5a608dd90b5f1634692851fd906d58d06495b6775111ea8cbef8",
+      "size_bytes": 996
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_head.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_head.fasta",
+      "sha256": "334ad26f5d7e0189fa88cd7e15c953510476420debbcdb614a9cade832ec847a",
+      "size_bytes": 665
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_mature.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_mature.fasta",
+      "sha256": "444dca755d3da52a182cb7af2c36fc5b09eb3df0c5ab901dc70f5cc1929c1ffc",
+      "size_bytes": 1053
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_nonhead_ecto.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_nonhead_ecto.fasta",
+      "sha256": "747a4edbec87d24a439b049b2881e8cc3092bda9200b8d37895e381066021448",
+      "size_bytes": 382
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/a5_precursor.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\a5_precursor.fasta",
+      "sha256": "5e5f79422f16f9d70256dd743ebc719f089835d44114de7e991763b62e7eca2d",
+      "size_bytes": 1096
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_cytotail.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_cytotail.fasta",
+      "sha256": "fa86a515c99debdb7d39ea74ece8060714b428bbdacda7a1cb5b2a32fec237ca",
+      "size_bytes": 94
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_ecto.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_ecto.fasta",
+      "sha256": "120487ba9f71723cf400d8f4f0f71446da8426332da438048e4cf68a12770060",
+      "size_bytes": 750
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_head.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_head.fasta",
+      "sha256": "adb6a9c0868b01c0b19641ee5042c2dd8d3970c44cce36e33f58c3036468dc34",
+      "size_bytes": 487
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_mature.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_mature.fasta",
+      "sha256": "51568ca045fa8f71f21a39f2b39d4a61b2612dac6ee29db49ad39f5dcd1babc8",
+      "size_bytes": 822
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_nonhead_ecto.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_nonhead_ecto.fasta",
+      "sha256": "a3974545481e19304cb5762c7e559fbec61f841a16b4cee9da4a81cfe0913640",
+      "size_bytes": 314
+    },
+    {
+      "path": "shared/inputs_20261106/sequences/b1_precursor.fasta",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sequences\\b1_precursor.fasta",
+      "sha256": "99f8bc52fd1f7a43f307541e2beb51690cc9b6684153c91fe1a7d49cf684daf0",
+      "size_bytes": 844
+    },
+    {
+      "path": "shared/inputs_20261106/source_receipts.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\source_receipts.json",
+      "sha256": "7152b772c3bd28649e8003ca8a1160de1d87a5f205f6787b699b036ac48e54c7",
+      "size_bytes": 579
+    },
+    {
+      "path": "shared/inputs_20261106/sources/P05556.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sources\\P05556.json",
+      "sha256": "df3a5b1c3f84b9b6c08ca22099f53886fbcaddb3ab4ddf45efa1628fb76b830b",
+      "size_bytes": 198939
+    },
+    {
+      "path": "shared/inputs_20261106/sources/P08648.json",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\sources\\P08648.json",
+      "sha256": "af3dce707fec0ef035845bd74cb6e907885dbedd104191d02aa4f3f7b3a6ce43",
+      "size_bytes": 99602
+    },
+    {
+      "path": "shared/inputs_20261106/输入范围清单.csv",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\inputs_20261106\\输入范围清单.csv",
+      "sha256": "3c36e037033ff646d3db4f6d03c830e83d6f773f6b6fef2fc2f7f515b739c779",
+      "size_bytes": 3527
+    },
+    {
+      "path": "environment_reference/peptide_generation_requirements.txt",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\environment_reference\\peptide_generation_requirements.txt",
+      "sha256": "90b487f46a0ec0d09cc8960a222c810415081771e8db604fb4587aed9fcb9574",
+      "size_bytes": 2042
+    },
+    {
+      "path": "environment_reference/peptide_generation_lock.txt",
+      "source": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\code\\environment_reference\\peptide_generation_lock.txt",
+      "sha256": "0eea04b44d7ad7c0903c950f210b8265eb57b1aed2204e75eaf8b34a7436089f",
+      "size_bytes": 2229
+    },
+    {
+      "path": "records/campaign_manifest_20261112.json",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\campaign_manifest.json",
+      "sha256": "be2c64313df331334eeeaf5aa9e65aa7b9124441cf5a91cc555686f99172ced2",
+      "size_bytes": 4137
+    },
+    {
+      "path": "records/decision_freeze_20261112.md",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\decision_freeze.md",
+      "sha256": "d93c28b39edc60571d46ee41a3b3be788e6341595f52b317a98325b213d84bd5",
+      "size_bytes": 3198
+    },
+    {
+      "path": "records/resources_20261112.json",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\resources.json",
+      "sha256": "d382badb06471b7cdb4d7d01ab289d15626f392b0586d8d1ff8568aca28e6043",
+      "size_bytes": 2087
+    },
+    {
+      "path": "records/check_summary_20261112.json",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\check_summary.json",
+      "sha256": "5db8d5cc47d9c4d97de2d5f0d7a4b41dd30d80397394f52c522550d168f7aca6",
+      "size_bytes": 15141
+    },
+    {
+      "path": "records/run_summary_20261112.json",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\run_summary.json",
+      "sha256": "a34666da3b79d2dcaf50f2185a8674979900b57869dbbba8866e9fd71351dd3c",
+      "size_bytes": 12304
+    },
+    {
+      "path": "reference_reports/arm_summary.csv",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\arm_summary.csv",
+      "sha256": "847f5fe126f84966be792d0455afe89a5478f0e0c84abb73dcbf4fa4aa9bc55a",
+      "size_bytes": 1738
+    },
+    {
+      "path": "reference_reports/campaign_summary.json",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\campaign_summary.json",
+      "sha256": "8b93710abbdbae3e0890231256aa710d21e3a69e2d19cb4d68721bd864915440",
+      "size_bytes": 37992
+    },
+    {
+      "path": "reference_reports/candidates.csv",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\candidates.csv",
+      "sha256": "8a46d09690f59e0a023becda85a200a714ea30c7607e9551d7f21147d9617b0c",
+      "size_bytes": 28224
+    },
+    {
+      "path": "reference_reports/invalid_outputs.csv",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\invalid_outputs.csv",
+      "sha256": "1807e01279c3d55ad0f161d964fa17fac6149bb0ae7ab97cfc9c82b6553a3b0d",
+      "size_bytes": 1485
+    },
+    {
+      "path": "reference_reports/near_duplicate_pairs.csv",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\near_duplicate_pairs.csv",
+      "sha256": "a20a8ec75fff43041f6d09c90a9d3791c3825f2830a7cf21124dea39398f0ba1",
+      "size_bytes": 336
+    },
+    {
+      "path": "reference_reports/README.md",
+      "source": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\reports\\README.md",
+      "sha256": "e396136517683b3009489220030057a7f4c910b0c5de1ddc97ab448544416c54",
+      "size_bytes": 2874
+    },
+    {
+      "path": "records/model_README.md",
+      "source": "E:\\生物信息学\\小肽设计资源包\\models\\PepMLM-650M\\README.md",
+      "sha256": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+      "size_bytes": 2373
+    }
+  ]
+}

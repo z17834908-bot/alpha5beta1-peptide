@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "scope": "software implementation and scientific execution; each task status reflects its verified delivery, and remaining tasks are not implied complete",
+  "runbook": "E:\\生物信息学\\Script\\docs\\peptide_agent_execution_runbook.md",
+  "tasks": [
+    {
+      "task_id": "T00",
+      "title": "建立开发基线与任务记录",
+      "dependencies": [],
+      "dependency_notes": "无",
+      "deliverables": "基线记录、分支、任务台账",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t00-baseline",
+      "evidence_paths": [
+        "docs/peptide_execution_status.md",
+        "src/pipeline/integration.py",
+        "src/liverbio_suite/cli.py",
+        "web/web_ui.py",
+        "tests/test_full_pipeline.py",
+        "tests/test_web_ui.py"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t01-resource-audit",
+      "instructions": "建立开发基线与任务记录\n\n**目标与输入：** 当前Script、AGENTS、总体计划及本手册。\n\n**Agent按顺序执行：**\n\n1. 记录Git提交、分支、工作目录和已有改动，避免把新计划文件或旧网页修改当作无主文件删除。\n2. 阅读 `src/pipeline/integration.py`、统一CLI、网页任务逻辑和相关测试，确认计划中的函数仍存在。\n3. 为本次实施批次创建分支。并行任务需要独立工作区和不同文件所有者。\n4. 建立 `docs/peptide_execution_status.md`，为36项任务记录 `not_started/in_progress/blocked/passed`、依赖、证据路径。\n5. 将待完成的靶标资料列为研究输入，区分软件工作与正式项目运行的依赖。\n\n**交付：** 代码基线、任务台账、已有改动清单。\n\n**验收：** 能清楚回答哪些文件是本任务新建、哪些是既有修改；没有覆盖已有工作。\n\n**失败处理：** 当前目录已有其他Agent占用时切换到独立工作区；不通过清理用户改动来制造“干净工作区”。"
+    },
+    {
+      "task_id": "T01",
+      "title": "审计下载资源与缺失项",
+      "dependencies": [
+        "T00"
+      ],
+      "dependency_notes": "T00",
+      "deliverables": "资源清单与环境输入",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t01-resource-audit",
+      "evidence_paths": [
+        "docs/peptide_resource_audit.md",
+        "docs/peptide_resource_audit.json",
+        "E:/生物信息学/小肽设计资源包/manifests/asset_inventory.json",
+        "E:/生物信息学/小肽设计资源包/manifests/wheelhouse_generation_audit.json",
+        "E:/生物信息学/小肽设计资源包/manifests/wheelhouse_structure_audit.json"
+      ],
+      "blockers": [
+        "PepPrCLIP权重需官方授权；正式靶标材料需研究团队确认；模型推理尚未验证。"
+      ],
+      "handoff_path": "docs/peptide_resource_audit.md#下一步",
+      "instructions": "审计资源下载与缺失项\n\n**输入：** 资源包清单、官方源码归档、模型和安装器。\n\n**Agent按顺序执行：**\n\n1. 运行资源包清单工具，核对每项文件是否存在、大小和SHA256是否匹配；分块文件和 `.part` 不计入成功。\n2. 检查PepMLM模型配置、词表、tokenizer配置及权重是否齐全。\n3. 检查PepTune主模型、结合预测权重、PeptideCLM、ESM2及4个性质分类器；不能只检查主checkpoint。\n4. 检查AlphaFold的5个Multimer v3参数及许可文件；确认文件是可读取的NPZ归档。\n5. 检查各源码提交号、许可、原始环境文件。标记下载了源码但缺权重的模块。\n6. 将需账户授权、暂时不可下载、版本不兼容、当前无需下载分别记录。PepPrCLIP授权未取得时保留该事实。\n7. 对失败下载使用已保存的URL和续传任务重试；下载HTML、错误页或LFS指针不得冒充模型。\n\n**交付：** 逐资源检查表和缺失清单；为每个后端给出 `files_ready` 布尔值与理由。\n\n**验收：** 必要文件齐全或明确列出缺失；`files_ready`与后续`inference_verified`是两个不同字段。"
+    },
+    {
+      "task_id": "T02",
+      "title": "建立核心Python环境",
+      "dependencies": [
+        "T01"
+      ],
+      "dependency_notes": "T01",
+      "deliverables": "核心依赖、环境检查",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t02-core-environment",
+      "evidence_paths": [
+        "environments/peptide_core_requirements.txt",
+        "environments/peptide_core_lock.txt",
+        "launchers/check_peptide_core_environment.py",
+        "docs/peptide_core_environment.md",
+        "docs/peptide_core_environment.json",
+        "E:/生物信息学/peptide_envs/core-py311/core_environment_validation.json"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_core_environment.md#复现",
+      "instructions": "建立核心Python环境\n\n**输入：** Miniforge安装材料、Windows核心wheel目录、现有Script依赖。\n\n**Agent按顺序执行：**\n\n1. 读取预下载依赖清单并确认Python与平台标签。当前系统 `python` 为3.9.13，不能直接当作新核心环境。\n2. 创建独立Python3.11环境到E盘项目环境目录；系统Python和现有Script环境保持可用。\n3. 先安装预下载包；缺少依赖时列出准确包名/版本，按官方包源补齐到E盘缓存。\n4. 验证numpy、pandas、scipy、RDKit、gemmi、Biopython、openpyxl、pytest等实际import，并记录版本。\n5. 执行基本CSV/XLSX读写、PDB/mmCIF读取和短肽分子构建小例；不运行正式候选生成。\n6. 导出环境清单和可重复创建说明，并让环境检查器使用明确Python路径。\n\n**交付：** 核心环境、版本清单、核心能力小例记录。\n\n**验收：** 中文路径、空格路径下均能处理输入；运行记录能显示所用Python路径。\n\n**失败处理：** 依赖冲突在新环境修复，不对全局环境批量升级以碰运气。"
+    },
+    {
+      "task_id": "T03",
+      "title": "验证生成与结构后端环境",
+      "dependencies": [
+        "T01"
+      ],
+      "dependency_notes": "T01",
+      "deliverables": "环境兼容报告、真实小例",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-wsl-t03-resume",
+      "evidence_paths": [
+        "docs/peptide_environment_matrix.md",
+        "docs/peptide_environment_matrix.json",
+        "environments/peptide_generation_requirements.txt",
+        "environments/peptide_generation_lock.txt",
+        "environments/peptide_structure_linux_requirements.txt",
+        "launchers/check_peptide_generation_environment.py",
+        "E:/生物信息学/peptide_envs/generation-py311/generation_environment_validation.json",
+        "launchers/install_peptide_structure_wsl.sh",
+        "launchers/check_peptide_structure_environment.py",
+        "docs/peptide_structure_environment.json",
+        "environments/peptide_structure_linux_lock.txt"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_environment_matrix.md#下一步",
+      "instructions": "验证生成与结构环境\n\n**输入：** T01资源、官方环境文件、GPU资源记录。\n\n**Agent按顺序执行：**\n\n1. 分别建立生成/优化环境与结构环境，记录Windows、WSL或外部服务器运行路线。\n2. 检查GPU驱动、PyTorch/JAX版本及设备计算能力；执行真实GPU张量运算。`nvidia-smi`成功不算框架成功。\n3. 对本机Blackwell显卡，核对支持的CUDA构建；PepTune上游 `pytorch-cuda=12.1` 不直接作为已验证本机配置。\n4. 解决当前ColabFold依赖与LocalColabFold安装脚本固定JAX版本之间的冲突，选定同一组合并锁定。不能混用两个互相冲突的安装指令。\n5. 从本地模型路径加载，关闭自动后台补下载；缺文件时报告具体缺项。\n6. 先完成框架张量运算、权重格式和依赖导入检查。上游入口无需适配即可运行时，再执行官方小例；遇到T13列出的入口问题，记录`requires_adapter`，由T10/T13–T15/T18完成真实推理验收，避免让T03与适配任务互相等待。\n7. 大模型在8 GiB显存不足时先降低批次；若仍不适用，记录外部执行需求，不随意截断受体。\n\n**交付：** `environment_matrix.json`，每个后端标记文件就绪、CPU/GPU加载、真实推理和可用输入范围。\n\n**验收：** T03的环境门槛是解释器、依赖和框架设备运算通过；后端推理门槛在对应适配任务补齐。`environment_ready`、`weights_loadable`、`inference_verified`分别记录。只有import成功时标记“已安装”，不能标“后端可用”。"
+    },
+    {
+      "task_id": "T04",
+      "title": "固定数据模式和错误规范",
+      "dependencies": [
+        "T02"
+      ],
+      "dependency_notes": "T02",
+      "deliverables": "`schemas.py`、模式文件",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t04-schema",
+      "evidence_paths": [
+        "src/peptide_design/schemas.py",
+        "src/peptide_design/schema_defs/peptide_records.schema.json",
+        "src/peptide_design/schema_defs/peptide_config.schema.json",
+        "docs/peptide_data_dictionary.md",
+        "tests/test_peptide_schemas.py"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t05",
+      "instructions": "固定数据模式、单位和错误规范\n\n**负责文件：** `src/peptide_design/schemas.py`与配置模式。\n\n**Agent按顺序执行：**\n\n1. 定义项目、靶标、候选、性质分数、结构结果、实验记录和迭代记录的字段、类型与必填项。\n2. 每类数据增加 `schema_version`；ID、路径、计量单位、方法版本、来源、状态显式保存。\n3. 定义 `predicted/computed/measured`证据来源，以及 `missing/not_evaluated/invalid/out_of_range`等结果状态。\n4. 明确K_D规范存储单位、浓度单位与非有限数字处理；JSON不输出NaN/Infinity。\n5. 定义统一错误码：输入、环境、模型、资源、外部服务、产物、实验质控；携带可定位字段和修复建议。\n6. 为模式建立有效、缺字段、错单位、重复ID和未知版本的测试案例。\n\n**交付与验收：** 字段字典与机器校验器一致；错误记录可供CLI和网页直接使用；旧格式升级有显式规则。"
+    },
+    {
+      "task_id": "T05",
+      "title": "实现项目初始化与配置",
+      "dependencies": [
+        "T04"
+      ],
+      "dependency_notes": "T04",
+      "deliverables": "`config.py`、默认配置",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t05-project-config",
+      "evidence_paths": [
+        "src/peptide_design/config.py",
+        "config/peptide_pipeline_config.json",
+        "docs/peptide_data_dictionary.md",
+        "tests/test_peptide_config.py"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t06",
+      "instructions": "实现项目初始化和配置\n\n**负责文件：** `config.py`、`config/peptide_pipeline_config.json`。\n\n**Agent按顺序执行：**\n\n1. 实现 `init`，创建独立项目和运行目录，写配置模板；现有目录不静默覆盖。\n2. 配置包含靶标档案、肽长度、采样上限、模型、本地/外部后端、送实验数、计算预算、随机种子和输出目录。\n3. 区分 `method_demo` 与 `research`；正式模式要求输入状态就绪，演示模式在产物与报告中明显标识。\n4. 解析相对路径时基于配置所在目录，验证解析后的绝对路径和读写权限。\n5. 合并默认值与用户值后再次执行模式校验；保存最终实际生效配置。\n6. 为300–500、100、10和3–5分别定义采样目标、评价上限或保留数量，避免都解释成必须命中数量。\n\n**验收：** 无效长度、负预算、重复运行目录和冲突配置有明确错误；不同项目不会共用同一输出文件。"
+    },
+    {
+      "task_id": "T06",
+      "title": "实现靶标解析与编号映射",
+      "dependencies": [
+        "T04",
+        "T05"
+      ],
+      "dependency_notes": "T04–T05",
+      "deliverables": "`target.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t06-target",
+      "evidence_paths": [
+        "src/peptide_design/target.py",
+        "templates/peptide_target_check_report.md",
+        "tests/test_peptide_target.py",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [
+        "正式物种、构建体及设计区域尚待研究团队确认；公开参考结构只作方法案例。"
+      ],
+      "handoff_path": "docs/peptide_execution_status.md#t07",
+      "instructions": "实现靶标档案、链与编号映射\n\n**负责文件：** `target.py`、靶标检查报告模板。\n\n**Agent按顺序执行：**\n\n1. 导入FASTA及mmCIF/PDB，保存原文件来源和哈希。\n2. 解析α5、β1、其他蛋白链、配体、离子与糖链记录；建立链角色表。\n3. 将结构残基与指定构建体序列比对，保存缺失、插入码、突变和不同编号体系的映射。\n4. 根据研究团队指定的物种、亚型和构建体校验输入；不将人源参考文件自动当作正式材料。\n5. 对单链生成器明示所选亚基/区域，并保存选择依据；不拼接α5β1为一条天然蛋白。\n6. 检查模型长度上限和特殊残基；超限时输出需要研究判断的选项，不自动截断。\n7. 输出界面约束表，每项标明来源、证据等级和编号体系；无证据时为空。\n8. 为3VI3/3VI4/7NWL等参考结构编制方法案例说明，避免将抗体存在的结构背景遗漏。\n\n**交付：** `target.json`、`chain_map.csv`、`residue_map.csv`、检查报告。\n\n**验收：** 错链、缺失链、错误物种、错编号均可检出；档案可追溯到原始结构。"
+    },
+    {
+      "task_id": "T07",
+      "title": "实现候选身份及来源记录",
+      "dependencies": [
+        "T04"
+      ],
+      "dependency_notes": "T04",
+      "deliverables": "`candidates.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t07-candidates",
+      "evidence_paths": [
+        "src/peptide_design/candidates.py",
+        "src/peptide_design/schema_defs/peptide_records.schema.json",
+        "src/peptide_design/schemas.py",
+        "docs/peptide_data_dictionary.md",
+        "tests/test_peptide_candidates.py",
+        "tests/test_peptide_schemas.py",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [
+        "修饰词表识别不等于后端可合成/可建模；化学转换留给T12及后端任务。"
+      ],
+      "handoff_path": "docs/peptide_execution_status.md#t08",
+      "instructions": "实现候选身份、去重与来源\n\n**负责文件：** `candidates.py`。\n\n**Agent按顺序执行：**\n\n1. 将序列、端基、修饰、手性和环化信息组合成规范化的化学身份。\n2. 生成稳定的 `candidate_id`；同一化学实体可对应多个生成事件和轮次。\n3. 单独保存生成来源、模型、权重、随机种子、父候选、生成分数、输入靶标版本。\n4. 区分精确重复与相似序列；重复候选合并身份但保留来源记录。\n5. 实现FASTA/CSV导入和导出，验证非法字符与表头；对未知修饰保留原文并标不支持。\n6. 构建同序列不同修饰、同肽重复生成、多亲本和跨轮次复用测试。\n\n**验收：** 文件顺序和展示名称变化不改变候选身份；化学修饰变化会改变身份。"
+    },
+    {
+      "task_id": "T08",
+      "title": "实现阶段状态、缓存和续跑",
+      "dependencies": [
+        "T05",
+        "T07"
+      ],
+      "dependency_notes": "T05、T07",
+      "deliverables": "`state.py`、`pipeline.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t08-state",
+      "evidence_paths": [
+        "src/peptide_design/state.py",
+        "src/peptide_design/pipeline.py",
+        "tests/test_peptide_state.py",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t09",
+      "instructions": "实现状态机、缓存与续跑\n\n**负责文件：** `state.py`、`pipeline.py`。\n\n**Agent按顺序执行：**\n\n1. 定义阶段状态和合法转换，包括等待输入、外部结构及实验，不把等待写为失败或完成。\n2. 每阶段声明输入、输出、依赖和输出有效性检查，数据写入采用临时文件后原子替换。\n3. 配置内容、输入哈希、目标版本、模型/权重和代码标识形成阶段签名。\n4. 建立依赖失效规则：靶标变化影响生成及结构；筛选权重变化只影响排序；实验新增影响反馈。\n5. 重启读取持久状态，校验产物后恢复；空文件、丢文件、损坏文件使阶段需重算。\n6. 同一运行目录加锁，防止双重提交；记录任务拥有者与退出状态，处理进程异常后的过期锁。\n7. 暂停在可恢复边界执行；不可恢复的单候选推理允许重跑该候选，记录这一行为。\n\n**验收：** 模拟中断、改参数、删产物、并发启动和重启，均不会拿旧结果冒充新结果。"
+    },
+    {
+      "task_id": "T09",
+      "title": "实现外部命令运行适配器",
+      "dependencies": [
+        "T03",
+        "T08"
+      ],
+      "dependency_notes": "T03、T08",
+      "deliverables": "`runners.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t09-runners",
+      "evidence_paths": [
+        "src/peptide_design/runners.py",
+        "tests/test_peptide_runners.py",
+        "docs/peptide_runner_validation.json",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t09-计算运行适配器",
+      "instructions": "实现计算运行适配器\n\n**负责文件：** `runners.py`。\n\n**Agent按顺序执行：**\n\n1. 定义提交、查询、取消、收集产物的统一接口；先支持本地子进程和WSL调用。\n2. 采用参数数组调用命令，不拼接用户输入为shell命令；验证路径、可执行文件与环境。\n3. 记录标准输出、标准错误、退出码、起止时间、工作目录和资源统计。\n4. 默认GPU重任务串行；设置超时、重试次数和清晰的单候选失败策略。\n5. 外部计算提供任务包导出和结果导入，校验run_id、候选ID、靶标哈希及文件格式。\n6. 取消只终止本任务拥有的进程树，不按名称杀掉所有Python或GPU任务。\n\n**验收：** 含空格/中文路径可运行；超时和取消有真实记录；错项目结果无法导入。"
+    },
+    {
+      "task_id": "T10",
+      "title": "接入PepMLM离线加载与生成",
+      "dependencies": [
+        "T03",
+        "T06",
+        "T07",
+        "T08",
+        "T09"
+      ],
+      "dependency_notes": "T03、T06–T09",
+      "deliverables": "`generators/pepmlm.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t10-pepmlm",
+      "evidence_paths": [
+        "src/peptide_design/generators/pepmlm.py",
+        "src/peptide_design/generators/base.py",
+        "scripts/validate_pepmlm_demo.py",
+        "tests/test_peptide_pepmlm.py",
+        "docs/peptide_pepmlm_validation.json"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t10-pepmlm真实生成",
+      "instructions": "接入PepMLM真实生成\n\n**负责文件：** `generators/base.py`、`generators/pepmlm.py`。\n\n**Agent按顺序执行：**\n\n1. 从本地模型目录加载配置、词表、tokenizer与权重，记录权重哈希；先执行无网络加载测试。\n2. 阅读上游生成实现，核对靶序列、mask数量、特殊token和长度上限。\n3. 为正式项目接受T06选定的靶序列，分别检查蛋白长度与肽长度。\n4. 固定随机种子和采样参数，先生成5–10条方法候选；保存上游原始输出与解析后记录。\n5. 计算生成器原生分数时保留其定义，不重命名为实验亲和力。\n6. 实现小批量生成和每批落盘；显存不足缩小批量，仍失败则报告环境限制。\n7. 同版本同硬件环境验证可重复性；跨设备只记录合理数值差异，不保证逐位一致。\n\n**验收：** 候选来自真实模型；权重缺失或生成失败时明确失败，不能使用随机肽补位。"
+    },
+    {
+      "task_id": "T11",
+      "title": "实现初筛、去重和采样停止",
+      "dependencies": [
+        "T07",
+        "T10"
+      ],
+      "dependency_notes": "T07、T10",
+      "deliverables": "`filters.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t11-filters",
+      "evidence_paths": [
+        "src/peptide_design/filters.py",
+        "tests/test_peptide_filters.py",
+        "E:/生物信息学/peptide_runs/method_demos/t11-filters-20261103/filters.json"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t11-初筛和有限采样",
+      "instructions": "实现初筛与采样停止\n\n**负责文件：** `filters.py`。\n\n**Agent按顺序执行：**\n\n1. 为合法氨基酸、长度、化学形式、重复、合成约束分别建立规则。\n2. 只把有可靠依据的条件设为硬过滤；探索性位点偏好记录为可选排序证据。\n3. 每条候选产生保留/排除状态及所有触发规则，保留原始生成数量。\n4. 达不到目标数量时按有限预算继续采样，记录尝试次数与重复率。\n5. 超出采样上限后停止，输出实际可用数量及不足原因。\n6. 用全通过、全淘汰、高重复、全部非法和只有少量合格案例验证。\n\n**验收：** 生成总数=合格+排除+错误等明确分类之和；没有凭空补足的“500条”。"
+    },
+    {
+      "task_id": "T12",
+      "title": "实现肽序列和SMILES转换",
+      "dependencies": [
+        "T07",
+        "T02"
+      ],
+      "dependency_notes": "T07、T02",
+      "deliverables": "`chemistry.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t12-chemistry",
+      "evidence_paths": [
+        "src/peptide_design/chemistry.py",
+        "tests/test_peptide_chemistry.py",
+        "docs/peptide_data_dictionary.md",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t13",
+      "instructions": "实现肽序列与SMILES转换\n\n**负责文件：** `chemistry.py`。\n\n**Agent按顺序执行：**\n\n1. 定义首版支持的线性L-氨基酸、端基和允许的特殊情况。\n2. 用可靠化学库构建分子，保存规范SMILES、分子式、分子量和残基数。\n3. 针对20种标准残基构造代表性序列，包括脯氨酸、半胱氨酸和带电残基。\n4. 检查从序列到结构再回到序列时肽键方向、端基和立体化学不丢失。\n5. 对SMILES输入先识别是否属于支持范围；不能识别时保留化学形式并停止依赖FASTA的结构路径。\n6. 分开记录氨基酸数、SMILES字符数和token数。\n\n**验收：** 明确支持的化学空间内往返一致；D-残基、环肽或修饰不会被静默变成普通肽。"
+    },
+    {
+      "task_id": "T13",
+      "title": "审计并适配PepTune上游入口",
+      "dependencies": [
+        "T03",
+        "T12"
+      ],
+      "dependency_notes": "T03、T12",
+      "deliverables": "上游适配审计与补丁",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "审计和修复PepTune接入入口\n\n**负责文件：** 适配器、补丁及审计记录；原始下载源码不改。\n\n**Agent按顺序执行：**\n\n1. 逐项对照README、`generate_mcts.sh`、`generate_mcts.py`、`config.yaml`的实际参数。\n2. 核对主checkpoint文件名与内部模型结构，不能因为脚本写epoch13就认定下载文件属于该训练轮次。\n3. 修复本地路径注入：上游 `base_path`占位符、性质模型位置，以及不存在的 `src/scoring/functions/tokenizer`引用。\n4. 验证自定义靶序列的配置确实进入结合评分器；增加运行日志中的靶序列哈希，避免仍使用上游默认示例靶标。\n5. 核对精度、设备、token长度及随机种子如何传递；避免在消费级GPU直接沿用训练的64位精度。\n6. 检查两个目标序列的“双靶优化”语义。独立优化两条链的分数不能称为异二聚体联合结合评分。\n7. 识别是否支持输入现有候选作种子，以及保留位点约束；建立能力表。\n8. 产出最小适配补丁，记录上游提交号和每项修改的测试证据。\n\n**验收：** 小例能使用自定义输入；模型加载和性质评分无隐式联网/占位路径；能力表区分已有与需新增功能。"
+    },
+    {
+      "task_id": "T14",
+      "title": "接入基础性质和预训练性质模型",
+      "dependencies": [
+        "T12",
+        "T13"
+      ],
+      "dependency_notes": "T12–T13",
+      "deliverables": "`properties.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "实现性质计算与预测器\n\n**负责文件：** `properties.py`、性质适配器。\n\n**Agent按顺序执行：**\n\n1. 实现长度、质量、指定pH估计电荷、疏水性等基础计算，并注明方法。\n2. 加载已下载的PeptideCLM、ESM2及上游性质模型，核对输入tokenizer和特征维度。\n3. 对溶解、溶血、非特异吸附和膜通透性核对输出是概率、分类分数还是连续量，确认优化方向。\n4. 将所有方法转换为统一长表，保留原始分数、方法版本、范围与缺失原因。\n5. 免疫原性没有专门模型时显示“未评价”，不可用非溶血分数代替。\n6. 对相同输入重复计算、非法结构、超出训练化学空间及缺checkpoint进行测试。\n7. 预测器输出用于筛选，不未经校准转换为实际K_D或安全性结论。\n\n**验收：** 每项指标有可追溯的方法与真实产物；少一个预测器时其他指标可保留，但缺失项明确。"
+    },
+    {
+      "task_id": "T15",
+      "title": "接入PepTune多目标生成/优化",
+      "dependencies": [
+        "T13",
+        "T14"
+      ],
+      "dependency_notes": "T13–T14",
+      "deliverables": "`optimizers/peptune.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "接入多目标优化\n\n**负责文件：** `optimizers/peptune.py`。\n\n**Agent按顺序执行：**\n\n1. 根据T13能力表选择已验证的生成/编辑模式，显式设置目标和权重/约束。\n2. 先运行极小搜索预算检查完整返回、合法SMILES率、目标分数、耗时和显存。\n3. 标准化结果到候选实体，重新执行化学校验和初筛。\n4. 若支持对初代候选编辑，记录亲本和变更；若仅支持从头生成，将其明确标为新的生成来源。\n5. 如果项目坚持“逐条优化Top100”，而原生接口不支持，单独实现受约束编辑并测试，不能以重新打分冒充序列优化。\n6. 保存每个目标的前后分数与非支配解集，保留变差或非法结果的记录。\n7. 增加候选数、搜索轮数、墙钟时间和失败次数限制。\n\n**验收：** 优化行为可解释、可追溯；没有“必然提升”假设；未实现种子编辑时不会对外宣称该能力。"
+    },
+    {
+      "task_id": "T16",
+      "title": "实现Top100到结构候选遴选",
+      "dependencies": [
+        "T11",
+        "T14",
+        "T15"
+      ],
+      "dependency_notes": "T11、T14–T15",
+      "deliverables": "`selection.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "多目标排序和结构候选选择\n\n**负责文件：** `selection.py`。\n\n**Agent按顺序执行：**\n\n1. 先施加合法性和明确实验约束，再做非支配排序。\n2. 明确缺失指标处理：不能将缺失填零、也不能让少算指标的候选天然占优。\n3. 建立序列相似性/家族分组，避免Top10均为近重复变体。\n4. 对结合分数、溶解性、非溶血等保持独立展示；综合分数只在归一化和权重公开后使用。\n5. 输出进入结构预测的候选、排序版本、阈值和选择理由。\n6. 对权重小幅变化检查是否剧烈改序，并在报告中标注敏感候选。\n\n**验收：** 相同数据与配置得到同一选择；不足10条时返回实际数，不能跳过硬条件凑数。"
+    },
+    {
+      "task_id": "T17",
+      "title": "构建多链复合物预测输入",
+      "dependencies": [
+        "T06",
+        "T12",
+        "T16"
+      ],
+      "dependency_notes": "T06、T12、T16",
+      "deliverables": "`structures/inputs.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "准备多链复合物预测输入\n\n**负责文件：** `structures/inputs.py`。\n\n**Agent按顺序执行：**\n\n1. 从T06读取确定的α5、β1构建体和链角色，不从候选表猜测受体序列。\n2. 为每条候选建立独立输入记录，清晰区分α5、β1和肽，保存链顺序和ID。\n3. 计算总残基数、MSA/模板策略和资源预估；超出已验证范围则提示外部执行。\n4. 标记端基修饰、糖链、离子等模型未显式表示的成分；不把忽略这些成分写成完成真实化学建模。\n5. 保存输入文件、链映射和候选/靶标哈希；任务包附模型版本和参数。\n6. 用人工可检查的短公开案例验证输入格式和链顺序。\n\n**验收：** 可从预测结果准确反查到三条链的身份及来源；错误化学形式不能偷偷进入FASTA路径。"
+    },
+    {
+      "task_id": "T18",
+      "title": "接入ColabFold执行和结果导入",
+      "dependencies": [
+        "T03",
+        "T09",
+        "T17"
+      ],
+      "dependency_notes": "T03、T09、T17",
+      "deliverables": "`structures/colabfold.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "ColabFold运行、等待与导入\n\n**负责文件：** `structures/colabfold.py`。\n\n**Agent按顺序执行：**\n\n1. 明确指定模型类型、参数目录、MSA/模板、种子、recycles和输出目录。\n2. 默认使用已准备的Multimer v3参数，防止又向C盘自动下载。\n3. 使用T09运行后端逐候选或小批运行；记录模型、输入和每个种子结果。\n4. 使用公开MSA服务时遵守服务限制，缓存相同受体资料；外部请求和依赖在项目配置中可见。\n5. 采用外部执行时导出任务包并进入等待状态，导入后检查候选ID、链、序列和输入哈希。\n6. 解析上游返回的结构及评分文件，检查数量、文件可读性和是否截断。\n7. 单候选失败保留原因并允许其他候选完成；恢复仅重算缺失候选。\n\n**验收：** 真实小例得到可读取的结构和分数；假文件、错项目结果、缺链结果无法被标记成功。"
+    },
+    {
+      "task_id": "T19",
+      "title": "实现肽—受体界面评价",
+      "dependencies": [
+        "T18"
+      ],
+      "dependency_notes": "T18",
+      "deliverables": "`structures/interfaces.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "肽—受体界面评价\n\n**负责文件：** `structures/interfaces.py`。\n\n**Agent按顺序执行：**\n\n1. 依据链映射提取肽坐标、受体坐标和PAE矩阵对应索引。\n2. 保留整体pTM/ipTM，另外计算肽相关的跨链PAE、界面pLDDT、接触数和冲突指标。\n3. 分开报告肽—α5、肽—β1、α5—β1，避免将受体内部界面质量误记为肽结合。\n4. 在有可靠界面约束时计算覆盖；没有热区时标记“约束未提供”。\n5. 对多个模型/种子比较界面位置的一致性和候选排序稳定性。\n6. 为每个自定义指标写明数学定义、单位、距离阈值与局限；不伪造上游未提供的pairwise ipTM。\n7. 使用公开复合物测试正确链、交换链、远离受体的肽和原子冲突等边界。\n\n**验收：** 高受体置信但肽定位差的案例被正确识别；ipTM>0.7不是唯一通过条件。"
+    },
+    {
+      "task_id": "T20",
+      "title": "形成实验候选与选择理由",
+      "dependencies": [
+        "T16",
+        "T19"
+      ],
+      "dependency_notes": "T16、T19",
+      "deliverables": "候选表、筛选漏斗",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "形成实验候选清单\n\n**负责文件：** 最终选择逻辑及报告接口。\n\n**Agent按顺序执行：**\n\n1. 综合性质、界面质量、多样性及合成约束形成候选集。\n2. 区分“备选候选数”和“送实验数”；后者与实际预算和实验安排一致。\n3. 每条候选列出选择理由、主要不确定性、相近替代候选和原始产物链接。\n4. 导出候选序列、化学形式、ID、预期质量和推荐检测项，避免把预测值当订单要求。\n5. 无合格候选时输出完整筛选漏斗和原因，允许返回设计阶段。\n\n**验收：** 选择数量真实；正反候选均可追溯；清单仍标为待实验验证。"
+    },
+    {
+      "task_id": "T21",
+      "title": "设计并导出实验数据模板",
+      "dependencies": [
+        "T04",
+        "T07"
+      ],
+      "dependency_notes": "T04、T07",
+      "deliverables": "`assay_schema.py`、模板",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t21-assay-schema",
+      "evidence_paths": [
+        "src/peptide_design/assay_schema.py",
+        "scripts/build_peptide_assay_templates.py",
+        "templates/peptide_assay_template.xlsx",
+        "templates/peptide_assay_template_samples.csv",
+        "templates/peptide_assay_template_measurements.csv",
+        "templates/peptide_assay_example_TEST_ONLY.xlsx",
+        "docs/peptide_assay_template_guide.md",
+        "tests/test_peptide_assay_schema.py"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t22",
+      "instructions": "建立实验模板\n\n**负责文件：** `assay_schema.py`、CSV/XLSX模板。\n\n**Agent按顺序执行：**\n\n1. 定义候选ID、样品ID、合成批次、纯度、质量确认和实验批次关联。\n2. 为SPR记录值、单位、拟合质量、误差、测量范围、受体材料和原始文件。\n3. 为p-FAK记录总FAK、归一化方式、对照、时间、剂量和重复。\n4. 为划痕、管形成及细胞活性记录终点、单位、条件和原始图像索引。\n5. 提供阴性、未检测到、量程之外、失败、缺失和待补充的状态说明。\n6. 给出一份明确标注“仅测试”的填写样例；正式空模板不预填虚构测量值。\n\n**验收：** 实验人员能够据模板知道每列含义；每行均能定位样品、条件和重复类型。"
+    },
+    {
+      "task_id": "T22",
+      "title": "实现实验导入、单位及重复质控",
+      "dependencies": [
+        "T21"
+      ],
+      "dependency_notes": "T21",
+      "deliverables": "`experiments.py`",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t22-experiments",
+      "evidence_paths": [
+        "src/peptide_design/experiments.py",
+        "tests/test_peptide_experiments.py",
+        "docs/peptide_data_dictionary.md",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t23",
+      "instructions": "导入实验与质量检查\n\n**负责文件：** `experiments.py`。\n\n**Agent按顺序执行：**\n\n1. 导入前预览字段和单位映射；保存原文件及哈希。\n2. 拒绝不存在的候选ID、错误轮次和不兼容字段；空值保留为空。\n3. 转换标准单位，保留原始数值和原始单位。\n4. 量程之外数据保存界限与删失标记；“未结合”不能直接写K_D=0。\n5. 区分技术重复、生物学重复和独立肽实体，禁止把重复测量当作额外训练分子。\n6. 导入使用稳定记录ID保证幂等；修改旧记录留审计轨迹。\n7. 导入失败返回行号、字段、原因和修复建议；不把其余不完整结果悄悄当作全部成功。\n\n**验收：** 测试nM/µM转换、重复导入、同肽不同批次、错单位、阴性、删失和缺失记录。"
+    },
+    {
+      "task_id": "T23",
+      "title": "实现结合和功能结果分析",
+      "dependencies": [
+        "T22"
+      ],
+      "dependency_notes": "T22",
+      "deliverables": "结果汇总、图表",
+      "status": "passed",
+      "owner": "Codex",
+      "workspace": "E:\\生物信息学\\Script",
+      "branch": "codex/peptide-t23-analysis",
+      "evidence_paths": [
+        "src/peptide_design/experiment_analysis.py",
+        "tests/test_peptide_experiment_analysis.py",
+        "docs/peptide_data_dictionary.md",
+        "docs/peptide_execution_status.md"
+      ],
+      "blockers": [],
+      "handoff_path": "docs/peptide_execution_status.md#t24",
+      "instructions": "分析结合与功能结果\n\n**负责文件：** 实验分析函数和图表。\n\n**Agent按顺序执行：**\n\n1. 仅对通过质控的记录汇总，单独列出排除记录与原因。\n2. 按终点、剂量、时间、批次和对照分组，保留真实独立重复数。\n3. 展示原始点、合理的中心趋势和不确定性；不以技术重复数量夸大样本量。\n4. SPR结合、FAK激活和促血管生成相关终点分开呈现。\n5. 比较条件不一致时提示不可直接合并；AGEs相关条件显式展示。\n6. 若进行统计检验，先记录单位和假设，再选方法；样本不足时以描述为主。\n\n**验收：** “预测好但实验阴性”“结合但无功能”“缺功能数据”等情况能如实报告。"
+    },
+    {
+      "task_id": "T24",
+      "title": "实现少样本第二轮反馈策略",
+      "dependencies": [
+        "T20",
+        "T23"
+      ],
+      "dependency_notes": "T20、T23",
+      "deliverables": "`iteration.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "少样本第二轮反馈\n\n**负责文件：** `iteration.py`。\n\n**Agent按顺序执行：**\n\n1. 固定第一轮输入、候选、实验和质控快照，创建新的round_id。\n2. 数据只有数条肽时使用明确规则选择保留家族、重新探索和待复测候选。\n3. 在支持的化学空间内生成受约束变体或新候选，并记录亲本及修改原因。\n4. 记录反馈如何改变采样、硬约束或优先级，不把“再随机生成一次”叫作反馈优化。\n5. 将第二轮重新送入生成校验、性质、结构和选择流程；不得跳过必要检查。\n6. 对无阳性结果或结果冲突的情况提供探索/复测路径，不强行选一个“最佳激动肽”。\n\n**验收：** 不同实验反馈能产生可解释的选择变化；第二轮未测时仅报告“新的候选”。"
+    },
+    {
+      "task_id": "T25",
+      "title": "实现有条件启用的主动学习",
+      "dependencies": [
+        "T24"
+      ],
+      "dependency_notes": "T24",
+      "deliverables": "`learning.py`、验证报告",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "有条件启用主动学习\n\n**负责文件：** `learning.py`及启用条件报告。\n\n**Agent按顺序执行：**\n\n1. 检查独立肽数、序列多样性、终点一致性、有效变化范围和实验噪声。\n2. 数据不满足建模条件时返回“证据不足”，继续T24路径。\n3. 数据满足后选简单可解释的代理模型与适当肽特征，并与基础排序比较。\n4. 按亲本、序列相似性或批次分组划分数据，避免近重复泄漏。\n5. 检查泛化误差、不确定性和校准，再选择下一批探索/利用候选。\n6. 不同终点分别建模；混合终点前明确生物学目标和效用定义。\n7. 记录训练数据快照、特征、超参数、验证方式和选择策略。\n\n**验收：** 数据不足时正确关闭；数据足够时有留出评价。不能用训练拟合好看替代有效验证。"
+    },
+    {
+      "task_id": "T26",
+      "title": "实现统一报告和完整导出",
+      "dependencies": [
+        "T08",
+        "T20",
+        "T23",
+        "T24",
+        "T25"
+      ],
+      "dependency_notes": "T08、T20、T23–T25",
+      "deliverables": "`report.py`",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "报告与数据导出\n\n**负责文件：** `report.py`。\n\n**Agent按顺序执行：**\n\n1. 生成四阶段报告：输入、生成筛选漏斗、结构候选、实验状态、轮次比较。\n2. 每项分数展示方法、单位、预测/实测类别和原始文件链接。\n3. 报告醒目标明演示/正式项目及完成/等待/失败状态。\n4. 同时提供HTML阅读版、CSV/JSON分析表和原始产物索引。\n5. 资源消耗、软件/模型版本、输入哈希、失败候选和缺失指标纳入manifest。\n6. 使用有限样例检查中文、长序列、空表、无命中和外部结构等待的页面。\n\n**验收：** 报告中的每个结果都能追溯到产物；不能只剩漂亮图而无法还原输入。"
+    },
+    {
+      "task_id": "T27",
+      "title": "接入统一CLI与四阶段调度",
+      "dependencies": [
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24",
+        "T25",
+        "T26"
+      ],
+      "dependency_notes": "T08–T26",
+      "deliverables": "`cli.py`、统一入口",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "CLI与四阶段总调度\n\n**负责文件：** `cli.py`、`scripts/run_peptide_pipeline.py`、统一CLI。\n\n**Agent按顺序执行：**\n\n1. 实现init、check-target、generate、optimize、predict-structure、select、export-assays、import-assays、iterate、report和pipeline。\n2. 各命令调用相同业务模块，不能在CLI里再实现一套评分。\n3. 提供help、dry-run、从阶段恢复和运行状态查询。\n4. 总流程在等待实验时返回可辨识状态；不会跳过实验自动宣称闭环结束。\n5. 在 `src/liverbio_suite/cli.py` 添加 `peptide`入口，验证旧命令行为。\n6. 为退出码与状态写说明，供网页和外部执行器识别。\n\n**验收：** 单步运行与总调度产生一致结果；旧CLI路由测试通过。"
+    },
+    {
+      "task_id": "T28",
+      "title": "接入网页四阶段页面",
+      "dependencies": [
+        "T27"
+      ],
+      "dependency_notes": "T27",
+      "deliverables": "handlers、模板、静态文件",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "四阶段网页\n\n**负责文件：** `web/peptide_handlers.py`、模板、`peptide_app.js`。\n\n**Agent按顺序执行：**\n\n1. 增加项目选择和四阶段页面，每阶段展示所需输入、运行、产物和缺项。\n2. 表单使用T04校验规则；高级参数折叠，普通用户先看到项目、靶标、数量与资源选择。\n3. 候选表展示来源、性质、结构和去留理由；结构文件可下载和定位。\n4. 实验导入提供预览与逐行错误说明，提交后显示有效记录数与未通过数。\n5. 第二轮界面显示依据的数据快照、父候选、策略和实际生效参数。\n6. 参数保存、刷新恢复和结果查看使用同一个持久状态。\n\n**验收：** 浏览器中完成方法案例；页面不会把等待实验显示为100%科研成功。"
+    },
+    {
+      "task_id": "T29",
+      "title": "接入任务页、恢复与安全下载",
+      "dependencies": [
+        "T28"
+      ],
+      "dependency_notes": "T28",
+      "deliverables": "任务状态与文件访问",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "任务管理、恢复及文件访问\n\n**负责文件：** 网页任务整合和文件路由。\n\n**Agent按顺序执行：**\n\n1. 新任务纳入统一任务页、日志和数量统计，明确GPU排队与外部等待。\n2. 服务重启后恢复历史与运行状态；进程已消失的任务标异常中断并提供恢复。\n3. 暂停/取消走T09进程所有权检查；不能结束其他项目任务。\n4. 结果下载校验解析后路径位于该项目允许目录，拒绝路径穿越。\n5. 对导入文件限制合理大小并验证内容；日志不输出凭据和外部服务令牌。\n6. 验证两个项目同时运行时数据、日志和缓存不串用。\n\n**验收：** 刷新、重启、重复点击启动、取消和错路径均有可解释行为。"
+    },
+    {
+      "task_id": "T30",
+      "title": "接入环境检查和部署入口",
+      "dependencies": [
+        "T02",
+        "T03",
+        "T27"
+      ],
+      "dependency_notes": "T02–T03、T27",
+      "deliverables": "安装/检查/打包配置",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "环境检查、启动与打包\n\n**负责文件：** 环境模块注册、启动器、安装说明、源码打包脚本。\n\n**Agent按顺序执行：**\n\n1. 环境检查分别报告核心库、生成器、优化器、结构后端和模型文件。\n2. 将“可找到程序”“可import”“模型可加载”“真实推理通过”分层展示。\n3. 安装器仅处理被选择的环境，缓存定向E盘；未知依赖冲突不得自动忽略。\n4. 提供Windows启动器和WSL/Linux命令，使用明确路径而非依赖用户偶然的PATH。\n5. 打包包含代码、配置、测试样例和文档；大型权重、运行结果、凭据分别管理。\n6. 在干净环境或等效隔离环境演练安装与启动，记录实际成功范围。\n\n**验收：** 新电脑拿到源码包和资源清单能够知道缺什么、如何安装和如何验证。"
+    },
+    {
+      "task_id": "T31",
+      "title": "完成离线测试与原功能回归",
+      "dependencies": [
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30"
+      ],
+      "dependency_notes": "T04–T30",
+      "deliverables": "测试与回归报告",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "离线测试与原功能回归\n\n**Agent按顺序执行：**\n\n1. 运行新增模式、候选身份、状态、化学转换、排序、结构解析、实验导入和迭代测试。\n2. 对被修改的统一CLI、网页、环境和打包模块运行现有相关测试。\n3. mock仅用于故障与边界测试，报告中明确这些不是模型科学验证。\n4. 按真实风险处理失败；先确认是否既有问题，再修复本次回归。\n5. 保存测试命令、Python路径、结果和已知未执行项。\n\n**拟用命令：** 在新增测试存在后，以指定环境执行 `python -m pytest tests/test_peptide_*.py`及相关原有测试。实现前不能把这条命令列为“已通过”。\n\n**验收：** 所有本次改动相关门槛通过；不通过的门槛有具体阻塞，不以跳过测试掩盖失败。"
+    },
+    {
+      "task_id": "T32",
+      "title": "完成真实模型小样本整链",
+      "dependencies": [
+        "T31"
+      ],
+      "dependency_notes": "T31",
+      "deliverables": "真实模型验收案例",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "真实模型小样本整链验证\n\n**Agent按顺序执行：**\n\n1. 使用公开、可追溯的模型方法案例创建独立演示项目。\n2. 从真实PepMLM生成少量候选，完成性质评价、优化、结构运行和遴选。\n3. 验证每个声称支持的后端都真正执行，保留原始输出和日志。\n4. 用明确标识的实验测试表验证回填和第二轮工程行为，报告必须写测试数据。\n5. 测量时间、峰值资源、失败率和实际可运行长度范围，修订批量预算。\n6. 从中间阶段中断再恢复一次，确认不会重复收费/重复计算已验证结果。\n\n**验收：** 至少一条真实模型计算路径完整；实验部分的工程验证与科研验证清楚分开。"
+    },
+    {
+      "task_id": "T33",
+      "title": "运行正式项目首轮并等待实验",
+      "dependencies": [
+        "T32"
+      ],
+      "dependency_notes": "T32、研究输入就绪",
+      "deliverables": "第一轮科研产物",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "正式项目首轮\n\n**前置输入：** 研究团队确定物种、细胞、受体材料、构建体、设计区域、化学形式及送实验预算。\n\n**Agent按顺序执行：**\n\n1. 冻结正式靶标档案，创建 `research`项目和第一轮配置。\n2. 先做小批确认输入后扩大到约300–500条的采样目标。\n3. 执行初筛、多目标优化、约Top100性质评价和约Top10结构评价；实际数量允许因质量下降。\n4. 产生合格候选及备选，输出合成与实验清单。\n5. 与研究团队核对候选化学形式和实验条件后进入合成/实验流程；软件记录待实验状态。\n6. 导出第一轮计算报告，列出尚未验证的结合、激活和机制结论。\n\n**验收：** 正式候选可逐条追溯；没有把公开示例、随机测试数据或原始参考文件直接当正式结果。"
+    },
+    {
+      "task_id": "T34",
+      "title": "用实测数据执行第二轮",
+      "dependencies": [
+        "T33"
+      ],
+      "dependency_notes": "T33、第一轮实验返回",
+      "deliverables": "第二轮产物与比较",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "真实实验反馈和第二轮\n\n**Agent按顺序执行：**\n\n1. 接收第一轮原始文件与整理表，核对候选、批次和条件。\n2. 执行单位、重复和质量检查，与实验人员解决数据歧义。\n3. 分别分析结合和功能结果；根据样本量选择T24或通过验证后的T25。\n4. 记录反馈策略后生成第二轮，完整重做必要计算筛选。\n5. 若第二轮实验未完成，报告停在“第二轮计算候选”；待结果返回再比较实测效果。\n6. 比较相同终点、可比条件下的两轮结果，保留阴性或退步结果。\n\n**验收：** 只有真实两轮实验支持时才写效果改善；闭环失败或无改善也属于真实可交付科研结果。"
+    },
+    {
+      "task_id": "T35",
+      "title": "完成软件交付与发布准备",
+      "dependencies": [
+        "T31",
+        "T32"
+      ],
+      "dependency_notes": "T31–T32；科研结果按实际状态",
+      "deliverables": "文档、包、版本清单",
+      "status": "not_started",
+      "owner": "",
+      "workspace": "",
+      "branch": "",
+      "evidence_paths": [],
+      "blockers": [],
+      "handoff_path": "",
+      "instructions": "交付与发布准备\n\n**Agent按顺序执行：**\n\n1. 对照总体计划逐项检查已实现、已验证、等待数据和后续扩展。\n2. 完成安装、四阶段操作、数据字典、结果判读、故障处理和恢复说明。\n3. 生成源码包、依赖记录、模型/资源清单和测试证据；检查无实验隐私和凭据混入。\n4. 汇总本机可运行范围及外部资源需求，避免把导入外部结果称为全程自动计算。\n5. 根据当时AGENTS和主线版本处理发布；当前1.5.0与AGENTS默认版本限制需在发布时协调，不能擅自降级。\n6. 合并由用户确认；如实施版本发布，同步版本代码、README、Tag和Release。\n\n**验收：** 别的Agent或开发者能按文档重现方法案例；科研结果的实际验证状态完整可见。"
+    }
+  ]
+}

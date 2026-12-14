@@ -1,0 +1,518 @@
+{
+  "run_directory": "E:\\生物信息学\\peptide_runs\\a5b1-candidate-explore-20261117",
+  "scientific_status": "exploratory_only",
+  "summary": {
+    "exploratory_only": true,
+    "validated_method": false,
+    "all_108_completed": true,
+    "candidates": [
+      {
+        "index": 1,
+        "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+        "sequence": "RCRRDLKRGLQAACT",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 1,
+        "raw_top_job": "c01_s2_alpha5_glycan_r0",
+        "raw_top_score": -16.3204,
+        "best_job": "c01_s2_alpha5_glycan_r0",
+        "best_score": -16.3204,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -16.3204,
+          "vdw": -7.05321,
+          "elec": -55.3408,
+          "air": 0.0,
+          "desolv": 1.80093,
+          "bsa": 458.566
+        },
+        "stability": null,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 1,
+            "best_score": -16.3204
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 2,
+        "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+        "sequence": "RCRDDLSAGLQAGCD",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 1,
+        "raw_top_job": "c02_s2_alpha5_glycan_r1",
+        "raw_top_score": -16.9544,
+        "best_job": "c02_s2_alpha5_glycan_r1",
+        "best_score": -16.9544,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -16.9544,
+          "vdw": -6.18423,
+          "elec": -58.3146,
+          "air": 0.0,
+          "desolv": 0.892771,
+          "bsa": 557.865
+        },
+        "stability": null,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 1,
+            "best_score": -16.9544
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 3,
+        "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+        "sequence": "GRRVSKLRERLAGDK",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 1,
+        "raw_top_job": "c03_s2_head_interface_r1",
+        "raw_top_score": -15.5854,
+        "best_job": "c03_s2_alpha5_glycan_r1",
+        "best_score": -6.17035,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -6.17035,
+          "vdw": -1.25561,
+          "elec": -53.7151,
+          "air": 0.0,
+          "desolv": 5.82829,
+          "bsa": 251.154
+        },
+        "stability": null,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 1,
+            "best_score": -6.17035
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 4,
+        "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+        "sequence": "ARRPSKLLEGLACKK",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 3,
+        "raw_top_job": "c04_s1_head_interface_r1",
+        "raw_top_score": -18.0126,
+        "best_job": "c04_s1_head_interface_r1",
+        "best_score": -18.0126,
+        "best_region": "head_interface",
+        "best_components": {
+          "score": -18.0126,
+          "vdw": -14.3586,
+          "elec": -3.369,
+          "air": 0.0,
+          "desolv": -2.9802,
+          "bsa": 586.95
+        },
+        "stability": {
+          "two_shape_winner_receptor_frame_backbone_RMSD_A": 57.54349136352539,
+          "contact_Jaccard": 0.0,
+          "same_region": false
+        },
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 2,
+            "best_score": -16.1493
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 1,
+            "best_score": -18.0126
+          }
+        }
+      },
+      {
+        "index": 5,
+        "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+        "sequence": "AQHGLYSALLLAGCD",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 2,
+        "raw_top_job": "c05_s1_alpha5_glycan_r0",
+        "raw_top_score": -25.0385,
+        "best_job": "c05_s1_alpha5_glycan_r0",
+        "best_score": -25.0385,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -25.0385,
+          "vdw": -19.1175,
+          "elec": -36.0049,
+          "air": 0.0,
+          "desolv": 1.27998,
+          "bsa": 674.868
+        },
+        "stability": null,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 2,
+            "best_score": -25.0385
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 6,
+        "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+        "sequence": "DDRKDYSAGLYAACK",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 2,
+        "raw_top_job": "c06_s2_alpha5_glycan_r0",
+        "raw_top_score": -16.0414,
+        "best_job": "c06_s2_alpha5_glycan_r0",
+        "best_score": -16.0414,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -16.0414,
+          "vdw": -8.31997,
+          "elec": -62.7776,
+          "air": 0.0,
+          "desolv": 4.83405,
+          "bsa": 490.912
+        },
+        "stability": {
+          "two_shape_winner_receptor_frame_backbone_RMSD_A": 7.384556293487549,
+          "contact_Jaccard": 0.125,
+          "same_region": true
+        },
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 2,
+            "best_score": -16.0414
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 7,
+        "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+        "sequence": "GGRPGYRARGHHGPC",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 2,
+        "raw_top_job": "c07_s1_alpha5_glycan_r0",
+        "raw_top_score": -27.0068,
+        "best_job": "c07_s1_alpha5_glycan_r0",
+        "best_score": -27.0068,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -27.0068,
+          "vdw": -15.2778,
+          "elec": -28.2456,
+          "air": 0.0,
+          "desolv": -6.0799,
+          "bsa": 554.011
+        },
+        "stability": {
+          "two_shape_winner_receptor_frame_backbone_RMSD_A": 10.569127082824707,
+          "contact_Jaccard": 0.0,
+          "same_region": true
+        },
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 2,
+            "best_score": -27.0068
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      },
+      {
+        "index": 8,
+        "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+        "sequence": "AGVGVYKRARHACAT",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 1,
+        "raw_top_job": "c08_s1_head_interface_r0",
+        "raw_top_score": -33.9866,
+        "best_job": "c08_s1_head_interface_r0",
+        "best_score": -33.9866,
+        "best_region": "head_interface",
+        "best_components": {
+          "score": -33.9866,
+          "vdw": -25.1598,
+          "elec": -6.66301,
+          "air": 0.0,
+          "desolv": -7.4942,
+          "bsa": 625.309
+        },
+        "stability": null,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 1,
+            "best_score": -33.9866
+          }
+        }
+      },
+      {
+        "index": 9,
+        "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+        "sequence": "AVTPEYKRRRQAHAC",
+        "completed": 12,
+        "failed": 0,
+        "qualified_count": 3,
+        "raw_top_job": "c09_s1_alpha5_glycan_r0",
+        "raw_top_score": -14.7477,
+        "best_job": "c09_s1_alpha5_glycan_r0",
+        "best_score": -14.7477,
+        "best_region": "alpha5_glycan",
+        "best_components": {
+          "score": -14.7477,
+          "vdw": -1.87152,
+          "elec": -113.041,
+          "air": 0.0,
+          "desolv": 9.73204,
+          "bsa": 554.373
+        },
+        "stability": {
+          "two_shape_winner_receptor_frame_backbone_RMSD_A": 8.284492492675781,
+          "contact_Jaccard": 0.0,
+          "same_region": true
+        },
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 4,
+            "qualified": 3,
+            "best_score": -14.7477
+          },
+          "beta1_glycan": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          },
+          "head_interface": {
+            "completed": 4,
+            "qualified": 0,
+            "best_score": null
+          }
+        }
+      }
+    ],
+    "exploratory_priority_indices": [
+      8,
+      7,
+      5,
+      4,
+      2,
+      1,
+      6,
+      9,
+      3
+    ],
+    "preservation": [
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/a5b1-calibration-20261114_candidate_evidence_update.csv",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/a5b1-restraint-metal-audit-20261114-v5_candidate_status.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/model_chain_manifest.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/nine_candidates.fasta",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/nine_candidates.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261112.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261113.pdb",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/records_manifest.json",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/results_candidate_summary.csv",
+        "matches": true
+      },
+      {
+        "file": "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/results_models.json",
+        "matches": true
+      }
+    ],
+    "new_reference_calculations": 0
+  },
+  "final_checks": {
+    "total_completed": true,
+    "unique_jobs": true,
+    "equal_twelve_per_candidate": true,
+    "fixed_protocol": true,
+    "fixed_starts": true,
+    "fixed_execution_source": true,
+    "fixed_common": true,
+    "original_sources_unchanged": true,
+    "preserved_26": true,
+    "method_not_validated": true,
+    "all_18_topologies_passed": true,
+    "zero_peptide_disulfides": true,
+    "fourteen_bonds_each": true,
+    "all_108_runtime_checks": true
+  },
+  "test_count": 6,
+  "source_protocol_sha256": "0b9b88e5ad68a38af1c5a0473e374fcf07d4b2409fa848c7ebf27e25e43b31c1",
+  "input_audit_sha256": "907f3522a9f41d02ec75d24e84b63952fd8c992045e04b194c60d31f742f8a8b",
+  "results_sha256": "2f621f5104c8347be68c93b5c48039fc97b546dd04a777418b67ba3afa57a687",
+  "output_metrics_sha256": "30cb73b96bc87365ace55cb7cf48df43b7d04af79f5bfebd7156445b5da810ee",
+  "verification_sha256": "bee54c03accd6fa0be0edcc08787c4b41e6e7e28a4fe2dcf74775c1ad554a592"
+}

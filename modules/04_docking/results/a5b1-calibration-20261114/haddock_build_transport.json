@@ -1,0 +1,12 @@
+{
+  "upstream_version": "2026.10.1",
+  "source_sha256": "2edf1f7efef5d9d76217f0c378c14781461a5f729c56ad4b91b1926f0d15421c",
+  "official_asset_url": "https://github.com/haddocking/haddock-restraints/releases/download/v0.10.0/haddock-restraints-v0.10.0-x86_64-unknown-linux-musl.tar.gz",
+  "asset_sha256": "80a54a04e9bdcca2cd70ce361a528be24adc5ae39bc6d8955a83031fabed8586",
+  "publisher_asset_digest_matched": true,
+  "setup_original_sha256": "3a1179f291022f4a2a0e65f7e7b2009930cb89d44aafc85b562aa05e2b97e3bc",
+  "setup_patched_sha256": "bf51dec49b68a54777b61129db2493d5d61850836f90160e54e9f2b1fd34ac48",
+  "change": "One Linux build asset URL points to the identical verified local release archive.",
+  "runtime_algorithm_source_changed": false,
+  "package_source": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-calibration-20261114/haddock3_offline_build/haddock3-2026.10.1"
+}

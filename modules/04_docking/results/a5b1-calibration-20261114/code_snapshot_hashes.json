@@ -1,0 +1,66 @@
+[
+  {
+    "path": "scripts/run_a5b1_memory_pilot.py",
+    "sha256": "8475d53b043ba7af2fc89075954feb6effc0ffe6837c41caedd358361a753134"
+  },
+  {
+    "path": "scripts/run_colabfold_trace.py",
+    "sha256": "415b3de557199ba833b216780725a89cb89416191d2ac53596c91b2cdaa8b827"
+  },
+  {
+    "path": "scripts/run_colabfold_offline.py",
+    "sha256": "1d1a7f493914aab176120913a319c95e3a9ef71526a67d58ef491573d7486723"
+  },
+  {
+    "path": "scripts/run_colabfold_compact_outputs.py",
+    "sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a"
+  },
+  {
+    "path": "scripts/analyze_a5b1_full_pilots.py",
+    "sha256": "138cc7cd14f0db4c3e5930c62f22a92cce63da89466b4884be60163e7cbda1c7"
+  },
+  {
+    "path": "scripts/analyze_a5b1_calibration.py",
+    "sha256": "3126142c36aec876d08f5d4e6d270b2bc97f8821d366d0a312d39fee29e534ec"
+  },
+  {
+    "path": "scripts/prepare_a5b1_reference_context.py",
+    "sha256": "88491ccc44c78283a2d7b39270bd8e503f9f5aa71957ece75d114658223c3868"
+  },
+  {
+    "path": "scripts/bootstrap_haddock3_build_tools.py",
+    "sha256": "1fcf6e91efaff4caf6a76582f3c419358c690f1d2b8387e9dfb9d326bde60ab3"
+  },
+  {
+    "path": "scripts/run_haddock3_smoke.py",
+    "sha256": "4a88eb19a391996605ab254d2cdf4f7b47e46e7f1e1fdde60074db6ca0c3474e"
+  },
+  {
+    "path": "src/peptide_design/structures/interfaces.py",
+    "sha256": "32aa028c5e9ae3035ca2e9993fa5efdb62b5a542217aab80c30252f9b757786b"
+  },
+  {
+    "path": "src/peptide_design/structures/context.py",
+    "sha256": "83237b7fedb915efea64bda0266033e9a1f354642d44530a13671ab221e40ba0"
+  },
+  {
+    "path": "tests/test_colabfold_trace.py",
+    "sha256": "80bc94285c08baa6e46cb8276103011b0d1871010d10d3cf83c3a519af7d1090"
+  },
+  {
+    "path": "tests/test_a5b1_calibration_analysis.py",
+    "sha256": "ea3af0bddcee1ddd2ef8979d5177d020a2a0f374f2125c5d1721aa971fce22e8"
+  },
+  {
+    "path": "docs/a5b1_calibration_protocol_20261114.md",
+    "sha256": "3384c239432810fbce729b6f2362dff071668766047a1810dbd0580563224df0"
+  },
+  {
+    "path": "docs/a5b1_context_preserving_route_20261114.md",
+    "sha256": "53a67e45f8d951c9e9c751e98c221355935f21cca933b56950eedd815bf850cc"
+  },
+  {
+    "path": "docs/a5b1_calibration_report_20261114.md",
+    "sha256": "155e3ef07bae82167adc9ec100d2a59f0bd3f5bdae32a463410432cdd85733c7"
+  }
+]

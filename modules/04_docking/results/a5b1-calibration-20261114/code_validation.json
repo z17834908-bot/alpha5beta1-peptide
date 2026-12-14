@@ -1,0 +1,9 @@
+{
+  "date_Asia_Shanghai": "2026-11-14",
+  "command": "PYTHONPATH=Script/src core-py311/python -m pytest tests/test_colabfold_trace.py tests/test_a5b1_calibration_analysis.py tests/test_peptide_interfaces.py -q",
+  "result": "17 passed",
+  "scope": "Diagnostic callback neutrality, incomplete-job handling, failure evidence preservation, excluding other software jobs from AF2 counts and existing interface parsing/geometry checks.",
+  "biological_binding_or_activity_validation": false,
+  "real_inference_instrumentation_check": "Generic control final scores JSON and PDB hashes exactly match the original non-traced control.",
+  "runtime_race_fixed": "Analyze geometry only after supervision completion, because ColabFold renames intermediate PDBs while ranking."
+}

@@ -1,0 +1,11 @@
+﻿arm_id,total,eligible_for_structure_review,conditional_site_review,properties_review_hold,intracellular_hold,selected_primary,selected_reserve
+a5_cytotail,5,0,0,0,5,0,0
+a5_ecto,10,9,0,1,0,2,0
+a5_head,8,8,0,0,0,2,0
+a5_mature,10,0,4,6,0,0,2
+a5_nonhead_ecto,5,5,0,0,0,2,0
+b1_cytotail,5,0,0,0,5,0,0
+b1_ecto,5,1,0,4,0,1,0
+b1_head,3,0,0,3,0,0,0
+b1_mature,10,0,8,2,0,0,2
+b1_nonhead_ecto,4,4,0,0,0,2,0

@@ -1,0 +1,116 @@
+{
+  "jobs": [
+    {
+      "case": "native_reference",
+      "branch": "OD1",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    },
+    {
+      "case": "native_reference",
+      "branch": "OD2",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    },
+    {
+      "case": "v1_local_metal_lost",
+      "branch": "OD1",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    },
+    {
+      "case": "v1_local_metal_lost",
+      "branch": "OD2",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    },
+    {
+      "case": "wrong_dual_oxygen_score_first",
+      "branch": "OD1",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    },
+    {
+      "case": "wrong_dual_oxygen_score_first",
+      "branch": "OD2",
+      "start_matches_frozen_pose": true,
+      "actual_geometry_table_matches": true,
+      "common_tables_unchanged": true,
+      "actual_input_matches_declared_transform": true,
+      "output_unchanged": true,
+      "two_PSFs_unchanged": true,
+      "no_empty_distance_selections": true,
+      "observed_HBON_NOE_counts": [
+        12
+      ]
+    }
+  ],
+  "Asp_oxygen_atoms": [
+    {
+      "id": "32",
+      "segment_id": "B",
+      "residue_id": "3",
+      "atom_name": "OD1",
+      "residue_name": "ASP",
+      "charge": "-0.800000",
+      "chemical_type": "OC"
+    },
+    {
+      "id": "33",
+      "segment_id": "B",
+      "residue_id": "3",
+      "atom_name": "OD2",
+      "residue_name": "ASP",
+      "charge": "-0.800000",
+      "chemical_type": "OC"
+    }
+  ],
+  "bonded_neighbor_ids": [
+    [
+      "31"
+    ],
+    [
+      "31"
+    ]
+  ]
+}

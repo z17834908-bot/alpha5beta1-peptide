@@ -1,0 +1,122 @@
+{
+  "statistics": [
+    {
+      "conformer": 1,
+      "transforms_tested": 49536,
+      "passed_metal_geometry": 25612,
+      "passed_heavy_overlap_filter": 221,
+      "exported": 4
+    },
+    {
+      "conformer": 2,
+      "transforms_tested": 11520,
+      "passed_metal_geometry": 6749,
+      "passed_heavy_overlap_filter": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 3,
+      "transforms_tested": 43200,
+      "passed_metal_geometry": 18669,
+      "passed_heavy_overlap_filter": 46,
+      "exported": 4
+    },
+    {
+      "conformer": 4,
+      "transforms_tested": 43776,
+      "passed_metal_geometry": 19740,
+      "passed_heavy_overlap_filter": 95,
+      "exported": 4
+    },
+    {
+      "conformer": 5,
+      "transforms_tested": 29376,
+      "passed_metal_geometry": 15481,
+      "passed_heavy_overlap_filter": 663,
+      "exported": 4
+    },
+    {
+      "conformer": 6,
+      "transforms_tested": 48960,
+      "passed_metal_geometry": 22300,
+      "passed_heavy_overlap_filter": 8,
+      "exported": 3
+    },
+    {
+      "conformer": 7,
+      "transforms_tested": 43776,
+      "passed_metal_geometry": 19802,
+      "passed_heavy_overlap_filter": 291,
+      "exported": 4
+    },
+    {
+      "conformer": 8,
+      "transforms_tested": 6336,
+      "passed_metal_geometry": 2863,
+      "passed_heavy_overlap_filter": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 9,
+      "transforms_tested": 31104,
+      "passed_metal_geometry": 15768,
+      "passed_heavy_overlap_filter": 43,
+      "exported": 4
+    },
+    {
+      "conformer": 10,
+      "transforms_tested": 49536,
+      "passed_metal_geometry": 25263,
+      "passed_heavy_overlap_filter": 296,
+      "exported": 4
+    },
+    {
+      "conformer": 11,
+      "transforms_tested": 46656,
+      "passed_metal_geometry": 21452,
+      "passed_heavy_overlap_filter": 160,
+      "exported": 4
+    },
+    {
+      "conformer": 12,
+      "transforms_tested": 35136,
+      "passed_metal_geometry": 18680,
+      "passed_heavy_overlap_filter": 69,
+      "exported": 4
+    },
+    {
+      "conformer": 13,
+      "transforms_tested": 46656,
+      "passed_metal_geometry": 22792,
+      "passed_heavy_overlap_filter": 131,
+      "exported": 4
+    },
+    {
+      "conformer": 14,
+      "transforms_tested": 46080,
+      "passed_metal_geometry": 19610,
+      "passed_heavy_overlap_filter": 140,
+      "exported": 3
+    },
+    {
+      "conformer": 15,
+      "transforms_tested": 30528,
+      "passed_metal_geometry": 15933,
+      "passed_heavy_overlap_filter": 50,
+      "exported": 4
+    },
+    {
+      "conformer": 16,
+      "transforms_tested": 46080,
+      "passed_metal_geometry": 21662,
+      "passed_heavy_overlap_filter": 3,
+      "exported": 2
+    }
+  ],
+  "total_transforms_tested": 608256,
+  "exported_poses": 52,
+  "feasible_conformers": 14,
+  "Mg_directions_remaining_after_receptor_oxygen_exclusion": 11,
+  "native_peptide_coordinates_used": false,
+  "native_error_used_for_selection": false
+}

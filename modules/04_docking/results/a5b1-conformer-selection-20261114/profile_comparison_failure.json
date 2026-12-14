@@ -1,0 +1,68 @@
+[
+  {
+    "file": "flexref_1.inp",
+    "physical_assignments_match_reused_control": false,
+    "differences": {
+      "mol_fix_origin_4": [
+        "false",
+        null
+      ],
+      "mol_shape_4": [
+        "false",
+        null
+      ]
+    },
+    "all_peptide_bonds_trans": true,
+    "peptide_omega_degrees": [
+      -179.22492070161658,
+      178.88732513798058,
+      179.70501249455918,
+      179.17871473210218
+    ],
+    "nine_oxygen_guards_observed": true
+  },
+  {
+    "file": "flexref_2.inp",
+    "physical_assignments_match_reused_control": false,
+    "differences": {
+      "mol_fix_origin_4": [
+        "false",
+        null
+      ],
+      "mol_shape_4": [
+        "false",
+        null
+      ]
+    },
+    "all_peptide_bonds_trans": true,
+    "peptide_omega_degrees": [
+      -179.4033440927935,
+      -179.45659135554084,
+      -179.72854260551892,
+      179.15748008017033
+    ],
+    "nine_oxygen_guards_observed": true
+  },
+  {
+    "file": "flexref_3.inp",
+    "physical_assignments_match_reused_control": false,
+    "differences": {
+      "mol_fix_origin_4": [
+        "false",
+        null
+      ],
+      "mol_shape_4": [
+        "false",
+        null
+      ]
+    },
+    "all_peptide_bonds_trans": true,
+    "peptide_omega_degrees": [
+      -179.394950971112,
+      179.15634610127026,
+      179.9017110634961,
+      178.98503895437233
+    ],
+    "nine_oxygen_guards_observed": true
+  }
+]

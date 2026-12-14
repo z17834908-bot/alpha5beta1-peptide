@@ -1,0 +1,26 @@
+[
+  {
+    "job": "c06_s1_psi10_p60",
+    "failed_checks": [
+      "no_severe_internal_clash"
+    ],
+    "minimum_internal_A": 0.727888822555542,
+    "minimum_interface_A": 2.4327778816223145
+  },
+  {
+    "job": "c07_s4_psi5_p60",
+    "failed_checks": [
+      "receptor_peptide_heavy_overlap"
+    ],
+    "minimum_internal_A": 1.227838397026062,
+    "minimum_interface_A": 0.5276749134063721
+  },
+  {
+    "job": "c09_s4_psi10_p60",
+    "failed_checks": [
+      "receptor_peptide_heavy_overlap"
+    ],
+    "minimum_internal_A": 1.2291946411132812,
+    "minimum_interface_A": 0.8111778497695923
+  }
+]

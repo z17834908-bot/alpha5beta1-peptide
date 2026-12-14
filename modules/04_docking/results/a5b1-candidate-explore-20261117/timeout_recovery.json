@@ -1,0 +1,971 @@
+{
+  "reason": "user requested continue after >2h pause; wall deadline incorrectly included idle interval; fixed to active elapsed runtime",
+  "failed_preoutput_attempts": [
+    {
+      "job": "c01_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.550993536,
+        "RSS_peak_bytes": 88379392
+      }
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.545223687,
+        "RSS_peak_bytes": 88399872
+      }
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5530260599999988,
+        "RSS_peak_bytes": 88391680
+      }
+    },
+    {
+      "job": "c01_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5507486919999991,
+        "RSS_peak_bytes": 88367104
+      }
+    },
+    {
+      "job": "c01_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5571952870000008,
+        "RSS_peak_bytes": 88387584
+      }
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5594261229999979,
+        "RSS_peak_bytes": 88391680
+      }
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5526112360000006,
+        "RSS_peak_bytes": 88346624
+      }
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5574131650000016,
+        "RSS_peak_bytes": 88379392
+      }
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5322604410000018,
+        "RSS_peak_bytes": 88379392
+      }
+    },
+    {
+      "job": "c01_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5324430699999994,
+        "RSS_peak_bytes": 88383488
+      }
+    },
+    {
+      "job": "c01_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5350505220000024,
+        "RSS_peak_bytes": 88367104
+      }
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5281235529999968,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.526226028,
+        "RSS_peak_bytes": 88309760
+      }
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.530382760000002,
+        "RSS_peak_bytes": 88309760
+      }
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5326933119999993,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c02_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5230374250000018,
+        "RSS_peak_bytes": 88363008
+      }
+    },
+    {
+      "job": "c02_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5426046059999976,
+        "RSS_peak_bytes": 88260608
+      }
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5473134920000007,
+        "RSS_peak_bytes": 88252416
+      }
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5456046010000009,
+        "RSS_peak_bytes": 88268800
+      }
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5302714279999989,
+        "RSS_peak_bytes": 88309760
+      }
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5360406999999974,
+        "RSS_peak_bytes": 88322048
+      }
+    },
+    {
+      "job": "c02_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5340214130000014,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c02_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5267601189999986,
+        "RSS_peak_bytes": 88305664
+      }
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5300858490000024,
+        "RSS_peak_bytes": 88399872
+      }
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5552290020000008,
+        "RSS_peak_bytes": 88252416
+      }
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5551689569999994,
+        "RSS_peak_bytes": 88326144
+      }
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.554955764999999,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c03_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5508746730000027,
+        "RSS_peak_bytes": 88326144
+      }
+    },
+    {
+      "job": "c03_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5281196060000006,
+        "RSS_peak_bytes": 88403968
+      }
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5351493749999996,
+        "RSS_peak_bytes": 88387584
+      }
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.534004324999998,
+        "RSS_peak_bytes": 88391680
+      }
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5224507650000021,
+        "RSS_peak_bytes": 88395776
+      }
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5300765229999982,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c03_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5287264950000008,
+        "RSS_peak_bytes": 88358912
+      }
+    },
+    {
+      "job": "c03_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.523298539999999,
+        "RSS_peak_bytes": 88403968
+      }
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5210399380000013,
+        "RSS_peak_bytes": 88375296
+      }
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5543637209999979,
+        "RSS_peak_bytes": 88342528
+      }
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5566206380000018,
+        "RSS_peak_bytes": 88276992
+      }
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5517125180000022,
+        "RSS_peak_bytes": 88281088
+      }
+    },
+    {
+      "job": "c04_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5552634130000023,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c04_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5308306619999996,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5404833389999979,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.540209873000002,
+        "RSS_peak_bytes": 88305664
+      }
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5315048479999973,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5469141569999998,
+        "RSS_peak_bytes": 88346624
+      }
+    },
+    {
+      "job": "c04_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5467275029999996,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c04_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5455519849999995,
+        "RSS_peak_bytes": 88363008
+      }
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5359091330000005,
+        "RSS_peak_bytes": 88334336
+      }
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5385310130000001,
+        "RSS_peak_bytes": 88346624
+      }
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5363206470000002,
+        "RSS_peak_bytes": 88330240
+      }
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5318647399999996,
+        "RSS_peak_bytes": 88322048
+      }
+    },
+    {
+      "job": "c05_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5397432460000005,
+        "RSS_peak_bytes": 88342528
+      }
+    },
+    {
+      "job": "c05_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5619205649999977,
+        "RSS_peak_bytes": 88301568
+      }
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5630621479999967,
+        "RSS_peak_bytes": 88322048
+      }
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5631021179999998,
+        "RSS_peak_bytes": 88354816
+      }
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5588915159999992,
+        "RSS_peak_bytes": 88334336
+      }
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5540125899999992,
+        "RSS_peak_bytes": 88248320
+      }
+    },
+    {
+      "job": "c05_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5571827729999974,
+        "RSS_peak_bytes": 88305664
+      }
+    },
+    {
+      "job": "c05_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5540070380000017,
+        "RSS_peak_bytes": 88252416
+      }
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5475151789999977,
+        "RSS_peak_bytes": 88383488
+      }
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5458120139999991,
+        "RSS_peak_bytes": 88293376
+      }
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5337633739999994,
+        "RSS_peak_bytes": 88276992
+      }
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5469072690000019,
+        "RSS_peak_bytes": 88301568
+      }
+    },
+    {
+      "job": "c06_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5417530259999985,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c06_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5243137910000009,
+        "RSS_peak_bytes": 88301568
+      }
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5334823420000028,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5335564940000026,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5252747319999997,
+        "RSS_peak_bytes": 88363008
+      }
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5310602250000009,
+        "RSS_peak_bytes": 88326144
+      }
+    },
+    {
+      "job": "c06_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5374358899999976,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c06_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5355197109999992,
+        "RSS_peak_bytes": 88285184
+      }
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5242208359999978,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5194581469999981,
+        "RSS_peak_bytes": 88297472
+      }
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5330665950000011,
+        "RSS_peak_bytes": 88268800
+      }
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5318784739999991,
+        "RSS_peak_bytes": 88305664
+      }
+    },
+    {
+      "job": "c07_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5241019690000002,
+        "RSS_peak_bytes": 88330240
+      }
+    },
+    {
+      "job": "c07_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5297256769999983,
+        "RSS_peak_bytes": 88219648
+      }
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.530320703000001,
+        "RSS_peak_bytes": 88256512
+      }
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5235938130000015,
+        "RSS_peak_bytes": 88293376
+      }
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5194423000000015,
+        "RSS_peak_bytes": 88268800
+      }
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5281631580000017,
+        "RSS_peak_bytes": 88330240
+      }
+    },
+    {
+      "job": "c07_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5266642180000005,
+        "RSS_peak_bytes": 88330240
+      }
+    },
+    {
+      "job": "c07_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5282798179999979,
+        "RSS_peak_bytes": 88313856
+      }
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5277266400000009,
+        "RSS_peak_bytes": 88322048
+      }
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.528014344999999,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5302994540000014,
+        "RSS_peak_bytes": 88354816
+      }
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.529998409000001,
+        "RSS_peak_bytes": 88326144
+      }
+    },
+    {
+      "job": "c08_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5294849209999981,
+        "RSS_peak_bytes": 88379392
+      }
+    },
+    {
+      "job": "c08_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5621871109999965,
+        "RSS_peak_bytes": 88342528
+      }
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.560908683000001,
+        "RSS_peak_bytes": 88330240
+      }
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5591132789999982,
+        "RSS_peak_bytes": 88326144
+      }
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5565647520000034,
+        "RSS_peak_bytes": 88317952
+      }
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5389904029999997,
+        "RSS_peak_bytes": 88285184
+      }
+    },
+    {
+      "job": "c08_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.536105378000002,
+        "RSS_peak_bytes": 88281088
+      }
+    },
+    {
+      "job": "c08_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5386475340000061,
+        "RSS_peak_bytes": 88276992
+      }
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5312988779999941,
+        "RSS_peak_bytes": 88428544
+      }
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5330273450000007,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5343598119999982,
+        "RSS_peak_bytes": 88322048
+      }
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5374030629999993,
+        "RSS_peak_bytes": 88350720
+      }
+    },
+    {
+      "job": "c09_s1_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5325083480000004,
+        "RSS_peak_bytes": 88403968
+      }
+    },
+    {
+      "job": "c09_s1_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5373734480000039,
+        "RSS_peak_bytes": 88408064
+      }
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.541597613999997,
+        "RSS_peak_bytes": 88416256
+      }
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.545931920000001,
+        "RSS_peak_bytes": 88391680
+      }
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5426594819999977,
+        "RSS_peak_bytes": 88354816
+      }
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5252705899999981,
+        "RSS_peak_bytes": 88301568
+      }
+    },
+    {
+      "job": "c09_s2_head_interface_r0",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5272001170000067,
+        "RSS_peak_bytes": 88338432
+      }
+    },
+    {
+      "job": "c09_s2_head_interface_r1",
+      "supervision": {
+        "returncode": -9,
+        "timed_out": true,
+        "elapsed_seconds": 0.5207233289999991,
+        "RSS_peak_bytes": 88395776
+      }
+    }
+  ],
+  "completed_first_output_reused": true,
+  "scientific_inputs_changed": false,
+  "UTC": "2026-11-17T13:40:01.363788+00:00"
+}

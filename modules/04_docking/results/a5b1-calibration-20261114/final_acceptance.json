@@ -1,0 +1,131 @@
+{
+  "date_Asia_Shanghai": "2026-11-14",
+  "frozen_inputs_and_snapshots": [
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\full_size_calibrated\\a5_head_s2.a3m",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\quality_control\\target_RGDNP_headpiece\\reference_control.a3m",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\quality_control\\target_RGDNP_headpiece\\control.json",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\manifest.json",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\α5β1_第三步筛选_核心代码_20261112\\references\\3VI4.cif",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-calibration-20261114\\installed_source_snapshots\\alphafold_model.py",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-calibration-20261114\\installed_source_snapshots\\colabfold_batch.py",
+      "unchanged": true
+    }
+  ],
+  "af2_library_and_adapter_unchanged": {
+    "alphafold_model": true,
+    "colabfold_batch": true,
+    "original_adapter": true,
+    "compact_adapter": true
+  },
+  "af2_pilots": [
+    {
+      "pilot": "original-target-seed20261112",
+      "kind": "target",
+      "seed": 20261112,
+      "completed_models": 1,
+      "supervisor_seconds": 271.10899999999674,
+      "adapter_seconds": 264.892953948,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": false
+    },
+    {
+      "pilot": "trace-compact-full-seed20261113",
+      "kind": "full",
+      "seed": 20261113,
+      "completed_models": 1,
+      "supervisor_seconds": 833.3280000000086,
+      "adapter_seconds": 824.7633695459999,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": true
+    },
+    {
+      "pilot": "trace-original-full-seed20261113",
+      "kind": "full",
+      "seed": 20261113,
+      "completed_models": 1,
+      "supervisor_seconds": 2069.468000000008,
+      "adapter_seconds": 2061.347752964,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": true
+    },
+    {
+      "pilot": "trace-original-generic",
+      "kind": "control",
+      "seed": 20261112,
+      "completed_models": 1,
+      "supervisor_seconds": 40565.485,
+      "adapter_seconds": 53.328694961999986,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": false
+    },
+    {
+      "pilot": "trace-original-target-10recycles",
+      "kind": "target",
+      "seed": 20261112,
+      "completed_models": 1,
+      "supervisor_seconds": 633.8279999999795,
+      "adapter_seconds": 627.5241510150004,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": true
+    },
+    {
+      "pilot": "trace-original-target-float32",
+      "kind": "target",
+      "seed": 20261112,
+      "completed_models": 1,
+      "supervisor_seconds": 363.12500000001455,
+      "adapter_seconds": 355.89650821199984,
+      "frozen_input_unchanged": true,
+      "recorded_output_hashes_match": true,
+      "supervisor_snapshot_present": true
+    }
+  ],
+  "af2_completed_final_predictions": 6,
+  "per_recycle_confidence_files": 26,
+  "reviewed_non_generic_intermediate_or_final_snapshots": 28,
+  "snapshots_are_not_independent_predictions": true,
+  "generic_instrumentation_final_files_byte_identical": true,
+  "reference_pose_calibration_passed": false,
+  "confirmed_candidate_hits": 0,
+  "candidates_biologically_rejected": 0,
+  "retained_priority_candidates": 9,
+  "haddock3_generic_software_test_passed": true,
+  "haddock3_a5b1_pose_calibration_passed": false,
+  "wet_lab_or_synthesis_performed": false,
+  "software_checks": {
+    "date_Asia_Shanghai": "2026-11-14",
+    "command": "PYTHONPATH=Script/src core-py311/python -m pytest tests/test_colabfold_trace.py tests/test_a5b1_calibration_analysis.py tests/test_peptide_interfaces.py -q",
+    "result": "17 passed",
+    "scope": "Diagnostic callback neutrality, incomplete-job handling, failure evidence preservation, excluding other software jobs from AF2 counts and existing interface parsing/geometry checks.",
+    "biological_binding_or_activity_validation": false,
+    "real_inference_instrumentation_check": "Generic control final scores JSON and PDB hashes exactly match the original non-traced control.",
+    "runtime_race_fixed": "Analyze geometry only after supervision completion, because ColabFold renames intermediate PDBs while ranking."
+  },
+  "branch": "codex/a5b1-calibration-diagnostics-20261114",
+  "code_commit": "909f781b932265ef7dca0d038bffd58feb82d716",
+  "timing_note": "The generic supervisor includes a long startup/wait interval; use its adapter receipt for active wrapper duration."
+}

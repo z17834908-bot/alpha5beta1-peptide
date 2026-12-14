@@ -1,0 +1,18 @@
+{
+  "candidate": "RCRRDLKRGLQAACT",
+  "previous_control": "RCAQKARLRLGDRCT",
+  "new_controls": {
+    "perm01": "RCRRLDLKARQAGCT",
+    "perm02": "RCRQKALRLGADRCT",
+    "perm03": "RCQRDLARRLGAKCT",
+    "perm04": "RCLGRRALADRKQCT",
+    "perm05": "RCARLRRADLKGQCT",
+    "perm06": "RCAQRKGRRLLADCT",
+    "perm07": "RCRDQRALALRGKCT",
+    "perm08": "RCARGLARQLKDRCT"
+  },
+  "selection": "Python Random(11212026), shuffle positions 3 through 13 inclusive of the native sequence, repeatedly from the original order. Keep first 8 distinct sequences excluding the original, previous control and RGD. No selection by RR/KR, structural metrics or score.",
+  "conditions": "Use the native 20261121 protocol, free termini, reduced Cys2 and Cys14, four backbone recipes, same three regions and two rotations. Reuse archived candidate and previous control.",
+  "primary": "Protein contacts only. Report per-shape qualified coverage and best score, then the median of four best scores only for sequences with all four. Count controls scoring better than native. Cases without full coverage remain unranked.",
+  "secondary": "Repeat with original protein-plus-glycan qualification. Report native vs each control within jointly covered shapes. Summarize new controls separately from the previous motif-disrupting shuffle. Descriptive panel, no biological p-values."
+}

@@ -1,0 +1,2 @@
+﻿schema_version,project_id,round_id,candidate_id,sample_id,synthesis_batch,sample_lot,purity_percent,mass_confirmation_status,mass_expected_da,mass_observed_da,mass_confirmation_file,storage_condition,notes
+1,demo_project,round_test,pep_test_001,sample_test_001,synth_test_001,lot_test_001,95.0,confirmed,1200.5,1201.0,test_only/mass_confirmation.pdf,test-only example; see file-level warning,METHOD DEMO — NOT EXPERIMENTAL DATA

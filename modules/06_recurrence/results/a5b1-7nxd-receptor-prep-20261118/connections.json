@@ -1,0 +1,3542 @@
+[
+  {
+    "id": "disulf1",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:58::CYS",
+        "output_chain": "A",
+        "output_number": 99,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 58,
+        "canonical": 99,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:67::CYS",
+        "output_chain": "A",
+        "output_number": 108,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 67,
+        "canonical": 108,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.029472589492798,
+    "deposited_distance_A": 2.029
+  },
+  {
+    "id": "disulf2",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:115::CYS",
+        "output_chain": "A",
+        "output_number": 156,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 115,
+        "canonical": 156,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:135::CYS",
+        "output_chain": "A",
+        "output_number": 176,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 135,
+        "canonical": 176,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.029512882232666,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "disulf3",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:151::CYS",
+        "output_chain": "A",
+        "output_number": 192,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 151,
+        "canonical": 192,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:164::CYS",
+        "output_chain": "A",
+        "output_number": 205,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 164,
+        "canonical": 205,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.028886318206787,
+    "deposited_distance_A": 2.029
+  },
+  {
+    "id": "disulf4",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:472::CYS",
+        "output_chain": "A",
+        "output_number": 513,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 472,
+        "canonical": 513,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:481::CYS",
+        "output_chain": "A",
+        "output_number": 522,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 481,
+        "canonical": 522,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.030524492263794,
+    "deposited_distance_A": 2.031
+  },
+  {
+    "id": "disulf5",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:487::CYS",
+        "output_chain": "A",
+        "output_number": 528,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 487,
+        "canonical": 528,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:543::CYS",
+        "output_chain": "A",
+        "output_number": 584,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 543,
+        "canonical": 584,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0284149646759033,
+    "deposited_distance_A": 2.028
+  },
+  {
+    "id": "disulf6",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:604::CYS",
+        "output_chain": "A",
+        "output_number": 645,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 604,
+        "canonical": 645,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:610::CYS",
+        "output_chain": "A",
+        "output_number": 651,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 610,
+        "canonical": 651,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0335605144500732,
+    "deposited_distance_A": 2.034
+  },
+  {
+    "id": "disulf7",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:677::CYS",
+        "output_chain": "A",
+        "output_number": 718,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 677,
+        "canonical": 718,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:690::CYS",
+        "output_chain": "A",
+        "output_number": 731,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 690,
+        "canonical": 731,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.026562213897705,
+    "deposited_distance_A": 2.027
+  },
+  {
+    "id": "disulf8",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:808::CYS",
+        "output_chain": "B",
+        "output_number": 849,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 808,
+        "canonical": 849,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:916::CYS",
+        "output_chain": "C",
+        "output_number": 957,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 916,
+        "canonical": 957,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0328915119171143,
+    "deposited_distance_A": 2.033
+  },
+  {
+    "id": "disulf9",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:828::CYS",
+        "output_chain": "B",
+        "output_number": 869,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 828,
+        "canonical": 869,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:880::CYS",
+        "output_chain": "C",
+        "output_number": 921,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 880,
+        "canonical": 921,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0320937633514404,
+    "deposited_distance_A": 2.032
+  },
+  {
+    "id": "disulf10",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "A:870::CYS",
+        "output_chain": "C",
+        "output_number": 911,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 870,
+        "canonical": 911,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "A:875::CYS",
+        "output_chain": "C",
+        "output_number": 916,
+        "name": "CYS",
+        "source_chain": "A",
+        "source_author_number": 875,
+        "canonical": 916,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0337908267974854,
+    "deposited_distance_A": 2.034
+  },
+  {
+    "id": "disulf11",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:7::CYS",
+        "output_chain": "D",
+        "output_number": 27,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 7,
+        "canonical": 27,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:25::CYS",
+        "output_chain": "D",
+        "output_number": 45,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 25,
+        "canonical": 45,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0296003818511963,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "disulf12",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:15::CYS",
+        "output_chain": "D",
+        "output_number": 35,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 15,
+        "canonical": 35,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:444::CYS",
+        "output_chain": "D",
+        "output_number": 464,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 444,
+        "canonical": 464,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0376737117767334,
+    "deposited_distance_A": 2.038
+  },
+  {
+    "id": "disulf13",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:18::CYS",
+        "output_chain": "D",
+        "output_number": 38,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 18,
+        "canonical": 38,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:44::CYS",
+        "output_chain": "D",
+        "output_number": 64,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 44,
+        "canonical": 64,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.032480239868164,
+    "deposited_distance_A": 2.032
+  },
+  {
+    "id": "disulf14",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:187::CYS",
+        "output_chain": "D",
+        "output_number": 207,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 187,
+        "canonical": 207,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:193::CYS",
+        "output_chain": "D",
+        "output_number": 213,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 193,
+        "canonical": 213,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.029947280883789,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "disulf15",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:241::CYS",
+        "output_chain": "D",
+        "output_number": 261,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 241,
+        "canonical": 261,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:281::CYS",
+        "output_chain": "D",
+        "output_number": 301,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 281,
+        "canonical": 301,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 1.8282190561294556,
+    "deposited_distance_A": 1.828
+  },
+  {
+    "id": "disulf16",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:381::CYS",
+        "output_chain": "D",
+        "output_number": 401,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 381,
+        "canonical": 401,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:395::CYS",
+        "output_chain": "D",
+        "output_number": 415,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 395,
+        "canonical": 415,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.3033552169799805,
+    "deposited_distance_A": 2.303
+  },
+  {
+    "id": "disulf17",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:415::CYS",
+        "output_chain": "D",
+        "output_number": 435,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 415,
+        "canonical": 435,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:442::CYS",
+        "output_chain": "D",
+        "output_number": 462,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 442,
+        "canonical": 462,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 1.9247989654541016,
+    "deposited_distance_A": 1.925
+  },
+  {
+    "id": "disulf18",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:446::CYS",
+        "output_chain": "D",
+        "output_number": 466,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 446,
+        "canonical": 466,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:466::CYS",
+        "output_chain": "D",
+        "output_number": 486,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 466,
+        "canonical": 486,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.031085729598999,
+    "deposited_distance_A": 2.031
+  },
+  {
+    "id": "disulf19",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:457::CYS",
+        "output_chain": "D",
+        "output_number": 477,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 457,
+        "canonical": 477,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:469::CYS",
+        "output_chain": "D",
+        "output_number": 489,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 469,
+        "canonical": 489,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0270986557006836,
+    "deposited_distance_A": 2.027
+  },
+  {
+    "id": "disulf20",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:471::CYS",
+        "output_chain": "D",
+        "output_number": 491,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 471,
+        "canonical": 491,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:480::CYS",
+        "output_chain": "D",
+        "output_number": 500,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 480,
+        "canonical": 500,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0310280323028564,
+    "deposited_distance_A": 2.031
+  },
+  {
+    "id": "disulf21",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:482::CYS",
+        "output_chain": "D",
+        "output_number": 502,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 482,
+        "canonical": 502,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:513::CYS",
+        "output_chain": "D",
+        "output_number": 533,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 513,
+        "canonical": 533,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0204875469207764,
+    "deposited_distance_A": 2.02
+  },
+  {
+    "id": "disulf22",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:496::CYS",
+        "output_chain": "D",
+        "output_number": 516,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 496,
+        "canonical": 516,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:511::CYS",
+        "output_chain": "D",
+        "output_number": 531,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 511,
+        "canonical": 531,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.025881052017212,
+    "deposited_distance_A": 2.026
+  },
+  {
+    "id": "disulf23",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:505::CYS",
+        "output_chain": "D",
+        "output_number": 525,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 505,
+        "canonical": 525,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:516::CYS",
+        "output_chain": "D",
+        "output_number": 536,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 516,
+        "canonical": 536,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0314643383026123,
+    "deposited_distance_A": 2.031
+  },
+  {
+    "id": "disulf24",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:518::CYS",
+        "output_chain": "D",
+        "output_number": 538,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 518,
+        "canonical": 538,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:533::CYS",
+        "output_chain": "D",
+        "output_number": 553,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 533,
+        "canonical": 553,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0283854007720947,
+    "deposited_distance_A": 2.028
+  },
+  {
+    "id": "disulf25",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:535::CYS",
+        "output_chain": "D",
+        "output_number": 555,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 535,
+        "canonical": 555,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:556::CYS",
+        "output_chain": "D",
+        "output_number": 576,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 556,
+        "canonical": 576,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.031816244125366,
+    "deposited_distance_A": 2.032
+  },
+  {
+    "id": "disulf26",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:540::CYS",
+        "output_chain": "D",
+        "output_number": 560,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 540,
+        "canonical": 560,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:554::CYS",
+        "output_chain": "D",
+        "output_number": 574,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 554,
+        "canonical": 574,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.030056953430176,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "disulf27",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:548::CYS",
+        "output_chain": "D",
+        "output_number": 568,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 548,
+        "canonical": 568,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:559::CYS",
+        "output_chain": "D",
+        "output_number": 579,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 559,
+        "canonical": 579,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0299601554870605,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "disulf28",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:561::CYS",
+        "output_chain": "D",
+        "output_number": 581,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 561,
+        "canonical": 581,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:570::CYS",
+        "output_chain": "D",
+        "output_number": 590,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 570,
+        "canonical": 590,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.034316301345825,
+    "deposited_distance_A": 2.034
+  },
+  {
+    "id": "disulf29",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:572::CYS",
+        "output_chain": "D",
+        "output_number": 592,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 572,
+        "canonical": 592,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:595::CYS",
+        "output_chain": "D",
+        "output_number": 615,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 595,
+        "canonical": 615,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0310282707214355,
+    "deposited_distance_A": 2.031
+  },
+  {
+    "id": "disulf30",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:579::CYS",
+        "output_chain": "D",
+        "output_number": 599,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 579,
+        "canonical": 599,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:593::CYS",
+        "output_chain": "D",
+        "output_number": 613,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 593,
+        "canonical": 613,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.015970468521118,
+    "deposited_distance_A": 2.016
+  },
+  {
+    "id": "disulf31",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:587::CYS",
+        "output_chain": "D",
+        "output_number": 607,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 587,
+        "canonical": 607,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:598::CYS",
+        "output_chain": "D",
+        "output_number": 618,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 598,
+        "canonical": 618,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.035351037979126,
+    "deposited_distance_A": 2.035
+  },
+  {
+    "id": "disulf32",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:600::CYS",
+        "output_chain": "D",
+        "output_number": 620,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 600,
+        "canonical": 620,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:610::CYS",
+        "output_chain": "D",
+        "output_number": 630,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 610,
+        "canonical": 630,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0390219688415527,
+    "deposited_distance_A": 2.039
+  },
+  {
+    "id": "disulf33",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:613::CYS",
+        "output_chain": "D",
+        "output_number": 633,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 613,
+        "canonical": 633,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:616::CYS",
+        "output_chain": "D",
+        "output_number": 636,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 616,
+        "canonical": 636,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.032841205596924,
+    "deposited_distance_A": 2.033
+  },
+  {
+    "id": "disulf34",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:620::CYS",
+        "output_chain": "D",
+        "output_number": 640,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 620,
+        "canonical": 640,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:671::CYS",
+        "output_chain": "F",
+        "output_number": 691,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 671,
+        "canonical": 691,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.038712978363037,
+    "deposited_distance_A": 2.039
+  },
+  {
+    "id": "disulf35",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:626::CYS",
+        "output_chain": "D",
+        "output_number": 646,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 626,
+        "canonical": 646,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:645::CYS",
+        "output_chain": "E",
+        "output_number": 665,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 645,
+        "canonical": 665,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.037639856338501,
+    "deposited_distance_A": 2.038
+  },
+  {
+    "id": "disulf36",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:629::CYS",
+        "output_chain": "D",
+        "output_number": 649,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 629,
+        "canonical": 649,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:641::CYS",
+        "output_chain": "E",
+        "output_number": 661,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 641,
+        "canonical": 661,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.0395946502685547,
+    "deposited_distance_A": 2.04
+  },
+  {
+    "id": "disulf37",
+    "type": "disulf",
+    "endpoints": [
+      {
+        "source": "B:679::CYS",
+        "output_chain": "F",
+        "output_number": 699,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 679,
+        "canonical": 699,
+        "polymer": true,
+        "atom": "SG"
+      },
+      {
+        "source": "B:703::CYS",
+        "output_chain": "F",
+        "output_number": 723,
+        "name": "CYS",
+        "source_chain": "B",
+        "source_author_number": 703,
+        "canonical": 723,
+        "polymer": true,
+        "atom": "SG"
+      }
+    ],
+    "observed_distance_A": 2.029963493347168,
+    "deposited_distance_A": 2.03
+  },
+  {
+    "id": "covale1",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:43::ASN",
+        "output_chain": "A",
+        "output_number": 84,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 43,
+        "canonical": 84,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "C:1::NAG",
+        "output_chain": "G",
+        "output_number": 2010,
+        "name": "NAG",
+        "source_chain": "C",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4372526407241821,
+    "deposited_distance_A": 1.437
+  },
+  {
+    "id": "covale2",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:141::ASN",
+        "output_chain": "A",
+        "output_number": 182,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 141,
+        "canonical": 182,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "D:1::NAG",
+        "output_chain": "G",
+        "output_number": 2013,
+        "name": "NAG",
+        "source_chain": "D",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4490116834640503,
+    "deposited_distance_A": 1.449
+  },
+  {
+    "id": "covale3",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:256::ASN",
+        "output_chain": "A",
+        "output_number": 297,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 256,
+        "canonical": 297,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "E:1::NAG",
+        "output_chain": "G",
+        "output_number": 2017,
+        "name": "NAG",
+        "source_chain": "E",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4362242221832275,
+    "deposited_distance_A": 1.436
+  },
+  {
+    "id": "covale4",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:266::ASN",
+        "output_chain": "A",
+        "output_number": 307,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 266,
+        "canonical": 307,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "F:1::NAG",
+        "output_chain": "G",
+        "output_number": 2020,
+        "name": "NAG",
+        "source_chain": "F",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4442864656448364,
+    "deposited_distance_A": 1.444
+  },
+  {
+    "id": "covale5",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:275::ASN",
+        "output_chain": "A",
+        "output_number": 316,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 275,
+        "canonical": 316,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "G:1::NAG",
+        "output_chain": "G",
+        "output_number": 2022,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4593864679336548,
+    "deposited_distance_A": 1.459
+  },
+  {
+    "id": "covale6",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:483::ASN",
+        "output_chain": "A",
+        "output_number": 524,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 483,
+        "canonical": 524,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "A:1106::NAG",
+        "output_chain": "G",
+        "output_number": 2006,
+        "name": "NAG",
+        "source_chain": "A",
+        "source_author_number": 1106,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4680383205413818,
+    "deposited_distance_A": 1.468
+  },
+  {
+    "id": "covale7",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:489::ASN",
+        "output_chain": "A",
+        "output_number": 530,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 489,
+        "canonical": 530,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "I:1::NAG",
+        "output_chain": "G",
+        "output_number": 2030,
+        "name": "NAG",
+        "source_chain": "I",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4399234056472778,
+    "deposited_distance_A": 1.44
+  },
+  {
+    "id": "covale8",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "A:568::ASN",
+        "output_chain": "A",
+        "output_number": 609,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 568,
+        "canonical": 609,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "H:1::NAG",
+        "output_chain": "G",
+        "output_number": 2028,
+        "name": "NAG",
+        "source_chain": "H",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4946141242980957,
+    "deposited_distance_A": 1.495
+  },
+  {
+    "id": "covale9",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:30::ASN",
+        "output_chain": "D",
+        "output_number": 50,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 30,
+        "canonical": 50,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "P:1::NAG",
+        "output_chain": "G",
+        "output_number": 2046,
+        "name": "NAG",
+        "source_chain": "P",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4476089477539062,
+    "deposited_distance_A": 1.448
+  },
+  {
+    "id": "covale10",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:192::ASN",
+        "output_chain": "D",
+        "output_number": 212,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 192,
+        "canonical": 212,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "J:1::NAG",
+        "output_chain": "G",
+        "output_number": 2032,
+        "name": "NAG",
+        "source_chain": "J",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.448994517326355,
+    "deposited_distance_A": 1.449
+  },
+  {
+    "id": "covale11",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:249::ASN",
+        "output_chain": "D",
+        "output_number": 269,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 249,
+        "canonical": 269,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "K:1::NAG",
+        "output_chain": "G",
+        "output_number": 2034,
+        "name": "NAG",
+        "source_chain": "K",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4725795984268188,
+    "deposited_distance_A": 1.473
+  },
+  {
+    "id": "covale12",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:343::ASN",
+        "output_chain": "D",
+        "output_number": 363,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 343,
+        "canonical": 363,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "L:1::NAG",
+        "output_chain": "G",
+        "output_number": 2036,
+        "name": "NAG",
+        "source_chain": "L",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4636282920837402,
+    "deposited_distance_A": 1.464
+  },
+  {
+    "id": "covale13",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:386::ASN",
+        "output_chain": "D",
+        "output_number": 406,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 386,
+        "canonical": 406,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "M:1::NAG",
+        "output_chain": "G",
+        "output_number": 2038,
+        "name": "NAG",
+        "source_chain": "M",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4408855438232422,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale14",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:397::ASN",
+        "output_chain": "D",
+        "output_number": 417,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 397,
+        "canonical": 417,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "N:1::NAG",
+        "output_chain": "G",
+        "output_number": 2041,
+        "name": "NAG",
+        "source_chain": "N",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.437291145324707,
+    "deposited_distance_A": 1.437
+  },
+  {
+    "id": "covale15",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "B:461::ASN",
+        "output_chain": "D",
+        "output_number": 481,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 461,
+        "canonical": 481,
+        "polymer": true,
+        "atom": "ND2"
+      },
+      {
+        "source": "O:1::NAG",
+        "output_chain": "G",
+        "output_number": 2043,
+        "name": "NAG",
+        "source_chain": "O",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4461438655853271,
+    "deposited_distance_A": 1.446
+  },
+  {
+    "id": "covale16",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "C:1::NAG",
+        "output_chain": "G",
+        "output_number": 2010,
+        "name": "NAG",
+        "source_chain": "C",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "C:2::NAG",
+        "output_chain": "G",
+        "output_number": 2011,
+        "name": "NAG",
+        "source_chain": "C",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4422372579574585,
+    "deposited_distance_A": 1.442
+  },
+  {
+    "id": "covale17",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "C:2::NAG",
+        "output_chain": "G",
+        "output_number": 2011,
+        "name": "NAG",
+        "source_chain": "C",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "C:3::BMA",
+        "output_chain": "G",
+        "output_number": 2012,
+        "name": "BMA",
+        "source_chain": "C",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4376327991485596,
+    "deposited_distance_A": 1.438
+  },
+  {
+    "id": "covale18",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "D:1::NAG",
+        "output_chain": "G",
+        "output_number": 2013,
+        "name": "NAG",
+        "source_chain": "D",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "D:2::NAG",
+        "output_chain": "G",
+        "output_number": 2014,
+        "name": "NAG",
+        "source_chain": "D",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4429306983947754,
+    "deposited_distance_A": 1.443
+  },
+  {
+    "id": "covale19",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "D:2::NAG",
+        "output_chain": "G",
+        "output_number": 2014,
+        "name": "NAG",
+        "source_chain": "D",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "D:3::BMA",
+        "output_chain": "G",
+        "output_number": 2015,
+        "name": "BMA",
+        "source_chain": "D",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4430230855941772,
+    "deposited_distance_A": 1.443
+  },
+  {
+    "id": "covale20",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "D:3::BMA",
+        "output_chain": "G",
+        "output_number": 2015,
+        "name": "BMA",
+        "source_chain": "D",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O3"
+      },
+      {
+        "source": "D:4::MAN",
+        "output_chain": "G",
+        "output_number": 2016,
+        "name": "MAN",
+        "source_chain": "D",
+        "source_author_number": 4,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4566112756729126,
+    "deposited_distance_A": 1.457
+  },
+  {
+    "id": "covale21",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "E:1::NAG",
+        "output_chain": "G",
+        "output_number": 2017,
+        "name": "NAG",
+        "source_chain": "E",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "E:2::NAG",
+        "output_chain": "G",
+        "output_number": 2018,
+        "name": "NAG",
+        "source_chain": "E",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4384303092956543,
+    "deposited_distance_A": 1.438
+  },
+  {
+    "id": "covale22",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "E:2::NAG",
+        "output_chain": "G",
+        "output_number": 2018,
+        "name": "NAG",
+        "source_chain": "E",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "E:3::BMA",
+        "output_chain": "G",
+        "output_number": 2019,
+        "name": "BMA",
+        "source_chain": "E",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4432368278503418,
+    "deposited_distance_A": 1.443
+  },
+  {
+    "id": "covale23",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "F:1::NAG",
+        "output_chain": "G",
+        "output_number": 2020,
+        "name": "NAG",
+        "source_chain": "F",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "F:2::NAG",
+        "output_chain": "G",
+        "output_number": 2021,
+        "name": "NAG",
+        "source_chain": "F",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4410682916641235,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale24",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "G:1::NAG",
+        "output_chain": "G",
+        "output_number": 2022,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "G:2::NAG",
+        "output_chain": "G",
+        "output_number": 2023,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4414358139038086,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale25",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "G:2::NAG",
+        "output_chain": "G",
+        "output_number": 2023,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "G:3::BMA",
+        "output_chain": "G",
+        "output_number": 2024,
+        "name": "BMA",
+        "source_chain": "G",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4402825832366943,
+    "deposited_distance_A": 1.44
+  },
+  {
+    "id": "covale26",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "G:3::BMA",
+        "output_chain": "G",
+        "output_number": 2024,
+        "name": "BMA",
+        "source_chain": "G",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O6"
+      },
+      {
+        "source": "G:4::MAN",
+        "output_chain": "G",
+        "output_number": 2025,
+        "name": "MAN",
+        "source_chain": "G",
+        "source_author_number": 4,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4404319524765015,
+    "deposited_distance_A": 1.44
+  },
+  {
+    "id": "covale27",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "G:3::BMA",
+        "output_chain": "G",
+        "output_number": 2024,
+        "name": "BMA",
+        "source_chain": "G",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O3"
+      },
+      {
+        "source": "G:6::MAN",
+        "output_chain": "G",
+        "output_number": 2027,
+        "name": "MAN",
+        "source_chain": "G",
+        "source_author_number": 6,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4384552240371704,
+    "deposited_distance_A": 1.438
+  },
+  {
+    "id": "covale28",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "G:4::MAN",
+        "output_chain": "G",
+        "output_number": 2025,
+        "name": "MAN",
+        "source_chain": "G",
+        "source_author_number": 4,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O2"
+      },
+      {
+        "source": "G:5::NAG",
+        "output_chain": "G",
+        "output_number": 2026,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 5,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4413989782333374,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale29",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "H:1::NAG",
+        "output_chain": "G",
+        "output_number": 2028,
+        "name": "NAG",
+        "source_chain": "H",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "H:2::NAG",
+        "output_chain": "G",
+        "output_number": 2029,
+        "name": "NAG",
+        "source_chain": "H",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4393055438995361,
+    "deposited_distance_A": 1.439
+  },
+  {
+    "id": "covale30",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "I:1::NAG",
+        "output_chain": "G",
+        "output_number": 2030,
+        "name": "NAG",
+        "source_chain": "I",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "I:2::NAG",
+        "output_chain": "G",
+        "output_number": 2031,
+        "name": "NAG",
+        "source_chain": "I",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.441017746925354,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale31",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "J:1::NAG",
+        "output_chain": "G",
+        "output_number": 2032,
+        "name": "NAG",
+        "source_chain": "J",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "J:2::NAG",
+        "output_chain": "G",
+        "output_number": 2033,
+        "name": "NAG",
+        "source_chain": "J",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.440237045288086,
+    "deposited_distance_A": 1.44
+  },
+  {
+    "id": "covale32",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "K:1::NAG",
+        "output_chain": "G",
+        "output_number": 2034,
+        "name": "NAG",
+        "source_chain": "K",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "K:2::NAG",
+        "output_chain": "G",
+        "output_number": 2035,
+        "name": "NAG",
+        "source_chain": "K",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4412153959274292,
+    "deposited_distance_A": 1.441
+  },
+  {
+    "id": "covale33",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "L:1::NAG",
+        "output_chain": "G",
+        "output_number": 2036,
+        "name": "NAG",
+        "source_chain": "L",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "L:2::NAG",
+        "output_chain": "G",
+        "output_number": 2037,
+        "name": "NAG",
+        "source_chain": "L",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.438818097114563,
+    "deposited_distance_A": 1.439
+  },
+  {
+    "id": "covale34",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "M:1::NAG",
+        "output_chain": "G",
+        "output_number": 2038,
+        "name": "NAG",
+        "source_chain": "M",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "M:2::NAG",
+        "output_chain": "G",
+        "output_number": 2039,
+        "name": "NAG",
+        "source_chain": "M",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.437484860420227,
+    "deposited_distance_A": 1.437
+  },
+  {
+    "id": "covale35",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "M:2::NAG",
+        "output_chain": "G",
+        "output_number": 2039,
+        "name": "NAG",
+        "source_chain": "M",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "M:3::BMA",
+        "output_chain": "G",
+        "output_number": 2040,
+        "name": "BMA",
+        "source_chain": "M",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4379260540008545,
+    "deposited_distance_A": 1.438
+  },
+  {
+    "id": "covale36",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "N:1::NAG",
+        "output_chain": "G",
+        "output_number": 2041,
+        "name": "NAG",
+        "source_chain": "N",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "N:2::NAG",
+        "output_chain": "G",
+        "output_number": 2042,
+        "name": "NAG",
+        "source_chain": "N",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4462945461273193,
+    "deposited_distance_A": 1.446
+  },
+  {
+    "id": "covale37",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "O:1::NAG",
+        "output_chain": "G",
+        "output_number": 2043,
+        "name": "NAG",
+        "source_chain": "O",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "O:2::NAG",
+        "output_chain": "G",
+        "output_number": 2044,
+        "name": "NAG",
+        "source_chain": "O",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.443070411682129,
+    "deposited_distance_A": 1.443
+  },
+  {
+    "id": "covale38",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "O:2::NAG",
+        "output_chain": "G",
+        "output_number": 2044,
+        "name": "NAG",
+        "source_chain": "O",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "O:3::BMA",
+        "output_chain": "G",
+        "output_number": 2045,
+        "name": "BMA",
+        "source_chain": "O",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4380308389663696,
+    "deposited_distance_A": 1.438
+  },
+  {
+    "id": "covale39",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "P:1::NAG",
+        "output_chain": "G",
+        "output_number": 2046,
+        "name": "NAG",
+        "source_chain": "P",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "P:2::NAG",
+        "output_chain": "G",
+        "output_number": 2047,
+        "name": "NAG",
+        "source_chain": "P",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.4468119144439697,
+    "deposited_distance_A": 1.447
+  },
+  {
+    "id": "covale40",
+    "type": "covale",
+    "endpoints": [
+      {
+        "source": "P:2::NAG",
+        "output_chain": "G",
+        "output_number": 2047,
+        "name": "NAG",
+        "source_chain": "P",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "atom": "O4"
+      },
+      {
+        "source": "P:3::BMA",
+        "output_chain": "G",
+        "output_number": 2048,
+        "name": "BMA",
+        "source_chain": "P",
+        "source_author_number": 3,
+        "canonical": null,
+        "polymer": false,
+        "atom": "C1"
+      }
+    ],
+    "observed_distance_A": 1.439536213874817,
+    "deposited_distance_A": 1.44
+  },
+  {
+    "id": "metalc1",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:239::GLU",
+        "output_chain": "A",
+        "output_number": 280,
+        "name": "GLU",
+        "source_chain": "A",
+        "source_author_number": 239,
+        "canonical": 280,
+        "polymer": true,
+        "atom": "OE1"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.7758712768554688,
+    "deposited_distance_A": 2.776
+  },
+  {
+    "id": "metalc2",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:239::GLU",
+        "output_chain": "A",
+        "output_number": 280,
+        "name": "GLU",
+        "source_chain": "A",
+        "source_author_number": 239,
+        "canonical": 280,
+        "polymer": true,
+        "atom": "OE2"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.5361952781677246,
+    "deposited_distance_A": 2.536
+  },
+  {
+    "id": "metalc3",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:241::SER",
+        "output_chain": "A",
+        "output_number": 282,
+        "name": "SER",
+        "source_chain": "A",
+        "source_author_number": 241,
+        "canonical": 282,
+        "polymer": true,
+        "atom": "OG"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 1.904241919517517,
+    "deposited_distance_A": 1.904
+  },
+  {
+    "id": "metalc4",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:243::ASP",
+        "output_chain": "A",
+        "output_number": 284,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 243,
+        "canonical": 284,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 1.8850733041763306,
+    "deposited_distance_A": 1.885
+  },
+  {
+    "id": "metalc5",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:245::THR",
+        "output_chain": "A",
+        "output_number": 286,
+        "name": "THR",
+        "source_chain": "A",
+        "source_author_number": 245,
+        "canonical": 286,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.354328155517578,
+    "deposited_distance_A": 2.354
+  },
+  {
+    "id": "metalc6",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:247::ASP",
+        "output_chain": "A",
+        "output_number": 288,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 247,
+        "canonical": 288,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1101::CA",
+        "output_chain": "G",
+        "output_number": 2001,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1101,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.625185012817383,
+    "deposited_distance_A": 2.625
+  },
+  {
+    "id": "metalc7",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:293::ASP",
+        "output_chain": "A",
+        "output_number": 334,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 293,
+        "canonical": 334,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.5302329063415527,
+    "deposited_distance_A": 2.53
+  },
+  {
+    "id": "metalc8",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:295::ASN",
+        "output_chain": "A",
+        "output_number": 336,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 295,
+        "canonical": 336,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.27665114402771,
+    "deposited_distance_A": 2.277
+  },
+  {
+    "id": "metalc9",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:297::ASP",
+        "output_chain": "A",
+        "output_number": 338,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 297,
+        "canonical": 338,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.3591558933258057,
+    "deposited_distance_A": 2.359
+  },
+  {
+    "id": "metalc10",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:297::ASP",
+        "output_chain": "A",
+        "output_number": 338,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 297,
+        "canonical": 338,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 3.169846296310425,
+    "deposited_distance_A": 3.17
+  },
+  {
+    "id": "metalc11",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:299::LEU",
+        "output_chain": "A",
+        "output_number": 340,
+        "name": "LEU",
+        "source_chain": "A",
+        "source_author_number": 299,
+        "canonical": 340,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.2936904430389404,
+    "deposited_distance_A": 2.294
+  },
+  {
+    "id": "metalc12",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:301::ASP",
+        "output_chain": "A",
+        "output_number": 342,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 301,
+        "canonical": 342,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.284254312515259,
+    "deposited_distance_A": 2.284
+  },
+  {
+    "id": "metalc13",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:301::ASP",
+        "output_chain": "A",
+        "output_number": 342,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 301,
+        "canonical": 342,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "A:1102::CA",
+        "output_chain": "G",
+        "output_number": 2002,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1102,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.896080493927002,
+    "deposited_distance_A": 2.896
+  },
+  {
+    "id": "metalc14",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:360::ASP",
+        "output_chain": "A",
+        "output_number": 401,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 360,
+        "canonical": 401,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.5292224884033203,
+    "deposited_distance_A": 2.529
+  },
+  {
+    "id": "metalc15",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:362::ASP",
+        "output_chain": "A",
+        "output_number": 403,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 362,
+        "canonical": 403,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.016519546508789,
+    "deposited_distance_A": 2.017
+  },
+  {
+    "id": "metalc16",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:362::ASP",
+        "output_chain": "A",
+        "output_number": 403,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 362,
+        "canonical": 403,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 3.1851580142974854,
+    "deposited_distance_A": 3.185
+  },
+  {
+    "id": "metalc17",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:364::ASP",
+        "output_chain": "A",
+        "output_number": 405,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 364,
+        "canonical": 405,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.259721517562866,
+    "deposited_distance_A": 2.26
+  },
+  {
+    "id": "metalc18",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:364::ASP",
+        "output_chain": "A",
+        "output_number": 405,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 364,
+        "canonical": 405,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6936280727386475,
+    "deposited_distance_A": 2.694
+  },
+  {
+    "id": "metalc19",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:366::TYR",
+        "output_chain": "A",
+        "output_number": 407,
+        "name": "TYR",
+        "source_chain": "A",
+        "source_author_number": 366,
+        "canonical": 407,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.158466339111328,
+    "deposited_distance_A": 2.158
+  },
+  {
+    "id": "metalc20",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:368::ASP",
+        "output_chain": "A",
+        "output_number": 409,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 368,
+        "canonical": 409,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1103::CA",
+        "output_chain": "G",
+        "output_number": 2003,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1103,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.381836414337158,
+    "deposited_distance_A": 2.382
+  },
+  {
+    "id": "metalc21",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:424::ASP",
+        "output_chain": "A",
+        "output_number": 465,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 424,
+        "canonical": 465,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1104::CA",
+        "output_chain": "G",
+        "output_number": 2004,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1104,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.5943620204925537,
+    "deposited_distance_A": 2.594
+  },
+  {
+    "id": "metalc22",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:426::ASP",
+        "output_chain": "A",
+        "output_number": 467,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 426,
+        "canonical": 467,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1104::CA",
+        "output_chain": "G",
+        "output_number": 2004,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1104,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.4610002040863037,
+    "deposited_distance_A": 2.461
+  },
+  {
+    "id": "metalc23",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:428::ASN",
+        "output_chain": "A",
+        "output_number": 469,
+        "name": "ASN",
+        "source_chain": "A",
+        "source_author_number": 428,
+        "canonical": 469,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1104::CA",
+        "output_chain": "G",
+        "output_number": 2004,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1104,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 1.913832426071167,
+    "deposited_distance_A": 1.914
+  },
+  {
+    "id": "metalc24",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:430::TYR",
+        "output_chain": "A",
+        "output_number": 471,
+        "name": "TYR",
+        "source_chain": "A",
+        "source_author_number": 430,
+        "canonical": 471,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "A:1104::CA",
+        "output_chain": "G",
+        "output_number": 2004,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1104,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.659747838973999,
+    "deposited_distance_A": 2.66
+  },
+  {
+    "id": "metalc25",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:432::ASP",
+        "output_chain": "A",
+        "output_number": 473,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 432,
+        "canonical": 473,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1104::CA",
+        "output_chain": "G",
+        "output_number": 2004,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1104,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.605034351348877,
+    "deposited_distance_A": 2.605
+  },
+  {
+    "id": "metalc26",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:607::ASP",
+        "output_chain": "A",
+        "output_number": 648,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 607,
+        "canonical": 648,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "A:1105::CA",
+        "output_chain": "G",
+        "output_number": 2005,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1105,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6590423583984375,
+    "deposited_distance_A": 2.659
+  },
+  {
+    "id": "metalc27",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:609::ILE",
+        "output_chain": "A",
+        "output_number": 650,
+        "name": "ILE",
+        "source_chain": "A",
+        "source_author_number": 609,
+        "canonical": 650,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "A:1105::CA",
+        "output_chain": "G",
+        "output_number": 2005,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1105,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6606099605560303,
+    "deposited_distance_A": 2.661
+  },
+  {
+    "id": "metalc28",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:644::GLU",
+        "output_chain": "A",
+        "output_number": 685,
+        "name": "GLU",
+        "source_chain": "A",
+        "source_author_number": 644,
+        "canonical": 685,
+        "polymer": true,
+        "atom": "OE1"
+      },
+      {
+        "source": "A:1105::CA",
+        "output_chain": "G",
+        "output_number": 2005,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1105,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.872237205505371,
+    "deposited_distance_A": 2.872
+  },
+  {
+    "id": "metalc29",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "A:644::GLU",
+        "output_chain": "A",
+        "output_number": 685,
+        "name": "GLU",
+        "source_chain": "A",
+        "source_author_number": 644,
+        "canonical": 685,
+        "polymer": true,
+        "atom": "OE2"
+      },
+      {
+        "source": "A:1105::CA",
+        "output_chain": "G",
+        "output_number": 2005,
+        "name": "CA",
+        "source_chain": "A",
+        "source_author_number": 1105,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6808955669403076,
+    "deposited_distance_A": 2.681
+  },
+  {
+    "id": "metalc30",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:132::SER",
+        "output_chain": "D",
+        "output_number": 152,
+        "name": "SER",
+        "source_chain": "B",
+        "source_author_number": 132,
+        "canonical": 152,
+        "polymer": true,
+        "atom": "OG"
+      },
+      {
+        "source": "B:1001::MG",
+        "output_chain": "G",
+        "output_number": 2007,
+        "name": "MG",
+        "source_chain": "B",
+        "source_author_number": 1001,
+        "canonical": null,
+        "polymer": false,
+        "atom": "MG"
+      }
+    ],
+    "observed_distance_A": 2.655322790145874,
+    "deposited_distance_A": 2.655
+  },
+  {
+    "id": "metalc31",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:137::ASP",
+        "output_chain": "D",
+        "output_number": 157,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 137,
+        "canonical": 157,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "B:1002::CA",
+        "output_chain": "G",
+        "output_number": 2008,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1002,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6605021953582764,
+    "deposited_distance_A": 2.661
+  },
+  {
+    "id": "metalc32",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:137::ASP",
+        "output_chain": "D",
+        "output_number": 157,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 137,
+        "canonical": 157,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "B:1002::CA",
+        "output_chain": "G",
+        "output_number": 2008,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1002,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 3.052828550338745,
+    "deposited_distance_A": 3.053
+  },
+  {
+    "id": "metalc33",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:138::ASP",
+        "output_chain": "D",
+        "output_number": 158,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 138,
+        "canonical": 158,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "B:1002::CA",
+        "output_chain": "G",
+        "output_number": 2008,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1002,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 3.0509743690490723,
+    "deposited_distance_A": 3.051
+  },
+  {
+    "id": "metalc34",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:224::ASN",
+        "output_chain": "D",
+        "output_number": 244,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 224,
+        "canonical": 244,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.3031861782073975,
+    "deposited_distance_A": 2.303
+  },
+  {
+    "id": "metalc35",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:226::ASP",
+        "output_chain": "D",
+        "output_number": 246,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 226,
+        "canonical": 246,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 3.0540904998779297,
+    "deposited_distance_A": 3.054
+  },
+  {
+    "id": "metalc36",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:226::ASP",
+        "output_chain": "D",
+        "output_number": 246,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 226,
+        "canonical": 246,
+        "polymer": true,
+        "atom": "OD1"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.0109493732452393,
+    "deposited_distance_A": 2.011
+  },
+  {
+    "id": "metalc37",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:226::ASP",
+        "output_chain": "D",
+        "output_number": 246,
+        "name": "ASP",
+        "source_chain": "B",
+        "source_author_number": 226,
+        "canonical": 246,
+        "polymer": true,
+        "atom": "OD2"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.6180951595306396,
+    "deposited_distance_A": 2.618
+  },
+  {
+    "id": "metalc38",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:228::PRO",
+        "output_chain": "D",
+        "output_number": 248,
+        "name": "PRO",
+        "source_chain": "B",
+        "source_author_number": 228,
+        "canonical": 248,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.084888219833374,
+    "deposited_distance_A": 2.085
+  },
+  {
+    "id": "metalc39",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:229::GLU",
+        "output_chain": "D",
+        "output_number": 249,
+        "name": "GLU",
+        "source_chain": "B",
+        "source_author_number": 229,
+        "canonical": 249,
+        "polymer": true,
+        "atom": "OE1"
+      },
+      {
+        "source": "B:1001::MG",
+        "output_chain": "G",
+        "output_number": 2007,
+        "name": "MG",
+        "source_chain": "B",
+        "source_author_number": 1001,
+        "canonical": null,
+        "polymer": false,
+        "atom": "MG"
+      }
+    ],
+    "observed_distance_A": 2.5509066581726074,
+    "deposited_distance_A": 2.551
+  },
+  {
+    "id": "metalc40",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:229::GLU",
+        "output_chain": "D",
+        "output_number": 249,
+        "name": "GLU",
+        "source_chain": "B",
+        "source_author_number": 229,
+        "canonical": 249,
+        "polymer": true,
+        "atom": "OE2"
+      },
+      {
+        "source": "B:1003::CA",
+        "output_chain": "G",
+        "output_number": 2009,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1003,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.095366954803467,
+    "deposited_distance_A": 2.095
+  },
+  {
+    "id": "metalc41",
+    "type": "metalc",
+    "endpoints": [
+      {
+        "source": "B:342::ALA",
+        "output_chain": "D",
+        "output_number": 362,
+        "name": "ALA",
+        "source_chain": "B",
+        "source_author_number": 342,
+        "canonical": 362,
+        "polymer": true,
+        "atom": "O"
+      },
+      {
+        "source": "B:1002::CA",
+        "output_chain": "G",
+        "output_number": 2008,
+        "name": "CA",
+        "source_chain": "B",
+        "source_author_number": 1002,
+        "canonical": null,
+        "polymer": false,
+        "atom": "CA"
+      }
+    ],
+    "observed_distance_A": 2.8832268714904785,
+    "deposited_distance_A": 2.883
+  }
+]

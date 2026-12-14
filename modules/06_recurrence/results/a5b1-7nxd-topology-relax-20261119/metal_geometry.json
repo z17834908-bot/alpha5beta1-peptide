@@ -1,0 +1,740 @@
+[
+  {
+    "id": "metalc1",
+    "type": "metalc",
+    "ends": [
+      [
+        280,
+        "OE1"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.7758712768554688,
+    "initial_A": 2.7758712768554688,
+    "final_A": 2.7758712768554688,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc2",
+    "type": "metalc",
+    "ends": [
+      [
+        280,
+        "OE2"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.5361952781677246,
+    "initial_A": 2.5361952781677246,
+    "final_A": 2.5361952781677246,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc3",
+    "type": "metalc",
+    "ends": [
+      [
+        282,
+        "OG"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 1.904241919517517,
+    "initial_A": 1.904241919517517,
+    "final_A": 1.904241919517517,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc4",
+    "type": "metalc",
+    "ends": [
+      [
+        284,
+        "OD2"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 1.8850733041763306,
+    "initial_A": 1.8850733041763306,
+    "final_A": 1.8850733041763306,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc5",
+    "type": "metalc",
+    "ends": [
+      [
+        286,
+        "O"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.354328155517578,
+    "initial_A": 2.354328155517578,
+    "final_A": 2.354328155517578,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc6",
+    "type": "metalc",
+    "ends": [
+      [
+        288,
+        "OD1"
+      ],
+      [
+        3001,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.625185012817383,
+    "initial_A": 2.625185012817383,
+    "final_A": 2.625185012817383,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc7",
+    "type": "metalc",
+    "ends": [
+      [
+        334,
+        "OD1"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.5302329063415527,
+    "initial_A": 2.5302329063415527,
+    "final_A": 2.5302329063415527,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc8",
+    "type": "metalc",
+    "ends": [
+      [
+        336,
+        "OD1"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.27665114402771,
+    "initial_A": 2.27665114402771,
+    "final_A": 2.27665114402771,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc9",
+    "type": "metalc",
+    "ends": [
+      [
+        338,
+        "OD1"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.3591558933258057,
+    "initial_A": 2.3591558933258057,
+    "final_A": 2.3591558933258057,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc10",
+    "type": "metalc",
+    "ends": [
+      [
+        338,
+        "OD2"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 3.169846296310425,
+    "initial_A": 3.169846296310425,
+    "final_A": 3.169846296310425,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc11",
+    "type": "metalc",
+    "ends": [
+      [
+        340,
+        "O"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.2936904430389404,
+    "initial_A": 2.2936904430389404,
+    "final_A": 2.2936904430389404,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc12",
+    "type": "metalc",
+    "ends": [
+      [
+        342,
+        "OD1"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.284254312515259,
+    "initial_A": 2.284254312515259,
+    "final_A": 2.284254312515259,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc13",
+    "type": "metalc",
+    "ends": [
+      [
+        342,
+        "OD2"
+      ],
+      [
+        3002,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.896080493927002,
+    "initial_A": 2.896080493927002,
+    "final_A": 2.896080493927002,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc14",
+    "type": "metalc",
+    "ends": [
+      [
+        401,
+        "OD1"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.5292224884033203,
+    "initial_A": 2.5292224884033203,
+    "final_A": 2.5292224884033203,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc15",
+    "type": "metalc",
+    "ends": [
+      [
+        403,
+        "OD1"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.016519546508789,
+    "initial_A": 2.016519546508789,
+    "final_A": 2.016519546508789,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc16",
+    "type": "metalc",
+    "ends": [
+      [
+        403,
+        "OD2"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 3.1851580142974854,
+    "initial_A": 3.1851580142974854,
+    "final_A": 3.1851580142974854,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc17",
+    "type": "metalc",
+    "ends": [
+      [
+        405,
+        "OD1"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.259721517562866,
+    "initial_A": 2.259721517562866,
+    "final_A": 2.259721517562866,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc18",
+    "type": "metalc",
+    "ends": [
+      [
+        405,
+        "OD2"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6936280727386475,
+    "initial_A": 2.6936280727386475,
+    "final_A": 2.6936280727386475,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc19",
+    "type": "metalc",
+    "ends": [
+      [
+        407,
+        "O"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.158466339111328,
+    "initial_A": 2.158466339111328,
+    "final_A": 2.158466339111328,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc20",
+    "type": "metalc",
+    "ends": [
+      [
+        409,
+        "OD1"
+      ],
+      [
+        3003,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.381836414337158,
+    "initial_A": 2.381836414337158,
+    "final_A": 2.381836414337158,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc21",
+    "type": "metalc",
+    "ends": [
+      [
+        465,
+        "OD1"
+      ],
+      [
+        3004,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.5943620204925537,
+    "initial_A": 2.5943620204925537,
+    "final_A": 2.5943620204925537,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc22",
+    "type": "metalc",
+    "ends": [
+      [
+        467,
+        "OD1"
+      ],
+      [
+        3004,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.4610002040863037,
+    "initial_A": 2.4610002040863037,
+    "final_A": 2.4610002040863037,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc23",
+    "type": "metalc",
+    "ends": [
+      [
+        469,
+        "OD1"
+      ],
+      [
+        3004,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 1.913832426071167,
+    "initial_A": 1.913832426071167,
+    "final_A": 1.913832426071167,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc24",
+    "type": "metalc",
+    "ends": [
+      [
+        471,
+        "O"
+      ],
+      [
+        3004,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.659747838973999,
+    "initial_A": 2.659747838973999,
+    "final_A": 2.659747838973999,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc25",
+    "type": "metalc",
+    "ends": [
+      [
+        473,
+        "OD1"
+      ],
+      [
+        3004,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.605034351348877,
+    "initial_A": 2.605034351348877,
+    "final_A": 2.605034351348877,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc26",
+    "type": "metalc",
+    "ends": [
+      [
+        648,
+        "OD1"
+      ],
+      [
+        3005,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6590423583984375,
+    "initial_A": 2.6590423583984375,
+    "final_A": 2.6590423583984375,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc27",
+    "type": "metalc",
+    "ends": [
+      [
+        650,
+        "O"
+      ],
+      [
+        3005,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6606099605560303,
+    "initial_A": 2.6606099605560303,
+    "final_A": 2.6606099605560303,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc28",
+    "type": "metalc",
+    "ends": [
+      [
+        685,
+        "OE1"
+      ],
+      [
+        3005,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.872237205505371,
+    "initial_A": 2.872237205505371,
+    "final_A": 2.872237205505371,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc29",
+    "type": "metalc",
+    "ends": [
+      [
+        685,
+        "OE2"
+      ],
+      [
+        3005,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6808955669403076,
+    "initial_A": 2.6808955669403076,
+    "final_A": 2.6808955669403076,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc30",
+    "type": "metalc",
+    "ends": [
+      [
+        1152,
+        "OG"
+      ],
+      [
+        3007,
+        "MG+2"
+      ]
+    ],
+    "observed_distance_A": 2.655322790145874,
+    "initial_A": 2.655322790145874,
+    "final_A": 2.655322790145874,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc31",
+    "type": "metalc",
+    "ends": [
+      [
+        1157,
+        "OD1"
+      ],
+      [
+        3008,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6605021953582764,
+    "initial_A": 2.6605021953582764,
+    "final_A": 2.6605021953582764,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc32",
+    "type": "metalc",
+    "ends": [
+      [
+        1157,
+        "OD2"
+      ],
+      [
+        3008,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 3.052828550338745,
+    "initial_A": 3.052828550338745,
+    "final_A": 3.052828550338745,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc33",
+    "type": "metalc",
+    "ends": [
+      [
+        1158,
+        "OD1"
+      ],
+      [
+        3008,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 3.0509743690490723,
+    "initial_A": 3.0509743690490723,
+    "final_A": 3.0509743690490723,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc34",
+    "type": "metalc",
+    "ends": [
+      [
+        1244,
+        "OD1"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.3031861782073975,
+    "initial_A": 2.3031861782073975,
+    "final_A": 2.3031861782073975,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc35",
+    "type": "metalc",
+    "ends": [
+      [
+        1246,
+        "O"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 3.0540904998779297,
+    "initial_A": 3.0540904998779297,
+    "final_A": 3.0540904998779297,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc36",
+    "type": "metalc",
+    "ends": [
+      [
+        1246,
+        "OD1"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.0109493732452393,
+    "initial_A": 2.0109493732452393,
+    "final_A": 2.0109493732452393,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc37",
+    "type": "metalc",
+    "ends": [
+      [
+        1246,
+        "OD2"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.6180951595306396,
+    "initial_A": 2.6180951595306396,
+    "final_A": 2.6180951595306396,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc38",
+    "type": "metalc",
+    "ends": [
+      [
+        1248,
+        "O"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.084888219833374,
+    "initial_A": 2.084888219833374,
+    "final_A": 2.084888219833374,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc39",
+    "type": "metalc",
+    "ends": [
+      [
+        1249,
+        "OE1"
+      ],
+      [
+        3007,
+        "MG+2"
+      ]
+    ],
+    "observed_distance_A": 2.5509066581726074,
+    "initial_A": 2.5509066581726074,
+    "final_A": 2.5509066581726074,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc40",
+    "type": "metalc",
+    "ends": [
+      [
+        1249,
+        "OE2"
+      ],
+      [
+        3009,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.095366954803467,
+    "initial_A": 2.095366954803467,
+    "final_A": 2.095366954803467,
+    "change_A": 0.0
+  },
+  {
+    "id": "metalc41",
+    "type": "metalc",
+    "ends": [
+      [
+        1362,
+        "O"
+      ],
+      [
+        3008,
+        "CA+2"
+      ]
+    ],
+    "observed_distance_A": 2.8832268714904785,
+    "initial_A": 2.8832268714904785,
+    "final_A": 2.8832268714904785,
+    "change_A": 0.0
+  }
+]

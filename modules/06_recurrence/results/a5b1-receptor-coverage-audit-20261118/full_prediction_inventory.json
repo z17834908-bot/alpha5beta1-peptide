@@ -1,0 +1,54 @@
+[
+  {
+    "path": "/mnt/e/生物信息学/α5β1_完整三链验证_核心代码_20261113/results/compact-cuda_async-v3-full/a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+    "sha256": "72f576493288fec0307f0069d7a7c9dc6ac9d71b7b0165187fcadf84848ef080",
+    "chains": [
+      {
+        "role": "a5",
+        "count": 954,
+        "range": [
+          42,
+          995
+        ],
+        "mean_CA_plddt": 84.1133962264151
+      },
+      {
+        "role": "b1",
+        "count": 708,
+        "range": [
+          21,
+          728
+        ],
+        "mean_CA_plddt": 75.11703389830508
+      }
+    ],
+    "selected_for_conditional_context": true,
+    "caveat": "No glycans/ions/membrane; prior full-system reference validation failed; no claim of validated interdomain arrangement."
+  },
+  {
+    "path": "/mnt/e/生物信息学/α5β1_完整三链验证_核心代码_20261113/results/compact-cuda_async-v3-full-seed20261113/a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+    "sha256": "505f081a8b5ed350d39ee4b4abf3f426a38f05563001dbecd8271a73484b1b93",
+    "chains": [
+      {
+        "role": "a5",
+        "count": 954,
+        "range": [
+          42,
+          995
+        ],
+        "mean_CA_plddt": 24.931268343815514
+      },
+      {
+        "role": "b1",
+        "count": 708,
+        "range": [
+          21,
+          728
+        ],
+        "mean_CA_plddt": 35.07625706214689
+      }
+    ],
+    "selected_for_conditional_context": false,
+    "caveat": "No glycans/ions/membrane; prior full-system reference validation failed; no claim of validated interdomain arrangement."
+  }
+]

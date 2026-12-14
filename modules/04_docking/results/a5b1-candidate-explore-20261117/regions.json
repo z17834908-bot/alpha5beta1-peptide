@@ -1,0 +1,662 @@
+[
+  {
+    "name": "alpha5_glycan",
+    "center": [
+      -10.645000457763672,
+      -19.56800079345703,
+      -7.896999835968018
+    ],
+    "source_chain": "A",
+    "source_residue": 141,
+    "receptor_residue": 141,
+    "outward_normal": [
+      -0.588734879587666,
+      -0.3712064394854766,
+      0.7180508483675871
+    ],
+    "nearby_residues": [
+      {
+        "native_chain": "A",
+        "native_number": 26,
+        "new_number": 26,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 27,
+        "new_number": 27,
+        "name": "ARG"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 28,
+        "new_number": 28,
+        "name": "PRO"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 29,
+        "new_number": 29,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 30,
+        "new_number": 30,
+        "name": "THR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 31,
+        "new_number": 31,
+        "name": "ASP"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 32,
+        "new_number": 32,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 33,
+        "new_number": 33,
+        "name": "VAL"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 34,
+        "new_number": 34,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 36,
+        "new_number": 36,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 57,
+        "new_number": 57,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 59,
+        "new_number": 59,
+        "name": "PRO"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 70,
+        "new_number": 70,
+        "name": "ILE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 72,
+        "new_number": 72,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 108,
+        "new_number": 108,
+        "name": "HIS"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 109,
+        "new_number": 109,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 110,
+        "new_number": 110,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 111,
+        "new_number": 111,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 112,
+        "new_number": 112,
+        "name": "ILE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 138,
+        "new_number": 138,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 139,
+        "new_number": 139,
+        "name": "THR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 140,
+        "new_number": 140,
+        "name": "ASP"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 141,
+        "new_number": 141,
+        "name": "ASN"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 142,
+        "new_number": 142,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 143,
+        "new_number": 143,
+        "name": "THR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 144,
+        "new_number": 144,
+        "name": "ARG"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 145,
+        "new_number": 145,
+        "name": "ILE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 520,
+        "new_number": 3005,
+        "name": "NAG"
+      }
+    ]
+  },
+  {
+    "name": "beta1_glycan",
+    "center": [
+      41.520999908447266,
+      -7.323999881744385,
+      -65.4990005493164
+    ],
+    "source_chain": "B",
+    "source_residue": 386,
+    "receptor_residue": 1386,
+    "outward_normal": [
+      0.7041178846828453,
+      -0.08221766100013672,
+      -0.7053072101498907
+    ],
+    "nearby_residues": [
+      {
+        "native_chain": "B",
+        "native_number": 377,
+        "new_number": 1377,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 378,
+        "new_number": 1378,
+        "name": "LYS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 379,
+        "new_number": 1379,
+        "name": "SER"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 380,
+        "new_number": 1380,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 381,
+        "new_number": 1381,
+        "name": "CYS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 382,
+        "new_number": 1382,
+        "name": "LYS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 383,
+        "new_number": 1383,
+        "name": "ASN"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 384,
+        "new_number": 1384,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 385,
+        "new_number": 1385,
+        "name": "VAL"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 386,
+        "new_number": 1386,
+        "name": "ASN"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 387,
+        "new_number": 1387,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 388,
+        "new_number": 1388,
+        "name": "THR"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 389,
+        "new_number": 1389,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 391,
+        "new_number": 1391,
+        "name": "ASN"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 392,
+        "new_number": 1392,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 394,
+        "new_number": 1394,
+        "name": "LYS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 395,
+        "new_number": 1395,
+        "name": "CYS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 404,
+        "new_number": 1404,
+        "name": "VAL"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 405,
+        "new_number": 1405,
+        "name": "GLN"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 406,
+        "new_number": 1406,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 407,
+        "new_number": 1407,
+        "name": "GLU"
+      },
+      {
+        "native_chain": "I",
+        "native_number": 1,
+        "new_number": 3029,
+        "name": "NAG"
+      },
+      {
+        "native_chain": "I",
+        "native_number": 2,
+        "new_number": 3030,
+        "name": "NAG"
+      }
+    ]
+  },
+  {
+    "name": "head_interface",
+    "center": [
+      23.44300079345703,
+      3.1530001163482666,
+      -21.67300033569336
+    ],
+    "source_chain": "A",
+    "source_residue": 227,
+    "receptor_residue": 227,
+    "outward_normal": [
+      0.4748731549025604,
+      0.36046327724696453,
+      0.8028460079674477
+    ],
+    "nearby_residues": [
+      {
+        "native_chain": "A",
+        "native_number": 158,
+        "new_number": 158,
+        "name": "ALA"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 159,
+        "new_number": 159,
+        "name": "ALA"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 160,
+        "new_number": 160,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 163,
+        "new_number": 163,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 182,
+        "new_number": 182,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 183,
+        "new_number": 183,
+        "name": "PRO"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 184,
+        "new_number": 184,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 185,
+        "new_number": 185,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 186,
+        "new_number": 186,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 187,
+        "new_number": 187,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 188,
+        "new_number": 188,
+        "name": "TRP"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 189,
+        "new_number": 189,
+        "name": "GLN"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 190,
+        "new_number": 190,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 191,
+        "new_number": 191,
+        "name": "GLN"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 220,
+        "new_number": 220,
+        "name": "ARG"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 221,
+        "new_number": 221,
+        "name": "GLN"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 222,
+        "new_number": 222,
+        "name": "ALA"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 223,
+        "new_number": 223,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 224,
+        "new_number": 224,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 225,
+        "new_number": 225,
+        "name": "ILE"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 226,
+        "new_number": 226,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 227,
+        "new_number": 227,
+        "name": "ASP"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 228,
+        "new_number": 228,
+        "name": "ASP"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 229,
+        "new_number": 229,
+        "name": "SER"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 230,
+        "new_number": 230,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 231,
+        "new_number": 231,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 232,
+        "new_number": 232,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 252,
+        "new_number": 252,
+        "name": "VAL"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 253,
+        "new_number": 253,
+        "name": "PRO"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 254,
+        "new_number": 254,
+        "name": "LYS"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 255,
+        "new_number": 255,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 256,
+        "new_number": 256,
+        "name": "ASN"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 257,
+        "new_number": 257,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 258,
+        "new_number": 258,
+        "name": "THR"
+      },
+      {
+        "native_chain": "A",
+        "native_number": 261,
+        "new_number": 261,
+        "name": "TYR"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 225,
+        "new_number": 1225,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 226,
+        "new_number": 1226,
+        "name": "ASP"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 227,
+        "new_number": 1227,
+        "name": "SER"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 228,
+        "new_number": 1228,
+        "name": "PRO"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 260,
+        "new_number": 1260,
+        "name": "ALA"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 261,
+        "new_number": 1261,
+        "name": "GLY"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 262,
+        "new_number": 1262,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 263,
+        "new_number": 1263,
+        "name": "HIS"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 270,
+        "new_number": 1270,
+        "name": "LEU"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 320,
+        "new_number": 1320,
+        "name": "GLU"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 321,
+        "new_number": 1321,
+        "name": "PHE"
+      },
+      {
+        "native_chain": "B",
+        "native_number": 324,
+        "new_number": 1324,
+        "name": "VAL"
+      },
+      {
+        "native_chain": "D",
+        "native_number": 1,
+        "new_number": 3012,
+        "name": "NAG"
+      },
+      {
+        "native_chain": "D",
+        "native_number": 2,
+        "new_number": 3013,
+        "name": "NAG"
+      },
+      {
+        "native_chain": "D",
+        "native_number": 5,
+        "new_number": 3016,
+        "name": "MAN"
+      }
+    ]
+  }
+]

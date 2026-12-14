@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "control": "acceptable_initial",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/starting_poses/repair_033_1.pdb",
+      "source_sha256": "3e7f5c35fb2ab344d4bd0395d5864e526a030e03bbfccb45dfdca7b1ba649168",
+      "all_metric_fields_match": true
+    },
+    {
+      "control": "unacceptable_local",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_068_2_OD2/run/3_flexref/flexref_1.pdb",
+      "source_sha256": "5c4d6b2a96ae0543f4f04831b8a04132c16fc0aa06e4ad23a50dcc024d5a2992",
+      "all_metric_fields_match": true
+    }
+  ],
+  "passed": true,
+  "new_CNS_executions": 0,
+  "purpose": "Check copied metric formula against existing cached pass and fail controls"
+}

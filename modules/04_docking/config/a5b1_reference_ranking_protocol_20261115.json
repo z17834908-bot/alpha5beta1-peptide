@@ -1,0 +1,45 @@
+{
+  "id": "4WK2_GRGDSP_frozen_EM_reference_v1",
+  "date": "2026-11-15",
+  "freeze_before": "Downloading or reading 4WK2 atom coordinates, generating starts, scoring, refinement or native evaluation",
+  "prior_exposure": {
+    "3VI4": "training/design reference, including native coordinates and scores",
+    "4WK0": "resolved geometry already inspected during design, not held out",
+    "4WK2": "no prior local coordinate or docking record found; paper and calcium-depleted condition known",
+    "independence_limit": "same paper, related construct and RGD mechanism; prospective condition transfer, not a diverse blind benchmark"
+  },
+  "source": "https://files.rcsb.org/download/4WK2.cif",
+  "chemical_identity_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4273411/",
+  "ligand": "GRGDSP",
+  "chemistry": "full linear standard-L peptide, trans bonds, charged N and C termini (explicit modelling assumption; no terminal capping reported in main paper)",
+  "experimental_core": {"sequence": "RGD", "model_residue_ids": [2, 3, 4]},
+  "receptor": "all resolved alpha5/beta1 protein, attached covalent glycans and deposited Ca/Mg; exclude waters and other molecules; no missing receptor residue reconstruction",
+  "receptor_numbering": "alpha5 auth numbering, beta1 auth numbering +1000, hetero residues from 3001; never force the 3VI4 metal count",
+  "mechanism_prior": "alpha5 Asp227 and beta1 MIDAS Mg; beta1 Ser132, Ser134 and Glu229 oxygen exclusion frame",
+  "regional_prior_residues": [159,186,187,189,221,222,223,224,227,1132,1133,1134,1223,1224,1225,1226,1227,1229],
+  "starting_shapes": {"count":16,"generator":"sequence and generic torsions only; same generic torsion mixture as prior RGDNP generator","seed":20261115,"maximum_attempts":500},
+  "placement": {
+    "Mg_radius_A":2.1,"Arg_to_alpha5Asp_O_radius_A":3.2,
+    "Mg_sphere_directions":42,"Arg_circle_samples":24,"axis_twists":24,
+    "Asp_oxygen_choices":["OD1","OD2"],"Arg_choices":["NH1","NH2"],"receptor_Asp_choices":["OD1","OD2"],
+    "other_Asp_O_Mg_min_A":3.0,"other_peptide_O_Mg_min_A":2.8,"near_O_to_receptor_frame_min_A":2.2,
+    "receptor_heavy_overlap_min_A":1.6,
+    "heuristic":"20*sum(max(2.4-nearest_receptor_heavy_distance,0)^2)-count(peptide_heavy_atoms_within_4.5A)",
+    "maximum_stored_per_shape":1024,"maximum_exported_per_shape":4,"pose_core_separation_A":1.5,"maximum_exports":64,
+    "no_native_peptide_coordinates_in_generation_or_selection":true
+  },
+  "scores": {
+    "preselection": {"w_vdw":1.0,"w_elec":0.2,"w_desolv":1.0,"w_air":0.1,"w_bsa":0.0},
+    "local_branch_selection": {"w_vdw":1.0,"w_elec":0.2,"w_desolv":1.0,"w_air":0.1,"w_bsa":0.0},
+    "final_ranking": {"w_vdw":1.0,"w_elec":0.2,"w_desolv":1.0,"w_air":0.1,"w_bsa":0.0},
+    "source":"installed HADDOCK3 emref complete five-term defaults, verified before scoring",
+    "score_is_not_affinity":true,"weights_do_not_change_minimization_electrostatic_force":true
+  },
+  "selection": "minimum EM score over both oxygen branches for each pose; score ascending then filename; take four whose intrinsic RGD N/CA/C/O shapes differ by >=0.5 A; refine both branches, select minimum EM score then branch, rank by score then filename",
+  "calculation": {"maximum_topology_jobs":1,"maximum_scores":128,"complex_scoring_minimization_steps":0,"retained_unbound_component_minimization_steps":100,"maximum_refinements":8,"local_minimization_steps":200,"MD_steps":0,"maximum_concurrent_CPU_jobs":4,"score_batch_seconds":900,"refine_batch_seconds":480,"per_score_seconds":90,"per_refine_seconds":180},
+  "soft_geometry": {"contact_O_Mg_A":[1.8,2.4],"other_Asp_O_Mg_min_A":3.0,"all_other_peptide_O_Mg_min_A":2.8,"contact_O_to_receptor_frame_min_A":2.2,"force_scale":1000,"both_equivalent_branches":true,"not_a_general_metal_forcefield":true},
+  "evaluation": {"fit":"receptor protein CA within 12 A of resolved native core, mapped only after score selection frozen","backbone_RMSD_max_A":2.5,"native_contact_heavy_cutoff_A":5.0,"contact_recall_min":0.5,"severe_overlap_below_A":1.6,"receptor_CA_RMSD_max_A":1.0,"all_deposited_metal_displacements_max_A":0.5,"full_atoms_chirality_trans_Pro_ring_and_receptor_context_required":true,"Asp_Mg_exploratory_window_A":[1.6,3.0],"report_all_soft_geometry_violations_separately":true},
+  "success": "top1 must pass original structural, complete-chemistry/context and exploratory Asp-Mg gates; also report selected-top4 coverage. This one reference cannot validate non-RGD candidates or Gal3 mimicry.",
+  "stop": "One fixed grid, one scoring batch and at most eight local refinements. Stop without changing weights, grid, seed, conformers or thresholds on lack of four distinct shapes, invalid topology, execution failure or failed final top1. No rescue round or switch to 4WK0 after viewing results.",
+  "candidate_runs":0,"candidate_ranking_approved":false,"old_results_recomputed":false
+}

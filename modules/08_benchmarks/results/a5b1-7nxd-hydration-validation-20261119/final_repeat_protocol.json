@@ -1,0 +1,5 @@
+{
+  "seeds": [75161,75169,75181],
+  "quota": 6,
+  "design": "After the six-pose shortlist passed its first three matched control seeds, lock it without changes and repeat on three unused seeds for GRGDSP, GRGESP and structural control RGDNP. Keep the same published structural and paired criteria, no refitting to either potency or pose outcomes. These are independent random starts on the same sequences, not new experimental labels."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "a5b1_paired_psi_perturbation_v1",
+  "frozen_UTC": "2026-11-18T02:35:15.653507+00:00",
+  "scope": "Local basin diagnosis of selected prior winners; not new all-nine ranking, independent validation, MD or binding proof.",
+  "rationale": "Archive: median internal backbone change 0.432 A; only 6/458 cross-shape pairs pass RMSD. Sugar-biased placement remains a separate unresolved limitation.",
+  "chemistry": {
+    "assumption": true,
+    "stereochemistry": "standard L; Gly achiral",
+    "form": "linear",
+    "Cys": "reduced SH; no S-S bonds",
+    "N_terminus": "NH3+",
+    "C_terminus": "COO-",
+    "Asp_Glu": "negative",
+    "Lys_Arg": "positive",
+    "His": "neutral NE2-protonated HISE",
+    "pH": "nominal near-neutral model, not a pKa calculation"
+  },
+  "receptor": "unchanged archived 4WK2 head PDB/PSF; sugars and 6Ca+1Mg fixed",
+  "selection": "Per candidate and each of four original shapes: prior contact-qualified lowest score across regions; tie by job ID. Freeze all 36 parents before generation.",
+  "variants": [
+    {
+      "label": "control",
+      "pivot": 0,
+      "degrees": 0
+    },
+    {
+      "label": "psi5_p60",
+      "pivot": 5,
+      "degrees": 60
+    },
+    {
+      "label": "psi5_m60",
+      "pivot": 5,
+      "degrees": -60
+    },
+    {
+      "label": "psi10_p60",
+      "pivot": 10,
+      "degrees": 60
+    },
+    {
+      "label": "psi10_m60",
+      "pivot": 10,
+      "degrees": -60
+    }
+  ],
+  "coordinate_rule": "Rotate about CA-C psi bond, carbonyl O and downstream atoms; fit peptide N/CA/C/O backbone to parent; receptor reset to identical archived coordinates. No clash-based repositioning, retries or selection.",
+  "total": 180,
+  "per_candidate": 20,
+  "parents": 36,
+  "perturbations": 144,
+  "continuation_controls": 36,
+  "controls": "Resume from prior final coordinates, not original start; quantify additional minimization, not independent repeats.",
+  "cns": "Exact prior candidate.inp and original sequence-specific PSF; two stages <=500 steps each, drop=10; zero MD; no AIR or ion restraints.",
+  "score": "vdw + 0.2*elec + desolv; delta = perturbed endpoint minus matched continuation control; lower is better only in this model.",
+  "outcome": "Report all 144 perturbations incl invalids. Geometry/contact eligibility identical to prior round; no replacement of failed starts.",
+  "local_return": "Valid contact-qualified output AND receptor-frame backbone RMSD<=2 A AND protein+glycan contact Jaccard>=0.50 versus matched control.",
+  "distinct_lower_score": "Valid contact-qualified output AND internal fitted backbone RMSD>=2 A AND score delta<=-2 versus a valid matched control. Descriptive flag, not affinity or convergence.",
+  "thresholds": "2 A, 0.50, and 2 score units are analyst-chosen diagnostic cutoffs, not externally calibrated; report continuous values.",
+  "cross_shape": "Use unchanged old region-wise complete-link rules on new outputs only, retain original shape labels; perturbations never count as independent shapes. Parents may be in different regions.",
+  "interpretation": "Local return cannot establish global convergence; displacement cannot prove improved sampling of all conformations; no new overall ranking.",
+  "workers": 4,
+  "job_timeout_seconds": 180,
+  "active_batch_seconds": 1800,
+  "stopping": "Exactly 180 allocations. No adaptive extra jobs. Stop new dispatch on execution error or time budget; retain outputs and failures. Invalid geometry remains an outcome.",
+  "method_validated": false,
+  "Gal3_function_proven": false,
+  "no_reference_runs": true
+}

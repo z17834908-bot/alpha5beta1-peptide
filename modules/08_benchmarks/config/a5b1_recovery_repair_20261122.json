@@ -1,0 +1,14 @@
+{
+  "reference_gate": "config/a5b1_pose_recovery_gate_20261121.json",
+  "diagnostic": "Replay all 14 archived 4WK2 starts with the archived two-oxygen CNS correction. Compare the previous 500-step minimizations with 100-step local minimizations; no ligand restraints.",
+  "seeds": [2473, 5741, 9067],
+  "parent_count": 8,
+  "torsion_variants_per_parent": 384,
+  "draws_per_variant": 2048,
+  "shortlist_per_seed": 24,
+  "minimum_core_diversity_A": 1.0,
+  "search": "Receptor-only two-contact sampling reuses the joint backbone/sidechain and intersecting-spheres code. The Asp4 oxygen is placed 2.0-2.4 A from receptor Mg and an Arg2 terminal N 2.7-3.6 A from receptor Asp. Require all other peptide oxygens at least 2.8 A from Mg, at least 1.8 A heavy-atom clearance, at least three protein contact pairs at 5 A and clearance from the existing 7NXD mask.",
+  "proposal_ranking": "Interleave the receptor two-contact score (target distances 2.08 A and 2.9 A, RMS over one Mg contact and two Arg-Asp contacts) and original coarse contact/repulsion score. Keep up to 24 core-diverse starts per seed. No experimental ligand coordinate is used to generate, select or refine starts.",
+  "primary": "Use corrected 100-step local minimizations with fixed receptor. From each seed select the lowest HADDOCK score among endpoints meeting the original generic geometry and contact criteria. Freeze winners before reading the reference. Apply the original joint pass thresholds and require at least two of three on each receptor.",
+  "scope": "Mechanism-guided RGD positive control at a known pocket. Non-RGD screening requires its own generic search and independent sequence controls."
+}

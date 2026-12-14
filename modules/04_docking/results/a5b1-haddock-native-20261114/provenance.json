@@ -1,0 +1,37 @@
+{
+  "package_versions": {
+    "haddock3": "2026.10.1",
+    "biopython": "1.88",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "psutil": "7.2.2"
+  },
+  "scripts_sha256": {
+    "audit_a5b1_haddock_native.py": "63bafe52757ced0dfe5871b9f6927fa96dd315e07853abb1a0ba297f04cccaf2",
+    "evaluate_a5b1_haddock_native.py": "52bf4e705909465b56c2c95ac0e5dd39f7fb87351ec9271b9eb33fde103ad34a",
+    "prepare_a5b1_haddock_native.py": "f1897a1f6e15734e46fd993373bbe4bfa82588cc7d74bf6a4335a2c5700e0685",
+    "run_a5b1_haddock_native.py": "e34d611055eafc04f739f46075bce8d0fc933c4ce571a73407f038d27bdee1fd",
+    "summarize_a5b1_haddock_native.py": "6ee44d20652292dca79f9ceecda98b0c02acecfc53ff23172f6402c3a54c7557"
+  },
+  "seed_probe_script_sha256": "6534c5505955b2938c6ee60cc05eb292ea9d31322abcef107e38fa86b6621fcf",
+  "test_script_sha256": "cff47fddc9222a4e5e40fea9dccebb9bed43ff7837a2eea9bdd9200b9d6a972c",
+  "installed_runtime_sha256": {
+    "modules/topology/topoaa/__init__.py": "89a22e1468635fdf0c1c879330d20d895970f79664caa8e9a3cfab21004fb3ca",
+    "modules/topology/topoaa/cns/generate-topology.cns": "d8598fd268d0bfacb5643f192bb29c0d665108aa7165abf58f3fa4cbc5b1a3fc",
+    "modules/sampling/rigidbody/__init__.py": "5ed7459485796f87d469dae1ed3958d4a6c0912d7312b94053eb5745533f7d9f",
+    "modules/sampling/rigidbody/cns/rigidbody.cns": "9166b8a931487dbdcd2ca7b320099903e805245746cc20332f7b33094f104435",
+    "modules/refinement/emref/__init__.py": "822a841ad8a7ce22764d3a6a198f80f240e44ada8369ab8b1c243e2149d29720",
+    "modules/refinement/emref/cns/emref.cns": "af9a1948ce564298054da4d5a90c6cdd8477b5d34f9f9e848b248eb4dcde1af1",
+    "cns/bin/x86_64-linux.bin": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927"
+  },
+  "protocols_sha256": {
+    "protocol.json": "49148e4614233f05ec3a3c391c930318cf525eb60ef38bd01b6e1c7d91c51d45",
+    "protocol_v2.json": "80354a557f5879dbeeed27d3528f4ca403073169e953b0a7a41de4866c05efa6",
+    "protocol_v3.json": "929406848e155c8da60af6c959fb4e182155e2be7885402be4b935bdf0d8280f",
+    "protocol_v4.json": "3169e7b308d43e010f6a8d3bca9cca98beb958a8d0970af459bd037dbde23409",
+    "protocol_v5.json": "9f39c39249dcf873e697db2a7a63dc7ab196c6dbf23cff613bd34d2f9184fec7"
+  },
+  "test_log_sha256": "a3b75b32ac7f2623bd2f63b690b1e555943c4ee20ac71cf070182a71cae63662",
+  "test_result": "OK",
+  "native_source_sha256": "db3c6f6cf8fd45bc5c9bc790b9940c39fb1cfb0f791892b70cdcddff00c2688d"
+}

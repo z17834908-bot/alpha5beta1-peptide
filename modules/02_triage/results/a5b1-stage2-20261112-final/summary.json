@@ -1,0 +1,42 @@
+{
+  "protocol_id": "a5b1-stage2-exploratory-20261112-v1",
+  "created_at": "2026-11-12T01:08:31.622413+08:00",
+  "campaign_id": "a5b1_huvec_pepmlm_20261112",
+  "formal_attempts": 80,
+  "reviewed_occurrences": 65,
+  "unique_chemical_identities": 65,
+  "dispositions": {
+    "intracellular_hold": 10,
+    "eligible_for_structure_review": 27,
+    "properties_review_hold": 16,
+    "conditional_site_review": 12
+  },
+  "primary_representatives": 9,
+  "conditional_representatives": 4,
+  "primary_with_cysteine": 8,
+  "sensitivity": {
+    "base": {
+      "extracellular_eligible": 27,
+      "conditional_reserve": 12,
+      "primary_representatives": 9
+    },
+    "more_permissive": {
+      "extracellular_eligible": 31,
+      "conditional_reserve": 19,
+      "primary_representatives": 11
+    },
+    "more_conservative": {
+      "extracellular_eligible": 15,
+      "conditional_reserve": 4,
+      "primary_representatives": 7
+    }
+  },
+  "runtime": {
+    "python": "3.11.16",
+    "biopython": "1.85",
+    "execution": "CPU sequential; no model inference or public MSA calls"
+  },
+  "script_sha256": "ffead62946017b41f8fa4bc0452ef26634513f8a333c0f45fd669ee0e3070972",
+  "properties_sha256": "527414f81cfe57f0b51315b83b30bbbffa92334e648faca5bbd0cf4c2ae88672",
+  "invalid_outputs": 15
+}

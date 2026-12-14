@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "all_1799_frozen_files_unchanged": true,
+    "original_26_preserved": true,
+    "nine_original_ids_and_sequences": true,
+    "two_histories_each": true,
+    "actual_prediction_scope_matches_production_manifest": true,
+    "three_experimental_entries": true,
+    "downloads_match_receipts": true,
+    "deposited_residue_mappings_checked": true,
+    "assemblies_identity": true,
+    "head_sequence_differences_match_deposition": true,
+    "each_context_count_is_bounded": true,
+    "obstruction_only_interpreted_in_qualified_frame": true,
+    "missing_context_not_called_accessible": true,
+    "no_docking_MD_or_prediction_runs": true,
+    "method_not_promoted": true
+  },
+  "all_passed": true,
+  "frozen_files_checked": 1799,
+  "hash_mismatches": [],
+  "scripts": {
+    "/mnt/e/生物信息学/Script/scripts/a5b1_receptor_coverage_audit.py": "c088d0d45f076d013b975de6500e3bba3a9dbe30a600094f580b5c0930f02485",
+    "/mnt/e/生物信息学/Script/scripts/finalize_a5b1_receptor_coverage_audit.py": "7f3c38c9d1a336effb44f98efa4183f381a8f25bebe8122b3bcb42cee60c7ad7",
+    "/mnt/e/生物信息学/Script/tests/test_a5b1_receptor_coverage_audit.py": "e5406652f752fcd48f793257f9c176c1a742717a65eda672893ea7ce9b3d58f7"
+  }
+}

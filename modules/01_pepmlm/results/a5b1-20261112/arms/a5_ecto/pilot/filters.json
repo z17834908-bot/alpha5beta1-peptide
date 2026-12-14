@@ -1,0 +1,2203 @@
+{
+  "attempts": 10,
+  "retained": 10,
+  "excluded": 0,
+  "error": 0,
+  "duplicate_count": 0,
+  "duplicate_fraction": 0.0,
+  "stop_reason": "input_exhausted",
+  "records": [
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "identity_hash": "12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+        "sequence": "RCRDDLSAGLQAGCD",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 0
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+      "identity_hash": "23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+        "sequence": "ACRDGLKAGLLGGGD",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 1
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+      "identity_hash": "4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+        "sequence": "RRAGDYGAARQGGCD",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 2
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+      "identity_hash": "9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+        "sequence": "ACAGGMGGRLLAGDT",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 3
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+      "identity_hash": "bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+        "sequence": "RRRGHLGRRLLGADD",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 4
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "identity_hash": "ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+        "sequence": "RCRRDLKRGLQAACT",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 5
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+      "identity_hash": "ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+        "sequence": "QRADDLGRGLQGACC",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 6
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+      "identity_hash": "cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+        "sequence": "RCRRDLSARLQGCCT",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 7
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+      "identity_hash": "d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+        "sequence": "RCRGDLGGRLQGGCT",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 8
+    },
+    {
+      "status": "retained",
+      "reasons": [],
+      "candidate_id": "pep_db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+      "identity_hash": "db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+      "input": {
+        "schema_version": 1,
+        "candidate_id": "pep_db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+        "sequence": "ACRDGYSGGLLGAGT",
+        "canonical_smiles": null,
+        "chemical_form": "linear_standard_l_aa",
+        "length_aa": 15,
+        "identity_hash": "db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+        "created_round": "round_001_pilot",
+        "parent_ids": [],
+        "chemical_identity": {
+          "identity_version": 1,
+          "n_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "c_terminus": {
+            "name": "free",
+            "support_status": "recognized"
+          },
+          "residue_modifications": [],
+          "stereochemistry": [
+            {
+              "position": 1,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 2,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 3,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 4,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 5,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 6,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 7,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 8,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 9,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 10,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 11,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 12,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 13,
+              "configuration": "L",
+              "support_status": "recognized"
+            },
+            {
+              "position": 14,
+              "configuration": "ACHIRAL",
+              "support_status": "recognized"
+            },
+            {
+              "position": 15,
+              "configuration": "L",
+              "support_status": "recognized"
+            }
+          ],
+          "cyclization": {
+            "kind": "none",
+            "residue_positions": [],
+            "support_status": "recognized",
+            "details": {}
+          }
+        }
+      },
+      "index": 9
+    }
+  ],
+  "retained_candidates": [
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "sequence": "RCRDDLSAGLQAGCD",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+      "sequence": "ACRDGLKAGLLGGGD",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+      "sequence": "RRAGDYGAARQGGCD",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+      "sequence": "ACAGGMGGRLLAGDT",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+      "sequence": "RRRGHLGRRLLGADD",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "sequence": "RCRRDLKRGLQAACT",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+      "sequence": "QRADDLGRGLQGACC",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+      "sequence": "RCRRDLSARLQGCCT",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+      "sequence": "RCRGDLGGRLQGGCT",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "candidate_id": "pep_db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+      "sequence": "ACRDGYSGGLLGAGT",
+      "canonical_smiles": null,
+      "chemical_form": "linear_standard_l_aa",
+      "length_aa": 15,
+      "identity_hash": "db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+      "created_round": "round_001_pilot",
+      "parent_ids": [],
+      "chemical_identity": {
+        "identity_version": 1,
+        "n_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "c_terminus": {
+          "name": "free",
+          "support_status": "recognized"
+        },
+        "residue_modifications": [],
+        "stereochemistry": [
+          {
+            "position": 1,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 2,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 3,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 4,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 5,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 6,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 7,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 8,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 9,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 10,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 11,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 12,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 13,
+            "configuration": "L",
+            "support_status": "recognized"
+          },
+          {
+            "position": 14,
+            "configuration": "ACHIRAL",
+            "support_status": "recognized"
+          },
+          {
+            "position": 15,
+            "configuration": "L",
+            "support_status": "recognized"
+          }
+        ],
+        "cyclization": {
+          "kind": "none",
+          "residue_positions": [],
+          "support_status": "recognized",
+          "details": {}
+        }
+      }
+    }
+  ]
+}

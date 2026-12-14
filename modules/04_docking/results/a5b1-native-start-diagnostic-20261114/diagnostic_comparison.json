@@ -1,0 +1,45 @@
+{
+  "native_coordinates_supplied": true,
+  "diagnostic_only": true,
+  "blind_redocking_success": false,
+  "initial_core_RMSD_A": 1.1172658182932072e-05,
+  "initial_native_contacts": 25,
+  "results": [
+    {
+      "condition": "original_full_annealing",
+      "core_RMSD_A": 4.148243971996215,
+      "native_contacts": 11,
+      "native_contact_fraction": 0.44,
+      "Asp_Mg_A": 2.846325635910034,
+      "original_structure_gate_passed": false,
+      "original_Asp_contact_window_passed": true,
+      "joint_passed": false,
+      "score": -115.234
+    },
+    {
+      "condition": "local_minimum_only",
+      "core_RMSD_A": 0.8577330722497072,
+      "native_contacts": 24,
+      "native_contact_fraction": 0.96,
+      "Asp_Mg_A": 3.0629985332489014,
+      "original_structure_gate_passed": true,
+      "original_Asp_contact_window_passed": false,
+      "joint_passed": false,
+      "score": -196.0
+    }
+  ],
+  "new_full_annealing_diagnostics": 1,
+  "new_local_minimum_controls": 1,
+  "new_MD_steps": 12000,
+  "new_rigidbody_sampling": 0,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "candidate_rank_updated": false,
+  "joint_pass_count": 0,
+  "production_method_changed": false,
+  "repair_priority": [
+    "Gentler refinement for already-near poses; independently validate pose discovery.",
+    "Repair metal geometry and score discrimination; keep the original gates."
+  ],
+  "no_more_sampling_this_round": true
+}

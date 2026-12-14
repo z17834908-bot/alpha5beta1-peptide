@@ -1,0 +1,137 @@
+{
+  "actual_ncomponents": 2,
+  "conclusion": "Manual source inspection: all indexed shape/fix_origin uses are bounded by ncomponents; false defaults for components 3/4 are unused.",
+  "initial_raw_comparison_failure_preserved": true,
+  "source_files": [
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/check-homomers.cns",
+      "sha256": "b74acf4d25d4e3810fc19f90e80bfbdd0c845e3698be3cc01d79bb146210666b",
+      "relevant_source": [
+        {
+          "line": 19,
+          "context": "\nevaluate ($homosymmetry = false)\n\nevaluate($n_moving_mol = 0)\nevaluate ($ncount = 0)\nwhile ($ncount < $data.ncomponents) loop checkmol\n    evaluate ($ncount = $ncount + 1)\n    if ($mol_shape_$ncount eq false) then\n        evaluate($n_moving_mol = $n_moving_mol + 1)\n    end if"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/cm-restraints.cns",
+      "sha256": "df5651f0cfa49798b856825c8a180c0994f18f0be56b7c9f8bb8165d8814489e",
+      "relevant_source": [
+        {
+          "line": 89,
+          "context": "  \neval($nchain1 = 0)\nnoe\n    class contact\n    while ($nchain1 < $data.ncomponents) loop nloop1\n        eval($nchain1 = $nchain1 + 1)\n        eval($nchain2 = $nchain1 )\n        if ($mol_shape_$nchain1 eq false) then\n            while ($nchain2 < $data.ncomponents) loop nloop2\n                eval($nchain2 = $nchain2 + 1)"
+        },
+        {
+          "line": 92,
+          "context": "    class contact\n    while ($nchain1 < $data.ncomponents) loop nloop1\n        eval($nchain1 = $nchain1 + 1)\n        eval($nchain2 = $nchain1 )\n        if ($mol_shape_$nchain1 eq false) then\n            while ($nchain2 < $data.ncomponents) loop nloop2\n                eval($nchain2 = $nchain2 + 1)\n                if ($mol_shape_$nchain2 eq false) then\n                    if  ($data.cmtight eq false) then\n                        eval($cm_dist = $dim_$nchain1 + $dim_$nchain2)"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/flexref.cns",
+      "sha256": "df5fa21d596df37001e98a7c7e0c3582cd967195982acec6696dc2dbcf552744",
+      "relevant_source": [
+        {
+          "line": 625,
+          "context": "{* determine whether the final models should be reoriented along their principal *}\n{* axes before writing to file ================================================= *}\neval($reorient = true)\nevaluate ($ncount = 0)\nwhile ($ncount < $data.ncomponents) loop orientmol\n    evaluate ($ncount = $ncount + 1)\n    eval($watersegname_$ncount=\"WA\" + encode($ncount))\n    if ($mol_fix_origin_$ncount eq true) then\n        eval($reorient = false)\n    end if"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/print_coorheader.cns",
+      "sha256": "01d46e002099e53216c013ee4955d5bd0843ebbdbcac8531870b4de3288b5a6c",
+      "relevant_source": [
+        {
+          "line": 149,
+          "context": "\nevaluate ($dhbinding = $edesolv + $eintcplx - $eintfree + $elecall + $vdwall)\n\nevaluate ($nshape = 0)\nevaluate ($ncount = 0)\nwhile ($ncount < $data.ncomponents) loop shape\n    evaluate ($ncount = $ncount + 1)\n    if ($mol_shape_$ncount eq true) then\n        evaluate ($nshape = $nshape + 1)\n    end if"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/random_rotations.cns",
+      "sha256": "b8395c968a9e5e08cb790cc898afb85c0c66efd411c0ba0d9f9c7b506d36b03b",
+      "relevant_source": [
+        {
+          "line": 21,
+          "context": "inline @MODULE:check-homomers.cns\n\ndo (store4 = 0) (all)\nevaluate ($ncount = 0)\nwhile ($ncount < $data.ncomponents) loop fixed\n    evaluate ($ncount = $ncount + 1)\n    eval($watersegname_$ncount=\"WA\" + encode($ncount))\n    if ($mol_fix_origin_$ncount eq true) then\n        do (store4 = 1) (segid $prot_segid_$ncount)\n    end if"
+        },
+        {
+          "line": 31,
+          "context": "end loop fixed\n\n! Random rotation of molecules\nevaluate ($ncount = 0)\nevaluate ($nrotset = 0)\nwhile ($ncount < $data.ncomponents) loop randrot\n    evaluate ($ncount = $ncount +1)\n    if ($mol_fix_origin_$ncount eq false) then\n        show ave (x) (segid $prot_segid_$ncount or segid $watersegname_$ncount)\n        evaluate ($xc = $result)"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/separate.cns",
+      "sha256": "3af7d343ddd174d464b421fccdae85fd2ba88c16393e62b191496584484efd6e",
+      "relevant_source": [
+        {
+          "line": 21,
+          "context": "\n! first flag all fixed molecules\ndo (store4 = 0) (all)\nevaluate ($ncount = 0)\nevaluate ($nfixed = 0)\nwhile ($ncount < $data.ncomponents) loop orientmol\n    evaluate ($ncount = $ncount + 1)\n    if ($mol_fix_origin_$ncount eq true) then\n        evaluate ($nfixed = $nfixed + 1)\n        do (store4 = 1) (segid $prot_segid_$ncount)"
+        },
+        {
+          "line": 53,
+          "context": "  \n    ! then orient each moving molecule separately at the origin\n    ! and translate it to the geometric center of the fixed molecules\n    evaluate ($ncount = 0)\n    while ($ncount < $data.ncomponents) loop orientmol\n        evaluate ($ncount = $ncount +1)\n        eval($watersegname_$ncount=\"WA\" + encode($ncount))\n        if ($mol_fix_origin_$ncount eq false) then\n            coor orient sele=(segid $prot_segid_$ncount or segid $watersegname_$ncount) end\n            coor sele=(segid $prot_segid_$ncount or segid $watersegname_$ncount) translate vector = ($xc $yc $zc) end"
+        },
+        {
+          "line": 110,
+          "context": "  \n    if ($homosymmetry eq true) then\n        ! In case of homosymmetry, place molecules in a plane\n        do (store4 = 0) (all)\n        evaluate ($ncount = 0)\n        while ($ncount < $data.ncomponents) loop orientmol\n            evaluate ($ncount = $ncount + 1)\n            if ($mol_fix_origin_$ncount eq false) then\n                do (store4 = 1) (segid $prot_segid_$ncount)\n            end if"
+        },
+        {
+          "line": 127,
+          "context": "        !  coor trans sele=(attr store4=1) vector=(0,0,$spacing) end\n        !end if\n  \n        evaluate ($ncount = 2)\n        evaluate ($increment = 360/$n_moving_mol)\n        while ($ncount le $data.ncomponents) loop orientsym\n  \n            if ($mol_fix_origin_$ncount eq false) then\n                {* rotate around z axis *}\n                evaluate ($xr = $increment)"
+        },
+        {
+          "line": 157,
+          "context": "  \n    else\n        ! Do we need fix any molecule?\n        evaluate($n_moving_mol = 0)\n        evaluate ($ncount = 0)\n        while ($ncount < $data.ncomponents) loop centermol\n            evaluate ($ncount = $ncount + 1)\n            if ($mol_fix_origin_$ncount eq false) then\n                evaluate($n_moving_mol = $n_moving_mol + 1)\n            end if"
+        },
+        {
+          "line": 181,
+          "context": "        ! This will place molecules in space sort of randomly\n        ! Stop when the sum of all numbers is zero\n  \n        ! Generate as many random numbers as the # of mols\n        evaluate ($ncount = 0)\n        while ($ncount < $data.ncomponents) loop genrandom\n            evaluate ($ncount = $ncount + 1)\n            if ($mol_fix_origin_$ncount eq true) then\n                evaluate ($random_$ncount = 0.0)\n            else"
+        },
+        {
+          "line": 207,
+          "context": "                evaluate ($ncount = $ncount + 1)\n                if ($random_$ncount > $maximum) then\n                    evaluate ($maximum = $random_$ncount)\n                    evaluate ($maxid = $ncount)\n                end if\n            end loop selectmol\n  \n            if ($mol_fix_origin_$maxid eq false) then\n                coor trans \n  \t                 sele=(segid $prot_segid_$maxid or segid $watersegname_$maxid) "
+        },
+        {
+          "line": 243,
+          "context": "end if\n\nif ($homosymmetry eq false) then\n    ! Random translation within a 10A cube\n    evaluate ($ncount = 0)\n    while ($ncount < $data.ncomponents) loop randtrans\n        evaluate ($ncount = $ncount +1)\n        if ($mol_fix_origin_$ncount eq false) then\n            evaluate ($xd = 10.0 * (0.5 - ran()))\n            evaluate ($yd = 10.0 * (0.5 - ran()))"
+        }
+      ]
+    }
+  ],
+  "package_baseline_checks": {
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_noes.cns": {
+      "expected_sha256": "9cb0030057158db27e58df19cdae6681864592f64d95d2fd7de5227504553752",
+      "current_sha256": "9cb0030057158db27e58df19cdae6681864592f64d95d2fd7de5227504553752"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_param.cns": {
+      "expected_sha256": "5d69840af5872f44226deee2ee689e0494cc965d865458abd3facd3cea690374",
+      "current_sha256": "5d69840af5872f44226deee2ee689e0494cc965d865458abd3facd3cea690374"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/restrain-ions.cns": {
+      "expected_sha256": "ed581cd49fffc4a2438b7b24a1e884cc63727cd7ad548ef0d504c5584c1e6579",
+      "current_sha256": "ed581cd49fffc4a2438b7b24a1e884cc63727cd7ad548ef0d504c5584c1e6579"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/covalions.cns": {
+      "expected_sha256": "99ac3e09d68c32421277a5a78a6e09e22a9a8fc092f3d53b2483db04637d7b7a",
+      "current_sha256": "99ac3e09d68c32421277a5a78a6e09e22a9a8fc092f3d53b2483db04637d7b7a"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter_final.cns": {
+      "expected_sha256": "58f9dc67fd51a7be7b1b23992fd605a7438d01fa48cd5ed65ba2efae1cb82cd4",
+      "current_sha256": "58f9dc67fd51a7be7b1b23992fd605a7438d01fa48cd5ed65ba2efae1cb82cd4"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/ion.param": {
+      "expected_sha256": "86fd006434fdfb5a0d6bc9903759d127a0aa92de603f0d57deefd0c2715593ee",
+      "current_sha256": "86fd006434fdfb5a0d6bc9903759d127a0aa92de603f0d57deefd0c2715593ee"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/protein-allhdg5-4.param": {
+      "expected_sha256": "b3bc627a77019634180ad397259464b54b2d85ddf12934a3652284e47b162647",
+      "current_sha256": "b3bc627a77019634180ad397259464b54b2d85ddf12934a3652284e47b162647"
+    },
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/bin/x86_64-linux.bin": {
+      "expected_sha256": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927",
+      "current_sha256": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927"
+    }
+  }
+}

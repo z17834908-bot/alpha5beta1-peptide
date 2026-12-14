@@ -1,0 +1,27 @@
+{
+  "purpose": "Can the unchanged refinement retain an experimentally observed starting core?",
+  "native_peptide_coordinates_supplied": true,
+  "blind_docking_validation": false,
+  "new_docking_sampling": 0,
+  "new_flexible_diagnostics": 1,
+  "new_dynamics_steps": 12000,
+  "seed": 918,
+  "annealing_steps": [
+    2000,
+    2000,
+    4000,
+    4000
+  ],
+  "physical_parameters_unchanged": true,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "stop": "One answer-started control only. Do not add seeds, change weights or run candidates in this diagnostic.",
+  "decisions": {
+    "input_fails": "Do not run; repair diagnostic chemistry first.",
+    "output_fails": "The current refinement/model cannot retain this known pose under these settings; repair this before further pose search.",
+    "output_passes_but_wrong_models_score_better": "Score discrimination remains a problem; do not solve it by adding pose samples.",
+    "output_passes_and_outranks_wrong_models": "Prioritize coverage of near-native placement; this single diagnostic is not independent validation."
+  },
+  "gates": "Original 2.5A core / >=50% native contacts / no <1.6A clash / receptor and metal context plus chemistry. Asp contact is an additional diagnostic.",
+  "interpretation": "This tests retention under simulated annealing, not equilibrium physical stability. One seed cannot establish all mechanisms."
+}

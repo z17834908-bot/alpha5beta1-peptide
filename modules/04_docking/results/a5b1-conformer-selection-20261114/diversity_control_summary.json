@@ -1,0 +1,967 @@
+{
+  "new_rigidbody_models": 0,
+  "new_flexible_models": 3,
+  "reused_flexible_models": 1,
+  "comparison_models": 4,
+  "new_dynamics_steps": 36000,
+  "selection_uses_native_answer": false,
+  "same_RGD_mechanism_profile_and_weights": true,
+  "mechanism_informed_not_blind": true,
+  "experimental_peptide_atom_coordinates_supplied_to_docking": false,
+  "artifact_and_runtime_passed": true,
+  "new_results_audit": {
+    "job": "diverse_flexref",
+    "seed": 917,
+    "supervision": {
+      "exit_code": 0,
+      "timed_out": false,
+      "elapsed_seconds": 439.265037391,
+      "empty_distance_selection_logs": [],
+      "sampled_process_tree_RSS_peak_bytes": 718614528,
+      "sampled_available_memory_min_bytes": 15024279552,
+      "input_context_gate_passed": true,
+      "artifact_integrity_or_pose_gate_passed": false
+    },
+    "selection_policy": "diverse_starting_core_RMSD_0p5",
+    "selection_matches_frozen_preselection": true,
+    "selection_matches_frozen_score_top4": null,
+    "selected_parent_files": [
+      "rigidbody_48.pdb",
+      "rigidbody_64.pdb",
+      "rigidbody_29.pdb"
+    ],
+    "topology_PSF_unchanged": true,
+    "topology_context_gate_passed": true,
+    "artifact_and_runtime_gate_passed": true,
+    "runtime": [
+      {
+        "file": "flexref_1.pdb",
+        "starting_pose": "rigidbody_48.pdb",
+        "inherited_seed": 965,
+        "CNS_seed": 965,
+        "actual_input_settings_match": true,
+        "full_ligand_flexibility_markers": 6,
+        "full_B_flexibility_observed": true,
+        "CNS_completed": true,
+        "CNS_instability_reported": false,
+        "observed_dynamics_steps_from_reset_block_maxima": 12000,
+        "dynamics_log_blocks": 41,
+        "intrinsic_full_ligand_backbone_change_A": 2.579176265119053,
+        "CNS_input_sha256": "22d2e2c1a55cfca1334fce954d3b291e2c6ebd889e20210814f3c07da0488f31",
+        "CNS_output_gz_sha256": "442494adab6cc803a4f3a6f5ead43966da427bdd2ecf3a020f473f9ef0861d3f",
+        "passed": true
+      },
+      {
+        "file": "flexref_2.pdb",
+        "starting_pose": "rigidbody_64.pdb",
+        "inherited_seed": 981,
+        "CNS_seed": 981,
+        "actual_input_settings_match": true,
+        "full_ligand_flexibility_markers": 6,
+        "full_B_flexibility_observed": true,
+        "CNS_completed": true,
+        "CNS_instability_reported": false,
+        "observed_dynamics_steps_from_reset_block_maxima": 12000,
+        "dynamics_log_blocks": 41,
+        "intrinsic_full_ligand_backbone_change_A": 1.1331818232398232,
+        "CNS_input_sha256": "0482b8d440e742625106bcf9a4669792becb7782551c840487ce6e81e7c26001",
+        "CNS_output_gz_sha256": "18fc0380e84d868c6f0a6aeebbf3a7bba78e6728ad5d2863a24dad3bd0c567ff",
+        "passed": true
+      },
+      {
+        "file": "flexref_3.pdb",
+        "starting_pose": "rigidbody_29.pdb",
+        "inherited_seed": 946,
+        "CNS_seed": 946,
+        "actual_input_settings_match": true,
+        "full_ligand_flexibility_markers": 6,
+        "full_B_flexibility_observed": true,
+        "CNS_completed": true,
+        "CNS_instability_reported": false,
+        "observed_dynamics_steps_from_reset_block_maxima": 12000,
+        "dynamics_log_blocks": 41,
+        "intrinsic_full_ligand_backbone_change_A": 2.0923638024918385,
+        "CNS_input_sha256": "58e0852f3df70ec10d3754a7de501c50a4af73c54c7680974661c5b7d98a7bce",
+        "CNS_output_gz_sha256": "c7f81d09c64e6995e19f976c62d65a67e83cbd979b5eab0581dc29e4db0cff47",
+        "passed": true
+      }
+    ],
+    "full_ligand_geometry": [
+      {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      {
+        "file": "flexref_2.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      {
+        "file": "flexref_3.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      }
+    ],
+    "evaluation": {
+      "models": 3,
+      "top1": {
+        "rank": 1,
+        "file": "flexref_2.pdb",
+        "score": -257.339,
+        "native_core_backbone_rmsd_A": 5.16503042657822,
+        "native_protein_residue_pair_contact_recall": 0.36,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 9,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.797752857208252
+          },
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.770815134048462
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.770815134048462,
+        "local_receptor_CA_rmsd_A": 0.04722005282095732,
+        "metal_max_displacement_A": 0.15455072434924383,
+        "context_retained": true,
+        "passed": false
+      },
+      "top4_any_passed": false,
+      "coordinate_file_unique_count": 3,
+      "top4": [
+        {
+          "rank": 1,
+          "file": "flexref_2.pdb",
+          "score": -257.339,
+          "native_core_backbone_rmsd_A": 5.16503042657822,
+          "native_protein_residue_pair_contact_recall": 0.36,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 9,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.797752857208252
+            },
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.770815134048462
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.770815134048462,
+          "local_receptor_CA_rmsd_A": 0.04722005282095732,
+          "metal_max_displacement_A": 0.15455072434924383,
+          "context_retained": true,
+          "passed": false
+        },
+        {
+          "rank": 2,
+          "file": "flexref_3.pdb",
+          "score": -249.439,
+          "native_core_backbone_rmsd_A": 4.451953407422098,
+          "native_protein_residue_pair_contact_recall": 0.48,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 12,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.774271011352539
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.774271011352539,
+          "local_receptor_CA_rmsd_A": 0.022798523005909527,
+          "metal_max_displacement_A": 0.143278701353826,
+          "context_retained": true,
+          "passed": false
+        },
+        {
+          "rank": 3,
+          "file": "flexref_1.pdb",
+          "score": -177.407,
+          "native_core_backbone_rmsd_A": 3.6280548550884677,
+          "native_protein_residue_pair_contact_recall": 0.48,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 12,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.7641711235046387
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.7641711235046387,
+          "local_receptor_CA_rmsd_A": 0.025782053435033047,
+          "metal_max_displacement_A": 0.10873230574085253,
+          "context_retained": true,
+          "passed": false
+        }
+      ],
+      "passed_models_all": 0,
+      "oracle_best_RMSD_sampling_diagnostic_only": {
+        "rank": 3,
+        "file": "flexref_1.pdb",
+        "score": -177.407,
+        "native_core_backbone_rmsd_A": 3.6280548550884677,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7641711235046387
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7641711235046387,
+        "local_receptor_CA_rmsd_A": 0.025782053435033047,
+        "metal_max_displacement_A": 0.10873230574085253,
+        "context_retained": true,
+        "passed": false
+      },
+      "all_rows": [
+        {
+          "rank": 1,
+          "file": "flexref_2.pdb",
+          "score": -257.339,
+          "native_core_backbone_rmsd_A": 5.16503042657822,
+          "native_protein_residue_pair_contact_recall": 0.36,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 9,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.797752857208252
+            },
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.770815134048462
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.770815134048462,
+          "local_receptor_CA_rmsd_A": 0.04722005282095732,
+          "metal_max_displacement_A": 0.15455072434924383,
+          "context_retained": true,
+          "passed": false,
+          "Asp_Mg_contact_recovered": true,
+          "structural_and_coordination_passed": false
+        },
+        {
+          "rank": 2,
+          "file": "flexref_3.pdb",
+          "score": -249.439,
+          "native_core_backbone_rmsd_A": 4.451953407422098,
+          "native_protein_residue_pair_contact_recall": 0.48,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 12,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.774271011352539
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.774271011352539,
+          "local_receptor_CA_rmsd_A": 0.022798523005909527,
+          "metal_max_displacement_A": 0.143278701353826,
+          "context_retained": true,
+          "passed": false,
+          "Asp_Mg_contact_recovered": true,
+          "structural_and_coordination_passed": false
+        },
+        {
+          "rank": 3,
+          "file": "flexref_1.pdb",
+          "score": -177.407,
+          "native_core_backbone_rmsd_A": 3.6280548550884677,
+          "native_protein_residue_pair_contact_recall": 0.48,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 12,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.7641711235046387
+            }
+          ],
+          "Mg_Asp_OD_min_A": 1.7641711235046387,
+          "local_receptor_CA_rmsd_A": 0.025782053435033047,
+          "metal_max_displacement_A": 0.10873230574085253,
+          "context_retained": true,
+          "passed": false,
+          "Asp_Mg_contact_recovered": true,
+          "structural_and_coordination_passed": false
+        }
+      ],
+      "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+    },
+    "structural_pass_count": 0,
+    "coordination_contact_count": 3,
+    "joint_pass_count": 0
+  },
+  "final_energy_audit": {
+    "passed": true,
+    "models": [
+      {
+        "pose": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_1.pdb",
+        "pose_sha256": "622c98464822f7b7b219c0c5368b18fdd7905abb81391231434c330d171d207c",
+        "original_full_restraint_energy": 1.74009,
+        "recomputed_full_restraint_energy": 1.69086,
+        "oxygen_guard_energy": 1.28372,
+        "absolute_error": 0.049229999999999885,
+        "passed": true
+      },
+      {
+        "pose": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_2.pdb",
+        "pose_sha256": "60467589388ccbb490bc511ab991e8ca5767bf6b70ec93c742fb5ccb5cc03316",
+        "original_full_restraint_energy": 1.32451,
+        "recomputed_full_restraint_energy": 1.33637,
+        "oxygen_guard_energy": 0.856828,
+        "absolute_error": 0.011859999999999982,
+        "passed": true
+      },
+      {
+        "pose": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_3.pdb",
+        "pose_sha256": "244cc92b33e45c1e30b80fd86986ed8438af834070d70790bae4f42d8da4eaea",
+        "original_full_restraint_energy": 0.985635,
+        "recomputed_full_restraint_energy": 1.01928,
+        "oxygen_guard_energy": 0.661975,
+        "absolute_error": 0.033644999999999925,
+        "passed": true
+      }
+    ],
+    "no_new_sampling": true,
+    "diagnostic_only": true
+  },
+  "physical_profile_checks": [
+    {
+      "file": "flexref_1.inp",
+      "physical_assignments_match_reused_control": true,
+      "differences": {},
+      "inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_shape_3": "false"
+      },
+      "reused_inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_fix_origin_4": "false",
+        "mol_shape_3": "false",
+        "mol_shape_4": "false"
+      },
+      "all_peptide_bonds_trans": true,
+      "peptide_omega_degrees": [
+        -179.22492070161658,
+        178.88732513798058,
+        179.70501249455918,
+        179.17871473210218
+      ],
+      "nine_oxygen_guards_observed": true
+    },
+    {
+      "file": "flexref_2.inp",
+      "physical_assignments_match_reused_control": true,
+      "differences": {},
+      "inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_shape_3": "false"
+      },
+      "reused_inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_fix_origin_4": "false",
+        "mol_shape_3": "false",
+        "mol_shape_4": "false"
+      },
+      "all_peptide_bonds_trans": true,
+      "peptide_omega_degrees": [
+        -179.4033440927935,
+        -179.45659135554084,
+        -179.72854260551892,
+        179.15748008017033
+      ],
+      "nine_oxygen_guards_observed": true
+    },
+    {
+      "file": "flexref_3.inp",
+      "physical_assignments_match_reused_control": true,
+      "differences": {},
+      "inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_shape_3": "false"
+      },
+      "reused_inactive_false_defaults_excluded": {
+        "mol_fix_origin_3": "false",
+        "mol_fix_origin_4": "false",
+        "mol_shape_3": "false",
+        "mol_shape_4": "false"
+      },
+      "all_peptide_bonds_trans": true,
+      "peptide_omega_degrees": [
+        -179.394950971112,
+        179.15634610127026,
+        179.9017110634961,
+        178.98503895437233
+      ],
+      "nine_oxygen_guards_observed": true
+    }
+  ],
+  "comparison_provenance": [
+    {
+      "comparison_file": "comparison_slot_1_rigidbody_1.pdb",
+      "starting_pose": "rigidbody_1.pdb",
+      "starting_conformer_id": 1,
+      "source": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1/CD_rebuilt_seed917_flexref/run/3_flexref/flexref_1.pdb",
+      "source_sha256": "2e821017a95c54bedd093b030a964cb9718aa09014baa2302454e64bc0e621ed",
+      "status": "previously_completed_not_rerun"
+    },
+    {
+      "comparison_file": "comparison_slot_2_rigidbody_48.pdb",
+      "starting_pose": "rigidbody_48.pdb",
+      "starting_conformer_id": 6,
+      "source": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_1.pdb",
+      "source_sha256": "622c98464822f7b7b219c0c5368b18fdd7905abb81391231434c330d171d207c",
+      "status": "new_refinement"
+    },
+    {
+      "comparison_file": "comparison_slot_3_rigidbody_64.pdb",
+      "starting_pose": "rigidbody_64.pdb",
+      "starting_conformer_id": 10,
+      "source": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_2.pdb",
+      "source_sha256": "60467589388ccbb490bc511ab991e8ca5767bf6b70ec93c742fb5ccb5cc03316",
+      "status": "new_refinement"
+    },
+    {
+      "comparison_file": "comparison_slot_4_rigidbody_29.pdb",
+      "starting_pose": "rigidbody_29.pdb",
+      "starting_conformer_id": 16,
+      "source": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diverse_flexref/run/3_flexref/flexref_3.pdb",
+      "source_sha256": "244cc92b33e45c1e30b80fd86986ed8438af834070d70790bae4f42d8da4eaea",
+      "status": "new_refinement"
+    }
+  ],
+  "combined_evaluation": {
+    "models": 4,
+    "top1": {
+      "rank": 1,
+      "file": "comparison_slot_3_rigidbody_64.pdb",
+      "score": -257.339,
+      "native_core_backbone_rmsd_A": 5.16503042657822,
+      "native_protein_residue_pair_contact_recall": 0.36,
+      "native_contact_pairs": 25,
+      "recovered_contact_pairs": 9,
+      "severe_overlap_count": 0,
+      "severe_overlaps": [],
+      "metal_oxygen_contacts": [
+        {
+          "metal": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "ligand": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 1.797752857208252
+        },
+        {
+          "metal": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "ligand": [
+            "B",
+            3,
+            "OD2"
+          ],
+          "distance_A": 1.770815134048462
+        }
+      ],
+      "Mg_Asp_OD_min_A": 1.770815134048462,
+      "local_receptor_CA_rmsd_A": 0.04722005282095732,
+      "metal_max_displacement_A": 0.15455072434924383,
+      "context_retained": true,
+      "passed": false,
+      "Asp_contact_recovered": true,
+      "joint_passed": false
+    },
+    "top4_any_passed": false,
+    "coordinate_file_unique_count": 4,
+    "top4": [
+      {
+        "rank": 1,
+        "file": "comparison_slot_3_rigidbody_64.pdb",
+        "score": -257.339,
+        "native_core_backbone_rmsd_A": 5.16503042657822,
+        "native_protein_residue_pair_contact_recall": 0.36,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 9,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.797752857208252
+          },
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.770815134048462
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.770815134048462,
+        "local_receptor_CA_rmsd_A": 0.04722005282095732,
+        "metal_max_displacement_A": 0.15455072434924383,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 2,
+        "file": "comparison_slot_4_rigidbody_29.pdb",
+        "score": -249.439,
+        "native_core_backbone_rmsd_A": 4.451953407422098,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.774271011352539
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.774271011352539,
+        "local_receptor_CA_rmsd_A": 0.022798523005909527,
+        "metal_max_displacement_A": 0.143278701353826,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 3,
+        "file": "comparison_slot_1_rigidbody_1.pdb",
+        "score": -219.706,
+        "native_core_backbone_rmsd_A": 2.8871816727256636,
+        "native_protein_residue_pair_contact_recall": 0.52,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 13,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7635939121246338
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7635939121246338,
+        "local_receptor_CA_rmsd_A": 0.017671650666693857,
+        "metal_max_displacement_A": 0.14787885944077003,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 4,
+        "file": "comparison_slot_2_rigidbody_48.pdb",
+        "score": -177.407,
+        "native_core_backbone_rmsd_A": 3.6280548550884677,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7641711235046387
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7641711235046387,
+        "local_receptor_CA_rmsd_A": 0.025782053435033047,
+        "metal_max_displacement_A": 0.10873230574085253,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      }
+    ],
+    "passed_models_all": 0,
+    "oracle_best_RMSD_sampling_diagnostic_only": {
+      "rank": 3,
+      "file": "comparison_slot_1_rigidbody_1.pdb",
+      "score": -219.706,
+      "native_core_backbone_rmsd_A": 2.8871816727256636,
+      "native_protein_residue_pair_contact_recall": 0.52,
+      "native_contact_pairs": 25,
+      "recovered_contact_pairs": 13,
+      "severe_overlap_count": 0,
+      "severe_overlaps": [],
+      "metal_oxygen_contacts": [
+        {
+          "metal": [
+            "A",
+            3010,
+            "MG+2"
+          ],
+          "ligand": [
+            "B",
+            3,
+            "OD1"
+          ],
+          "distance_A": 1.7635939121246338
+        }
+      ],
+      "Mg_Asp_OD_min_A": 1.7635939121246338,
+      "local_receptor_CA_rmsd_A": 0.017671650666693857,
+      "metal_max_displacement_A": 0.14787885944077003,
+      "context_retained": true,
+      "passed": false,
+      "Asp_contact_recovered": true,
+      "joint_passed": false
+    },
+    "all_rows": [
+      {
+        "rank": 1,
+        "file": "comparison_slot_3_rigidbody_64.pdb",
+        "score": -257.339,
+        "native_core_backbone_rmsd_A": 5.16503042657822,
+        "native_protein_residue_pair_contact_recall": 0.36,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 9,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.797752857208252
+          },
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.770815134048462
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.770815134048462,
+        "local_receptor_CA_rmsd_A": 0.04722005282095732,
+        "metal_max_displacement_A": 0.15455072434924383,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 2,
+        "file": "comparison_slot_4_rigidbody_29.pdb",
+        "score": -249.439,
+        "native_core_backbone_rmsd_A": 4.451953407422098,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.774271011352539
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.774271011352539,
+        "local_receptor_CA_rmsd_A": 0.022798523005909527,
+        "metal_max_displacement_A": 0.143278701353826,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 3,
+        "file": "comparison_slot_1_rigidbody_1.pdb",
+        "score": -219.706,
+        "native_core_backbone_rmsd_A": 2.8871816727256636,
+        "native_protein_residue_pair_contact_recall": 0.52,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 13,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7635939121246338
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7635939121246338,
+        "local_receptor_CA_rmsd_A": 0.017671650666693857,
+        "metal_max_displacement_A": 0.14787885944077003,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      },
+      {
+        "rank": 4,
+        "file": "comparison_slot_2_rigidbody_48.pdb",
+        "score": -177.407,
+        "native_core_backbone_rmsd_A": 3.6280548550884677,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7641711235046387
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7641711235046387,
+        "local_receptor_CA_rmsd_A": 0.025782053435033047,
+        "metal_max_displacement_A": 0.10873230574085253,
+        "context_retained": true,
+        "passed": false,
+        "Asp_contact_recovered": true,
+        "joint_passed": false
+      }
+    ],
+    "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+  },
+  "structural_pass_count": 0,
+  "Asp_contact_count": 4,
+  "joint_pass_count": 0,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "candidate_rank_updated": false,
+  "independent_reference_redocking_validated": false,
+  "candidate_ranking_approved": false,
+  "contrast_protocol_completed": true,
+  "additional_sampling_performed": false
+}

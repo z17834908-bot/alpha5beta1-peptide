@@ -1,0 +1,527 @@
+{
+  "reference_transfer": "All deposited peptide heavy atoms transformed using the same 70-CA fit. Post-ranking diagnostic.",
+  "n_heavy": 41,
+  "n_atoms_below_prefilter": 0,
+  "closest": [
+    {
+      "pep": [
+        4,
+        "CB"
+      ],
+      "receptor": [
+        1244,
+        "O"
+      ],
+      "gap_A": 1.8999519875948991
+    },
+    {
+      "pep": [
+        4,
+        "OD1"
+      ],
+      "receptor": [
+        3007,
+        "MG+2"
+      ],
+      "gap_A": 1.9052618116005684
+    },
+    {
+      "pep": [
+        4,
+        "OD2"
+      ],
+      "receptor": [
+        1244,
+        "N"
+      ],
+      "gap_A": 2.201718084916374
+    },
+    {
+      "pep": [
+        2,
+        "NH2"
+      ],
+      "receptor": [
+        268,
+        "OD2"
+      ],
+      "gap_A": 2.250639219888265
+    },
+    {
+      "pep": [
+        4,
+        "CG"
+      ],
+      "receptor": [
+        1244,
+        "O"
+      ],
+      "gap_A": 2.8172603904883333
+    }
+  ],
+  "inter_shape_fits": [
+    {
+      "seq": "GRGDSP",
+      "shape": 2,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.602055885075097
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 3,
+      "other": 1,
+      "full_backbone_RMSD_A": 1.6960737145864244
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 3,
+      "other": 2,
+      "full_backbone_RMSD_A": 2.2965931786023592
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 4,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.3943571173550455
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 4,
+      "other": 2,
+      "full_backbone_RMSD_A": 1.3122617084470458
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 4,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.08258875902402
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 5,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.915721253962844
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 5,
+      "other": 2,
+      "full_backbone_RMSD_A": 1.521842352807386
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 5,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.443734543770455
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 5,
+      "other": 4,
+      "full_backbone_RMSD_A": 1.860172462626528
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.883336333496722
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "other": 2,
+      "full_backbone_RMSD_A": 1.5124550942514632
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.5858439588484448
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "other": 4,
+      "full_backbone_RMSD_A": 1.593591362868282
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "other": 5,
+      "full_backbone_RMSD_A": 1.6900237682279882
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 1,
+      "full_backbone_RMSD_A": 3.484727512046363
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 2,
+      "full_backbone_RMSD_A": 3.7743914987926726
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 3,
+      "full_backbone_RMSD_A": 3.646736582296445
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 4,
+      "full_backbone_RMSD_A": 3.381017673960611
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 5,
+      "full_backbone_RMSD_A": 3.261167935179609
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "other": 6,
+      "full_backbone_RMSD_A": 3.153732119823809
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 1,
+      "full_backbone_RMSD_A": 3.2040611315591176
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 2,
+      "full_backbone_RMSD_A": 3.2709836368392406
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 3,
+      "full_backbone_RMSD_A": 3.356253300462584
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 4,
+      "full_backbone_RMSD_A": 2.602207795701214
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 5,
+      "full_backbone_RMSD_A": 2.8879716230738928
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 6,
+      "full_backbone_RMSD_A": 2.4215011599847287
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "other": 7,
+      "full_backbone_RMSD_A": 2.0941048235125326
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 2,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.7670640136496925
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 3,
+      "other": 1,
+      "full_backbone_RMSD_A": 1.4820502642737086
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 3,
+      "other": 2,
+      "full_backbone_RMSD_A": 2.7904739175689746
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 4,
+      "other": 1,
+      "full_backbone_RMSD_A": 1.819928414694023
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 4,
+      "other": 2,
+      "full_backbone_RMSD_A": 2.546669928708833
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 4,
+      "other": 3,
+      "full_backbone_RMSD_A": 1.7788040530593894
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 5,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.7405099220001796
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 5,
+      "other": 2,
+      "full_backbone_RMSD_A": 1.356909156169317
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 5,
+      "other": 3,
+      "full_backbone_RMSD_A": 3.0302424375679995
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 5,
+      "other": 4,
+      "full_backbone_RMSD_A": 2.5372273043898015
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.613819288438293
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "other": 2,
+      "full_backbone_RMSD_A": 2.180052758191191
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.5677614487291502
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "other": 4,
+      "full_backbone_RMSD_A": 1.747265442327291
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "other": 5,
+      "full_backbone_RMSD_A": 2.2065622426056843
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 1,
+      "full_backbone_RMSD_A": 3.4769787957270566
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 2,
+      "full_backbone_RMSD_A": 4.646261734097183
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.927681150911362
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 4,
+      "full_backbone_RMSD_A": 3.3264319853704523
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 5,
+      "full_backbone_RMSD_A": 4.3997457933513395
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "other": 6,
+      "full_backbone_RMSD_A": 3.281774024500898
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 1,
+      "full_backbone_RMSD_A": 2.936001587697287
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 2,
+      "full_backbone_RMSD_A": 4.181039779882039
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 3,
+      "full_backbone_RMSD_A": 2.5632947841127494
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 4,
+      "full_backbone_RMSD_A": 2.3916645964343797
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 5,
+      "full_backbone_RMSD_A": 3.835252076983304
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 6,
+      "full_backbone_RMSD_A": 2.799893843687497
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "other": 7,
+      "full_backbone_RMSD_A": 1.8606728209295373
+    }
+  ],
+  "core_fits": [
+    {
+      "seq": "GRGDSP",
+      "shape": 1,
+      "internal_core_RMSD_A": 1.39705133487874
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 2,
+      "internal_core_RMSD_A": 1.4052597451885602
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 3,
+      "internal_core_RMSD_A": 1.3618686896739323
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 4,
+      "internal_core_RMSD_A": 1.5046770058004493
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 5,
+      "internal_core_RMSD_A": 1.4739908353169944
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 6,
+      "internal_core_RMSD_A": 1.2777429238582165
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 7,
+      "internal_core_RMSD_A": 1.1536507745061062
+    },
+    {
+      "seq": "GRGDSP",
+      "shape": 8,
+      "internal_core_RMSD_A": 1.449337864380918
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 1,
+      "internal_core_RMSD_A": 1.3321279788904616
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 2,
+      "internal_core_RMSD_A": 1.4248923862069698
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 3,
+      "internal_core_RMSD_A": 1.3941994766464958
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 4,
+      "internal_core_RMSD_A": 1.410662140803594
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 5,
+      "internal_core_RMSD_A": 1.3384052473147108
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 6,
+      "internal_core_RMSD_A": 1.1660938315462883
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 7,
+      "internal_core_RMSD_A": 1.1536445250900078
+    },
+    {
+      "seq": "GRGESP",
+      "shape": 8,
+      "internal_core_RMSD_A": 1.544593824458822
+    }
+  ],
+  "near_eligible_poses": [
+    {
+      "seed": 1711,
+      "stream": 1,
+      "shape": 7,
+      "draw": 6460,
+      "rms_A": 2.3688342984313553,
+      "min_gap_A": 2.483175582670565,
+      "acid_to_Mg_A": 8.912093014638362,
+      "Arg_to_Asp268_A": 10.461464537545176,
+      "coarse_rank": 58,
+      "eligible_in_stream": 195
+    }
+  ],
+  "old_backbone_clash_pose_counts": {
+    "lig_res": {
+      "6": 25,
+      "1": 2,
+      "4": 3,
+      "3": 3,
+      "5": 14
+    },
+    "rec_res": {
+      "1244": 15,
+      "1245": 9,
+      "1153": 5,
+      "1246": 5,
+      "1247": 3,
+      "1248": 1,
+      "1154": 2,
+      "1152": 3,
+      "1242": 7,
+      "1243": 10,
+      "1206": 2,
+      "1207": 2
+    }
+  },
+  "repeated_starts": {
+    "GRGDSP_1711_g2_s2_p1": "GRGDSP_1711_s2_p1",
+    "GRGDSP_2819_g1_s1_p2": "GRGDSP_2819_s1_p2",
+    "GRGESP_2819_g1_s1_p1": "GRGESP_2819_s1_p2",
+    "GRGDSP_3943_g1_s1_p1": "GRGDSP_3943_s1_p1",
+    "GRGDSP_3943_g2_s2_p1": "GRGDSP_3943_s2_p1"
+  },
+  "max_repeated_score_difference": 0.0
+}

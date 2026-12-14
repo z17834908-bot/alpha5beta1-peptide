@@ -1,0 +1,12 @@
+{
+  "sequence": "GRGDSP",
+  "reference": "4WK2, full linear human alpha5beta1-bound peptide; not a non-RGD 15mer",
+  "receptors": ["4WK2", "7NXD"],
+  "seeds": [2473, 5741, 9067],
+  "shape_ids": [1, 2, 3, 4],
+  "shape_source": "First four isolated positive shapes in the archived 7NXD backbone-coverage manifest, in original order. Same shapes and random transforms on both receptors.",
+  "search": "One known pocket, center midway between receptor alpha5 Asp carboxylate centroid and MIDAS Mg; no ligand atom, native orientation, salt-bridge or metal distance restraints in search or scoring. 4096 uniform orientations/20 A ball per shape and seed. Same coarse steric/contact score, 1.8 A start clearance, 4 A full-backbone diversity and two starts per group as the candidate 7NXD run. Apply its excluded-residue mask on 7NXD only.",
+  "primary": "Within each receptor/seed choose the lowest HADDOCK score among geometry-qualified, protein-contact-qualified, mask-clear endpoints (>=3 protein contacts). Require at least two of three seed winners on each receptor with RGD backbone RMSD <=2.5 A to 4WK2, >=50% of its crystallographic RGD-protein contact pairs, and nearest Asp4 oxygen to Mg 1.6-3.0 A. Report full six-residue RMSD separately. This is a necessary technical check only.",
+  "secondary": "Report all endpoints and every sterically eligible random proposal's RGD-core RMSD before retention. Diagnose failure at coverage, proposal selection or post-refinement ranking, with no post-hoc substitutions.",
+  "reserve_selection": "Keep original 4 and 6. Identify all 18 remaining eligible extracellular sequences by candidate_id. Set aside any RGD sequence as a distinct mechanism; select four non-RGD sequences by greedy maximal minimum positional Hamming distance against the original nine and already-selected additions, one from each represented source arm. Break ties by within-arm PPL rank then candidate_id. Selection independent of docking."
+}

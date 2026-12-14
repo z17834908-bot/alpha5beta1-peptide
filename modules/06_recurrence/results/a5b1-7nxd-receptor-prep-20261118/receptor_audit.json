@@ -1,0 +1,4239 @@
+{
+  "coverage": [
+    {
+      "source_chain": "A",
+      "observed_count": 905,
+      "observed": "42-801,821-881,905-988",
+      "deposited_missing": "802-820,882-904,989-1049",
+      "deposited_missing_count": 103,
+      "ectodomain_missing": "802-820,882-904,989-995",
+      "ectodomain_missing_count": 49
+    },
+    {
+      "source_chain": "B",
+      "observed_count": 690,
+      "observed": "23-657,661-679,688-723",
+      "deposited_missing": "21-22,658-660,680-687,724-798",
+      "deposited_missing_count": 88,
+      "ectodomain_missing": "21-22,658-660,680-687,724-728",
+      "ectodomain_missing_count": 18
+    }
+  ],
+  "segments": [
+    {
+      "output_chain": "A",
+      "source_chain": "A",
+      "canonical_start": 42,
+      "canonical_end": 801,
+      "residue_count": 760
+    },
+    {
+      "output_chain": "B",
+      "source_chain": "A",
+      "canonical_start": 821,
+      "canonical_end": 881,
+      "residue_count": 61
+    },
+    {
+      "output_chain": "C",
+      "source_chain": "A",
+      "canonical_start": 905,
+      "canonical_end": 988,
+      "residue_count": 84
+    },
+    {
+      "output_chain": "D",
+      "source_chain": "B",
+      "canonical_start": 23,
+      "canonical_end": 657,
+      "residue_count": 635
+    },
+    {
+      "output_chain": "E",
+      "source_chain": "B",
+      "canonical_start": 661,
+      "canonical_end": 679,
+      "residue_count": 19
+    },
+    {
+      "output_chain": "F",
+      "source_chain": "B",
+      "canonical_start": 688,
+      "canonical_end": 723,
+      "residue_count": 36
+    }
+  ],
+  "breaks": [
+    {
+      "chain": "A",
+      "left": 801,
+      "right": 821,
+      "CN_A": 21.66900634765625,
+      "missing": "802-820",
+      "inferred_bond": false
+    },
+    {
+      "chain": "A",
+      "left": 881,
+      "right": 905,
+      "CN_A": 33.59147644042969,
+      "missing": "882-904",
+      "inferred_bond": false
+    },
+    {
+      "chain": "B",
+      "left": 657,
+      "right": 661,
+      "CN_A": 5.606171607971191,
+      "missing": "658-660",
+      "inferred_bond": false
+    },
+    {
+      "chain": "B",
+      "left": 679,
+      "right": 688,
+      "CN_A": 7.04728364944458,
+      "missing": "680-687",
+      "inferred_bond": false
+    }
+  ],
+  "peptide_bond_count": 1589,
+  "peptide_CN_outliers": [],
+  "required_heavy_atom_deficiencies": [],
+  "unexpected_atoms": [],
+  "sequence_differences": [
+    {
+      "chain": "B",
+      "canonical": 112,
+      "deposited": "H",
+      "canonical_aa": "T"
+    },
+    {
+      "chain": "B",
+      "canonical": 215,
+      "deposited": "T",
+      "canonical_aa": "S"
+    }
+  ],
+  "deposited_sequence_difference_records": [
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "7NXD",
+      "mon_id": "HIS",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "92",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "P05556",
+      "db_mon_id": "THR",
+      "pdbx_seq_db_seq_num": "112",
+      "details": "conflict",
+      "pdbx_auth_seq_num": "92",
+      "pdbx_ordinal": "1"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "7NXD",
+      "mon_id": "THR",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "195",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "P05556",
+      "db_mon_id": "SER",
+      "pdbx_seq_db_seq_num": "215",
+      "details": "conflict",
+      "pdbx_auth_seq_num": "195",
+      "pdbx_ordinal": "2"
+    }
+  ],
+  "connection_counts": {
+    "disulf": 37,
+    "covale": 40,
+    "metalc": 41
+  },
+  "glycan_audit": {
+    "trees": [
+      {
+        "anchor": {
+          "source": "A:43::ASN",
+          "output_chain": "A",
+          "output_number": 84,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 43,
+          "canonical": 84,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "C:1::NAG",
+          "C:2::NAG",
+          "C:3::BMA"
+        ],
+        "length": 3
+      },
+      {
+        "anchor": {
+          "source": "A:141::ASN",
+          "output_chain": "A",
+          "output_number": 182,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 141,
+          "canonical": 182,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "D:1::NAG",
+          "D:2::NAG",
+          "D:3::BMA",
+          "D:4::MAN"
+        ],
+        "length": 4
+      },
+      {
+        "anchor": {
+          "source": "A:256::ASN",
+          "output_chain": "A",
+          "output_number": 297,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 256,
+          "canonical": 297,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "E:1::NAG",
+          "E:2::NAG",
+          "E:3::BMA"
+        ],
+        "length": 3
+      },
+      {
+        "anchor": {
+          "source": "A:266::ASN",
+          "output_chain": "A",
+          "output_number": 307,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 266,
+          "canonical": 307,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "F:1::NAG",
+          "F:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "A:275::ASN",
+          "output_chain": "A",
+          "output_number": 316,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 275,
+          "canonical": 316,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "G:1::NAG",
+          "G:2::NAG",
+          "G:3::BMA",
+          "G:6::MAN",
+          "G:4::MAN",
+          "G:5::NAG"
+        ],
+        "length": 6
+      },
+      {
+        "anchor": {
+          "source": "A:483::ASN",
+          "output_chain": "A",
+          "output_number": 524,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 483,
+          "canonical": 524,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "A:1106::NAG"
+        ],
+        "length": 1
+      },
+      {
+        "anchor": {
+          "source": "A:489::ASN",
+          "output_chain": "A",
+          "output_number": 530,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 489,
+          "canonical": 530,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "I:1::NAG",
+          "I:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "A:568::ASN",
+          "output_chain": "A",
+          "output_number": 609,
+          "name": "ASN",
+          "source_chain": "A",
+          "source_author_number": 568,
+          "canonical": 609,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "H:1::NAG",
+          "H:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "B:30::ASN",
+          "output_chain": "D",
+          "output_number": 50,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 30,
+          "canonical": 50,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "P:1::NAG",
+          "P:2::NAG",
+          "P:3::BMA"
+        ],
+        "length": 3
+      },
+      {
+        "anchor": {
+          "source": "B:192::ASN",
+          "output_chain": "D",
+          "output_number": 212,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 192,
+          "canonical": 212,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "J:1::NAG",
+          "J:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "B:249::ASN",
+          "output_chain": "D",
+          "output_number": 269,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 249,
+          "canonical": 269,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "K:1::NAG",
+          "K:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "B:343::ASN",
+          "output_chain": "D",
+          "output_number": 363,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 343,
+          "canonical": 363,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "L:1::NAG",
+          "L:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "B:386::ASN",
+          "output_chain": "D",
+          "output_number": 406,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 386,
+          "canonical": 406,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "M:1::NAG",
+          "M:2::NAG",
+          "M:3::BMA"
+        ],
+        "length": 3
+      },
+      {
+        "anchor": {
+          "source": "B:397::ASN",
+          "output_chain": "D",
+          "output_number": 417,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 397,
+          "canonical": 417,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "N:1::NAG",
+          "N:2::NAG"
+        ],
+        "length": 2
+      },
+      {
+        "anchor": {
+          "source": "B:461::ASN",
+          "output_chain": "D",
+          "output_number": 481,
+          "name": "ASN",
+          "source_chain": "B",
+          "source_author_number": 461,
+          "canonical": 481,
+          "polymer": true,
+          "atom": "ND2"
+        },
+        "sugars": [
+          "O:1::NAG",
+          "O:2::NAG",
+          "O:3::BMA"
+        ],
+        "length": 3
+      }
+    ],
+    "observed_residues": 40,
+    "all_anchored_once": true
+  },
+  "metals": [
+    {
+      "residue": "A:1101::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc1",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:239::GLU",
+              "output_chain": "A",
+              "output_number": 280,
+              "name": "GLU",
+              "source_chain": "A",
+              "source_author_number": 239,
+              "canonical": 280,
+              "polymer": true,
+              "atom": "OE1"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.7758712768554688,
+          "deposited_distance_A": 2.776
+        },
+        {
+          "id": "metalc2",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:239::GLU",
+              "output_chain": "A",
+              "output_number": 280,
+              "name": "GLU",
+              "source_chain": "A",
+              "source_author_number": 239,
+              "canonical": 280,
+              "polymer": true,
+              "atom": "OE2"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.5361952781677246,
+          "deposited_distance_A": 2.536
+        },
+        {
+          "id": "metalc3",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:241::SER",
+              "output_chain": "A",
+              "output_number": 282,
+              "name": "SER",
+              "source_chain": "A",
+              "source_author_number": 241,
+              "canonical": 282,
+              "polymer": true,
+              "atom": "OG"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 1.904241919517517,
+          "deposited_distance_A": 1.904
+        },
+        {
+          "id": "metalc4",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:243::ASP",
+              "output_chain": "A",
+              "output_number": 284,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 243,
+              "canonical": 284,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 1.8850733041763306,
+          "deposited_distance_A": 1.885
+        },
+        {
+          "id": "metalc5",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:245::THR",
+              "output_chain": "A",
+              "output_number": 286,
+              "name": "THR",
+              "source_chain": "A",
+              "source_author_number": 245,
+              "canonical": 286,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.354328155517578,
+          "deposited_distance_A": 2.354
+        },
+        {
+          "id": "metalc6",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:247::ASP",
+              "output_chain": "A",
+              "output_number": 288,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 247,
+              "canonical": 288,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1101::CA",
+              "output_chain": "G",
+              "output_number": 2001,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1101,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.625185012817383,
+          "deposited_distance_A": 2.625
+        }
+      ]
+    },
+    {
+      "residue": "A:1102::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc7",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:293::ASP",
+              "output_chain": "A",
+              "output_number": 334,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 293,
+              "canonical": 334,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.5302329063415527,
+          "deposited_distance_A": 2.53
+        },
+        {
+          "id": "metalc8",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:295::ASN",
+              "output_chain": "A",
+              "output_number": 336,
+              "name": "ASN",
+              "source_chain": "A",
+              "source_author_number": 295,
+              "canonical": 336,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.27665114402771,
+          "deposited_distance_A": 2.277
+        },
+        {
+          "id": "metalc9",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:297::ASP",
+              "output_chain": "A",
+              "output_number": 338,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 297,
+              "canonical": 338,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.3591558933258057,
+          "deposited_distance_A": 2.359
+        },
+        {
+          "id": "metalc10",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:297::ASP",
+              "output_chain": "A",
+              "output_number": 338,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 297,
+              "canonical": 338,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 3.169846296310425,
+          "deposited_distance_A": 3.17
+        },
+        {
+          "id": "metalc11",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:299::LEU",
+              "output_chain": "A",
+              "output_number": 340,
+              "name": "LEU",
+              "source_chain": "A",
+              "source_author_number": 299,
+              "canonical": 340,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.2936904430389404,
+          "deposited_distance_A": 2.294
+        },
+        {
+          "id": "metalc12",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:301::ASP",
+              "output_chain": "A",
+              "output_number": 342,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 301,
+              "canonical": 342,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.284254312515259,
+          "deposited_distance_A": 2.284
+        },
+        {
+          "id": "metalc13",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:301::ASP",
+              "output_chain": "A",
+              "output_number": 342,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 301,
+              "canonical": 342,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "A:1102::CA",
+              "output_chain": "G",
+              "output_number": 2002,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1102,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.896080493927002,
+          "deposited_distance_A": 2.896
+        }
+      ]
+    },
+    {
+      "residue": "A:1103::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc14",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:360::ASP",
+              "output_chain": "A",
+              "output_number": 401,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 360,
+              "canonical": 401,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.5292224884033203,
+          "deposited_distance_A": 2.529
+        },
+        {
+          "id": "metalc15",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:362::ASP",
+              "output_chain": "A",
+              "output_number": 403,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 362,
+              "canonical": 403,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.016519546508789,
+          "deposited_distance_A": 2.017
+        },
+        {
+          "id": "metalc16",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:362::ASP",
+              "output_chain": "A",
+              "output_number": 403,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 362,
+              "canonical": 403,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 3.1851580142974854,
+          "deposited_distance_A": 3.185
+        },
+        {
+          "id": "metalc17",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:364::ASP",
+              "output_chain": "A",
+              "output_number": 405,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 364,
+              "canonical": 405,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.259721517562866,
+          "deposited_distance_A": 2.26
+        },
+        {
+          "id": "metalc18",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:364::ASP",
+              "output_chain": "A",
+              "output_number": 405,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 364,
+              "canonical": 405,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6936280727386475,
+          "deposited_distance_A": 2.694
+        },
+        {
+          "id": "metalc19",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:366::TYR",
+              "output_chain": "A",
+              "output_number": 407,
+              "name": "TYR",
+              "source_chain": "A",
+              "source_author_number": 366,
+              "canonical": 407,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.158466339111328,
+          "deposited_distance_A": 2.158
+        },
+        {
+          "id": "metalc20",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:368::ASP",
+              "output_chain": "A",
+              "output_number": 409,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 368,
+              "canonical": 409,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1103::CA",
+              "output_chain": "G",
+              "output_number": 2003,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1103,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.381836414337158,
+          "deposited_distance_A": 2.382
+        }
+      ]
+    },
+    {
+      "residue": "A:1104::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc21",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:424::ASP",
+              "output_chain": "A",
+              "output_number": 465,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 424,
+              "canonical": 465,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1104::CA",
+              "output_chain": "G",
+              "output_number": 2004,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1104,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.5943620204925537,
+          "deposited_distance_A": 2.594
+        },
+        {
+          "id": "metalc22",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:426::ASP",
+              "output_chain": "A",
+              "output_number": 467,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 426,
+              "canonical": 467,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1104::CA",
+              "output_chain": "G",
+              "output_number": 2004,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1104,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.4610002040863037,
+          "deposited_distance_A": 2.461
+        },
+        {
+          "id": "metalc23",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:428::ASN",
+              "output_chain": "A",
+              "output_number": 469,
+              "name": "ASN",
+              "source_chain": "A",
+              "source_author_number": 428,
+              "canonical": 469,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1104::CA",
+              "output_chain": "G",
+              "output_number": 2004,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1104,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 1.913832426071167,
+          "deposited_distance_A": 1.914
+        },
+        {
+          "id": "metalc24",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:430::TYR",
+              "output_chain": "A",
+              "output_number": 471,
+              "name": "TYR",
+              "source_chain": "A",
+              "source_author_number": 430,
+              "canonical": 471,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "A:1104::CA",
+              "output_chain": "G",
+              "output_number": 2004,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1104,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.659747838973999,
+          "deposited_distance_A": 2.66
+        },
+        {
+          "id": "metalc25",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:432::ASP",
+              "output_chain": "A",
+              "output_number": 473,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 432,
+              "canonical": 473,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1104::CA",
+              "output_chain": "G",
+              "output_number": 2004,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1104,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.605034351348877,
+          "deposited_distance_A": 2.605
+        }
+      ]
+    },
+    {
+      "residue": "A:1105::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc26",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:607::ASP",
+              "output_chain": "A",
+              "output_number": 648,
+              "name": "ASP",
+              "source_chain": "A",
+              "source_author_number": 607,
+              "canonical": 648,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "A:1105::CA",
+              "output_chain": "G",
+              "output_number": 2005,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1105,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6590423583984375,
+          "deposited_distance_A": 2.659
+        },
+        {
+          "id": "metalc27",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:609::ILE",
+              "output_chain": "A",
+              "output_number": 650,
+              "name": "ILE",
+              "source_chain": "A",
+              "source_author_number": 609,
+              "canonical": 650,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "A:1105::CA",
+              "output_chain": "G",
+              "output_number": 2005,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1105,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6606099605560303,
+          "deposited_distance_A": 2.661
+        },
+        {
+          "id": "metalc28",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:644::GLU",
+              "output_chain": "A",
+              "output_number": 685,
+              "name": "GLU",
+              "source_chain": "A",
+              "source_author_number": 644,
+              "canonical": 685,
+              "polymer": true,
+              "atom": "OE1"
+            },
+            {
+              "source": "A:1105::CA",
+              "output_chain": "G",
+              "output_number": 2005,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1105,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.872237205505371,
+          "deposited_distance_A": 2.872
+        },
+        {
+          "id": "metalc29",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "A:644::GLU",
+              "output_chain": "A",
+              "output_number": 685,
+              "name": "GLU",
+              "source_chain": "A",
+              "source_author_number": 644,
+              "canonical": 685,
+              "polymer": true,
+              "atom": "OE2"
+            },
+            {
+              "source": "A:1105::CA",
+              "output_chain": "G",
+              "output_number": 2005,
+              "name": "CA",
+              "source_chain": "A",
+              "source_author_number": 1105,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6808955669403076,
+          "deposited_distance_A": 2.681
+        }
+      ]
+    },
+    {
+      "residue": "B:1001::MG",
+      "name": "MG",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc30",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:132::SER",
+              "output_chain": "D",
+              "output_number": 152,
+              "name": "SER",
+              "source_chain": "B",
+              "source_author_number": 132,
+              "canonical": 152,
+              "polymer": true,
+              "atom": "OG"
+            },
+            {
+              "source": "B:1001::MG",
+              "output_chain": "G",
+              "output_number": 2007,
+              "name": "MG",
+              "source_chain": "B",
+              "source_author_number": 1001,
+              "canonical": null,
+              "polymer": false,
+              "atom": "MG"
+            }
+          ],
+          "observed_distance_A": 2.655322790145874,
+          "deposited_distance_A": 2.655
+        },
+        {
+          "id": "metalc39",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:229::GLU",
+              "output_chain": "D",
+              "output_number": 249,
+              "name": "GLU",
+              "source_chain": "B",
+              "source_author_number": 229,
+              "canonical": 249,
+              "polymer": true,
+              "atom": "OE1"
+            },
+            {
+              "source": "B:1001::MG",
+              "output_chain": "G",
+              "output_number": 2007,
+              "name": "MG",
+              "source_chain": "B",
+              "source_author_number": 1001,
+              "canonical": null,
+              "polymer": false,
+              "atom": "MG"
+            }
+          ],
+          "observed_distance_A": 2.5509066581726074,
+          "deposited_distance_A": 2.551
+        }
+      ]
+    },
+    {
+      "residue": "B:1002::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc31",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:137::ASP",
+              "output_chain": "D",
+              "output_number": 157,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 137,
+              "canonical": 157,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "B:1002::CA",
+              "output_chain": "G",
+              "output_number": 2008,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1002,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6605021953582764,
+          "deposited_distance_A": 2.661
+        },
+        {
+          "id": "metalc32",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:137::ASP",
+              "output_chain": "D",
+              "output_number": 157,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 137,
+              "canonical": 157,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "B:1002::CA",
+              "output_chain": "G",
+              "output_number": 2008,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1002,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 3.052828550338745,
+          "deposited_distance_A": 3.053
+        },
+        {
+          "id": "metalc33",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:138::ASP",
+              "output_chain": "D",
+              "output_number": 158,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 138,
+              "canonical": 158,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "B:1002::CA",
+              "output_chain": "G",
+              "output_number": 2008,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1002,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 3.0509743690490723,
+          "deposited_distance_A": 3.051
+        },
+        {
+          "id": "metalc41",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:342::ALA",
+              "output_chain": "D",
+              "output_number": 362,
+              "name": "ALA",
+              "source_chain": "B",
+              "source_author_number": 342,
+              "canonical": 362,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "B:1002::CA",
+              "output_chain": "G",
+              "output_number": 2008,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1002,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.8832268714904785,
+          "deposited_distance_A": 2.883
+        }
+      ]
+    },
+    {
+      "residue": "B:1003::CA",
+      "name": "CA",
+      "occupancy": 1.0,
+      "coordination": [
+        {
+          "id": "metalc34",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:224::ASN",
+              "output_chain": "D",
+              "output_number": 244,
+              "name": "ASN",
+              "source_chain": "B",
+              "source_author_number": 224,
+              "canonical": 244,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.3031861782073975,
+          "deposited_distance_A": 2.303
+        },
+        {
+          "id": "metalc35",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:226::ASP",
+              "output_chain": "D",
+              "output_number": 246,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 226,
+              "canonical": 246,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 3.0540904998779297,
+          "deposited_distance_A": 3.054
+        },
+        {
+          "id": "metalc36",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:226::ASP",
+              "output_chain": "D",
+              "output_number": 246,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 226,
+              "canonical": 246,
+              "polymer": true,
+              "atom": "OD1"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.0109493732452393,
+          "deposited_distance_A": 2.011
+        },
+        {
+          "id": "metalc37",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:226::ASP",
+              "output_chain": "D",
+              "output_number": 246,
+              "name": "ASP",
+              "source_chain": "B",
+              "source_author_number": 226,
+              "canonical": 246,
+              "polymer": true,
+              "atom": "OD2"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.6180951595306396,
+          "deposited_distance_A": 2.618
+        },
+        {
+          "id": "metalc38",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:228::PRO",
+              "output_chain": "D",
+              "output_number": 248,
+              "name": "PRO",
+              "source_chain": "B",
+              "source_author_number": 228,
+              "canonical": 248,
+              "polymer": true,
+              "atom": "O"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.084888219833374,
+          "deposited_distance_A": 2.085
+        },
+        {
+          "id": "metalc40",
+          "type": "metalc",
+          "endpoints": [
+            {
+              "source": "B:229::GLU",
+              "output_chain": "D",
+              "output_number": 249,
+              "name": "GLU",
+              "source_chain": "B",
+              "source_author_number": 229,
+              "canonical": 249,
+              "polymer": true,
+              "atom": "OE2"
+            },
+            {
+              "source": "B:1003::CA",
+              "output_chain": "G",
+              "output_number": 2009,
+              "name": "CA",
+              "source_chain": "B",
+              "source_author_number": 1003,
+              "canonical": null,
+              "polymer": false,
+              "atom": "CA"
+            }
+          ],
+          "observed_distance_A": 2.095366954803467,
+          "deposited_distance_A": 2.095
+        }
+      ]
+    }
+  ],
+  "severe_heavy_contacts": [],
+  "occupancy_counts": {
+    "1.0": 12288,
+    "0.43": 7,
+    "0.66": 125,
+    "0.5": 6,
+    "0.67": 4,
+    "0.75": 375
+  },
+  "missing_residue_records": [
+    {
+      "id": "1",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "761",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "761"
+    },
+    {
+      "id": "2",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "762",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "VAL",
+      "label_seq_id": "762"
+    },
+    {
+      "id": "3",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "763",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "763"
+    },
+    {
+      "id": "4",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "764",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PHE",
+      "label_seq_id": "764"
+    },
+    {
+      "id": "5",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "765",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "765"
+    },
+    {
+      "id": "6",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "766",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "VAL",
+      "label_seq_id": "766"
+    },
+    {
+      "id": "7",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "767",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "767"
+    },
+    {
+      "id": "8",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "768",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ASP",
+      "label_seq_id": "768"
+    },
+    {
+      "id": "9",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TRP",
+      "auth_seq_id": "769",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TRP",
+      "label_seq_id": "769"
+    },
+    {
+      "id": "10",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "HIS",
+      "auth_seq_id": "770",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "HIS",
+      "label_seq_id": "770"
+    },
+    {
+      "id": "11",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "771",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "771"
+    },
+    {
+      "id": "12",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "772",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ARG",
+      "label_seq_id": "772"
+    },
+    {
+      "id": "13",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "773",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ASP",
+      "label_seq_id": "773"
+    },
+    {
+      "id": "14",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "774",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLN",
+      "label_seq_id": "774"
+    },
+    {
+      "id": "15",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "775",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "775"
+    },
+    {
+      "id": "16",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "776",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLN",
+      "label_seq_id": "776"
+    },
+    {
+      "id": "17",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "777",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "777"
+    },
+    {
+      "id": "18",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "778",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "778"
+    },
+    {
+      "id": "19",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "779",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "779"
+    },
+    {
+      "id": "20",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "841",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "841"
+    },
+    {
+      "id": "21",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "842",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ASP",
+      "label_seq_id": "842"
+    },
+    {
+      "id": "22",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "843",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "843"
+    },
+    {
+      "id": "23",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "844",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "844"
+    },
+    {
+      "id": "24",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "845",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "845"
+    },
+    {
+      "id": "25",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "846",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "846"
+    },
+    {
+      "id": "26",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "847",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "847"
+    },
+    {
+      "id": "27",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "HIS",
+      "auth_seq_id": "848",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "HIS",
+      "label_seq_id": "848"
+    },
+    {
+      "id": "28",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "HIS",
+      "auth_seq_id": "849",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "HIS",
+      "label_seq_id": "849"
+    },
+    {
+      "id": "29",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "850",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLN",
+      "label_seq_id": "850"
+    },
+    {
+      "id": "30",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "851",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLN",
+      "label_seq_id": "851"
+    },
+    {
+      "id": "31",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "852",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "852"
+    },
+    {
+      "id": "32",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "853",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ARG",
+      "label_seq_id": "853"
+    },
+    {
+      "id": "33",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "854",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "854"
+    },
+    {
+      "id": "34",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "855",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "855"
+    },
+    {
+      "id": "35",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "856",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "856"
+    },
+    {
+      "id": "36",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "857",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "857"
+    },
+    {
+      "id": "37",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "858",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ARG",
+      "label_seq_id": "858"
+    },
+    {
+      "id": "38",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "859",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "859"
+    },
+    {
+      "id": "39",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "860",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "860"
+    },
+    {
+      "id": "40",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "861",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "861"
+    },
+    {
+      "id": "41",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "862",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "862"
+    },
+    {
+      "id": "42",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "863",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "863"
+    },
+    {
+      "id": "43",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "948",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "THR",
+      "label_seq_id": "948"
+    },
+    {
+      "id": "44",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "949",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "949"
+    },
+    {
+      "id": "45",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "950",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "950"
+    },
+    {
+      "id": "46",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "951",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "951"
+    },
+    {
+      "id": "47",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "952",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "952"
+    },
+    {
+      "id": "48",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "953",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "953"
+    },
+    {
+      "id": "49",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "954",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TYR",
+      "label_seq_id": "954"
+    },
+    {
+      "id": "50",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "955",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "955"
+    },
+    {
+      "id": "51",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "956",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "VAL",
+      "label_seq_id": "956"
+    },
+    {
+      "id": "52",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "957",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "957"
+    },
+    {
+      "id": "53",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "958",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "958"
+    },
+    {
+      "id": "54",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TRP",
+      "auth_seq_id": "959",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TRP",
+      "label_seq_id": "959"
+    },
+    {
+      "id": "55",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "960",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "960"
+    },
+    {
+      "id": "56",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "961",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "961"
+    },
+    {
+      "id": "57",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "962",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "962"
+    },
+    {
+      "id": "58",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "963",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "963"
+    },
+    {
+      "id": "59",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "964",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "964"
+    },
+    {
+      "id": "60",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "965",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "965"
+    },
+    {
+      "id": "61",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "966",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "966"
+    },
+    {
+      "id": "62",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "967",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PHE",
+      "label_seq_id": "967"
+    },
+    {
+      "id": "63",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "968",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "968"
+    },
+    {
+      "id": "64",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "969",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "969"
+    },
+    {
+      "id": "65",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "970",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "970"
+    },
+    {
+      "id": "66",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "971",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "971"
+    },
+    {
+      "id": "67",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "972",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "972"
+    },
+    {
+      "id": "68",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "973",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "973"
+    },
+    {
+      "id": "69",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "974",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "974"
+    },
+    {
+      "id": "70",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "975",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "975"
+    },
+    {
+      "id": "71",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "976",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "976"
+    },
+    {
+      "id": "72",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "977",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TYR",
+      "label_seq_id": "977"
+    },
+    {
+      "id": "73",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "978",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ILE",
+      "label_seq_id": "978"
+    },
+    {
+      "id": "74",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "979",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "979"
+    },
+    {
+      "id": "75",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "980",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TYR",
+      "label_seq_id": "980"
+    },
+    {
+      "id": "76",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "981",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "981"
+    },
+    {
+      "id": "77",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "982",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "982"
+    },
+    {
+      "id": "78",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "983",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "983"
+    },
+    {
+      "id": "79",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "984",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PHE",
+      "label_seq_id": "984"
+    },
+    {
+      "id": "80",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "985",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PHE",
+      "label_seq_id": "985"
+    },
+    {
+      "id": "81",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "986",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "986"
+    },
+    {
+      "id": "82",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "987",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ARG",
+      "label_seq_id": "987"
+    },
+    {
+      "id": "83",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "988",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "988"
+    },
+    {
+      "id": "84",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "989",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "989"
+    },
+    {
+      "id": "85",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "990",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "990"
+    },
+    {
+      "id": "86",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "991",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "TYR",
+      "label_seq_id": "991"
+    },
+    {
+      "id": "87",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "992",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLY",
+      "label_seq_id": "992"
+    },
+    {
+      "id": "88",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "993",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "THR",
+      "label_seq_id": "993"
+    },
+    {
+      "id": "89",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "994",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "994"
+    },
+    {
+      "id": "90",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "MET",
+      "auth_seq_id": "995",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "MET",
+      "label_seq_id": "995"
+    },
+    {
+      "id": "91",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "996",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLU",
+      "label_seq_id": "996"
+    },
+    {
+      "id": "92",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "997",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "997"
+    },
+    {
+      "id": "93",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "998",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "998"
+    },
+    {
+      "id": "94",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "999",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "GLN",
+      "label_seq_id": "999"
+    },
+    {
+      "id": "95",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "1000",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LEU",
+      "label_seq_id": "1000"
+    },
+    {
+      "id": "96",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "1001",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "LYS",
+      "label_seq_id": "1001"
+    },
+    {
+      "id": "97",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "1002",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "1002"
+    },
+    {
+      "id": "98",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "1003",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "PRO",
+      "label_seq_id": "1003"
+    },
+    {
+      "id": "99",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "1004",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "1004"
+    },
+    {
+      "id": "100",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "1005",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "THR",
+      "label_seq_id": "1005"
+    },
+    {
+      "id": "101",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "1006",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "SER",
+      "label_seq_id": "1006"
+    },
+    {
+      "id": "102",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "1007",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ASP",
+      "label_seq_id": "1007"
+    },
+    {
+      "id": "103",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "A",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "1008",
+      "PDB_ins_code": "?",
+      "label_asym_id": "A",
+      "label_comp_id": "ALA",
+      "label_seq_id": "1008"
+    },
+    {
+      "id": "104",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "1",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLN",
+      "label_seq_id": "1"
+    },
+    {
+      "id": "105",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "2",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "2"
+    },
+    {
+      "id": "106",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "638",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "638"
+    },
+    {
+      "id": "107",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "639",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASP",
+      "label_seq_id": "639"
+    },
+    {
+      "id": "108",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "640",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "640"
+    },
+    {
+      "id": "109",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "660",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "660"
+    },
+    {
+      "id": "110",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "661",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLN",
+      "label_seq_id": "661"
+    },
+    {
+      "id": "111",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "662",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "662"
+    },
+    {
+      "id": "112",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "663",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "663"
+    },
+    {
+      "id": "113",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLN",
+      "auth_seq_id": "664",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLN",
+      "label_seq_id": "664"
+    },
+    {
+      "id": "114",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "665",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "665"
+    },
+    {
+      "id": "115",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "666",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASP",
+      "label_seq_id": "666"
+    },
+    {
+      "id": "116",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "667",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "667"
+    },
+    {
+      "id": "117",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "704",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "704"
+    },
+    {
+      "id": "118",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "705",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "705"
+    },
+    {
+      "id": "119",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "706",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "706"
+    },
+    {
+      "id": "120",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "707",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "707"
+    },
+    {
+      "id": "121",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "708",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASP",
+      "label_seq_id": "708"
+    },
+    {
+      "id": "122",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "709",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "709"
+    },
+    {
+      "id": "123",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "710",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "710"
+    },
+    {
+      "id": "124",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "711",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "711"
+    },
+    {
+      "id": "125",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "712",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "712"
+    },
+    {
+      "id": "126",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "713",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "713"
+    },
+    {
+      "id": "127",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "714",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "714"
+    },
+    {
+      "id": "128",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "715",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "715"
+    },
+    {
+      "id": "129",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "716",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "716"
+    },
+    {
+      "id": "130",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "717",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "717"
+    },
+    {
+      "id": "131",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "718",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "718"
+    },
+    {
+      "id": "132",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "719",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "719"
+    },
+    {
+      "id": "133",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "720",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "720"
+    },
+    {
+      "id": "134",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "721",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "721"
+    },
+    {
+      "id": "135",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "722",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "722"
+    },
+    {
+      "id": "136",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "723",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "723"
+    },
+    {
+      "id": "137",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "724",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "724"
+    },
+    {
+      "id": "138",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "725",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "725"
+    },
+    {
+      "id": "139",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "726",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "726"
+    },
+    {
+      "id": "140",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "727",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "727"
+    },
+    {
+      "id": "141",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "728",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "728"
+    },
+    {
+      "id": "142",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "729",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "729"
+    },
+    {
+      "id": "143",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "730",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "730"
+    },
+    {
+      "id": "144",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "TRP",
+      "auth_seq_id": "731",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "TRP",
+      "label_seq_id": "731"
+    },
+    {
+      "id": "145",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "732",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "732"
+    },
+    {
+      "id": "146",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "733",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "733"
+    },
+    {
+      "id": "147",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LEU",
+      "auth_seq_id": "734",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LEU",
+      "label_seq_id": "734"
+    },
+    {
+      "id": "148",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "MET",
+      "auth_seq_id": "735",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "MET",
+      "label_seq_id": "735"
+    },
+    {
+      "id": "149",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "736",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "736"
+    },
+    {
+      "id": "150",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "737",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "737"
+    },
+    {
+      "id": "151",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "HIS",
+      "auth_seq_id": "738",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "HIS",
+      "label_seq_id": "738"
+    },
+    {
+      "id": "152",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "739",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASP",
+      "label_seq_id": "739"
+    },
+    {
+      "id": "153",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "740",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ARG",
+      "label_seq_id": "740"
+    },
+    {
+      "id": "154",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ARG",
+      "auth_seq_id": "741",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ARG",
+      "label_seq_id": "741"
+    },
+    {
+      "id": "155",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "742",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLU",
+      "label_seq_id": "742"
+    },
+    {
+      "id": "156",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "743",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PHE",
+      "label_seq_id": "743"
+    },
+    {
+      "id": "157",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "744",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "744"
+    },
+    {
+      "id": "158",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "745",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "745"
+    },
+    {
+      "id": "159",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PHE",
+      "auth_seq_id": "746",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PHE",
+      "label_seq_id": "746"
+    },
+    {
+      "id": "160",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "747",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLU",
+      "label_seq_id": "747"
+    },
+    {
+      "id": "161",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "748",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "748"
+    },
+    {
+      "id": "162",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "749",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLU",
+      "label_seq_id": "749"
+    },
+    {
+      "id": "163",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "750",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "750"
+    },
+    {
+      "id": "164",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "MET",
+      "auth_seq_id": "751",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "MET",
+      "label_seq_id": "751"
+    },
+    {
+      "id": "165",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASN",
+      "auth_seq_id": "752",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASN",
+      "label_seq_id": "752"
+    },
+    {
+      "id": "166",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "753",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "753"
+    },
+    {
+      "id": "167",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "754",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "754"
+    },
+    {
+      "id": "168",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "TRP",
+      "auth_seq_id": "755",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "TRP",
+      "label_seq_id": "755"
+    },
+    {
+      "id": "169",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASP",
+      "auth_seq_id": "756",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASP",
+      "label_seq_id": "756"
+    },
+    {
+      "id": "170",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "757",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "757"
+    },
+    {
+      "id": "171",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "758",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "758"
+    },
+    {
+      "id": "172",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "759",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLU",
+      "label_seq_id": "759"
+    },
+    {
+      "id": "173",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASN",
+      "auth_seq_id": "760",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASN",
+      "label_seq_id": "760"
+    },
+    {
+      "id": "174",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "761",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "761"
+    },
+    {
+      "id": "175",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ILE",
+      "auth_seq_id": "762",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ILE",
+      "label_seq_id": "762"
+    },
+    {
+      "id": "176",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "763",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "TYR",
+      "label_seq_id": "763"
+    },
+    {
+      "id": "177",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "764",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "764"
+    },
+    {
+      "id": "178",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "SER",
+      "auth_seq_id": "765",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "SER",
+      "label_seq_id": "765"
+    },
+    {
+      "id": "179",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ALA",
+      "auth_seq_id": "766",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ALA",
+      "label_seq_id": "766"
+    },
+    {
+      "id": "180",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "767",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "767"
+    },
+    {
+      "id": "181",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "768",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "768"
+    },
+    {
+      "id": "182",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "THR",
+      "auth_seq_id": "769",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "THR",
+      "label_seq_id": "769"
+    },
+    {
+      "id": "183",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "770",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "770"
+    },
+    {
+      "id": "184",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "VAL",
+      "auth_seq_id": "771",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "VAL",
+      "label_seq_id": "771"
+    },
+    {
+      "id": "185",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "ASN",
+      "auth_seq_id": "772",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "ASN",
+      "label_seq_id": "772"
+    },
+    {
+      "id": "186",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "PRO",
+      "auth_seq_id": "773",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "PRO",
+      "label_seq_id": "773"
+    },
+    {
+      "id": "187",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "774",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "774"
+    },
+    {
+      "id": "188",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "TYR",
+      "auth_seq_id": "775",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "TYR",
+      "label_seq_id": "775"
+    },
+    {
+      "id": "189",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLU",
+      "auth_seq_id": "776",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLU",
+      "label_seq_id": "776"
+    },
+    {
+      "id": "190",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "GLY",
+      "auth_seq_id": "777",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "GLY",
+      "label_seq_id": "777"
+    },
+    {
+      "id": "191",
+      "PDB_model_num": "1",
+      "polymer_flag": "Y",
+      "occupancy_flag": "1",
+      "auth_asym_id": "B",
+      "auth_comp_id": "LYS",
+      "auth_seq_id": "778",
+      "PDB_ins_code": "?",
+      "label_asym_id": "B",
+      "label_comp_id": "LYS",
+      "label_seq_id": "778"
+    }
+  ],
+  "water_count": 0,
+  "atom_count": 12805,
+  "coordinate_maximum_change_A": 0.0,
+  "geometry_reference_ready": true,
+  "docking_ready": false,
+  "force_field_topology_created": false,
+  "readiness_reasons": [
+    "Unresolved sequence gaps and artificial segment termini need explicit treatment.",
+    "Official validation clashes require reviewed repair/relaxation and revalidation.",
+    "New topology must represent 7NXD disulfides, branched glycans and metal coordination; no reuse of 4WK2 PSF.",
+    "Unobserved glycan extensions and membrane are not represented."
+  ],
+  "new_docking_runs": 0,
+  "new_MD_runs": 0,
+  "new_predictions": 0,
+  "method_validated": false
+}

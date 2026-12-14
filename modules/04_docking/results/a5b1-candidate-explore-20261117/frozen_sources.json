@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "0b9b88e5ad68a38af1c5a0473e374fcf07d4b2409fa848c7ebf27e25e43b31c1",
+  "files": {
+    "/mnt/e/生物信息学/Script/docs/a5b1_candidate_handoff_manifest_20261117.json": "39242be6146dc21baddd2994c3e48470b00beb997cc45e7903af0f11c1372c81",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preservation_hashes.json": "937526d9bb68b23900c6a20fa2679b7c84672dfc3d395c4471a05d36c15405b3",
+    "/mnt/e/生物信息学/Script/config/a5b1_retained_candidates_20261114.fasta": "38d1083fa0d667d5555cd9cc77081401417f54c853f25355daf1323ac6eed412",
+    "/mnt/e/生物信息学/Script/config/a5b1_screening_gate_20261114.json": "2315357ae76dbdd2f6aebea8b5158f4dcff341c054520c4b92f2a2b61b4609a6",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/inputs/input_manifest.json": "e0dcbb5df8771b89a4424f736bbf90442ceaba50ac5ba7b795c923b833683257",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.pdb": "f87c6f5d93511afcfa3670ba8a6dce67c340ae1c355021d3937245562dec5558",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-relax-before-rank-20261117/summary.json": "8dc822787a2a6ab8a3133b950528b0f2c2f758cd3953571f83dca9a9fc34dbf9",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_candidate_explore.py": "cc1638e8b12e9300a8a2c3d962ce4d002cabba39279d6166cc36a44e90167a67"
+  }
+}

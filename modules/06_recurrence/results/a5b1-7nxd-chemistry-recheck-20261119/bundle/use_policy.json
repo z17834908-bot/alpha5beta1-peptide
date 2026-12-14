@@ -1,0 +1,10 @@
+{
+  "status": "chemistry_reviewed_receptor_for_method_pilot",
+  "intended_use": "Receptor-side method development and a bounded docking pilot with controls, using the bundled exclusions and mapping.",
+  "validation": "Top8000 rotamer and Ramachandran review, CCD chemistry and coordinate/connectivity checks; no post-repair experimental density fit or complete MolProbity clashscore.",
+  "residual_quality": "11 pre-existing rotamer outliers and one pre-existing Ramachandran outlier are annotated and excluded as restraint endpoints.",
+  "gaps": "Observed six segments retained; missing loops, full glycan extensions and membrane unmodeled. Neutral fragment ends are not complete MD caps.",
+  "candidate_ranking": "Not changed by this receptor work. Docking method controls remain to be tested.",
+  "method_validated": false,
+  "explicit_solvent_MD_ready": false
+}

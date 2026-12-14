@@ -1,0 +1,15 @@
+{
+  "geometry_checks": {
+    "sequence": 0,
+    "count": 0,
+    "atoms": 0,
+    "finite": 0,
+    "L": 0,
+    "peptide_bonds": 0,
+    "trans": 0,
+    "no_severe_internal_clash": 0,
+    "pro_ring": 0
+  },
+  "qualified": 16,
+  "total": 108
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "pilot": "compact-cuda_async-v3-full",
+    "chains": {
+      "A": {
+        "ca_neighbor_distance_median_A": 3.787057283657302,
+        "ca_neighbor_distance_max_A": 4.051819655145908
+      },
+      "B": {
+        "ca_neighbor_distance_median_A": 3.799137252404863,
+        "ca_neighbor_distance_max_A": 4.1789461880721515
+      },
+      "C": {
+        "ca_neighbor_distance_median_A": 3.7914770478877218,
+        "ca_neighbor_distance_max_A": 4.014809173118539
+      }
+    }
+  },
+  {
+    "pilot": "compact-cuda_async-v3-full-seed20261113",
+    "chains": {
+      "A": {
+        "ca_neighbor_distance_median_A": 4.0781907419934305,
+        "ca_neighbor_distance_max_A": 8.002151473626723
+      },
+      "B": {
+        "ca_neighbor_distance_median_A": 3.9125465143626346,
+        "ca_neighbor_distance_max_A": 5.78487634144491
+      },
+      "C": {
+        "ca_neighbor_distance_median_A": 3.783917174912138,
+        "ca_neighbor_distance_max_A": 4.250753362444914
+      }
+    }
+  }
+]

@@ -1,0 +1,1384 @@
+{
+  "checks": {
+    "all_static_energy_checks": true,
+    "all_198_effective_distances_match_CNS": true,
+    "all_native_completions_pass_original_pose_gate": true,
+    "native_completions_preserve_every_receptor_atom": true,
+    "all_completed_and_archived_peptide_bonds_trans": true,
+    "actual_archived_weights_match": true,
+    "actual_archived_final_soft_potential_matches": true,
+    "all_actual_PSF_atom_charge_type_and_bond_tables_match": true,
+    "all_actual_runtime_ion_patches_match": true,
+    "Asp_and_terminal_oxygen_isolated_potentials_identical": true
+  },
+  "passed": true,
+  "native_completions": [
+    {
+      "name": "native_completion_1",
+      "pose_gate": {
+        "file": "native_completion_1.pdb",
+        "score": null,
+        "native_core_backbone_rmsd_A": 1.1172658182932072e-05,
+        "native_protein_residue_pair_contact_recall": 1.0,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 25,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.9104630947113037
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.9104630947113037,
+        "local_receptor_CA_rmsd_A": 1.1172658190181745e-05,
+        "metal_max_displacement_A": 1.117265823878539e-05,
+        "context_retained": true,
+        "passed": true
+      },
+      "all_receptor_atoms_max_change_A": 0.0,
+      "coordinate_fingerprint": "bd6b486bc7855187177b6181544cb5497fde759a1536cac61d3143cd66aeb5c8"
+    },
+    {
+      "name": "native_completion_2",
+      "pose_gate": {
+        "file": "native_completion_2.pdb",
+        "score": null,
+        "native_core_backbone_rmsd_A": 1.1172658182932072e-05,
+        "native_protein_residue_pair_contact_recall": 1.0,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 25,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.9104630947113037
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.9104630947113037,
+        "local_receptor_CA_rmsd_A": 1.1172658190181745e-05,
+        "metal_max_displacement_A": 1.117265823878539e-05,
+        "context_retained": true,
+        "passed": true
+      },
+      "all_receptor_atoms_max_change_A": 0.0,
+      "coordinate_fingerprint": "bd6b486bc7855187177b6181544cb5497fde759a1536cac61d3143cd66aeb5c8"
+    },
+    {
+      "name": "native_completion_3",
+      "pose_gate": {
+        "file": "native_completion_3.pdb",
+        "score": null,
+        "native_core_backbone_rmsd_A": 1.1172658182932072e-05,
+        "native_protein_residue_pair_contact_recall": 1.0,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 25,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.9104630947113037
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.9104630947113037,
+        "local_receptor_CA_rmsd_A": 1.1172658190181745e-05,
+        "metal_max_displacement_A": 1.117265823878539e-05,
+        "context_retained": true,
+        "passed": true
+      },
+      "all_receptor_atoms_max_change_A": 0.0,
+      "coordinate_fingerprint": "bd6b486bc7855187177b6181544cb5497fde759a1536cac61d3143cd66aeb5c8"
+    }
+  ],
+  "peptide_geometries": [
+    {
+      "name": "native_completion_1",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.59994992704617,
+        178.07787630857266,
+        176.02141923295784,
+        179.16315203741172
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "native_completion_2",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.59994992704617,
+        178.07787630857266,
+        176.02141923295784,
+        179.16315203741172
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "native_completion_3",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.59994992704617,
+        178.07787630857266,
+        176.02141923295784,
+        179.16315203741172
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        -178.6385494367401,
+        -178.57846097340243,
+        179.7545360453508,
+        179.79294581956125
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        -179.55373354132607,
+        178.81400152524833,
+        179.1003643604873,
+        179.2480175746445
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        -177.31561515431957,
+        -178.25438992792036,
+        -179.6636845714,
+        179.14343895602929
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.86540742659878,
+        179.53966801566926,
+        -179.19467469079356,
+        179.0268848161136
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        179.50935825972098,
+        179.69962069815594,
+        179.5113501879203,
+        177.67283593798322
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.42702582124545,
+        -178.4236067966311,
+        177.70410304809099,
+        175.82716103654352
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        178.69993745781406,
+        -179.8469279755715,
+        -179.18375469878694,
+        178.81178233061365
+      ],
+      "all_peptide_bonds_trans": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "ligand_atoms": 56,
+      "explicit_hydrogens": 17,
+      "peptide_omega_degrees": [
+        -177.61712049192056,
+        -178.19326831894318,
+        -179.4568211255766,
+        179.34499751206403
+      ],
+      "all_peptide_bonds_trans": true
+    }
+  ],
+  "effective_distance_comparisons": [
+    {
+      "pose": "native_completion_1",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_1",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_2",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "native_completion_3",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_1",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_2",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_3",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed48271_flexref_flexref_4",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_1",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_2",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_3",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 159,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 186,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 187,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 189,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 221,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 222,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1132,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1133,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1134,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1223,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1224,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1225,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1226,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1227,
+      "python_SUM_matches_CNS_printed_distance": true
+    },
+    {
+      "pose": "CD_site_seed917_flexref_flexref_4",
+      "resid": 1229,
+      "python_SUM_matches_CNS_printed_distance": true
+    }
+  ],
+  "actual_weight_checks": [
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "actual_input_weights_match": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "actual_input_weights_match": true
+    }
+  ],
+  "actual_final_soft_checks": [
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "actual_final_soft_potential_matches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "actual_final_soft_potential_matches": true
+    }
+  ],
+  "topology_checks": [
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "same_receptor_and_ligand_topology": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "same_receptor_and_ligand_topology": true
+    }
+  ],
+  "runtime_patch_checks": [
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "same_six_runtime_ion_patches": true
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "same_six_runtime_ion_patches": true
+    }
+  ]
+}

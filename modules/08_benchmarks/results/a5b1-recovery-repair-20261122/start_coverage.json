@@ -1,0 +1,647 @@
+{
+  "7NXD": {
+    "2473": {
+      "valid_torsion_variants": 2210,
+      "attempted": 4526080,
+      "feasible": 1037792,
+      "other_oxygen_clear": 488205,
+      "eligible": 2116,
+      "near_core": 0,
+      "joint": 0,
+      "min_core_rmsd_A": 2.512158199934984,
+      "min_selected_core_rmsd_A": 2.714152268963508,
+      "selected": 24,
+      "selected_near": 0,
+      "selected_joint": 0,
+      "near_rows": []
+    },
+    "5741": {
+      "valid_torsion_variants": 2183,
+      "attempted": 4470784,
+      "feasible": 1048078,
+      "other_oxygen_clear": 492952,
+      "eligible": 2260,
+      "near_core": 6,
+      "joint": 6,
+      "min_core_rmsd_A": 2.1090141234593163,
+      "min_selected_core_rmsd_A": 2.588439827481758,
+      "selected": 24,
+      "selected_near": 0,
+      "selected_joint": 0,
+      "near_rows": [
+        {
+          "pool_index": 116,
+          "job": null,
+          "core_rmsd_A": 2.3856105806339802,
+          "contact_recall": 0.5,
+          "asp_mg_A": 2.381249650210069
+        },
+        {
+          "pool_index": 881,
+          "job": null,
+          "core_rmsd_A": 2.4470376546446935,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.376428593547759
+        },
+        {
+          "pool_index": 1080,
+          "job": null,
+          "core_rmsd_A": 2.4320697849305186,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.3645603743934704
+        },
+        {
+          "pool_index": 1159,
+          "job": null,
+          "core_rmsd_A": 2.290560388278192,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.14435397997733
+        },
+        {
+          "pool_index": 1193,
+          "job": null,
+          "core_rmsd_A": 2.1354193075473664,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.2947345521505866
+        },
+        {
+          "pool_index": 1196,
+          "job": null,
+          "core_rmsd_A": 2.1090141234593163,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.1494251299980793
+        }
+      ]
+    },
+    "9067": {
+      "valid_torsion_variants": 2189,
+      "attempted": 4483072,
+      "feasible": 1038849,
+      "other_oxygen_clear": 492037,
+      "eligible": 2380,
+      "near_core": 6,
+      "joint": 6,
+      "min_core_rmsd_A": 2.0581709295519635,
+      "min_selected_core_rmsd_A": 2.7961570968925313,
+      "selected": 24,
+      "selected_near": 0,
+      "selected_joint": 0,
+      "near_rows": [
+        {
+          "pool_index": 68,
+          "job": null,
+          "core_rmsd_A": 2.2820695336985493,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.323528546480476
+        },
+        {
+          "pool_index": 137,
+          "job": null,
+          "core_rmsd_A": 2.4805111733998,
+          "contact_recall": 0.5,
+          "asp_mg_A": 2.30674598612551
+        },
+        {
+          "pool_index": 1071,
+          "job": null,
+          "core_rmsd_A": 2.483371579172631,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.0480940476840046
+        },
+        {
+          "pool_index": 1161,
+          "job": null,
+          "core_rmsd_A": 2.4133643166585683,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.2983138223922377
+        },
+        {
+          "pool_index": 1282,
+          "job": null,
+          "core_rmsd_A": 2.0581709295519635,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.3539030633510802
+        },
+        {
+          "pool_index": 1409,
+          "job": null,
+          "core_rmsd_A": 2.192268137041693,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.112087062741663
+        }
+      ]
+    }
+  },
+  "4WK2": {
+    "2473": {
+      "valid_torsion_variants": 2210,
+      "attempted": 4526080,
+      "feasible": 1379733,
+      "other_oxygen_clear": 632117,
+      "eligible": 2333,
+      "near_core": 22,
+      "joint": 22,
+      "min_core_rmsd_A": 1.9343134896942666,
+      "min_selected_core_rmsd_A": 2.5896686126415003,
+      "selected": 24,
+      "selected_near": 0,
+      "selected_joint": 0,
+      "near_rows": [
+        {
+          "pool_index": 68,
+          "job": null,
+          "core_rmsd_A": 2.346023882269229,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.0415487472480023
+        },
+        {
+          "pool_index": 87,
+          "job": null,
+          "core_rmsd_A": 2.497662177031717,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.1329761401222447
+        },
+        {
+          "pool_index": 88,
+          "job": null,
+          "core_rmsd_A": 2.4847781943956364,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.0128710028241583
+        },
+        {
+          "pool_index": 105,
+          "job": null,
+          "core_rmsd_A": 2.3478668334572452,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.2389654253593188
+        },
+        {
+          "pool_index": 372,
+          "job": null,
+          "core_rmsd_A": 2.1564956773579103,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.142752059565463
+        },
+        {
+          "pool_index": 429,
+          "job": null,
+          "core_rmsd_A": 2.454951962609632,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.01848444254928
+        },
+        {
+          "pool_index": 466,
+          "job": null,
+          "core_rmsd_A": 2.3380373274090402,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.366977486541636
+        },
+        {
+          "pool_index": 573,
+          "job": null,
+          "core_rmsd_A": 2.3903993610742442,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.3639416221986913
+        },
+        {
+          "pool_index": 782,
+          "job": null,
+          "core_rmsd_A": 2.420125317690003,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.050081414270942
+        },
+        {
+          "pool_index": 904,
+          "job": null,
+          "core_rmsd_A": 2.176983735338978,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.093562352118365
+        },
+        {
+          "pool_index": 913,
+          "job": null,
+          "core_rmsd_A": 2.2561673013823396,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.120258762882572
+        },
+        {
+          "pool_index": 979,
+          "job": null,
+          "core_rmsd_A": 1.9343134896942666,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.1311087032040934
+        },
+        {
+          "pool_index": 983,
+          "job": null,
+          "core_rmsd_A": 2.236474504444391,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.1688348632967887
+        },
+        {
+          "pool_index": 989,
+          "job": null,
+          "core_rmsd_A": 2.0933493233905125,
+          "contact_recall": 0.8636363636363636,
+          "asp_mg_A": 2.365812908875822
+        },
+        {
+          "pool_index": 996,
+          "job": null,
+          "core_rmsd_A": 2.4252071883580815,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.1634543908314754
+        },
+        {
+          "pool_index": 1340,
+          "job": null,
+          "core_rmsd_A": 2.241334952674115,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.233820385943206
+        },
+        {
+          "pool_index": 1700,
+          "job": null,
+          "core_rmsd_A": 2.3982467362137734,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.0819505431880803
+        },
+        {
+          "pool_index": 1921,
+          "job": null,
+          "core_rmsd_A": 2.466294607549525,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.2012973121777675
+        },
+        {
+          "pool_index": 2100,
+          "job": null,
+          "core_rmsd_A": 2.2499085475832286,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.117508159573386
+        },
+        {
+          "pool_index": 2131,
+          "job": null,
+          "core_rmsd_A": 2.415474752259156,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.006184730327934
+        },
+        {
+          "pool_index": 2164,
+          "job": null,
+          "core_rmsd_A": 2.3806367759994207,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.353715009870078
+        },
+        {
+          "pool_index": 2173,
+          "job": null,
+          "core_rmsd_A": 2.385165660045013,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.3489546983122462
+        }
+      ]
+    },
+    "5741": {
+      "valid_torsion_variants": 2183,
+      "attempted": 4470784,
+      "feasible": 1398284,
+      "other_oxygen_clear": 638115,
+      "eligible": 2339,
+      "near_core": 23,
+      "joint": 23,
+      "min_core_rmsd_A": 1.927534146277422,
+      "min_selected_core_rmsd_A": 2.9674573196899887,
+      "selected": 24,
+      "selected_near": 0,
+      "selected_joint": 0,
+      "near_rows": [
+        {
+          "pool_index": 42,
+          "job": null,
+          "core_rmsd_A": 2.2341120027157038,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.2913072327615414
+        },
+        {
+          "pool_index": 94,
+          "job": null,
+          "core_rmsd_A": 2.3488304961202306,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.1752244272175796
+        },
+        {
+          "pool_index": 195,
+          "job": null,
+          "core_rmsd_A": 2.3338987371569226,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.0258984025264435
+        },
+        {
+          "pool_index": 334,
+          "job": null,
+          "core_rmsd_A": 2.4601279543534647,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.086938889407432
+        },
+        {
+          "pool_index": 508,
+          "job": null,
+          "core_rmsd_A": 2.4047352863188016,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.020437154037651
+        },
+        {
+          "pool_index": 639,
+          "job": null,
+          "core_rmsd_A": 2.261498689821804,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.3562879000779877
+        },
+        {
+          "pool_index": 671,
+          "job": null,
+          "core_rmsd_A": 2.475252378382897,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.128231683112765
+        },
+        {
+          "pool_index": 713,
+          "job": null,
+          "core_rmsd_A": 2.102827738309778,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.2701712335358253
+        },
+        {
+          "pool_index": 772,
+          "job": null,
+          "core_rmsd_A": 2.477558142704233,
+          "contact_recall": 0.7272727272727273,
+          "asp_mg_A": 2.258118850650112
+        },
+        {
+          "pool_index": 878,
+          "job": null,
+          "core_rmsd_A": 2.361283798495195,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.3282159727834024
+        },
+        {
+          "pool_index": 944,
+          "job": null,
+          "core_rmsd_A": 2.393721967945805,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.1040659583833707
+        },
+        {
+          "pool_index": 957,
+          "job": null,
+          "core_rmsd_A": 2.337511044267499,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.0929446236681404
+        },
+        {
+          "pool_index": 958,
+          "job": null,
+          "core_rmsd_A": 2.0373488830353432,
+          "contact_recall": 0.7272727272727273,
+          "asp_mg_A": 2.247867965753041
+        },
+        {
+          "pool_index": 1042,
+          "job": null,
+          "core_rmsd_A": 2.3365216152163337,
+          "contact_recall": 0.5,
+          "asp_mg_A": 2.229987129209332
+        },
+        {
+          "pool_index": 1066,
+          "job": null,
+          "core_rmsd_A": 2.35962397152998,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.139120564386313
+        },
+        {
+          "pool_index": 1100,
+          "job": null,
+          "core_rmsd_A": 2.4911792897490033,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.265550840049004
+        },
+        {
+          "pool_index": 1170,
+          "job": null,
+          "core_rmsd_A": 2.4212859651503327,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.126337950077375
+        },
+        {
+          "pool_index": 1174,
+          "job": null,
+          "core_rmsd_A": 2.1977706622688853,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.0714649961097233
+        },
+        {
+          "pool_index": 1188,
+          "job": null,
+          "core_rmsd_A": 2.436780952552471,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.172207244110081
+        },
+        {
+          "pool_index": 1597,
+          "job": null,
+          "core_rmsd_A": 1.927534146277422,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.1382161547971124
+        },
+        {
+          "pool_index": 1605,
+          "job": null,
+          "core_rmsd_A": 2.3493332480354745,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.3433695921276287
+        },
+        {
+          "pool_index": 1606,
+          "job": null,
+          "core_rmsd_A": 2.3651361290742052,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.1747957920584087
+        },
+        {
+          "pool_index": 2121,
+          "job": null,
+          "core_rmsd_A": 2.1290264618637194,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.3846544404215497
+        }
+      ]
+    },
+    "9067": {
+      "valid_torsion_variants": 2189,
+      "attempted": 4483072,
+      "feasible": 1372450,
+      "other_oxygen_clear": 631735,
+      "eligible": 2534,
+      "near_core": 21,
+      "joint": 21,
+      "min_core_rmsd_A": 1.9040570776735892,
+      "min_selected_core_rmsd_A": 2.358679196851078,
+      "selected": 24,
+      "selected_near": 1,
+      "selected_joint": 1,
+      "near_rows": [
+        {
+          "pool_index": 15,
+          "job": null,
+          "core_rmsd_A": 2.4489865907166863,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.166004831110977
+        },
+        {
+          "pool_index": 187,
+          "job": null,
+          "core_rmsd_A": 2.3793889549565215,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.126973539424186
+        },
+        {
+          "pool_index": 192,
+          "job": null,
+          "core_rmsd_A": 2.2694665169617205,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.3938939070739718
+        },
+        {
+          "pool_index": 210,
+          "job": null,
+          "core_rmsd_A": 2.4620347004321648,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.034541827447623
+        },
+        {
+          "pool_index": 211,
+          "job": null,
+          "core_rmsd_A": 2.3429593992635787,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.013588253403182
+        },
+        {
+          "pool_index": 215,
+          "job": null,
+          "core_rmsd_A": 2.4840225448693865,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.2490933705922274
+        },
+        {
+          "pool_index": 269,
+          "job": null,
+          "core_rmsd_A": 2.3666944320348615,
+          "contact_recall": 0.7272727272727273,
+          "asp_mg_A": 2.069920053214675
+        },
+        {
+          "pool_index": 270,
+          "job": null,
+          "core_rmsd_A": 2.2742884480453522,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.207964916330204
+        },
+        {
+          "pool_index": 536,
+          "job": null,
+          "core_rmsd_A": 2.0767396805808813,
+          "contact_recall": 0.9090909090909091,
+          "asp_mg_A": 2.358247919826428
+        },
+        {
+          "pool_index": 539,
+          "job": null,
+          "core_rmsd_A": 2.2934274977042435,
+          "contact_recall": 0.8181818181818182,
+          "asp_mg_A": 2.0219760027100406
+        },
+        {
+          "pool_index": 590,
+          "job": null,
+          "core_rmsd_A": 2.1029629270955588,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.331763150896092
+        },
+        {
+          "pool_index": 709,
+          "job": null,
+          "core_rmsd_A": 2.4020243747707535,
+          "contact_recall": 0.7727272727272727,
+          "asp_mg_A": 2.3296371460668457
+        },
+        {
+          "pool_index": 810,
+          "job": "s9067_p11",
+          "core_rmsd_A": 2.358679196851078,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.0326435197056347
+        },
+        {
+          "pool_index": 838,
+          "job": null,
+          "core_rmsd_A": 2.3509785502444105,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.3003071893565226
+        },
+        {
+          "pool_index": 899,
+          "job": null,
+          "core_rmsd_A": 2.3787856584228657,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.03531632953515
+        },
+        {
+          "pool_index": 989,
+          "job": null,
+          "core_rmsd_A": 2.20770724389014,
+          "contact_recall": 0.6363636363636364,
+          "asp_mg_A": 2.1804236335728375
+        },
+        {
+          "pool_index": 1027,
+          "job": null,
+          "core_rmsd_A": 2.3474185741160416,
+          "contact_recall": 0.7272727272727273,
+          "asp_mg_A": 2.01526836095487
+        },
+        {
+          "pool_index": 1064,
+          "job": null,
+          "core_rmsd_A": 2.442513950737774,
+          "contact_recall": 0.5909090909090909,
+          "asp_mg_A": 2.1501435307402073
+        },
+        {
+          "pool_index": 1142,
+          "job": null,
+          "core_rmsd_A": 2.3223301331059543,
+          "contact_recall": 0.6818181818181818,
+          "asp_mg_A": 2.249174193700273
+        },
+        {
+          "pool_index": 1233,
+          "job": null,
+          "core_rmsd_A": 1.9040570776735892,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.318521052786914
+        },
+        {
+          "pool_index": 1253,
+          "job": null,
+          "core_rmsd_A": 2.354323897333373,
+          "contact_recall": 0.5454545454545454,
+          "asp_mg_A": 2.367976991670267
+        }
+      ]
+    }
+  }
+}

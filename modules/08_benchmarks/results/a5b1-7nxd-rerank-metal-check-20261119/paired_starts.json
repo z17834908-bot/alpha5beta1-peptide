@@ -1,0 +1,80 @@
+[
+  {
+    "job": "GRGDSP_1711_p7nwl",
+    "seq": "GRGDSP",
+    "seed": 1711,
+    "shape": 1,
+    "variant": 124,
+    "draw": 33,
+    "pool_index": 214,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGDSP_1711_p7nwl.pdb",
+    "sha256": "5c17f0fbeed0e3cfbd8360b2065ab2875734f39d2e7ef637ec1b09f1030c415e",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/peptide.psf",
+    "psf_sha256": "4fa5eca2a710161b627775552ce25d36dada8f81dc5830c30671f0b0a34536eb"
+  },
+  {
+    "job": "GRGDSP_2819_p7nwl",
+    "seq": "GRGDSP",
+    "seed": 2819,
+    "shape": 1,
+    "variant": 105,
+    "draw": 29,
+    "pool_index": 224,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGDSP_2819_p7nwl.pdb",
+    "sha256": "2f32bff2c1bb4e672eb0b416f507c1a95b29a87a4a8f3c2266da9c576bc75201",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/peptide.psf",
+    "psf_sha256": "4fa5eca2a710161b627775552ce25d36dada8f81dc5830c30671f0b0a34536eb"
+  },
+  {
+    "job": "GRGDSP_3943_p7nwl",
+    "seq": "GRGDSP",
+    "seed": 3943,
+    "shape": 1,
+    "variant": 86,
+    "draw": 193,
+    "pool_index": 189,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGDSP_3943_p7nwl.pdb",
+    "sha256": "53ed75877c19daecd00ab15a4224bd07f73f921ff1ff5229b9acd7cecb52289e",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/peptide.psf",
+    "psf_sha256": "4fa5eca2a710161b627775552ce25d36dada8f81dc5830c30671f0b0a34536eb"
+  },
+  {
+    "job": "GRGESP_1711_p7nwl",
+    "seq": "GRGESP",
+    "seed": 1711,
+    "shape": 1,
+    "variant": 31,
+    "draw": 857,
+    "pool_index": 49,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGESP_1711_p7nwl.pdb",
+    "sha256": "cfba76e0c144cb644ba6e035ac6e9485de98d58bc59a41319aa4488e2bddf7ba",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape1/peptide.psf",
+    "psf_sha256": "df48a283388f463dc7e9cc1034895a875459a59b114d3c82c3964d04b7f155fd"
+  },
+  {
+    "job": "GRGESP_2819_p7nwl",
+    "seq": "GRGESP",
+    "seed": 2819,
+    "shape": 1,
+    "variant": 117,
+    "draw": 200,
+    "pool_index": 182,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGESP_2819_p7nwl.pdb",
+    "sha256": "2fa98b0bae35d4a1018a4544424b7570820bf0dc0065171ee56305cbca387fd3",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape1/peptide.psf",
+    "psf_sha256": "df48a283388f463dc7e9cc1034895a875459a59b114d3c82c3964d04b7f155fd"
+  },
+  {
+    "job": "GRGESP_3943_p7nwl",
+    "seq": "GRGESP",
+    "seed": 3943,
+    "shape": 1,
+    "variant": 94,
+    "draw": 209,
+    "pool_index": 182,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-rerank-metal-check-20261119/paired_starts/GRGESP_3943_p7nwl.pdb",
+    "sha256": "7712c8ce179751de25b25058d702f316ef10bb187cea2928b29ba193018aa183",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape1/peptide.psf",
+    "psf_sha256": "df48a283388f463dc7e9cc1034895a875459a59b114d3c82c3964d04b7f155fd"
+  }
+]

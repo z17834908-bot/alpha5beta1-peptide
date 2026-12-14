@@ -1,0 +1,50 @@
+{
+  "reference": "PDB 3VI4; existing local experimental headpiece/RGD/Fab structure, not a generated candidate",
+  "source_sha256": "db3c6f6cf8fd45bc5c9bc790b9940c39fb1cfb0f791892b70cdcddff00c2688d",
+  "contacts_by_ASU_copy": [
+    {
+      "peptide_chain": "G",
+      "receptor_chains": [
+        "A",
+        "B"
+      ],
+      "sequence": "RGDN",
+      "contact_pairs": 0,
+      "min_distance_A": 35.29250511563212
+    },
+    {
+      "peptide_chain": "G",
+      "receptor_chains": [
+        "C",
+        "D"
+      ],
+      "sequence": "RGDN",
+      "contact_pairs": 25,
+      "min_distance_A": 2.430385351491994
+    },
+    {
+      "peptide_chain": "I",
+      "receptor_chains": [
+        "A",
+        "B"
+      ],
+      "sequence": "RGD",
+      "contact_pairs": 22,
+      "min_distance_A": 2.611253934810002
+    },
+    {
+      "peptide_chain": "I",
+      "receptor_chains": [
+        "C",
+        "D"
+      ],
+      "sequence": "RGD",
+      "contact_pairs": 0,
+      "min_distance_A": 16.75979319903176
+    }
+  ],
+  "far_translated_ligand_contacts": 0,
+  "artificial_overlap_pairs": 62,
+  "native_b_factors_not_used_as_plddt": true,
+  "status": "passed"
+}

@@ -1,0 +1,235 @@
+{
+  "checks": {
+    "reference_region_unpenalized": true,
+    "reference_mechanism_anchors_unpenalized": true,
+    "reference_oxygen_guard_unpenalized": true,
+    "all_eight_failed_poses_violate_RGD_anchor": false,
+    "translated_pose_is_not_a_false_positive": false,
+    "artificial_oxygen_overlap_detected": false,
+    "independent_resolved_geometry_compatible": true
+  },
+  "passed": false,
+  "models": [
+    {
+      "name": "native_reference",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5/native_completion_1.pdb",
+      "source_sha256": "1ca1f4802c27b4cb321a335dec1abc1c938e59c409440c4a8ddb8469e4a6f33f",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 1.9104630947113037,
+        "nearest_oxygen_key": [
+          "B",
+          3,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.9104630947113037,
+        "Arg_alpha5Asp_nearest_A": 3.278015613555908,
+        "original_broad_Asp_contact_window_recovered": true,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_1.pdb",
+      "source_sha256": "07045bf66c80e4b5430aa9f98a97aed46845b17205732cdde1bc16cb74aef2dc",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 10.788276672363281,
+        "nearest_oxygen_key": [
+          "B",
+          5,
+          "OXT"
+        ],
+        "nearest_oxygen_A": 4.348991394042969,
+        "Arg_alpha5Asp_nearest_A": 2.733020544052124,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_2.pdb",
+      "source_sha256": "3d74bff85d0c3c8cd291a6255e68e107e804d476842e2199cfe6e96f6fa91e1e",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 3.9972469806671143,
+        "nearest_oxygen_key": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.5527350902557373,
+        "Arg_alpha5Asp_nearest_A": 2.765197277069092,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": false
+      }
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_3.pdb",
+      "source_sha256": "6b8fd61414f7b8d7b5f4e81e09adcb40b8ca8e23bd6b9fe4d4c461bf79b9a4bc",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 11.190990447998047,
+        "nearest_oxygen_key": [
+          "B",
+          5,
+          "OXT"
+        ],
+        "nearest_oxygen_A": 1.6187387704849243,
+        "Arg_alpha5Asp_nearest_A": 2.855708360671997,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_4.pdb",
+      "source_sha256": "85429fed7a9faa7096c9aa04c418f30ab8627a7b7c644892614005ef2ec0a773",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 10.277721405029297,
+        "nearest_oxygen_key": [
+          "B",
+          5,
+          "O"
+        ],
+        "nearest_oxygen_A": 2.783336877822876,
+        "Arg_alpha5Asp_nearest_A": 3.2707157135009766,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_1.pdb",
+      "source_sha256": "0dae17c0320149f5def2c178cd0f58b777e5e4dbba02b4268d4d38b27f3e66d8",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 7.496593952178955,
+        "nearest_oxygen_key": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.5387691259384155,
+        "Arg_alpha5Asp_nearest_A": 2.7735397815704346,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": false
+      }
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_2.pdb",
+      "source_sha256": "1b98feda93f787d503dc34708035a96bdca6763a9b191dfda16b8f4616e722e3",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 11.177939414978027,
+        "nearest_oxygen_key": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.6996023654937744,
+        "Arg_alpha5Asp_nearest_A": 2.7507731914520264,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_3.pdb",
+      "source_sha256": "d899eb3eec18de91a80ab1a6845b2a8e4327e74be953ed43b7ffa15283b78040",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 31.9811,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 11.025419235229492,
+        "nearest_oxygen_key": [
+          "B",
+          5,
+          "O"
+        ],
+        "nearest_oxygen_A": 2.845423698425293,
+        "Arg_alpha5Asp_nearest_A": 5.58443021774292,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_4.pdb",
+      "source_sha256": "3b423a1eed2b5ee551573d11d14e3b94fe0697f578b7cf8b7e729a9f86d2b347",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 8.689763069152832,
+        "nearest_oxygen_key": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.9046872854232788,
+        "Arg_alpha5Asp_nearest_A": 2.7257578372955322,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "translated_reference",
+      "source": "/tmp/a5b1_rebuilt_static_i35xsjo2/translated_reference.pdb",
+      "source_sha256": "1cd57a3a42851188ddd59849835fd5c594b2527b77cf9ef003345472206ac540",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 93.6441,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 19.954017639160156,
+        "nearest_oxygen_key": [
+          "B",
+          3,
+          "OD2"
+        ],
+        "nearest_oxygen_A": 19.954017639160156,
+        "Arg_alpha5Asp_nearest_A": 20.207324981689453,
+        "original_broad_Asp_contact_window_recovered": false,
+        "no_metal_oxygen_severe_overlap": true
+      }
+    },
+    {
+      "name": "synthetic_oxygen_overlap",
+      "source": "/tmp/a5b1_rebuilt_static_i35xsjo2/synthetic_oxygen_overlap.pdb",
+      "source_sha256": "fc676b80de4d7ba91edce96c8726a43cc48d31827cc84b5f51a0a340c005a562",
+      "region_energy": 0.0,
+      "RGD_anchor_energy": 0.0,
+      "oxygen_lower_bound_energy": 0.0,
+      "geometry": {
+        "Asp_Mg_nearest_A": 1.9104630947113037,
+        "nearest_oxygen_key": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "nearest_oxygen_A": 1.3999977111816406,
+        "Arg_alpha5Asp_nearest_A": 3.278015613555908,
+        "original_broad_Asp_contact_window_recovered": true,
+        "no_metal_oxygen_severe_overlap": false
+      }
+    }
+  ],
+  "native_coordinate_diagnostics_are_not_redocking_success": true
+}

@@ -1,0 +1,45 @@
+{
+  "completed_at": "2026-11-12T19:29:36.056110+08:00",
+  "formal_candidate_jobs": 9,
+  "formal_subunit_predictions_imported": 18,
+  "full_heterodimer_predictions_completed": 0,
+  "full_heterodimer_status": "resource_failed_at_this_run_memory_settings",
+  "full_heterodimer_resource_gate": "90% device memory fraction, no unified-memory oversubscription; not a theoretical lower bound",
+  "candidate_status_counts": {
+    "uncertain_local_pose_hold": 9
+  },
+  "all_65_status_counts": {
+    "intracellular_hold": 10,
+    "uncertain_local_pose_hold": 9,
+    "properties_review_hold": 16,
+    "extracellular_backup_not_predicted": 18,
+    "conditional_reserve_not_predicted": 12
+  },
+  "prediction_scope": "full single ectodomain+peptide followed by resolved-coordinate context mapping",
+  "actual_model_ids": [
+    1
+  ],
+  "actual_random_seeds": [
+    20261112,
+    20261113
+  ],
+  "actual_max_msa": "64:128",
+  "actual_precision": "bfloat16",
+  "actual_fused_weights": false,
+  "actual_fast_kernels": false,
+  "original_formal_input_files_unchanged": 159,
+  "stage2_result_files_unchanged": 17,
+  "supervised_wall_seconds_including_gpu_queue": 2393.833550879,
+  "sampled_device_total_memory_peak_MiB": 4309.0,
+  "sampled_host_available_memory_min_GiB": 1.9852218627929688,
+  "telemetry_scope": "5-second samples of whole-device usage, including desktop; not an exact per-process peak",
+  "no_candidate_eliminated_for_OOM_or_diagnostic_score": true,
+  "new_peptide_generation_performed": false,
+  "binding_or_activation_validated_candidates": 0,
+  "untested_extracellular_backups": 18,
+  "untested_whole_subunit_conditional_reserve": 12,
+  "target_reference_control_status": "not_completed_stopped_after_allocation_warning_and_no_recycle_progress",
+  "target_reference_control_predictions_imported": 0,
+  "target_reference_control_scope": "explicit 623+445+5 aa dual-head reference, not the full ectodomains",
+  "target_reference_control_positive_pose_validation_completed": false
+}

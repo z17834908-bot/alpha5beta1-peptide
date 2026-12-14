@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-11-03T11:53:58.936792+08:00",
+  "task_status": "passed",
+  "status_note": "Windows generation gate revalidated; Ubuntu WSL2 Linux structure imports, pip check, GPU matrix operation and all five official Multimer v3 parameter loads passed. Model inference remains unverified.",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "582.05",
+    "memory_total_mib": 8151,
+    "compute_capability": "12.0"
+  },
+  "profiles": {
+    "core": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": false,
+      "inference_verified": false,
+      "python": "3.11.16",
+      "executable": "E:/生物信息学/peptide_envs/core-py311/python/python.exe",
+      "evidence": "docs/peptide_core_environment.json"
+    },
+    "generation_windows": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": false,
+      "inference_verified": false,
+      "python": "3.11.16",
+      "executable": "E:\\生物信息学\\peptide_envs\\generation-py311\\python\\python.exe",
+      "installed_packages": {
+        "torch": "2.7.1+cu128",
+        "torchvision": "0.22.1+cu128",
+        "transformers": "4.56.2",
+        "fair-esm": "2.0.0",
+        "xgboost": "3.0.5",
+        "pytorch-lightning": "2.5.5",
+        "peft": "0.17.1",
+        "datasets": "4.8.5"
+      },
+      "import_checks": {
+        "torch": true,
+        "torchvision": true,
+        "transformers": true,
+        "esm": true,
+        "xgboost": true,
+        "pytorch_lightning": true,
+        "peft": true,
+        "datasets": true
+      },
+      "pip_check": {
+        "returncode": 0,
+        "stdout": "No broken requirements found.",
+        "stderr": ""
+      },
+      "cuda": {
+        "available": true,
+        "tensor_operation": "passed",
+        "torch_cuda_build": "12.8",
+        "cudnn_version": 90701,
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "compute_capability": [
+          12,
+          0
+        ],
+        "total_memory_bytes": 8546484224,
+        "compiled_architectures": [
+          "sm_50",
+          "sm_60",
+          "sm_61",
+          "sm_70",
+          "sm_75",
+          "sm_80",
+          "sm_86",
+          "sm_90",
+          "sm_100",
+          "sm_120"
+        ],
+        "tensor_shape": [
+          1024,
+          1024
+        ],
+        "max_memory_allocated_bytes": 28442624
+      },
+      "model_cache": "E:/生物信息学/peptide_envs/cache",
+      "offline_download_flags": {
+        "HF_HUB_OFFLINE": "1",
+        "TRANSFORMERS_OFFLINE": "1",
+        "HF_DATASETS_OFFLINE": "1"
+      },
+      "note": "framework and CUDA tensor operation verified; no model checkpoint was loaded and no model inference was run."
+    },
+    "structure_linux": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": true,
+      "inference_verified": false,
+      "execution_route": "Ubuntu 26.04.1 on WSL2, E drive isolated CPython 3.11.16",
+      "selected_profile": {
+        "colabfold": "1.6.3",
+        "alphafold_colabfold": "2.3.20",
+        "jax": "0.10.2",
+        "jax_cuda12_plugin": "0.10.2",
+        "requirements_file": "environments/peptide_structure_linux_requirements.txt"
+      },
+      "version_resolution": {
+        "colabfold_constraint": ">=0.6.2,<0.12",
+        "selected_jax_satisfies_colabfold": true,
+        "localcolabfold_pyproject_pin": "==0.10.1",
+        "legacy_localcolabfold_shell_pin": "==0.5.3",
+        "route_decision": "Use the pinned direct ColabFold profile; do not run or combine the LocalColabFold installer scripts."
+      },
+      "blocker": null,
+      "max_input_range": "unverified; do not truncate the receptor.",
+      "executable": "/mnt/e/生物信息学/peptide_envs/structure-py311/python/bin/python3.11",
+      "validation_evidence": "docs/peptide_structure_environment.json",
+      "gpu": {
+        "passed": true,
+        "devices": [
+          "cuda:0"
+        ],
+        "backend": "gpu",
+        "tensor_shape": [
+          1024,
+          1024
+        ],
+        "elapsed_seconds": 18.358300090000284,
+        "memory_stats": {
+          "num_allocs": 296,
+          "bytes_in_use": 8388608,
+          "peak_bytes_in_use": 138412032,
+          "largest_alloc_size": 67108864,
+          "bytes_limit": 34187771904,
+          "bytes_reserved": 0,
+          "peak_bytes_reserved": 0,
+          "largest_free_block_bytes": 0,
+          "pool_bytes": 140509184,
+          "peak_pool_bytes": 140509184
+        }
+      }
+    }
+  },
+  "model_backends": {
+    "PepMLM-650M": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": true,
+      "inference_verified": true,
+      "reason": "5 upstream public method-demo candidates; same-hardware repeat identical and checkpoint resume executed zero samples.",
+      "resource_evidence": "docs/peptide_resource_audit.json",
+      "inference_evidence": "docs/peptide_pepmlm_validation.json",
+      "max_input_range": "Only tested the upstream PepNN test row 1 receptor and a 15 aa peptide; larger targets unverified."
+    },
+    "PepTune composite": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": false,
+      "inference_verified": false,
+      "reason": "no model loader has been exercised; deferred to adapter task",
+      "resource_evidence": "docs/peptide_resource_audit.json",
+      "requires_adapter": true
+    },
+    "ColabFold + AlphaFold-Multimer v3 assets": {
+      "files_ready": true,
+      "environment_ready": true,
+      "weights_loadable": true,
+      "inference_verified": false,
+      "reason": "Five parameter sets loaded with alphafold.model.data.get_model_haiku_params; inference deferred to T18.",
+      "resource_evidence": "docs/peptide_resource_audit.json"
+    },
+    "PepPrCLIP optional backend": {
+      "files_ready": false,
+      "environment_ready": false,
+      "weights_loadable": false,
+      "inference_verified": false,
+      "reason": "required weights unavailable or gated",
+      "resource_evidence": "docs/peptide_resource_audit.json"
+    }
+  },
+  "evidence_paths": [
+    "docs/peptide_resource_audit.json",
+    "docs/peptide_core_environment.json",
+    "E:/生物信息学/peptide_envs/generation-py311/generation_environment_validation.json",
+    "sources/unpacked/ColabFold/pyproject.toml",
+    "sources/unpacked/LocalColabFold/pyproject.toml",
+    "sources/unpacked/LocalColabFold/install_colabbatch_linux.sh",
+    "sources/unpacked/PepTune/src/environment.yml",
+    "docs/peptide_structure_environment.json",
+    "environments/peptide_structure_linux_lock.txt"
+  ],
+  "tool_runs": [
+    {
+      "command": "pip install selected generation requirements using generation + core wheel directories, --no-index",
+      "exit_code": 0,
+      "note": "single generation wheel directory was missing biopython==1.85; combined wheel directories resolved it."
+    },
+    {
+      "command": "launchers/check_peptide_generation_environment.py",
+      "exit_code": 0,
+      "note": "8 imports and pip check passed; CUDA matrix multiplication 1024x1024 finite."
+    },
+    {
+      "command": "nvidia-smi --query-gpu=name,driver_version,memory.total,memory.free,compute_cap --format=csv,noheader",
+      "exit_code": 0,
+      "note": "GPU/driver visibility confirmed; PyTorch tensor operation independently confirmed framework access."
+    },
+    {
+      "command": "wsl.exe --status; wsl.exe --list --quiet",
+      "exit_codes": [
+        50,
+        1
+      ],
+      "note": "WSL runtime/distro is not available to this session."
+    },
+    {
+      "command": "wsl -d Ubuntu -- bash launchers/install_peptide_structure_wsl.sh",
+      "exit_code": 0,
+      "note": "Offline pinned install; initial pip bytecode AssertionError resolved by --no-compile."
+    },
+    {
+      "command": "check_peptide_structure_environment.py --params-dir <local AlphaFold params>",
+      "exit_code": 0,
+      "note": "7 imports, pip check, GPU matmul, five official parameter loads passed; no model inference."
+    }
+  ]
+}

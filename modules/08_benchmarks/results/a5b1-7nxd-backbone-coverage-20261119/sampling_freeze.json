@@ -1,0 +1,9 @@
+{
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/protocol.json": "2dea1f702e3b046937c5e6d78e4e557ea7326d65a9857a7ca3164eec3d178217",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/ensemble.json": "c76389c02fa89c5bf8c815ef4b3e6628b6a3df9965ab4a3f71d4ee66968cd9c7",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/ensemble_selection.json": "1e89c508d4c3cb258d0b028a92184fd49010e1ddfc09227e30374803393efa97",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/starts.json": "17eacf49ca3abdc8ef71639ecfc13062042afd92e53c1d151d584da4d2340301",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/refine.inp": "b18fba10ea3fe7b03ea5a78eae8b7b8649a7a42c979bee0126908133aec27fca",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_backbone_coverage.py": "07d65e69c0dad8e6244b32897294525ed6bc46ab9562eee9bcd3b8d2c0204308",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_control_pilot.py": "d93660daf8e55f3f5042bca5abe8131a1766282cf08046bf5c42b3e78da82c93"
+}

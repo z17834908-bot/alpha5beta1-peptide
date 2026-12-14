@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-15",
+  "checks": {
+    "recycled_frozen_common_matches": true,
+    "recycled_all_starting_poses_unchanged": true,
+    "recycled_no_native_coordinate_file_in_calculation": true,
+    "recycled_selection_hash_chain_matches": true,
+    "recycled_score_job_count_matches": true,
+    "recycled_refine_job_count_matches": true,
+    "recycled_all_actual_inputs_outputs_and_snapshots_match": true,
+    "recycled_summary_not_overstated": true,
+    "anchor_frozen_common_matches": true,
+    "anchor_all_starting_poses_unchanged": true,
+    "anchor_no_native_coordinate_file_in_calculation": true,
+    "anchor_selection_hash_chain_matches": true,
+    "anchor_score_job_count_matches": true,
+    "anchor_refine_job_count_matches": true,
+    "anchor_all_actual_inputs_outputs_and_snapshots_match": true,
+    "anchor_summary_not_overstated": true,
+    "all_248_printed_score_formulas_reproduce": true,
+    "fixed_grid_count_and_export_matches": true,
+    "generator_source_unchanged": true,
+    "generation_protocol_hash_matches": true,
+    "new_kernel_snapshot_matches_current": true,
+    "official_defaults_files_unchanged": true,
+    "posthoc_preset_not_called_prospective": true,
+    "original_frozen_score_first_still_recorded_failed": true,
+    "one_original_selected_pose_passed": true,
+    "installed_forcefield_and_CNS_sources_unchanged": true,
+    "CNS_binary_unchanged": true,
+    "candidate_backup_hashes_match": true,
+    "nine_FASTA_unchanged": true,
+    "eighteen_chains_present": true,
+    "candidate_ranking_blocked": true,
+    "all_15_tests_pass_without_skips": true,
+    "no_CNS_jobs_remaining": true
+  },
+  "all_checks_passed": true,
+  "rounds": [
+    {
+      "round": "recycled",
+      "phases": {
+        "score": {
+          "jobs": 128,
+          "CNS_job_elapsed_seconds_sum": 672.6764796719999,
+          "job_file_timestamp_span_seconds": 215.19886803627014,
+          "single_CNS_sampled_RSS_peak_bytes": 97046528
+        },
+        "refine": {
+          "jobs": 8,
+          "CNS_job_elapsed_seconds_sum": 76.54037540399992,
+          "job_file_timestamp_span_seconds": 21.085159063339233,
+          "single_CNS_sampled_RSS_peak_bytes": 96940032
+        }
+      },
+      "top4_joint_pass_count": 0,
+      "score_first_joint_passed": false,
+      "scoring_max_coordinate_change_A": 0.0008134851745281023
+    },
+    {
+      "round": "anchor",
+      "phases": {
+        "score": {
+          "jobs": 104,
+          "CNS_job_elapsed_seconds_sum": 525.5985579659998,
+          "job_file_timestamp_span_seconds": 178.29575967788696,
+          "single_CNS_sampled_RSS_peak_bytes": 97042432
+        },
+        "refine": {
+          "jobs": 8,
+          "CNS_job_elapsed_seconds_sum": 71.99560559399998,
+          "job_file_timestamp_span_seconds": 19.787702560424805,
+          "single_CNS_sampled_RSS_peak_bytes": 96919552
+        }
+      },
+      "top4_joint_pass_count": 1,
+      "score_first_joint_passed": false,
+      "scoring_max_coordinate_change_A": 0.0008458138777196686
+    }
+  ],
+  "new_CNS_score_jobs": 232,
+  "new_complex_local_refinements": 16,
+  "new_MD_steps": 0,
+  "new_geometric_starting_poses": 52,
+  "actual_geometric_transforms_tested": 608256,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "preserved_candidate_chain_files": 18,
+  "test_cases": 15,
+  "test_receipts": [
+    {
+      "path": "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/tests_final.log",
+      "cases": 8,
+      "passed": true,
+      "sha256": "a3aeab2f11df65e5322c23e3a86a408240d820085932c10fe117e95f4a3ac533"
+    },
+    {
+      "path": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/tests_final.log",
+      "cases": 7,
+      "passed": true,
+      "sha256": "b5d5980fed7c19d4e577d48288992ff3d449ee95359ebac206aea4587260dcf7"
+    }
+  ],
+  "candidate_ranking_approved": false,
+  "full_reference_method_validated": false,
+  "remaining_CNS_processes": [],
+  "files": {
+    "/mnt/e/生物信息学/Script/config/a5b1_screening_gate_20261114.json": "b552bda633d8a78d2cb2431d8980406ebe70633db1ce5e572cf087eeb72f15e4",
+    "/mnt/e/生物信息学/Script/docs/a5b1_new_chat_handoff_20261114.md": "b35632dc40b08e85a99ef75ab36acaba41a9fd2ac0f359da73b30bd5c4f9806e",
+    "/mnt/e/生物信息学/Script/docs/a5b1_unknown_start_reference_report_20261115.md": "75e8495adb931b17bff3b92568426dfa001e99617f8fd1fa42aa958fdee9c55a",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_anchor_placement.py": "60e28171487995782c7bd83c52ef28c4cfc1cdd8075981d262742c94fc6826d5",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_unknown_start_reference.py": "361ad8fa922ccf2f1ea49faf13eb2c239d37bf8d2adeff23ecb687d2be39eece",
+    "/mnt/e/生物信息学/Script/tests/test_a5b1_anchor_placement.py": "000c9e358eec5ac94e955b7b87b13a662d79b8dd3ef74d70db80f34d0f72de5c",
+    "/mnt/e/生物信息学/Script/tests/test_a5b1_unknown_start_reference.py": "537a72aac5007954f64da03a923dddf3d6facc7cbeb2b9de912331decda33485",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/candidate_status.json": "a34c25c3511b535a598efdfe0adc98be670b0433792dee5d6750b5f2285994fb",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/finalize_reference_audit.py": "822c63e182d041457b78668bcde482927435e606103e69a53f1d077a1ff791e8",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/frozen_final_selection.json": "1e4b935e4c46a4e3ef946ad1ca1008ff11ea07b9aba45469889dceab9360d039",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/frozen_preselection.json": "2d8a1def5ccdc91a5450e7b5fa6a10f3a47fd16616cf8381f1ce04a43c389092",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/generation_protocol.json": "f2fd2c7afc3b1e751a86d2f9fad417986fdbbcb4451894886feeab17eebd65b5",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/generation_summary.json": "cff5ebbe3626808a59a452469d28bcf446acc2b0e3fb88800d35999cb7faa660",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/launch_refinement_script.py": "361ad8fa922ccf2f1ea49faf13eb2c239d37bf8d2adeff23ecb687d2be39eece",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/launch_scoring_script.py": "361ad8fa922ccf2f1ea49faf13eb2c239d37bf8d2adeff23ecb687d2be39eece",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/official_EM_preset_comparison.json": "a2bcb6cfb3e7333a79c6163798cf91d0725b2d9a2da25805988c9b061bb627f1",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/official_EM_preset_comparison_protocol.json": "7d6b31cd70751782120070aba2331ab90743b87aa337148d10ad73c5fac94128",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/official_EM_preset_frozen_order.json": "819a7dd62b73dccda31a2f6bec65403545763221e12ad6a45b99ec36400783e7",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/postselection_diagnostic.json": "547946b8e67124a9e44c7f98d64ce3dc20f8d80b867d8a2c47eefa9cc1064ad6",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/postselection_diagnostic.py": "453a8644dd25f8718a36ea020c361f1fd6716e492288af5159a5f7ae017a48ee",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/preparation.json": "193c53c5134fa303992ce08a2df19658bf4fa7c92cc901e461ca16584ea669d4",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/protocol.json": "672b7cb5b06fb3dfafb6d71995f6053310e797588d74804461c45e7d4ecbd6cc",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/refine_results.json": "0a81727b65ad0a4380a93f0dcb3ae8db675b29ed12e692999dd1a5a6a49317be",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/resources.json": "728e6d562340d560a4faf87aa381204c9fb534440ba0be9c5f1946e0c69d67f5",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/score_formula_reproduction.json": "cf5bb739f28237723c6af91685cd8fdadf7137318e35f865f130e005c8fc4c74",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/score_results.json": "4eedcd2f30613786c61704c4f38bbdd2d024152ae874466f8ffce97ce9d02e58",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/starting_shapes.json": "712055141a1e21ad191be15aaabc5277953ad7de881f576af7b80945b8360c12",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/tests_final.log": "b5d5980fed7c19d4e577d48288992ff3d449ee95359ebac206aea4587260dcf7",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/tests_math.log": "eaa51752581583e09d00020d4aeb6a9e94443f7799d7bcec3845cb3a56d3a0cb",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/unknown_start_summary.json": "1780bc97e9e00f515b2414f42c8be477d179b2858367b3434fa23cdfda5c47ec",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/frozen_final_selection.json": "398be150b3640fc0e14053030802c3d0744923b8505bf701f7dc3ff92bee300d",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/frozen_preselection.json": "12ddfb4d6ba8d9f22d94fae4cf6e721d1de070942452ef4175cf470ffaf8e6c9",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/launch_evaluation_script.py": "7388b0423ec77cfa4f188a9bf575022c91033271c521d3edc191533e86b175b6",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/launch_refinement_script.py": "7388b0423ec77cfa4f188a9bf575022c91033271c521d3edc191533e86b175b6",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/launch_scoring_script.py": "7388b0423ec77cfa4f188a9bf575022c91033271c521d3edc191533e86b175b6",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/preparation.json": "61c59688c3b11f78bdd0848e16d226dff997de267f438bb010ba097c45bf9f36",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/protocol.json": "7e35bc643ea63e4fb5229670ef89e74ee3f291f35a04f4c4effd12f6e7fb0fae",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/refine_results.json": "7f43fe615a012f187c9cb4db17b44e69cf62a1ee6cb3ea2765d8893a35b20811",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/resources.json": "53155b66f6f54d72fac87c889de18f4dae7845681db68a17ef5c7792b54e04e7",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/score_results.json": "294f5ff7d9219b02f10ea0094bcd69ec5fffb9e8f458c7970feb854b7a231a0a",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/starting_shapes.json": "4abe46d9f2ea1c2d82dbc48f129c723003de4ca1f38a457de8c87f836c87b542",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/tests_final.log": "a3aeab2f11df65e5322c23e3a86a408240d820085932c10fe117e95f4a3ac533",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/tests_units.log": "a7dcc2c9af6548c36c782bf10aeaa97b9ce157282b599d4ace85f1629e3ed053",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115/unknown_start_summary.json": "f936c12b2495599aa8ef568d25430a9cfbabfab6fd459927741c11a1ea597a9d"
+  }
+}

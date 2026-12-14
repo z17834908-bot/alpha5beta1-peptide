@@ -1,0 +1,746 @@
+{
+  "run_directory": "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117",
+  "summary": {
+    "total": 432,
+    "new": 324,
+    "reused": 108,
+    "candidates": [
+      {
+        "index": 1,
+        "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+        "sequence": "RCRRDLKRGLQAACT",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 9,
+        "glycan_qualified": 30,
+        "primary_median_score": -17.69135,
+        "best_score": -21.8678,
+        "best_job": "c01_s4_alpha5_glycan_r3",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -21.8678,
+        "best_protein_job": "c01_s4_alpha5_glycan_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c01_s1_alpha5_glycan_r2",
+            "score": -12.6604,
+            "region": "alpha5_glycan",
+            "protein_pairs": 2,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 2,
+            "job": "c01_s2_head_interface_r3",
+            "score": -19.2622,
+            "region": "head_interface",
+            "protein_pairs": 4,
+            "glycan_pairs": 10
+          },
+          {
+            "shape": 3,
+            "job": "c01_s3_head_interface_r3",
+            "score": -16.1205,
+            "region": "head_interface",
+            "protein_pairs": 2,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c01_s4_alpha5_glycan_r3",
+            "score": -21.8678,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 8,
+            "glycan_qualified": 8,
+            "best_score": -21.8678
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 0,
+            "glycan_qualified": 11,
+            "best_score": -12.4787
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 1,
+            "glycan_qualified": 11,
+            "best_score": -19.2622
+          }
+        }
+      },
+      {
+        "index": 2,
+        "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+        "sequence": "RCRDDLSAGLQAGCD",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 37,
+        "protein_qualified": 12,
+        "glycan_qualified": 34,
+        "primary_median_score": -18.096,
+        "best_score": -19.7864,
+        "best_job": "c02_s2_head_interface_r3",
+        "best_region": "head_interface",
+        "best_protein_score": -19.7864,
+        "best_protein_job": "c02_s2_head_interface_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c02_s1_alpha5_glycan_r3",
+            "score": -13.1475,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 2,
+            "job": "c02_s2_head_interface_r3",
+            "score": -19.7864,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 7
+          },
+          {
+            "shape": 3,
+            "job": "c02_s3_head_interface_r3",
+            "score": -19.3777,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c02_s4_alpha5_glycan_r3",
+            "score": -16.8143,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 10,
+            "glycan_qualified": 10,
+            "best_score": -16.9544
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 0,
+            "glycan_qualified": 12,
+            "best_score": -7.93163
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 2,
+            "glycan_qualified": 12,
+            "best_score": -19.7864
+          }
+        }
+      },
+      {
+        "index": 3,
+        "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+        "sequence": "GRRVSKLRERLAGDK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 24,
+        "protein_qualified": 5,
+        "glycan_qualified": 19,
+        "primary_median_score": -11.380785,
+        "best_score": -15.5854,
+        "best_job": "c03_s2_head_interface_r1",
+        "best_region": "head_interface",
+        "best_protein_score": -14.5083,
+        "best_protein_job": "c03_s1_alpha5_glycan_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c03_s1_alpha5_glycan_r3",
+            "score": -14.5083,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 2,
+            "job": "c03_s2_head_interface_r1",
+            "score": -15.5854,
+            "region": "head_interface",
+            "protein_pairs": 2,
+            "glycan_pairs": 7
+          },
+          {
+            "shape": 3,
+            "job": "c03_s3_head_interface_r2",
+            "score": -8.13474,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c03_s4_head_interface_r2",
+            "score": -8.25327,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 6,
+            "protein_qualified": 4,
+            "glycan_qualified": 1,
+            "best_score": -14.5083
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 6,
+            "protein_qualified": 0,
+            "glycan_qualified": 6,
+            "best_score": -12.5343
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 1,
+            "glycan_qualified": 12,
+            "best_score": -15.5854
+          }
+        }
+      },
+      {
+        "index": 4,
+        "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+        "sequence": "ARRPSKLLEGLACKK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 14,
+        "glycan_qualified": 28,
+        "primary_median_score": -17.79695,
+        "best_score": -20.615,
+        "best_job": "c04_s2_alpha5_glycan_r2",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -20.615,
+        "best_protein_job": "c04_s2_alpha5_glycan_r2",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c04_s1_head_interface_r1",
+            "score": -18.0126,
+            "region": "head_interface",
+            "protein_pairs": 3,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c04_s2_alpha5_glycan_r2",
+            "score": -20.615,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 3,
+            "job": "c04_s3_alpha5_glycan_r2",
+            "score": -17.5813,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c04_s4_alpha5_glycan_r1",
+            "score": -17.4665,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 10,
+            "glycan_qualified": 8,
+            "best_score": -20.615
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 8,
+            "protein_qualified": 0,
+            "glycan_qualified": 8,
+            "best_score": -9.86155
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 4,
+            "glycan_qualified": 12,
+            "best_score": -18.0126
+          }
+        }
+      },
+      {
+        "index": 5,
+        "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+        "sequence": "AQHGLYSALLLAGCD",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 38,
+        "protein_qualified": 11,
+        "glycan_qualified": 32,
+        "primary_median_score": -16.2947,
+        "best_score": -25.0385,
+        "best_job": "c05_s1_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -25.0385,
+        "best_protein_job": "c05_s1_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c05_s1_alpha5_glycan_r0",
+            "score": -25.0385,
+            "region": "alpha5_glycan",
+            "protein_pairs": 11,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 2,
+            "job": "c05_s2_alpha5_glycan_r3",
+            "score": -12.7627,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c05_s3_alpha5_glycan_r0",
+            "score": -19.8267,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 4,
+            "job": "c05_s4_beta1_glycan_r3",
+            "score": -10.5693,
+            "region": "beta1_glycan",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 8,
+            "glycan_qualified": 9,
+            "best_score": -25.0385
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 0,
+            "glycan_qualified": 10,
+            "best_score": -10.5693
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 3,
+            "glycan_qualified": 13,
+            "best_score": -18.0518
+          }
+        }
+      },
+      {
+        "index": 6,
+        "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+        "sequence": "DDRKDYSAGLYAACK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 32,
+        "protein_qualified": 10,
+        "glycan_qualified": 27,
+        "primary_median_score": -16.9317,
+        "best_score": -22.795,
+        "best_job": "c06_s3_alpha5_glycan_r1",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -22.795,
+        "best_protein_job": "c06_s3_alpha5_glycan_r1",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c06_s1_head_interface_r3",
+            "score": -15.3495,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c06_s2_alpha5_glycan_r0",
+            "score": -16.0414,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c06_s3_alpha5_glycan_r1",
+            "score": -22.795,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 4,
+            "job": "c06_s4_alpha5_glycan_r2",
+            "score": -17.822,
+            "region": "alpha5_glycan",
+            "protein_pairs": 9,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 8,
+            "glycan_qualified": 8,
+            "best_score": -22.795
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 0,
+            "glycan_qualified": 9,
+            "best_score": -15.1751
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 2,
+            "glycan_qualified": 10,
+            "best_score": -15.3985
+          }
+        }
+      },
+      {
+        "index": 7,
+        "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+        "sequence": "GGRPGYRARGHHGPC",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 29,
+        "protein_qualified": 10,
+        "glycan_qualified": 21,
+        "primary_median_score": -21.9366,
+        "best_score": -27.0068,
+        "best_job": "c07_s1_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -27.0068,
+        "best_protein_job": "c07_s1_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c07_s1_alpha5_glycan_r0",
+            "score": -27.0068,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c07_s2_alpha5_glycan_r1",
+            "score": -22.4779,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 3,
+            "job": "c07_s3_beta1_glycan_r0",
+            "score": -11.6222,
+            "region": "beta1_glycan",
+            "protein_pairs": 0,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 4,
+            "job": "c07_s4_alpha5_glycan_r0",
+            "score": -21.3953,
+            "region": "alpha5_glycan",
+            "protein_pairs": 10,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 2,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 9,
+            "glycan_qualified": 4,
+            "best_score": -27.0068
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 0,
+            "glycan_qualified": 9,
+            "best_score": -14.8647
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 1,
+            "glycan_qualified": 8,
+            "best_score": -14.9427
+          }
+        }
+      },
+      {
+        "index": 8,
+        "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+        "sequence": "AGVGVYKRARHACAT",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 13,
+        "glycan_qualified": 28,
+        "primary_median_score": -23.5967,
+        "best_score": -33.9866,
+        "best_job": "c08_s1_head_interface_r0",
+        "best_region": "head_interface",
+        "best_protein_score": -33.9866,
+        "best_protein_job": "c08_s1_head_interface_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c08_s1_head_interface_r0",
+            "score": -33.9866,
+            "region": "head_interface",
+            "protein_pairs": 3,
+            "glycan_pairs": 16
+          },
+          {
+            "shape": 2,
+            "job": "c08_s2_alpha5_glycan_r3",
+            "score": -12.666,
+            "region": "alpha5_glycan",
+            "protein_pairs": 3,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c08_s3_alpha5_glycan_r1",
+            "score": -22.6051,
+            "region": "alpha5_glycan",
+            "protein_pairs": 8,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 4,
+            "job": "c08_s4_alpha5_glycan_r3",
+            "score": -24.5883,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 9,
+            "glycan_qualified": 7,
+            "best_score": -24.5883
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 0,
+            "glycan_qualified": 10,
+            "best_score": -13.3888
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 4,
+            "glycan_qualified": 11,
+            "best_score": -33.9866
+          }
+        }
+      },
+      {
+        "index": 9,
+        "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+        "sequence": "AVTPEYKRRRQAHAC",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 28,
+        "protein_qualified": 7,
+        "glycan_qualified": 24,
+        "primary_median_score": -14.48765,
+        "best_score": -14.8856,
+        "best_job": "c09_s3_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -14.8856,
+        "best_protein_job": "c09_s3_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c09_s1_alpha5_glycan_r0",
+            "score": -14.7477,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 2,
+            "job": "c09_s2_alpha5_glycan_r2",
+            "score": -14.2276,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c09_s3_alpha5_glycan_r0",
+            "score": -14.8856,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 4,
+            "job": "c09_s4_head_interface_r1",
+            "score": -14.2231,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 6,
+            "glycan_qualified": 6,
+            "best_score": -14.8856
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 8,
+            "protein_qualified": 0,
+            "glycan_qualified": 8,
+            "best_score": -13.7799
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 1,
+            "glycan_qualified": 10,
+            "best_score": -14.2231
+          }
+        }
+      }
+    ],
+    "primary_median_order": [
+      8,
+      7,
+      2,
+      4,
+      1,
+      6,
+      5,
+      9,
+      3
+    ],
+    "best_individual_order": [
+      8,
+      7,
+      5,
+      6,
+      1,
+      4,
+      2,
+      3,
+      9
+    ],
+    "heuristic_robust_candidates": [],
+    "method_validated": false,
+    "Gal3_function_proven": false
+  },
+  "verification": {
+    "total_432": true,
+    "unique_432": true,
+    "every_candidate_48": true,
+    "every_candidate_36_new": true,
+    "reused_108": true,
+    "parent_artifacts_unchanged": true,
+    "sources_unchanged": true,
+    "original_26_preserved": true,
+    "prepared_36_passed": true,
+    "source_and_protocol_frozen": true,
+    "method_flags_not_promoted": true,
+    "identical_CNS_input_to_parent": true,
+    "same_chemical_topology_across_four_shapes": true,
+    "all_432_runtime_checks": true,
+    "exactly_324_new_CNS_outputs": true,
+    "identical_shape_region_orientation_grid": true
+  },
+  "parent_files_verified": 3076,
+  "tests_passed": 6,
+  "artifact_hashes": {
+    "protocol.json": "d7c687613d096320ee95d4450ed143e85f3d4c716375bf488ee3a41a1d8ae3df",
+    "summary.json": "1f5a45838379cfae50ec960a77099350eccb33d69152f30016dfd20ad99764fe",
+    "all_metrics.json": "7cf1e304957a4efef942e7c517c3fda9ab2e82a5114704194f12b928964cb61d",
+    "clusters.json": "bb9514dfeab1cc86ed588a6980f045fd93c58ed60a0124a7e7fc29e36476483d",
+    "final_verification.json": "45ddc6384d3102f85d21c30bf6aaee7a4c2451daf4c650e0984abaecdb1d3099"
+  }
+}

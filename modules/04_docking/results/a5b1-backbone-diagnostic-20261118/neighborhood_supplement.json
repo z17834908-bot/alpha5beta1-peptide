@@ -1,0 +1,880 @@
+{
+  "supplementary_not_new_gate": true,
+  "caution": "An endpoint inside the 2 A neighborhood is not necessarily a return from outside; many probes begin inside.",
+  "initially_outside_2A": 72,
+  "outside_then_local_return": 15,
+  "valid_paired_delta": {
+    "n": 140,
+    "min": -10.9779,
+    "median": 1.2515749999999999,
+    "max": 16.56669,
+    "q25": -1.4102249999999987,
+    "q75": 4.576024999999998
+  },
+  "rows": [
+    {
+      "job": "c01_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.8692898205824946,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.129494697496724,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c01_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.442760501290838,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c01_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.4404409915696244,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c01_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.520587315261223,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.0470530891992027,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.6719100055525318,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.198402139433699,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c01_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.825683283047747,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.605502558910034,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c01_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.911901479330634,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.6222597202667643,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.3789807649129848,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.3991073761509514,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.075513699464946,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c01_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.125579579785241,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.08502620287292,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.2632248415332787,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.206705236319523,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.04318865175653,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 3.577242462195334,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 3.2907905661102164,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.2759717777980755,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.926062402501583,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.0107128669537415,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.8590233950473387,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.5780538805756914,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.4603610227155017,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.422543425823364,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c02_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.9846680662854768,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.0213884296031117,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c02_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.7699377908088558,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c03_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.0910096444859674,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c03_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.6192980989716916,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.281919751778558,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.2702677867284518,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.7194294741764395,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.6690712437360682,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.7394764011046544,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.7082368590645345,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.8396291564696767,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.5924070040874179,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.6842058662764479,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.4266074500950379,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.7341518724340914,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c03_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.7557740553195715,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c03_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.5935088170449518,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c03_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.5724848806904312,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.9568337393180173,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.0557947449425327,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.6241099459909314,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 0.9429279399826905,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 3.832666795674608,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 3.1490667506421643,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.9829176315049835,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.7825369988555404,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.994439202716727,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.992968309666095,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.054782510794431,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.4784247923606622,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.8751767783331788,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.408030554208148,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c04_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.7406823997118681,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c04_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.6887595595584353,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.6990320234376592,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.7713836446875835,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.6513800895008999,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.2158341845303617,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.4360118021060573,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.8259092017732392,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.518104641061077,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.432920816631729,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.0626297858155094,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.6446321321195205,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.183468357148018,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.8461761923861257,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.4138229464206082,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c05_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.03776195862029,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.0296438234330676,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c05_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.9725226192196963,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.615808445742667,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.3772071618557127,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.2232218591354014,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.5293673964529688,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.6574282437961934,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.0118211153082175,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.759854449473971,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.2346410300836537,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.6286395037985952,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.6207205856243903,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.5145538396944938,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.3373557367681443,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.056399803053871,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.0016070168741917,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c06_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.2999354846024125,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c06_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.43258075234239,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.3877479068500227,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.511777514696183,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 3.0340473903132534,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.7180617450676134,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.6708240114241892,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 3.622391700704568,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.805415786177395,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.0067111733713285,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.5497331544495012,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c07_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.841793799533487,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.8093734873338518,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.686823227252932,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c07_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.8783267997520205,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.3569968427358288,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.1538260336743384,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c07_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.042083458137791,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 3.6388902268869465,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 3.5329920251820557,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.342408799363026,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.4261891654746686,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.8302272809681315,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.137314409096924,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.623571325502701,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.490235119421458,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.0115437935410037,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.7046581866560035,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.05961883609565,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.5338423104521965,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.043367547293764,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c08_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.7363257758842376,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.999342233502475,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c08_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.8924808277320369,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c09_s1_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.131581029032988,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s1_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.120203087756768,
+      "initially_outside_2A": true,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c09_s1_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 3.116297378300087,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s1_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.587640537246238,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s2_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 2.0455092194039772,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s2_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 2.400921798670947,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s2_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.5219197185213225,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s2_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.1730036738732554,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s3_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.5508735119280361,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s3_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.5082500069064586,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c09_s3_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 1.4794629430979336,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c09_s3_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 1.4330430326174204,
+      "initially_outside_2A": false,
+      "endpoint_local_return": true
+    },
+    {
+      "job": "c09_s4_psi10_m60",
+      "initial_frame_RMSD_to_control_A": 1.728448630034074,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s4_psi10_p60",
+      "initial_frame_RMSD_to_control_A": 1.9360449762337648,
+      "initially_outside_2A": false,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s4_psi5_m60",
+      "initial_frame_RMSD_to_control_A": 2.4706877450081253,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    },
+    {
+      "job": "c09_s4_psi5_p60",
+      "initial_frame_RMSD_to_control_A": 2.581122010547609,
+      "initially_outside_2A": true,
+      "endpoint_local_return": false
+    }
+  ]
+}

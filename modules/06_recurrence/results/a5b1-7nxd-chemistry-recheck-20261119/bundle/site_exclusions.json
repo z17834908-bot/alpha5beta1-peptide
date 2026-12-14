@@ -1,0 +1,408 @@
+{
+  "excluded_cns_residues": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    125,
+    198,
+    299,
+    402,
+    427,
+    440,
+    441,
+    442,
+    443,
+    490,
+    492,
+    530,
+    626,
+    629,
+    797,
+    798,
+    799,
+    800,
+    801,
+    821,
+    822,
+    823,
+    824,
+    827,
+    828,
+    860,
+    862,
+    863,
+    879,
+    880,
+    881,
+    905,
+    906,
+    907,
+    908,
+    916,
+    939,
+    945,
+    949,
+    950,
+    951,
+    952,
+    983,
+    984,
+    985,
+    986,
+    987,
+    988,
+    1023,
+    1024,
+    1025,
+    1028,
+    1065,
+    1066,
+    1069,
+    1072,
+    1076,
+    1096,
+    1270,
+    1531,
+    1560,
+    1573,
+    1575,
+    1645,
+    1649,
+    1650,
+    1654,
+    1655,
+    1656,
+    1657,
+    1661,
+    1662,
+    1663,
+    1664,
+    1665,
+    1677,
+    1678,
+    1679,
+    1688,
+    1689,
+    1690,
+    1691,
+    1697,
+    1698,
+    1699,
+    1700,
+    1704,
+    1705,
+    1706,
+    1707,
+    1708,
+    1721,
+    1722,
+    1723
+  ],
+  "reasons": {
+    "42": [
+      "fragment_boundary_8A"
+    ],
+    "43": [
+      "fragment_boundary_8A"
+    ],
+    "44": [
+      "fragment_boundary_8A"
+    ],
+    "45": [
+      "fragment_boundary_8A"
+    ],
+    "46": [
+      "fragment_boundary_8A"
+    ],
+    "47": [
+      "fragment_boundary_8A"
+    ],
+    "402": [
+      "fragment_boundary_8A"
+    ],
+    "427": [
+      "fragment_boundary_8A"
+    ],
+    "440": [
+      "fragment_boundary_8A"
+    ],
+    "441": [
+      "fragment_boundary_8A"
+    ],
+    "442": [
+      "fragment_boundary_8A"
+    ],
+    "443": [
+      "fragment_boundary_8A"
+    ],
+    "490": [
+      "fragment_boundary_8A"
+    ],
+    "492": [
+      "fragment_boundary_8A"
+    ],
+    "626": [
+      "fragment_boundary_8A"
+    ],
+    "629": [
+      "fragment_boundary_8A"
+    ],
+    "797": [
+      "fragment_boundary_8A"
+    ],
+    "798": [
+      "fragment_boundary_8A"
+    ],
+    "799": [
+      "fragment_boundary_8A"
+    ],
+    "800": [
+      "fragment_boundary_8A"
+    ],
+    "801": [
+      "fragment_boundary_8A"
+    ],
+    "821": [
+      "fragment_boundary_8A"
+    ],
+    "822": [
+      "fragment_boundary_8A"
+    ],
+    "823": [
+      "fragment_boundary_8A"
+    ],
+    "824": [
+      "fragment_boundary_8A"
+    ],
+    "827": [
+      "fragment_boundary_8A"
+    ],
+    "828": [
+      "fragment_boundary_8A"
+    ],
+    "860": [
+      "fragment_boundary_8A"
+    ],
+    "862": [
+      "fragment_boundary_8A"
+    ],
+    "863": [
+      "fragment_boundary_8A"
+    ],
+    "879": [
+      "fragment_boundary_8A"
+    ],
+    "880": [
+      "fragment_boundary_8A"
+    ],
+    "881": [
+      "fragment_boundary_8A"
+    ],
+    "905": [
+      "fragment_boundary_8A"
+    ],
+    "906": [
+      "fragment_boundary_8A"
+    ],
+    "907": [
+      "fragment_boundary_8A"
+    ],
+    "908": [
+      "fragment_boundary_8A"
+    ],
+    "939": [
+      "fragment_boundary_8A"
+    ],
+    "945": [
+      "fragment_boundary_8A"
+    ],
+    "949": [
+      "fragment_boundary_8A"
+    ],
+    "950": [
+      "fragment_boundary_8A"
+    ],
+    "951": [
+      "fragment_boundary_8A"
+    ],
+    "952": [
+      "fragment_boundary_8A"
+    ],
+    "983": [
+      "fragment_boundary_8A"
+    ],
+    "984": [
+      "fragment_boundary_8A"
+    ],
+    "985": [
+      "fragment_boundary_8A"
+    ],
+    "986": [
+      "fragment_boundary_8A"
+    ],
+    "987": [
+      "fragment_boundary_8A"
+    ],
+    "988": [
+      "fragment_boundary_8A"
+    ],
+    "1023": [
+      "fragment_boundary_8A"
+    ],
+    "1024": [
+      "fragment_boundary_8A"
+    ],
+    "1025": [
+      "fragment_boundary_8A"
+    ],
+    "1028": [
+      "fragment_boundary_8A"
+    ],
+    "1065": [
+      "fragment_boundary_8A"
+    ],
+    "1066": [
+      "fragment_boundary_8A"
+    ],
+    "1069": [
+      "fragment_boundary_8A"
+    ],
+    "1072": [
+      "fragment_boundary_8A"
+    ],
+    "1573": [
+      "fragment_boundary_8A"
+    ],
+    "1575": [
+      "fragment_boundary_8A"
+    ],
+    "1645": [
+      "fragment_boundary_8A"
+    ],
+    "1649": [
+      "fragment_boundary_8A"
+    ],
+    "1650": [
+      "fragment_boundary_8A"
+    ],
+    "1654": [
+      "fragment_boundary_8A"
+    ],
+    "1655": [
+      "fragment_boundary_8A"
+    ],
+    "1656": [
+      "fragment_boundary_8A"
+    ],
+    "1657": [
+      "fragment_boundary_8A"
+    ],
+    "1661": [
+      "fragment_boundary_8A"
+    ],
+    "1662": [
+      "fragment_boundary_8A"
+    ],
+    "1663": [
+      "fragment_boundary_8A"
+    ],
+    "1664": [
+      "fragment_boundary_8A"
+    ],
+    "1665": [
+      "fragment_boundary_8A"
+    ],
+    "1677": [
+      "fragment_boundary_8A"
+    ],
+    "1678": [
+      "fragment_boundary_8A"
+    ],
+    "1679": [
+      "fragment_boundary_8A",
+      "rotamer_outlier"
+    ],
+    "1688": [
+      "fragment_boundary_8A"
+    ],
+    "1689": [
+      "fragment_boundary_8A"
+    ],
+    "1690": [
+      "fragment_boundary_8A"
+    ],
+    "1697": [
+      "fragment_boundary_8A"
+    ],
+    "1698": [
+      "fragment_boundary_8A"
+    ],
+    "1699": [
+      "fragment_boundary_8A"
+    ],
+    "1700": [
+      "fragment_boundary_8A"
+    ],
+    "1704": [
+      "fragment_boundary_8A"
+    ],
+    "1705": [
+      "fragment_boundary_8A"
+    ],
+    "1706": [
+      "fragment_boundary_8A"
+    ],
+    "1707": [
+      "fragment_boundary_8A"
+    ],
+    "1708": [
+      "fragment_boundary_8A"
+    ],
+    "1721": [
+      "fragment_boundary_8A"
+    ],
+    "1722": [
+      "fragment_boundary_8A"
+    ],
+    "1723": [
+      "fragment_boundary_8A"
+    ],
+    "125": [
+      "rotamer_outlier"
+    ],
+    "198": [
+      "rotamer_outlier"
+    ],
+    "299": [
+      "rotamer_outlier"
+    ],
+    "530": [
+      "rotamer_outlier"
+    ],
+    "916": [
+      "rotamer_outlier"
+    ],
+    "1096": [
+      "rotamer_outlier"
+    ],
+    "1270": [
+      "rotamer_outlier"
+    ],
+    "1531": [
+      "rotamer_outlier"
+    ],
+    "1560": [
+      "rotamer_outlier"
+    ],
+    "1691": [
+      "rotamer_outlier"
+    ],
+    "1076": [
+      "ramachandran_outlier"
+    ]
+  },
+  "policy": "Do not use these residues as new docking restraint endpoints. Inspect neighboring geometry when defining any pilot site. This does not model missing loop or membrane volume."
+}

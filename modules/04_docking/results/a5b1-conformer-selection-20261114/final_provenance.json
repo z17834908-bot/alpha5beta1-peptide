@@ -1,0 +1,74 @@
+{
+  "checks": {
+    "frozen_plan_matches_launch": true,
+    "frozen_selection_matches_plan": true,
+    "all_64_source_poses_match": true,
+    "frozen_inputs_match_launch": true,
+    "all_profile_input_files_match_previous_preparation": true,
+    "launch_runner_snapshot_matches": true,
+    "current_runner_is_launch_version": true,
+    "nine_sequences_and_preserved_files_unchanged": true,
+    "all_eighteen_chains_present": true,
+    "installed_forcefield_and_previous_CNS_sources_unchanged": true,
+    "all_34_tests_passed_without_skips": true,
+    "project_simulations_finished": true,
+    "reference_and_candidate_status_not_overstated": true
+  },
+  "all_checks_passed": true,
+  "test_cases": 34,
+  "test_receipts": [
+    {
+      "log": "tests_selection_final.log",
+      "expected_cases": 9,
+      "passed": true,
+      "sha256": "f988e55a97966e427ad0c8fdb5a8411953b9a4cb23bf24038ee484ca0e6635f1"
+    },
+    {
+      "log": "tests_native.log",
+      "expected_cases": 14,
+      "passed": true,
+      "sha256": "567c51419286eaeb24ed43f765dbb8e42be66dbade30cf3fed03f17ff59d7b05"
+    },
+    {
+      "log": "tests_rebuilt.log",
+      "expected_cases": 11,
+      "passed": true,
+      "sha256": "21d53f4c19b5e345830a03ecb443c098d6c1e73deeafa77be80aa1bf549028b0"
+    }
+  ],
+  "remaining_project_simulation_processes": [],
+  "candidate_count_retained": 9,
+  "candidate_ranking_approved": false,
+  "launch_metadata_note": "sampling=64 describes copied parent capacity, not 64 new poses; legacy atom-pair flag must not obscure explicit RGD mechanism restraints.",
+  "files": {
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/config/a5b1_retained_candidates_20261114.fasta": "38d1083fa0d667d5555cd9cc77081401417f54c853f25355daf1323ac6eed412",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/config/a5b1_screening_gate_20261114.json": "336a7ac13b387c9d228ebfe3b9705a79f94b8b0c3531efc3656e5daab16db92c",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/docs/a5b1_conformer_selection_report_20261114.md": "380d1ed8e097ac53e6334f76e4a75029df3e67db47c9cc337bba3398bbe2af5a",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/docs/a5b1_new_chat_handoff_20261114.md": "3879246a9626a5681a2a5c9d1556eeb8ed7ec5a96bb63f7cacdd94469be93762",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/audit_a5b1_conformer_selection.py": "11b7c945798eec77de274a8e7a1041f549645efc35f08dd516d5d86cc2cee165",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/manage_a5b1_diverse_control.py": "154e6ddb82ff2ad8ba002da70e8806febe279fdb2fec6fac4ed0a49a60c2b8c9",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/run_a5b1_haddock_native.py": "c6dc9e00c8b74e94e3bb8015cc4dbcc56a1c16a468fe7a74b19c7d22325b92c0",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/summarize_a5b1_flexible_reference.py": "73332de4d748f0c78ccda531dc1fa183bc2fe9be50e6cf710f113acc49c00d23",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/scripts/summarize_a5b1_rebuilt_reference.py": "457ad22655280bf1d8818539f1de4d7ea8abb360ebec64d24445b9dabf97cdba",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/Script/tests/test_a5b1_conformer_selection.py": "5bbc756e86e3111758abcd76de547213c90b85de938381b827f3f577205cd8a8",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/candidate_preservation_check.json": "d80f907328c136f1c14d5aec2ccf696d929fb924aaaee6e1e5492bf1afb766d2",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/candidate_status.json": "0da373789774d9460967b55a38445b2ad59012b96015bfbce670b3c3893a3036",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/diversity_control_summary.json": "7ef6adbf0470a17775133f4c47da11ff416bb50b56ec0723d3d95afad52153ab",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/execution_plan.json": "a95546e5b573d7d2668caf8edbc4cd61e995f90c4a9b717290e1b301b58de218",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/finalize_audit.py": "4052706e6ff672c1a3207b89cd68a780bb5cbee01469b4aa274f2898cf76beef",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/frozen_diverse_selection.json": "1a7da3ec3091fa1d65cc3f2d6daf43c24e9fd1b355a4ac0dce2c92ffe8d97275",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/inactive_component_parameter_source_check.json": "e9f62baa34ec6aa861d95cb920afea131133a58a61c191d032a4e2e78efc62d7",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/intrinsic_reference_diagnostic.json": "c4d1224cca5392e9f7aa9ec22390a891abec01a033904cdac6042503a5b79259",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/launch_run_a5b1_haddock_native.py": "c6dc9e00c8b74e94e3bb8015cc4dbcc56a1c16a468fe7a74b19c7d22325b92c0",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/profile_comparison_failure.json": "6b2377df13a6d0a21f59ba96341cf05fb2388c7f0aacfec1b66769b1c6e9147e",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/protocol.json": "ca137ee98672b52fc0170c8e4ff2fbba8d5d6401ae1aaedefb77cddce4bd5c8d",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/provenance.json": "0a238e09c58d6e1f4a35b523a51c54e9eef04f64a55de30d81085f73ce0e9636",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/resources.json": "4701e92527e8adda3bd5aeb6d2a755743b0a670bb3eea03739363a87e53847da",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/selection_diagnostic.json": "c87f34d62136b938bd66b717bebb6d41400b75f359e75630676bbd3686739603",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/starting_conformer_geometry.json": "de7292b1262731a45d27064ad968b8432e9c07045ae54de119d27da1ae8ee142",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/tests_native.log": "567c51419286eaeb24ed43f765dbb8e42be66dbade30cf3fed03f17ff59d7b05",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/tests_rebuilt.log": "21d53f4c19b5e345830a03ecb443c098d6c1e73deeafa77be80aa1bf549028b0",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/tests_selection.log": "51f6d712936baa1eda803ad084204ceb33b07ca2d14cd4083f763202d087b1a9",
+    "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/tests_selection_final.log": "f988e55a97966e427ad0c8fdb5a8411953b9a4cb23bf24038ee484ca0e6635f1"
+  }
+}

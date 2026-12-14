@@ -1,0 +1,47 @@
+[
+  {
+    "job": "GRGDSP_2819_pknown",
+    "seed": 2819,
+    "start": {
+      "core": 2.170387671114335,
+      "arg": 1.8912646684403134,
+      "asp": 2.043137708426711,
+      "mg": 2.0169682690743373,
+      "salt": 2.172311214771048,
+      "contacts": true,
+      "core_contacts": true,
+      "strict": true
+    },
+    "coarse_rank": 706,
+    "end": {
+      "job": "GRGDSP_2819_pknown",
+      "sequence": "GRGDSP",
+      "seed": 2819,
+      "shape": 1,
+      "score": -46.807,
+      "vdw": 16.5353,
+      "elec": -322.64,
+      "desolv": 1.1856,
+      "qualified": false,
+      "peptide_geometry": true,
+      "min_interheavy_A": 1.5182740318141146,
+      "protein_contact_pairs": 30,
+      "acid_to_Mg_A": 1.5182740318141146,
+      "Arg_to_Asp268_A": 2.5203621856338683,
+      "initial_core_RMSD_A": 2.170276670957266,
+      "core_backbone_RMSD_A": 2.349563708438492,
+      "joint_geometry": false,
+      "max_receptor_shift_after_PDB_roundtrip_A": 0.001739876677183353,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGDSP_2819_pknown/aligned_complex.pdb",
+      "core": 2.3495637772125604,
+      "arg": 1.0665392448957167,
+      "asp": 2.7335514325518058,
+      "mg": 1.5182783012346568,
+      "salt": 2.5203622755468973,
+      "contacts": false,
+      "core_contacts": false,
+      "strict": false,
+      "strict_qualified": false
+    }
+  }
+]

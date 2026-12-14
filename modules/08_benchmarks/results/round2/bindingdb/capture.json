@@ -1,0 +1,31 @@
+{
+  "target_query_url": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_ki.jsp?target=Integrin+alpha-5%2Fbeta-1&tag=tg&kiunit=nM&icunit=nM&submit=Search&energyterm=kJ%2Fmole&column=ki&startPg=0&Increment=1000",
+  "html_uncompressed_sha256": "830a119ed17eb0104b59773f43fafa07ca4dbc968ae4bced206e7b0b25586b4a",
+  "displayed_count": 716,
+  "target_labels": {
+    "Integrin alpha-5/beta-1": 646,
+    "Integrin alpha-5/beta-1 [T112H]": 70
+  },
+  "distinct_ligands": 503,
+  "rdkit_version": "2025.03.6",
+  "backbone_proxy_counts": {
+    "2": 97,
+    "1": 173,
+    "3": 14,
+    "0": 66,
+    "4": 20,
+    "11": 22,
+    "9": 26,
+    "8": 6,
+    "12": 1,
+    "18": 1,
+    "20": 3,
+    "5": 61,
+    "6": 12,
+    "13": 1
+  },
+  "exact_target_rows_by_entry_link": {
+    "PubMed": 596,
+    "US patent": 50
+  }
+}

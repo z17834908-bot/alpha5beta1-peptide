@@ -1,0 +1,142 @@
+[
+  {
+    "job": "repair_033_1",
+    "input_core_rmsd_A": 2.4675674438476562,
+    "output_core_rmsd_A": 3.1344175338745117,
+    "contact_recall": 0.5454545454545454,
+    "asp_mg_A": 1.4477460384368896,
+    "score": -63.9663,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_071_1",
+    "input_core_rmsd_A": 2.2489025592803955,
+    "output_core_rmsd_A": 2.2434334754943848,
+    "contact_recall": 0.7727272727272727,
+    "asp_mg_A": 1.4523780345916748,
+    "score": -49.6858,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_079_2",
+    "input_core_rmsd_A": 2.3319270610809326,
+    "output_core_rmsd_A": 1.8403265476226807,
+    "contact_recall": 0.7272727272727273,
+    "asp_mg_A": 1.4525457620620728,
+    "score": -59.0831,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_082_1",
+    "input_core_rmsd_A": 2.3380706310272217,
+    "output_core_rmsd_A": 2.620323419570923,
+    "contact_recall": 0.8181818181818182,
+    "asp_mg_A": 1.4459437131881714,
+    "score": -45.4847,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_086_2",
+    "input_core_rmsd_A": 2.1717488765716553,
+    "output_core_rmsd_A": 3.254197835922241,
+    "contact_recall": 0.5454545454545454,
+    "asp_mg_A": 1.4693560600280762,
+    "score": -64.2232,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_090_2",
+    "input_core_rmsd_A": 2.2499051094055176,
+    "output_core_rmsd_A": 2.5111451148986816,
+    "contact_recall": 0.5454545454545454,
+    "asp_mg_A": 1.439170479774475,
+    "score": -52.4277,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_096_2",
+    "input_core_rmsd_A": 1.5968446731567383,
+    "output_core_rmsd_A": 2.9102370738983154,
+    "contact_recall": 0.5454545454545454,
+    "asp_mg_A": 1.4411516189575195,
+    "score": -46.5876,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_113_2",
+    "input_core_rmsd_A": 2.03570818901062,
+    "output_core_rmsd_A": 1.6146284341812134,
+    "contact_recall": 0.7272727272727273,
+    "asp_mg_A": 1.445214033126831,
+    "score": -50.5647,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_117_1",
+    "input_core_rmsd_A": 2.252711057662964,
+    "output_core_rmsd_A": 2.906843662261963,
+    "contact_recall": 0.5454545454545454,
+    "asp_mg_A": 1.4592338800430298,
+    "score": -42.2691,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_120_1",
+    "input_core_rmsd_A": 2.395676374435425,
+    "output_core_rmsd_A": 2.041459321975708,
+    "contact_recall": 0.6363636363636364,
+    "asp_mg_A": 1.4520916938781738,
+    "score": -58.7584,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_125_1",
+    "input_core_rmsd_A": 2.3648242950439453,
+    "output_core_rmsd_A": 1.9360731840133667,
+    "contact_recall": 0.9545454545454546,
+    "asp_mg_A": 1.4466123580932617,
+    "score": -74.1295,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_126_1",
+    "input_core_rmsd_A": 1.2712695598602295,
+    "output_core_rmsd_A": 1.505119800567627,
+    "contact_recall": 0.7272727272727273,
+    "asp_mg_A": 1.4499707221984863,
+    "score": -50.6874,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_127_1",
+    "input_core_rmsd_A": 2.2378201484680176,
+    "output_core_rmsd_A": 3.3176403045654297,
+    "contact_recall": 0.6818181818181818,
+    "asp_mg_A": 1.5812054872512817,
+    "score": -66.1084,
+    "qualified": false,
+    "retained": false
+  },
+  {
+    "job": "repair_127_2",
+    "input_core_rmsd_A": 2.0814263820648193,
+    "output_core_rmsd_A": 2.4567654132843018,
+    "contact_recall": 0.6363636363636364,
+    "asp_mg_A": 1.4522773027420044,
+    "score": -55.5065,
+    "qualified": false,
+    "retained": false
+  }
+]

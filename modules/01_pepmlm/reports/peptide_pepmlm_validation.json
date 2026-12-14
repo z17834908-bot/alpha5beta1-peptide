@@ -1,0 +1,38 @@
+{
+  "project_mode": "method_demo",
+  "first": {
+    "signature": "ade250c4964b08f628ae66d76f963276bc5b3f7180a26d67d806c91b3b682954",
+    "project_mode": "method_demo",
+    "sample_count": 5,
+    "generated_count": 5,
+    "unique_candidate_count": 5,
+    "executed_samples": 4,
+    "elapsed_seconds": 6.20299999999952,
+    "inference_verified": true,
+    "peak_cuda_memory_bytes": 2693628416
+  },
+  "resume": {
+    "signature": "ade250c4964b08f628ae66d76f963276bc5b3f7180a26d67d806c91b3b682954",
+    "project_mode": "method_demo",
+    "sample_count": 5,
+    "generated_count": 5,
+    "unique_candidate_count": 5,
+    "executed_samples": 0,
+    "elapsed_seconds": 0.5789999999997235,
+    "inference_verified": true,
+    "peak_cuda_memory_bytes": 2683581440
+  },
+  "repeat": {
+    "signature": "ade250c4964b08f628ae66d76f963276bc5b3f7180a26d67d806c91b3b682954",
+    "project_mode": "method_demo",
+    "sample_count": 5,
+    "generated_count": 5,
+    "unique_candidate_count": 5,
+    "executed_samples": 5,
+    "elapsed_seconds": 6.421999999999571,
+    "inference_verified": true,
+    "peak_cuda_memory_bytes": 2693628416
+  },
+  "same_hardware_repeat_identical": true,
+  "scientific_validation": false
+}

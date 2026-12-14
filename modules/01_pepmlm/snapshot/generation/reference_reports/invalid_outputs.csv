@@ -1,0 +1,16 @@
+﻿arm_id,sample_index,seed,status,raw_sequence,nonstandard_residues,nonstandard_positions_1based,token_ids
+b1_nonhead_ecto,2,34002,invalid_output,DGVGEYLRRRHACCX,X,15,13;6;7;6;9;19;4;10;10;10;21;5;23;23;24
+b1_head,2,22002,invalid_output,XGKGDGRRRGGGGDX,X,1;15,24;6;15;6;13;6;10;10;10;6;6;6;6;13;24
+b1_head,3,22003,invalid_output,QGGDDGRGGGDLDGX,X,15,16;6;6;13;13;6;10;6;6;6;13;4;13;6;24
+b1_head,5,22005,invalid_output,GGGDDGGLGRDGGGX,X,15,6;6;6;13;13;6;6;4;6;10;13;6;6;6;24
+b1_head,6,22006,invalid_output,XGGDDGRLRGDGDDX,X,1;15,24;6;6;13;13;6;10;4;10;6;13;6;13;13;24
+b1_head,7,22007,invalid_output,QGTDLSRLLGDLDDX,X,15,16;6;11;13;4;8;10;4;4;6;13;4;13;13;24
+b1_head,8,22008,invalid_output,XGTDLRRLRRGDGDD,X,1,24;6;11;13;4;10;10;4;10;10;6;13;6;13;13
+b1_head,9,22009,invalid_output,QGTDDGGLRGGGGDX,X,15,16;6;11;13;13;6;6;4;10;6;6;6;6;13;24
+a5_head,1,21001,invalid_output,GDRVDKYERHLLCGX,X,15,6;13;10;7;13;15;19;9;10;21;4;4;23;6;24
+a5_head,3,21003,invalid_output,GRRSSYYLERRAGKX,X,15,6;10;10;8;8;19;19;4;9;10;10;5;6;15;24
+b1_ecto,0,32000,invalid_output,GGTGGYGRSKGHCCX,X,15,6;6;11;6;6;19;6;10;8;15;6;21;23;23;24
+b1_ecto,3,32003,invalid_output,AVGYRRRARKGGGPX,X,15,5;7;6;19;10;10;10;5;10;15;6;6;6;14;24
+b1_ecto,6,32006,invalid_output,APTGERGARKHGCDX,X,15,5;14;11;6;9;10;6;5;10;15;21;6;23;13;24
+b1_ecto,7,32007,invalid_output,DGRPELLAEGHGGPX,X,15,13;6;10;14;9;4;4;5;9;6;21;6;6;14;24
+b1_ecto,8,32008,invalid_output,GGRPGRGAERHHCCX,X,15,6;6;10;14;6;10;6;5;9;10;21;21;23;23;24

@@ -1,0 +1,388 @@
+{
+  "date": "2026-11-17",
+  "purpose": "New-chat handoff for the nine original candidates; inventory order is not a ranking",
+  "latest_user_direction": "Proceed to candidate-specific exploratory computer docking in the next chat; preserve completed reference work",
+  "candidate_new_round_started": false,
+  "independent_reference_validation_complete": false,
+  "original_scientific_gate_flags_changed": false,
+  "source_status_path": "E:/生物信息学/peptide_runs/a5b1-relax-before-rank-20261117/candidate_status.json",
+  "source_status_sha256": "b0d4fa2c7d9eb7af7e6bac0e000cc227fa93a4a46d9a6b10c7e5bf95c867d3c4",
+  "source_fasta_path": "E:/生物信息学/Script/config/a5b1_retained_candidates_20261114.fasta",
+  "source_fasta_sha256": "38d1083fa0d667d5555cd9cc77081401417f54c853f25355daf1323ac6eed412",
+  "candidate_count": 9,
+  "historical_chain_count": 18,
+  "preserved_files_checked": 26,
+  "preservation_hash_mismatches": 0,
+  "all_18_chain_sequences_match": true,
+  "candidates": [
+    {
+      "inventory_index_not_rank": 1,
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "sequence": "RCRRDLKRGLQAACT",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        2,
+        14
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261112.pdb",
+          "peptide_sha256": "805f2fcbabf1022755d0cd6ce06333b3674183a5898b51cc97d1d2f6b85cc8eb",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "6e148958aa95c06507784688ea80b48025032f6973b4b3334205e3e86a5e132f",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261113.pdb",
+          "peptide_sha256": "4edb8c029e930a950d279a0e31d89442e341fd9da37b16448df40d2a48b5f3ce",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "3347d9c1bfdc9c5396e6a0beba1ac57ba9996978ab482506776c714914f364f8",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 2,
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "sequence": "RCRDDLSAGLQAGCD",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        2,
+        14
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261112.pdb",
+          "peptide_sha256": "e7ade5750e93e3d52fa9f5c1b83f6da5a37e09b6cf2a319071cf86cb8392d23a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "56ce6b8e165bccb2aac15b330b36ccde3c6e323273b9ecf6d3d126a6d8f4767c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261113.pdb",
+          "peptide_sha256": "89a9db76b2ce5e068799e7851533ec9f6ffb131bc3ffee3f88829d93946fc9ff",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "5dea24c3c1a3a5c995a81f06b47ab0f73c39688d876bbe2c69751b69e7562dd4",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 3,
+      "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+      "sequence": "GRRVSKLRERLAGDK",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261112.pdb",
+          "peptide_sha256": "12edf11b5284de48e16bf26431d8f8438848e4450e3bd09f7ff51452bad5f3e2",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "59b30f0708f38d01fd4877150ac2d135d416edb8f93df6190ebc6a92884262f3",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261113.pdb",
+          "peptide_sha256": "1fa82b39f92c06390a3675692abce198b00eb46c498d22cae1bb1176df2de60a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "1a7f28084726fa4e49ebf52d53b8c7313a4425b603de5b972439080ddee71018",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 4,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 4,
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "sequence": "ARRPSKLLEGLACKK",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        13
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261112.pdb",
+          "peptide_sha256": "327d04c7ca65a16c9db5149b7a2b6b768980300c62170702ce44376fee29fdbd",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "4928d2cc31cbff6f22a34557630f163fcc812293503618167420a5998ce31116",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261113.pdb",
+          "peptide_sha256": "2d584b1ddf292c858ed14cdcc9adad21c59cd12a87dad85b0c84c570028a2aee",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "d3b4ca32291434ce467885355d8d3971917f424da103191bd3d6f427c740e85f",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 5,
+      "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+      "sequence": "AQHGLYSALLLAGCD",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        14
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261112.pdb",
+          "peptide_sha256": "9b9d921d5f8efab9e4c9dafd1ed97a62ff99807cbd88a9e5c0ebec5827650ade",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "3edfe091ff9fd49e74d33f4418d48b3e7b380ba3e283897b70f6a3371732de30",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261113.pdb",
+          "peptide_sha256": "1b5e83652dd35617bcbc941b75ca71981491dc524f91c805b2f10c1123b258de",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "80e8d5497dd0b44091ce9937c246c2d89449129e7f7e1f7e1a1e545f9feb8640",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 6,
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "sequence": "DDRKDYSAGLYAACK",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        14
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261112.pdb",
+          "peptide_sha256": "cf459d7a7539fc8f00f0bd91e759f9bc19828371f99b5dee8aaa80c3299bc186",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "05fb98a523d27a7bf6255da984156f1557fc1309df36b99ccdc5fdeddd14468c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261113.pdb",
+          "peptide_sha256": "4f8800e4573fdbfab74b79ccffce14351619c390eae35d1b0d011bb1bbc43fa1",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "6a919c43f353c457451b5130dd500da2c0b336af56f32493b18a077182f78753",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 7,
+      "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+      "sequence": "GGRPGYRARGHHGPC",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        15
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261112.pdb",
+          "peptide_sha256": "8d6c5e0c2e5f402d9428a5f4327c926716bebb6d964f35ce508a3ff9fc6db65a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "30062196cc060b366fc99a308877e5f96355f99dbb595930a27f358f08c43c9a",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261113.pdb",
+          "peptide_sha256": "d6e321b1e89c6116db356786f31bf1c6fe235590f062b52dbb4cd6712829f551",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "7d193127c35741ff6edb21d1b2f9f72ce94075df96d47ba7e95bc19727eeb40c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 8,
+      "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+      "sequence": "AGVGVYKRARHACAT",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        13
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261113.pdb",
+          "peptide_sha256": "e4453a560dd6bf3f6f5958d242381b049e6d07bc9b8fd60dda22aff113b70480",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "dbae880f5f939a13012a1dde79bfc23fa38321709737be3670471bc1785fb375",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261112.pdb",
+          "peptide_sha256": "d6f9b709f6cc69c065f1b32091bc0e36e2a568a05cd3425d40f478b466323ffa",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "639c4c15dbe5a18be272f261791e4dcadb51b03330b73c8baed72cc5b408a2be",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    },
+    {
+      "inventory_index_not_rank": 9,
+      "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+      "sequence": "AVTPEYKRRRQAHAC",
+      "length_aa": 15,
+      "contains_RGD": false,
+      "cysteine_positions_1_based": [
+        15
+      ],
+      "historical_chains": [
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261113.pdb",
+          "peptide_sha256": "81e547b3c9bbfb50cf1cd51a96d0b1865722aa8234734b27c6fab93227cabf04",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "fd7b91f1d3798a71759209e4172712a064d2a5d25639de02e205c458a54aebe8",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261112.pdb",
+          "peptide_sha256": "97c824f692d8c3b29245d11a0aa13f3f7da1af15e847519a15b8ea540daa6967",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "09aaa7c0fd2f33fe15638d0f2d5825368d44820249d0ebe2a5f7f8138e000d2e",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "historical_full_completed_runs": 0,
+      "new_docking_runs_this_handoff": 0,
+      "chemical_form_status": "not_fixed_for_new_docking",
+      "binding_region_status": "not_fixed_for_new_docking",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation"
+    }
+  ]
+}

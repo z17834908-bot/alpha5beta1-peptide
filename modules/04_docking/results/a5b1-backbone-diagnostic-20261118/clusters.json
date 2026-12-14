@@ -1,0 +1,723 @@
+[
+  {
+    "index": 1,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c01_s4_psi5_m60",
+      "c01_s4_psi10_p60",
+      "c01_s4_psi5_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -30.4172,
+    "worst_pair_RMSD_A": 3.187329608517659,
+    "lowest_contact_Jaccard": 0.7692307692307693,
+    "robustness_flag": false
+  },
+  {
+    "index": 1,
+    "region": "head_interface",
+    "jobs": [
+      "c01_s2_psi10_m60",
+      "c01_s2_control",
+      "c01_s2_psi10_p60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -23.0936,
+    "worst_pair_RMSD_A": 3.015886387117393,
+    "lowest_contact_Jaccard": 0.7222222222222222,
+    "robustness_flag": false
+  },
+  {
+    "index": 1,
+    "region": "head_interface",
+    "jobs": [
+      "c01_s3_psi5_p60",
+      "c01_s3_psi10_m60",
+      "c01_s3_control"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -19.5913,
+    "worst_pair_RMSD_A": 1.9093287738539604,
+    "lowest_contact_Jaccard": 0.5,
+    "robustness_flag": false
+  },
+  {
+    "index": 2,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c02_s4_control",
+      "c02_s4_psi5_m60",
+      "c02_s4_psi10_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -17.6186,
+    "worst_pair_RMSD_A": 2.011176861110595,
+    "lowest_contact_Jaccard": 0.4666666666666667,
+    "robustness_flag": false
+  },
+  {
+    "index": 2,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c02_s1_psi5_p60",
+      "c02_s1_control"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -16.4487,
+    "worst_pair_RMSD_A": 1.3587760485083626,
+    "lowest_contact_Jaccard": 0.5714285714285714,
+    "robustness_flag": false
+  },
+  {
+    "index": 2,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c02_s1_psi10_m60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -15.2565,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 2,
+    "region": "head_interface",
+    "jobs": [
+      "c02_s3_psi5_p60",
+      "c02_s3_psi10_p60",
+      "c02_s3_control"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -24.4141,
+    "worst_pair_RMSD_A": 2.3385859367004955,
+    "lowest_contact_Jaccard": 0.375,
+    "robustness_flag": false
+  },
+  {
+    "index": 2,
+    "region": "head_interface",
+    "jobs": [
+      "c02_s2_control",
+      "c02_s2_psi5_m60",
+      "c02_s2_psi10_m60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -20.9797,
+    "worst_pair_RMSD_A": 3.857764918533356,
+    "lowest_contact_Jaccard": 0.30434782608695654,
+    "robustness_flag": false
+  },
+  {
+    "index": 3,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c03_s1_psi5_m60",
+      "c03_s1_psi5_p60",
+      "c03_s1_psi10_m60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -17.6272,
+    "worst_pair_RMSD_A": 2.4977170376165505,
+    "lowest_contact_Jaccard": 0.3333333333333333,
+    "robustness_flag": false
+  },
+  {
+    "index": 3,
+    "region": "head_interface",
+    "jobs": [
+      "c03_s2_control",
+      "c03_s2_psi5_m60",
+      "c03_s2_psi10_m60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -17.9693,
+    "worst_pair_RMSD_A": 1.8493988482747579,
+    "lowest_contact_Jaccard": 0.4,
+    "robustness_flag": false
+  },
+  {
+    "index": 3,
+    "region": "head_interface",
+    "jobs": [
+      "c03_s3_psi10_m60",
+      "c03_s3_psi5_p60",
+      "c03_s3_control"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -11.2039,
+    "worst_pair_RMSD_A": 2.0136440019692325,
+    "lowest_contact_Jaccard": 0.8333333333333334,
+    "robustness_flag": false
+  },
+  {
+    "index": 3,
+    "region": "head_interface",
+    "jobs": [
+      "c03_s4_psi10_m60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -10.7268,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 4,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c04_s3_psi5_p60",
+      "c04_s3_psi10_m60",
+      "c04_s3_psi5_m60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -29.1436,
+    "worst_pair_RMSD_A": 3.2183261410242436,
+    "lowest_contact_Jaccard": 0.42105263157894735,
+    "robustness_flag": false
+  },
+  {
+    "index": 4,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c04_s2_psi10_p60",
+      "c04_s2_control"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -20.7649,
+    "worst_pair_RMSD_A": 3.202296033057115,
+    "lowest_contact_Jaccard": 0.5384615384615384,
+    "robustness_flag": false
+  },
+  {
+    "index": 4,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c04_s4_psi5_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -20.1412,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 4,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c04_s2_psi10_m60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -20.1273,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 4,
+    "region": "head_interface",
+    "jobs": [
+      "c04_s1_psi5_p60",
+      "c04_s1_psi5_m60",
+      "c04_s1_control"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -20.358,
+    "worst_pair_RMSD_A": 2.4055556253528345,
+    "lowest_contact_Jaccard": 0.38461538461538464,
+    "robustness_flag": false
+  },
+  {
+    "index": 5,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c05_s1_control",
+      "c05_s1_psi5_m60",
+      "c05_s1_psi5_p60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -26.0516,
+    "worst_pair_RMSD_A": 3.316475466013079,
+    "lowest_contact_Jaccard": 0.5238095238095238,
+    "robustness_flag": false
+  },
+  {
+    "index": 5,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c05_s3_psi5_m60",
+      "c05_s3_control",
+      "c05_s3_psi10_m60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -25.3783,
+    "worst_pair_RMSD_A": 1.8580106879850466,
+    "lowest_contact_Jaccard": 0.4,
+    "robustness_flag": false
+  },
+  {
+    "index": 5,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c05_s2_psi5_p60",
+      "c05_s2_psi10_p60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -21.0665,
+    "worst_pair_RMSD_A": 2.0076543402687625,
+    "lowest_contact_Jaccard": 0.38461538461538464,
+    "robustness_flag": false
+  },
+  {
+    "index": 5,
+    "region": "beta1_glycan",
+    "jobs": [
+      "c05_s4_psi5_p60",
+      "c05_s4_control",
+      "c05_s4_psi10_m60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -19.4737,
+    "worst_pair_RMSD_A": 2.6030160327333114,
+    "lowest_contact_Jaccard": 0.8333333333333334,
+    "robustness_flag": false
+  },
+  {
+    "index": 6,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c06_s4_psi5_m60",
+      "c06_s4_psi10_p60",
+      "c06_s4_control"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -26.2147,
+    "worst_pair_RMSD_A": 2.338924731580732,
+    "lowest_contact_Jaccard": 0.47368421052631576,
+    "robustness_flag": false
+  },
+  {
+    "index": 6,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c06_s3_control",
+      "c06_s3_psi5_p60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -22.7047,
+    "worst_pair_RMSD_A": 1.224613006899186,
+    "lowest_contact_Jaccard": 0.6666666666666666,
+    "robustness_flag": false
+  },
+  {
+    "index": 6,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c06_s2_psi5_p60",
+      "c06_s2_control"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -18.107,
+    "worst_pair_RMSD_A": 2.459418101909474,
+    "lowest_contact_Jaccard": 0.5833333333333334,
+    "robustness_flag": false
+  },
+  {
+    "index": 6,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c06_s3_psi5_m60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -17.9873,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 6,
+    "region": "head_interface",
+    "jobs": [
+      "c06_s1_psi10_m60",
+      "c06_s1_control",
+      "c06_s1_psi5_p60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -17.2346,
+    "worst_pair_RMSD_A": 2.305470718385582,
+    "lowest_contact_Jaccard": 0.42857142857142855,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c07_s1_psi5_p60",
+      "c07_s1_control"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -30.2584,
+    "worst_pair_RMSD_A": 2.286702524014292,
+    "lowest_contact_Jaccard": 0.631578947368421,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c07_s1_psi5_m60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -26.7228,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c07_s4_control",
+      "c07_s4_psi10_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -25.2527,
+    "worst_pair_RMSD_A": 2.1819982355629897,
+    "lowest_contact_Jaccard": 0.5625,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c07_s2_psi5_p60",
+      "c07_s2_control"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -25.0445,
+    "worst_pair_RMSD_A": 2.9921302389212046,
+    "lowest_contact_Jaccard": 0.3684210526315789,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c07_s2_psi5_m60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -22.4412,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 7,
+    "region": "beta1_glycan",
+    "jobs": [
+      "c07_s3_control",
+      "c07_s3_psi10_m60",
+      "c07_s3_psi5_m60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -12.3399,
+    "worst_pair_RMSD_A": 2.261958402947912,
+    "lowest_contact_Jaccard": 0.3333333333333333,
+    "robustness_flag": false
+  },
+  {
+    "index": 8,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c08_s4_psi10_m60",
+      "c08_s4_control",
+      "c08_s4_psi5_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 3,
+    "shape_count": 1,
+    "best_score": -30.0722,
+    "worst_pair_RMSD_A": 3.017662760040183,
+    "lowest_contact_Jaccard": 0.3888888888888889,
+    "robustness_flag": false
+  },
+  {
+    "index": 8,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c08_s3_psi10_m60",
+      "c08_s3_psi5_p60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -25.0025,
+    "worst_pair_RMSD_A": 1.8971337986552241,
+    "lowest_contact_Jaccard": 0.6428571428571429,
+    "robustness_flag": false
+  },
+  {
+    "index": 8,
+    "region": "head_interface",
+    "jobs": [
+      "c08_s1_psi10_m60",
+      "c08_s1_control"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -40.6003,
+    "worst_pair_RMSD_A": 3.434484240755808,
+    "lowest_contact_Jaccard": 0.6666666666666666,
+    "robustness_flag": false
+  },
+  {
+    "index": 8,
+    "region": "head_interface",
+    "jobs": [
+      "c08_s1_psi5_p60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -39.0123,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c09_s2_psi5_m60",
+      "c09_s2_psi10_p60"
+    ],
+    "shapes": [
+      2
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -26.7332,
+    "worst_pair_RMSD_A": 1.7054120372117312,
+    "lowest_contact_Jaccard": 0.38461538461538464,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c09_s3_psi5_p60",
+      "c09_s3_psi10_m60"
+    ],
+    "shapes": [
+      3
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -20.9142,
+    "worst_pair_RMSD_A": 2.0265783766404564,
+    "lowest_contact_Jaccard": 0.5294117647058824,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c09_s1_control"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -19.485,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "alpha5_glycan",
+    "jobs": [
+      "c09_s1_psi5_m60"
+    ],
+    "shapes": [
+      1
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -18.5587,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "head_interface",
+    "jobs": [
+      "c09_s4_psi10_m60",
+      "c09_s4_psi5_p60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 2,
+    "shape_count": 1,
+    "best_score": -17.7505,
+    "worst_pair_RMSD_A": 2.985332041833873,
+    "lowest_contact_Jaccard": 0.6666666666666666,
+    "robustness_flag": false
+  },
+  {
+    "index": 9,
+    "region": "head_interface",
+    "jobs": [
+      "c09_s4_psi5_m60"
+    ],
+    "shapes": [
+      4
+    ],
+    "size": 1,
+    "shape_count": 1,
+    "best_score": -16.3281,
+    "worst_pair_RMSD_A": 0.0,
+    "lowest_contact_Jaccard": 1.0,
+    "robustness_flag": false
+  }
+]

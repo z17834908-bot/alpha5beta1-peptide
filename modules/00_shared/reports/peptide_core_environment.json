@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-09-27T12:02:24+08:00",
+  "status": "passed",
+  "environment_type": "portable CPython, isolated under project peptide_envs",
+  "python": "3.11.16",
+  "executable": "E:\\生物信息学\\peptide_envs\\core-py311\\python\\python.exe",
+  "prefix": "E:\\生物信息学\\peptide_envs\\core-py311\\python",
+  "python_archive": {
+    "path": "E:/生物信息学/小肽设计资源包/installers/cpython-3.11.16+20260924-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "sha256": "f86b3cbd425e1c446b56aa24e20a7be1223c1a8146e5e3a68c8e18d08b76e810"
+  },
+  "wheelhouse": {
+    "path": "E:/生物信息学/小肽设计资源包/installers/wheels-core-win-py311",
+    "wheel_count": 41,
+    "installation": "offline with --no-index",
+    "missing_requirements": []
+  },
+  "requirements_file": "environments/peptide_core_requirements.txt",
+  "lock_file": "environments/peptide_core_lock.txt",
+  "checker_file": "launchers/check_peptide_core_environment.py",
+  "checker_exit_code": 0,
+  "checker_result": {
+    "ok": true,
+    "python": "3.11.16",
+    "executable": "E:\\生物信息学\\peptide_envs\\core-py311\\python\\python.exe",
+    "prefix": "E:\\生物信息学\\peptide_envs\\core-py311\\python",
+    "requirements_file": "E:\\生物信息学\\Script\\environments\\peptide_core_requirements.txt",
+    "versions": {
+      "biopython": "1.85",
+      "gemmi": "0.7.3",
+      "jsonschema": "4.24.0",
+      "matplotlib": "3.10.3",
+      "numpy": "2.2.6",
+      "openpyxl": "3.1.5",
+      "pandas": "2.2.3",
+      "pytest": "8.4.1",
+      "pyyaml": "6.0.2",
+      "rdkit": "2025.3.6",
+      "requests": "2.32.4",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.15.3"
+    },
+    "imports": {
+      "Bio": true,
+      "gemmi": true,
+      "jsonschema": true,
+      "matplotlib": true,
+      "numpy": true,
+      "openpyxl": true,
+      "pandas": true,
+      "pytest": true,
+      "yaml": true,
+      "rdkit": true,
+      "requests": true,
+      "sklearn": true,
+      "scipy": true
+    },
+    "pip_check": {
+      "returncode": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    "errors": []
+  },
+  "capability_smoke": {
+    "python": "3.11.16",
+    "executable": "E:\\生物信息学\\peptide_envs\\core-py311\\python\\python.exe",
+    "prefix": "E:\\生物信息学\\peptide_envs\\core-py311\\python",
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "gemmi": "0.7.3",
+      "biopython": "1.85",
+      "openpyxl": "3.1.5",
+      "rdkit": "2025.03.6",
+      "pytest": "8.4.1"
+    },
+    "path_io": [
+      {
+        "path": "E:\\生物信息学\\peptide_envs\\路径验证",
+        "csv_bytes": 37,
+        "xlsx_bytes": 4865,
+        "roundtrip": "passed"
+      },
+      {
+        "path": "E:\\生物信息学\\peptide_envs\\path with spaces",
+        "csv_bytes": 37,
+        "xlsx_bytes": 4865,
+        "roundtrip": "passed"
+      }
+    ],
+    "mmcif": {
+      "input": "E:\\生物信息学\\小肽设计资源包\\references\\target_reference_unconfirmed\\3VI3.cif",
+      "biopython_residues": 2964,
+      "gemmi_residues": 2964,
+      "role": "unconfirmed public method reference; parsing only"
+    },
+    "peptide_molecule": {
+      "sequence": "ACDE",
+      "atoms": 29,
+      "molecular_weight": 436.443,
+      "status": "passed"
+    }
+  },
+  "caches": {
+    "PIP_CACHE_DIR": "E:/生物信息学/peptide_envs/cache/pip",
+    "TMP": "E:/生物信息学/peptide_envs/cache/tmp",
+    "TEMP": "E:/生物信息学/peptide_envs/cache/tmp"
+  },
+  "limits": [
+    "仅验证Windows核心依赖，不包括PyTorch/JAX模型后端。",
+    "没有加载PepMLM、PepTune或AlphaFold权重；没有GPU推理。",
+    "3VI3 mmCIF只作为未确认公开方法参考进行解析。"
+  ]
+}

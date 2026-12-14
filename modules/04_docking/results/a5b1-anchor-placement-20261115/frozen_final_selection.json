@@ -1,0 +1,959 @@
+{
+  "native_answer_used": false,
+  "preselection_sha256": "2d8a1def5ccdc91a5450e7b5fa6a10f3a47fd16616cf8381f1ce04a43c389092",
+  "refinement_results_sha256": "0a81727b65ad0a4380a93f0dcb3ae8db675b29ed12e692999dd1a5a6a49317be",
+  "selected": [
+    {
+      "file": "anchor_01_1.pdb",
+      "conformer_id": 1,
+      "branch": "OD1",
+      "phase": "refine",
+      "score": -235.944,
+      "score_components": {
+        "score": -235.944,
+        "vdw": 8.40036,
+        "elec": -236.825,
+        "air": 0.711643,
+        "desolv": -0.44364,
+        "bsa": 714.71
+      },
+      "output": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/refine_jobs/anchor_01_1_OD1/run/3_flexref/flexref_1.pdb",
+      "output_sha256": "e7596f5adf983ba59e1485c17eb1560e796c87abb1988f333897a2f4eb311e1e",
+      "starting_pose_sha256": "83c31720f79a2333e86594b620f52b5a45e1a46ef2c2bfd4daf7a0eae9b3a1c9",
+      "new_MD_steps": 0,
+      "coordinate_change_relative_to_its_own_start": {
+        "receptor_CA_fit_RMSD_A": 0.0005078202277912566,
+        "ligand_heavy_RMSD_A": 1.4244824177432154,
+        "ligand_heavy_max_change_A": 3.709403882199313
+      },
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "new_geometry_energy": 0.711643,
+      "literal_geometry": {
+        "near_oxygen": "OD1",
+        "all_pairs_within_guidance": false,
+        "squared_violation_sum_A2": 0.0007494967269303767,
+        "pairs": [
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              1,
+              "O"
+            ],
+            "distance_A": 7.746893405914307,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              2,
+              "O"
+            ],
+            "distance_A": 6.223588466644287,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "O"
+            ],
+            "distance_A": 6.437931060791016,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.772623062133789,
+            "lower_A": 1.8,
+            "upper_A": 2.4,
+            "violation_A": 0.027376937866210982
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 3.9185099601745605,
+            "lower_A": 3.0,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "O"
+            ],
+            "distance_A": 10.005237579345703,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "OD1"
+            ],
+            "distance_A": 9.172224044799805,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "O"
+            ],
+            "distance_A": 11.281848907470703,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "OXT"
+            ],
+            "distance_A": 9.557323455810547,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1132,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 3.3538947105407715,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1134,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.3510165214538574,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1229,
+              "OE1"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.554187774658203,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          }
+        ]
+      },
+      "experimental_peptide_coordinates_supplied": false
+    },
+    {
+      "file": "anchor_05_4.pdb",
+      "conformer_id": 5,
+      "branch": "OD1",
+      "phase": "refine",
+      "score": -221.656,
+      "score_components": {
+        "score": -221.656,
+        "vdw": 13.9038,
+        "elec": -237.444,
+        "air": 0.546271,
+        "desolv": 8.20012,
+        "bsa": 637.09
+      },
+      "output": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/refine_jobs/anchor_05_4_OD1/run/3_flexref/flexref_1.pdb",
+      "output_sha256": "6b2d8eada2c3efebd4d1bae88a01a99fcddf45cb4791679287320eb51c865391",
+      "starting_pose_sha256": "a806a3b8ff6969cfd49033acdaaef1b92f2cdeb893dd034a57c25a6bc9179b8a",
+      "new_MD_steps": 0,
+      "coordinate_change_relative_to_its_own_start": {
+        "receptor_CA_fit_RMSD_A": 0.0005017172461372509,
+        "ligand_heavy_RMSD_A": 0.9846241681172714,
+        "ligand_heavy_max_change_A": 1.888877775324897
+      },
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "new_geometry_energy": 0.546271,
+      "literal_geometry": {
+        "near_oxygen": "OD1",
+        "all_pairs_within_guidance": false,
+        "squared_violation_sum_A2": 0.0005277089338414974,
+        "pairs": [
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              1,
+              "O"
+            ],
+            "distance_A": 7.189497470855713,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              2,
+              "O"
+            ],
+            "distance_A": 3.3966493606567383,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "O"
+            ],
+            "distance_A": 5.710178852081299,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7770280838012695,
+            "lower_A": 1.8,
+            "upper_A": 2.4,
+            "violation_A": 0.022971916198730513
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 3.769493341445923,
+            "lower_A": 3.0,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "O"
+            ],
+            "distance_A": 9.579647064208984,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "OD1"
+            ],
+            "distance_A": 9.06335735321045,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "O"
+            ],
+            "distance_A": 12.370747566223145,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "OXT"
+            ],
+            "distance_A": 12.267498016357422,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1132,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 3.3860745429992676,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1134,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.3155863285064697,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1229,
+              "OE1"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.6014726161956787,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          }
+        ]
+      },
+      "experimental_peptide_coordinates_supplied": false
+    },
+    {
+      "file": "anchor_07_4.pdb",
+      "conformer_id": 7,
+      "branch": "OD2",
+      "phase": "refine",
+      "score": -208.52,
+      "score_components": {
+        "score": -208.52,
+        "vdw": -22.7892,
+        "elec": -178.914,
+        "air": 5.10425,
+        "desolv": 1.14452,
+        "bsa": 847.176
+      },
+      "output": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/refine_jobs/anchor_07_4_OD2/run/3_flexref/flexref_1.pdb",
+      "output_sha256": "26991d189cc082624ed0b52fde78989b4b8147f0d1f68522c221d3350ab869ef",
+      "starting_pose_sha256": "a859905669b1462546835eade6882e0ebf777d192350716752b34b349f33f063",
+      "new_MD_steps": 0,
+      "coordinate_change_relative_to_its_own_start": {
+        "receptor_CA_fit_RMSD_A": 0.0004989348015010601,
+        "ligand_heavy_RMSD_A": 1.4145586462533877,
+        "ligand_heavy_max_change_A": 3.1005973747547206
+      },
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "new_geometry_energy": 5.10425,
+      "literal_geometry": {
+        "near_oxygen": "OD2",
+        "all_pairs_within_guidance": false,
+        "squared_violation_sum_A2": 0.005036079162439371,
+        "pairs": [
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              1,
+              "O"
+            ],
+            "distance_A": 9.896045684814453,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              2,
+              "O"
+            ],
+            "distance_A": 7.301113605499268,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "O"
+            ],
+            "distance_A": 4.864796161651611,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 3.918950319290161,
+            "lower_A": 3.0,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.729034662246704,
+            "lower_A": 1.8,
+            "upper_A": 2.4,
+            "violation_A": 0.07096533775329594
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "O"
+            ],
+            "distance_A": 8.825889587402344,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "OD1"
+            ],
+            "distance_A": 5.7548723220825195,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "O"
+            ],
+            "distance_A": 10.467424392700195,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "OXT"
+            ],
+            "distance_A": 10.559375762939453,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1132,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 3.777386426925659,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1134,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 2.5964348316192627,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1229,
+              "OE1"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 2.6650798320770264,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          }
+        ]
+      },
+      "experimental_peptide_coordinates_supplied": false
+    },
+    {
+      "file": "anchor_10_4.pdb",
+      "conformer_id": 10,
+      "branch": "OD1",
+      "phase": "refine",
+      "score": -176.566,
+      "score_components": {
+        "score": -176.566,
+        "vdw": -5.39431,
+        "elec": -163.538,
+        "air": 0.936488,
+        "desolv": -0.478983,
+        "bsa": 724.82
+      },
+      "output": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115/refine_jobs/anchor_10_4_OD1/run/3_flexref/flexref_1.pdb",
+      "output_sha256": "e502b44fbab0f6dc9e4a36e102e4e677696b8e4a36cf10e62ba2547f2fb41612",
+      "starting_pose_sha256": "d977dc52dfc2c86e2ad3f5bcb2b54c5575e27f761b8a896ba80db26884248633",
+      "new_MD_steps": 0,
+      "coordinate_change_relative_to_its_own_start": {
+        "receptor_CA_fit_RMSD_A": 0.0004917921459679992,
+        "ligand_heavy_RMSD_A": 1.0173206243298003,
+        "ligand_heavy_max_change_A": 1.7719635939491325
+      },
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "new_geometry_energy": 0.671782,
+      "literal_geometry": {
+        "near_oxygen": "OD1",
+        "all_pairs_within_guidance": false,
+        "squared_violation_sum_A2": 0.0006877766057465374,
+        "pairs": [
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              1,
+              "O"
+            ],
+            "distance_A": 7.327033519744873,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              2,
+              "O"
+            ],
+            "distance_A": 5.1309685707092285,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "O"
+            ],
+            "distance_A": 6.237517833709717,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.77377450466156,
+            "lower_A": 1.8,
+            "upper_A": 2.4,
+            "violation_A": 0.026225495338439986
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 3.7308385372161865,
+            "lower_A": 3.0,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "O"
+            ],
+            "distance_A": 9.172846794128418,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              4,
+              "OD1"
+            ],
+            "distance_A": 9.611981391906738,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "O"
+            ],
+            "distance_A": 12.250544548034668,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "right": [
+              "B",
+              5,
+              "OXT"
+            ],
+            "distance_A": 12.357746124267578,
+            "lower_A": 2.8,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1132,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 3.074848175048828,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1134,
+              "OG"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.3373305797576904,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          },
+          {
+            "left": [
+              "A",
+              1229,
+              "OE1"
+            ],
+            "right": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 2.479489803314209,
+            "lower_A": 2.2,
+            "upper_A": 1000.0,
+            "violation_A": 0.0
+          }
+        ]
+      },
+      "experimental_peptide_coordinates_supplied": false
+    }
+  ]
+}

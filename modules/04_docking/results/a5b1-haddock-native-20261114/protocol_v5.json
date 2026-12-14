@@ -1,0 +1,10 @@
+{
+  "protocol_id": "a5b1-haddock-bound-reference-20261114-v5",
+  "parent": "protocol_v4.json",
+  "change": "Replace CNS base seeds 20261114/20261115 with 917/48271. Original date-sized jobs are diagnostic-only and not independent repeats. Preserve their output and do not use them to satisfy calibration.",
+  "evidence": "Actual CNS first-three-random-value probe returned only 7 distinct streams from 64 date-sized model seeds, versus 128/128 distinct fingerprints across model seeds 918..981 and 48272..48335. The original adjacent base-seed ranges also overlap in 63/64 requested model seeds. Original seed20261114 docking yielded 64 files but only 19 unique coordinate sets.",
+  "timing_disclosure": "The first diagnostic job's native pose metrics had already been inspected when the technical sampling redundancy was found. This correction changes seeds only, not the receptor, ligand conformers, prior, force field, ranking, refinement protocol, structural thresholds, or sequential stopping rule.",
+  "quality_control": "Report coordinate-unique poses and actual CNS stream fingerprints in addition to file counts. Separate technical diagnostics from the formal safe-seed matrix.",
+  "repeatability_scope": "Two pseudorandom computational repeats, not independent biological replicates or a statistical activity estimate.",
+  "AB_and_blind_baselines": "Under the prior stopping rule, do not produce these if CD site-prior repeats fail. AB inputs may remain prepared without docking."
+}

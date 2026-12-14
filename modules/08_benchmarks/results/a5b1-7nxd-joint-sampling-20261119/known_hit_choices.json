@@ -1,0 +1,27 @@
+[
+  {
+    "job": "GRGDSP_2819_pknown",
+    "seq": "GRGDSP",
+    "seed": 2819,
+    "shape": 1,
+    "variant": 105,
+    "draw": 29,
+    "pool_index": 224,
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/known_hit_starts/GRGDSP_2819_pknown.pdb",
+    "sha256": "2f32bff2c1bb4e672eb0b416f507c1a95b29a87a4a8f3c2266da9c576bc75201",
+    "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/peptide.psf",
+    "psf_sha256": "4fa5eca2a710161b627775552ce25d36dada8f81dc5830c30671f0b0a34536eb",
+    "start_metrics": {
+      "core": 2.170387671114335,
+      "arg": 1.8912646684403134,
+      "asp": 2.043137708426711,
+      "mg": 2.0169682690743373,
+      "salt": 2.172311214771048,
+      "contacts": true,
+      "core_contacts": true,
+      "strict": true
+    },
+    "coarse_rank": 706,
+    "already_selected": null
+  }
+]

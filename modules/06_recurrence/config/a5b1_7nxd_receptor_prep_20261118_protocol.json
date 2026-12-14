@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-18",
+  "frozen_UTC": "2026-11-18T15:55:20.670440+00:00",
+  "source": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/7NXD.cif",
+  "source_sha256": "cc23d56ec752cdb121d3b952dfa5164b91ccbcc0313731c67897473889a6c555",
+  "biopython": "1.88",
+  "scope": "Prepare unchanged observed-coordinate receptor context and audit; no docking, minimization, MD, prediction, or ranking.",
+  "numbering": "Canonical protein numbers from deposited UniProt mapping; separate chains at missing residues or C-N >1.8 A. Heteroatoms retain distinct mapped IDs.",
+  "preservation": "Retain both subunits, all observed sugars, metals, occupancy and B factors; exact source mmCIF copy plus mapped PDB and full atom/link manifest.",
+  "peptide_CN_diagnostic_interval_A": [
+    1.15,
+    1.55
+  ],
+  "peptide_link_max_A": 1.8,
+  "severe_contact_diagnostic_A": 1.6,
+  "contact_exclusions": "CCD intracomponent bonds, observed consecutive peptide bonds, deposited covalent/disulfide bonds and their 1-3 pairs; deposited metal coordination pairs excluded separately, not treated as covalent.",
+  "missing_atoms": "CCD required heavy atoms excluding leaving atoms; absence of leaving atoms reported separately. No hydrogens generated.",
+  "limits": "Distance screens are diagnostics, not MolProbity or force-field validation. Missing membrane, waters and unobserved glycans remain unknown.",
+  "release_policy": "Geometry reference only. New force-field topology, gap/terminus treatment, glycan/metal handling and validated receptor relaxation required before docking.",
+  "reuse_4WK2_PSF": false,
+  "method_validated": false
+}

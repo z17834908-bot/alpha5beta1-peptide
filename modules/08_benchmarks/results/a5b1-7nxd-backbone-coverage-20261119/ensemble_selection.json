@@ -1,0 +1,138 @@
+{
+  "passed": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  ],
+  "chosen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "shapes": {
+    "GRGDSP": [
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape1/peptide.psf",
+        "pdb_sha256": "08cba343eeda52babef4fe2e4359652e2ed926b420aac4d11faf45a2587decbc",
+        "psf_sha256": "4fa5eca2a710161b627775552ce25d36dada8f81dc5830c30671f0b0a34536eb"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape2/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGDSP/shape2/peptide.psf",
+        "pdb_sha256": "208e0533f46a92fb99e1cc3ad40fb6a7d8dbfec1fe61267b56dede28439e8999",
+        "psf_sha256": "9d2b5b4f0609484d0ee6c5f8aa29a68f15fed6691bd05af041491ba12508ca35"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/1/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/1/peptide.psf",
+        "pdb_sha256": "534edff13f946172fb46fadc69ce01a1fe90cc0f0c251bae672e95fcf071dd02",
+        "psf_sha256": "ac628082abcbf86fd950a33000ccc42cd92f67ecf74f24b465f14248c5afb4c7"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/2/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/2/peptide.psf",
+        "pdb_sha256": "b3a7a46c0803458e585f85aeb6f88f9e0fc0ff6b8614265d3946f13f3145d7f1",
+        "psf_sha256": "d05ffdcd530ee7124545b6836fd8edbcb8f2d7c5bb816535d98ad3ae9f1ba194"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/3/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/3/peptide.psf",
+        "pdb_sha256": "de8ea41113be5d9ca7aaa96dde0e72df3c624109521a0ccf15575f56c27d9907",
+        "psf_sha256": "b80845eca4d18aa6c94903bba169c96041e02d0223771f0444a73ff6315508cc"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/4/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/4/peptide.psf",
+        "pdb_sha256": "83313fd7cee9ce43fc91a53909caaa91d3125f43d315177b9587778720dc939e",
+        "psf_sha256": "3defd14d24e26dc83dc6fe84c71e107231018eb16168ff1762e6630fda3d0fa9"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/5/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/5/peptide.psf",
+        "pdb_sha256": "e3ebae481b7bd438507dd1a60ab11d93abef30bf1cf6b27b8272e4ea2e53b4a7",
+        "psf_sha256": "66763898d06e30b817b8b2d915e8e322b0a97612cbc64af74d6246328862011f"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/6/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGDSP/6/peptide.psf",
+        "pdb_sha256": "267799f98e07aff7bff1f95b6ce6b12b649d3ba4152290f8a70fe62fc88779e4",
+        "psf_sha256": "c86573256b13cc4c9873443ed09879e4ede72f7d3d865552c6c4d0e47f6cc7c4"
+      }
+    ],
+    "GRGESP": [
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape1/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape1/peptide.psf",
+        "pdb_sha256": "c56c089a1265480651bb93654d0cece9b0378503c77baa7a9ffef6777bd9379d",
+        "psf_sha256": "df48a283388f463dc7e9cc1034895a875459a59b114d3c82c3964d04b7f155fd"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape2/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-control-pilot-20261119/topology/GRGESP/shape2/peptide.psf",
+        "pdb_sha256": "b0c7d92bb64d4a174a6ac7bc9c4d6806e93cfcb0e7428f48db0ca51ea04eafea",
+        "psf_sha256": "0c64d9bf8a824c1fdeeb36c16368de7658374f46825f5c981d4070e24a9a5e1b"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/1/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/1/peptide.psf",
+        "pdb_sha256": "7f0403fed41ae6680d5a7107cc4a2ea8661fe9d0326d84e8aab047df82a47840",
+        "psf_sha256": "4deb3543a647d1c23cda4440b84a3de4b495f1f3410e23890bd97cd4c7febc62"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/2/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/2/peptide.psf",
+        "pdb_sha256": "a5fa4641f04d1cb2b5282717dafa8ace38753bb60ab1cabe425cd781b1f530d8",
+        "psf_sha256": "103c8449a7b98a4e1bdcf3941288500ba1ac4ff50639d40d088356aa6cfa874f"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/3/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/3/peptide.psf",
+        "pdb_sha256": "259585c293e80350f7115e729fd467e820fc2a240c321d13ff8b2c52fd3c1daa",
+        "psf_sha256": "79be99ed0fc785461dd04ca854c7d6bbbb64e5b7567c963487e5a8cfdd9d35fc"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/4/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/4/peptide.psf",
+        "pdb_sha256": "44b247654a459b30930320151904e93f3cac814170172883f4a5ce8e12afc203",
+        "psf_sha256": "0e24cce016a637410e5512cd9086ac9a69ab15f86ef558f035e60829a3cbc089"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/5/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/5/peptide.psf",
+        "pdb_sha256": "5c7232cdcdd81924afe9d0be09840deb115195db334148091933c3beb46c75b3",
+        "psf_sha256": "a57d8e48259ade95f6ea94e146a8d98618653042ebe783f621e8b8ec44d9482f"
+      },
+      {
+        "pdb": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/6/relaxed.pdb",
+        "psf": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/templates/GRGESP/6/peptide.psf",
+        "pdb_sha256": "b67996a16495952a769b7e02934464fc50460ffb3ea69198517a3c8f3a0a1ba5",
+        "psf_sha256": "966fac6168a91874d19918c0173d8815c16bc525ac0bb26b7bf2fec7c48d8d72"
+      }
+    ]
+  }
+}

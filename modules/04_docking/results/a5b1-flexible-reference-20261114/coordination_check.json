@@ -1,0 +1,8 @@
+{
+  "id": "a5b1-flexible-reference-20261114-coordination-check",
+  "parent": "protocol.json",
+  "frozen_before_new_native_pose_metrics": true,
+  "original_structural_gate_unchanged": true,
+  "additional_mechanistic_diagnostic": "Report whether the observed native Asp3 carboxyl oxygen--Mg contact is recovered with a broad exploratory distance window 1.6..3.0 A. This is not a universal coordination or activity threshold. No metal--ligand distance restraint is added to sampling.",
+  "advancement": "A structural-gate pass with wrong Asp--Mg contact is insufficient for advancing this RGD reference route. Report structural and mechanistic pass counts separately. Both CD seeds would still require held-out AB/reference validation before any general candidate claim."
+}

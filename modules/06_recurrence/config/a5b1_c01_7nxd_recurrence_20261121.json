@@ -1,0 +1,11 @@
+{
+  "sequence": "RCRRDLKRGLQAACT",
+  "seeds": [3719, 7021, 9817],
+  "draws": 4096,
+  "radius_A": 20,
+  "keep_per_shape_region_seed": 2,
+  "regions": ["alpha5_glycan", "beta1_glycan", "head_interface"],
+  "selection": "Transfer only each search center by least-squares alignment of the archived nearby protein CAs. Uniform random orientation and uniform-in-volume translation. Reuse four isolated reduced free-end peptide backbones, no docked peptide coordinates. Minimum starting heavy separation 1.8 A, no contact within 5 A of excluded residues. Rank by archived geometric pilot score. Retain two starts at least 4 A apart in peptide backbone RMSD.",
+  "recurrence": "Geometry and >=3 protein contact pairs at 5 A, discard final poses contacting excluded residues. Within a region, 60-atom receptor-frame peptide backbone RMSD <=4 A AND protein contact-pair Jaccard >=0.30. Seek a fully pairwise-compatible set with >=3 backbone recipes and >=2 random seeds. Exhaustively compare all eligible poses as an upper bound, plus the old score-window/top-three-per-shape rule.",
+  "cross_structure": "Match all eligible 7NXD poses to both archived 4WK2 runs in the same region in the local receptor CA frame. Compare homologous receptor-protein/peptide residue contacts via the project canonical mapping. Report isolated pair matches separately from three-shape recurrence."
+}

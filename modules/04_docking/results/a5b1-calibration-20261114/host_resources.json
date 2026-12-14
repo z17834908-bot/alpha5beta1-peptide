@@ -1,0 +1,10 @@
+{
+  "measured_at": "2026-11-14T00:29:11.3876141+08:00",
+  "cpu_cores": 16,
+  "cpu_threads": 32,
+  "total_ram_GiB": 31.3,
+  "available_ram_GiB": 16.22,
+  "disk_free_GiB": 88.87,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 0 MiB, 0 %",
+  "measurement": "Windows CIM, native GPU telemetry; skill helper psutil absent in host Python"
+}

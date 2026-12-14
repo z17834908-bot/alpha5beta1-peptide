@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/7NXD.cif",
+    "url": "https://files.rcsb.org/download/7NXD.cif",
+    "sha256": "cc23d56ec752cdb121d3b952dfa5164b91ccbcc0313731c67897473889a6c555",
+    "retrieved_UTC": "2026-11-18T11:12:53.948230+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/7NXD.entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/7NXD",
+    "sha256": "f974fbcd8d1c942253600535e03a601761f9a1fc6de1e753d22b888ee6e6956d",
+    "retrieved_UTC": "2026-11-18T11:12:55.185159+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/7NWL.cif",
+    "url": "https://files.rcsb.org/download/7NWL.cif",
+    "sha256": "6ab9462e3d9a601bc803c6da604269863458b599552dcea73184bae8c5cc1123",
+    "retrieved_UTC": "2026-11-18T11:12:58.809976+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/7NWL.entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/7NWL",
+    "sha256": "006e5312b338679d2e386541393185c66e3a14ebefb059b53cd65c201995e270",
+    "retrieved_UTC": "2026-11-18T11:13:00.102046+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/9P6S.cif",
+    "url": "https://files.rcsb.org/download/9P6S.cif",
+    "sha256": "97af95329dd3d11b9f28edad64f8b2a869ba16df303e3b3956a98b1358a7bb46",
+    "retrieved_UTC": "2026-11-18T11:14:45.637469+00:00"
+  },
+  {
+    "path": "/mnt/e/生物信息学/peptide_runs/a5b1-receptor-coverage-audit-20261118/sources/9P6S.entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9P6S",
+    "sha256": "d047922239d84928638f8856400a4e49bca3b398260b6b7d77cc340a5b5958a6",
+    "retrieved_UTC": "2026-11-18T11:14:46.707942+00:00"
+  }
+]

@@ -1,0 +1,37 @@
+task_id,title,dependencies,dependency_notes,deliverables,status,owner,workspace,branch,evidence_paths,blockers,handoff_path
+T00,建立开发基线与任务记录,,无,基线记录、分支、任务台账,passed,Codex,E:\生物信息学\Script,codex/peptide-t00-baseline,docs/peptide_execution_status.md; src/pipeline/integration.py; src/liverbio_suite/cli.py; web/web_ui.py; tests/test_full_pipeline.py; tests/test_web_ui.py,,docs/peptide_execution_status.md#t01-resource-audit
+T01,审计下载资源与缺失项,T00,T00,资源清单与环境输入,passed,Codex,E:\生物信息学\Script,codex/peptide-t01-resource-audit,docs/peptide_resource_audit.md; docs/peptide_resource_audit.json; E:/生物信息学/小肽设计资源包/manifests/asset_inventory.json; E:/生物信息学/小肽设计资源包/manifests/wheelhouse_generation_audit.json; E:/生物信息学/小肽设计资源包/manifests/wheelhouse_structure_audit.json,PepPrCLIP权重需官方授权；正式靶标材料需研究团队确认；模型推理尚未验证。,docs/peptide_resource_audit.md#下一步
+T02,建立核心Python环境,T01,T01,核心依赖、环境检查,passed,Codex,E:\生物信息学\Script,codex/peptide-t02-core-environment,environments/peptide_core_requirements.txt; environments/peptide_core_lock.txt; launchers/check_peptide_core_environment.py; docs/peptide_core_environment.md; docs/peptide_core_environment.json; E:/生物信息学/peptide_envs/core-py311/core_environment_validation.json,,docs/peptide_core_environment.md#复现
+T03,验证生成与结构后端环境,T01,T01,环境兼容报告、真实小例,passed,Codex,E:\生物信息学\Script,codex/peptide-wsl-t03-resume,docs/peptide_environment_matrix.md; docs/peptide_environment_matrix.json; environments/peptide_generation_requirements.txt; environments/peptide_generation_lock.txt; environments/peptide_structure_linux_requirements.txt; launchers/check_peptide_generation_environment.py; E:/生物信息学/peptide_envs/generation-py311/generation_environment_validation.json; launchers/install_peptide_structure_wsl.sh; launchers/check_peptide_structure_environment.py; docs/peptide_structure_environment.json; environments/peptide_structure_linux_lock.txt,,docs/peptide_environment_matrix.md#下一步
+T04,固定数据模式和错误规范,T02,T02,`schemas.py`、模式文件,passed,Codex,E:\生物信息学\Script,codex/peptide-t04-schema,src/peptide_design/schemas.py; src/peptide_design/schema_defs/peptide_records.schema.json; src/peptide_design/schema_defs/peptide_config.schema.json; docs/peptide_data_dictionary.md; tests/test_peptide_schemas.py,无,docs/peptide_execution_status.md#t04-数据模式单位和错误规范
+T05,实现项目初始化与配置,T04,T04,`config.py`、默认配置,passed,Codex,E:\生物信息学\Script,codex/peptide-t05-project-config,src/peptide_design/config.py; config/peptide_pipeline_config.json; docs/peptide_data_dictionary.md; tests/test_peptide_config.py,无,docs/peptide_execution_status.md#t06
+T06,实现靶标解析与编号映射,T04; T05,T04–T05,`target.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t06-target,src/peptide_design/target.py; templates/peptide_target_check_report.md; tests/test_peptide_target.py; docs/peptide_execution_status.md,正式物种、构建体及设计区域尚待研究团队确认；公开参考结构只作方法案例。,docs/peptide_execution_status.md#t07
+T07,实现候选身份及来源记录,T04,T04,`candidates.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t07-candidates,src/peptide_design/candidates.py; src/peptide_design/schema_defs/peptide_records.schema.json; src/peptide_design/schemas.py; docs/peptide_data_dictionary.md; tests/test_peptide_candidates.py; tests/test_peptide_schemas.py; docs/peptide_execution_status.md,修饰词表识别不等于后端可合成/可建模；化学转换留给T12及后端任务。,docs/peptide_execution_status.md#t08
+T08,实现阶段状态、缓存和续跑,T05; T07,T05、T07,`state.py`、`pipeline.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t08-state,src/peptide_design/state.py; src/peptide_design/pipeline.py; tests/test_peptide_state.py; docs/peptide_execution_status.md,,docs/peptide_execution_status.md#t09
+T09,实现外部命令运行适配器,T03; T08,T03、T08,`runners.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t09-runners,src/peptide_design/runners.py; tests/test_peptide_runners.py; docs/peptide_runner_validation.json; docs/peptide_execution_status.md,,docs/peptide_execution_status.md#t09-计算运行适配器
+T10,接入PepMLM离线加载与生成,T03; T06; T07; T08; T09,T03、T06–T09,`generators/pepmlm.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t10-pepmlm,src/peptide_design/generators/pepmlm.py; src/peptide_design/generators/base.py; scripts/validate_pepmlm_demo.py; tests/test_peptide_pepmlm.py; docs/peptide_pepmlm_validation.json,,docs/peptide_execution_status.md#t10-pepmlm真实生成
+T11,实现初筛、去重和采样停止,T07; T10,T07、T10,`filters.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t11-filters,src/peptide_design/filters.py; tests/test_peptide_filters.py; E:/生物信息学/peptide_runs/method_demos/t11-filters-20261103/filters.json,,docs/peptide_execution_status.md#t11-初筛和有限采样
+T12,实现肽序列和SMILES转换,T07; T02,T07、T02,`chemistry.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t12-chemistry,src/peptide_design/chemistry.py; tests/test_peptide_chemistry.py; docs/peptide_data_dictionary.md; docs/peptide_execution_status.md,,docs/peptide_execution_status.md#t13
+T13,审计并适配PepTune上游入口,T03; T12,T03、T12,上游适配审计与补丁,not_started,,,,,,
+T14,接入基础性质和预训练性质模型,T12; T13,T12–T13,`properties.py`,not_started,,,,,,
+T15,接入PepTune多目标生成/优化,T13; T14,T13–T14,`optimizers/peptune.py`,not_started,,,,,,
+T16,实现Top100到结构候选遴选,T11; T14; T15,T11、T14–T15,`selection.py`,not_started,,,,,,
+T17,构建多链复合物预测输入,T06; T12; T16,T06、T12、T16,`structures/inputs.py`,not_started,,,,,,
+T18,接入ColabFold执行和结果导入,T03; T09; T17,T03、T09、T17,`structures/colabfold.py`,not_started,,,,,,
+T19,实现肽—受体界面评价,T18,T18,`structures/interfaces.py`,not_started,,,,,,
+T20,形成实验候选与选择理由,T16; T19,T16、T19,候选表、筛选漏斗,not_started,,,,,,
+T21,设计并导出实验数据模板,T04; T07,T04、T07,`assay_schema.py`、CSV/XLSX模板,passed,Codex,E:\生物信息学\Script,codex/peptide-t21-assay-schema,src/peptide_design/assay_schema.py; scripts/build_peptide_assay_templates.py; templates/peptide_assay_template.xlsx; templates/peptide_assay_template_samples.csv; templates/peptide_assay_template_measurements.csv; templates/peptide_assay_example_TEST_ONLY.xlsx; docs/peptide_assay_template_guide.md; tests/test_peptide_assay_schema.py,,docs/peptide_execution_status.md#t22
+T22,实现实验导入、单位及重复质控,T21,T21,`experiments.py`,passed,Codex,E:\生物信息学\Script,codex/peptide-t22-experiments,src/peptide_design/experiments.py; tests/test_peptide_experiments.py; docs/peptide_data_dictionary.md; docs/peptide_execution_status.md,,docs/peptide_execution_status.md#t23
+T23,实现结合和功能结果分析,T22,T22,结果汇总、图表,passed,Codex,E:\生物信息学\Script,codex/peptide-t23-analysis,src/peptide_design/experiment_analysis.py; tests/test_peptide_experiment_analysis.py; docs/peptide_data_dictionary.md; docs/peptide_execution_status.md,,docs/peptide_execution_status.md#t24
+T24,实现少样本第二轮反馈策略,T20; T23,T20、T23,`iteration.py`,not_started,,,,,,
+T25,实现有条件启用的主动学习,T24,T24,`learning.py`、验证报告,not_started,,,,,,
+T26,实现统一报告和完整导出,T08; T20; T23; T24; T25,T08、T20、T23–T25,`report.py`,not_started,,,,,,
+T27,接入统一CLI与四阶段调度,T08; T09; T10; T11; T12; T13; T14; T15; T16; T17; T18; T19; T20; T21; T22; T23; T24; T25; T26,T08–T26,`cli.py`、统一入口,not_started,,,,,,
+T28,接入网页四阶段页面,T27,T27,handlers、模板、静态文件,not_started,,,,,,
+T29,接入任务页、恢复与安全下载,T28,T28,任务状态与文件访问,not_started,,,,,,
+T30,接入环境检查和部署入口,T02; T03; T27,T02–T03、T27,安装/检查/打包配置,not_started,,,,,,
+T31,完成离线测试与原功能回归,T04; T05; T06; T07; T08; T09; T10; T11; T12; T13; T14; T15; T16; T17; T18; T19; T20; T21; T22; T23; T24; T25; T26; T27; T28; T29; T30,T04–T30,测试与回归报告,not_started,,,,,,
+T32,完成真实模型小样本整链,T31,T31,真实模型验收案例,not_started,,,,,,
+T33,运行正式项目首轮并等待实验,T32,T32、研究输入就绪,第一轮科研产物,not_started,,,,,,
+T34,用实测数据执行第二轮,T33,T33、第一轮实验返回,第二轮产物与比较,not_started,,,,,,
+T35,完成软件交付与发布准备,T31; T32,T31–T32；科研结果按实际状态,文档、包、版本清单,not_started,,,,,,

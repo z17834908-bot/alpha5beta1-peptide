@@ -1,0 +1,476 @@
+{
+  "protocol_sha256": "0450e9d3c14b45ef95ce0f932172d70cf99d9dc400f25a9de0ee927a09f8af5d",
+  "ranking_sha256": "9df26e7966a574570ff8d6cfc9e3f468e83388245d0a89890a3112656e8425b1",
+  "input_checksums": {
+    "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_joint_sampling.py": "d35e406893a6763062efc179b9d67aca551d6f024abaebb57369b45cd8f79188",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_control_pilot.py": "d93660daf8e55f3f5042bca5abe8131a1766282cf08046bf5c42b3e78da82c93",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_7nxd_backbone_coverage.py": "07d65e69c0dad8e6244b32897294525ed6bc46ab9562eee9bcd3b8d2c0204308",
+    "/mnt/e/生物信息学/Script/config/7nxd_joint_sampling.json": "fb18057d7bb478c568433b9e1220d209a4f025213bf9908b879675af3c11d3c3",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-chemistry-recheck-20261119/bundle/receptor_7NXD_reviewed_cns.pdb": "8106d3a2565814c38c26dc0709cdcd64757b2faa9901e2ab103019020a8547aa",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-chemistry-recheck-20261119/bundle/receptor_7NXD.psf": "a2ce488eb4b174a9afda964554933b00c0bbaa896869fe479794a6421583c510",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/ensemble_selection.json": "1e89c508d4c3cb258d0b028a92184fd49010e1ddfc09227e30374803393efa97",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-backbone-coverage-20261119/summary.json": "5affbe2e172bd07b6111a4dada4f999b840a22702cdf55b10e5750f9037c5792",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/refine.inp": "b18fba10ea3fe7b03ea5a78eae8b7b8649a7a42c979bee0126908133aec27fca"
+  },
+  "alignment": {
+    "file": "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/4WK2.cif",
+    "sha256": "a9ddac3cccc5805ecd152490154faddd9a984f18d2fdcb90d5e50597b1b3404d",
+    "fit_CA": [
+      [
+        "A",
+        198
+      ],
+      [
+        "A",
+        199
+      ],
+      [
+        "A",
+        200
+      ],
+      [
+        "A",
+        201
+      ],
+      [
+        "A",
+        202
+      ],
+      [
+        "A",
+        225
+      ],
+      [
+        "A",
+        226
+      ],
+      [
+        "A",
+        227
+      ],
+      [
+        "A",
+        228
+      ],
+      [
+        "A",
+        229
+      ],
+      [
+        "A",
+        230
+      ],
+      [
+        "A",
+        231
+      ],
+      [
+        "A",
+        232
+      ],
+      [
+        "A",
+        261
+      ],
+      [
+        "A",
+        262
+      ],
+      [
+        "A",
+        263
+      ],
+      [
+        "A",
+        264
+      ],
+      [
+        "A",
+        265
+      ],
+      [
+        "A",
+        266
+      ],
+      [
+        "A",
+        267
+      ],
+      [
+        "A",
+        268
+      ],
+      [
+        "A",
+        269
+      ],
+      [
+        "A",
+        270
+      ],
+      [
+        "A",
+        271
+      ],
+      [
+        "B",
+        150
+      ],
+      [
+        "B",
+        151
+      ],
+      [
+        "B",
+        152
+      ],
+      [
+        "B",
+        153
+      ],
+      [
+        "B",
+        154
+      ],
+      [
+        "B",
+        155
+      ],
+      [
+        "B",
+        156
+      ],
+      [
+        "B",
+        157
+      ],
+      [
+        "B",
+        158
+      ],
+      [
+        "B",
+        187
+      ],
+      [
+        "B",
+        188
+      ],
+      [
+        "B",
+        189
+      ],
+      [
+        "B",
+        190
+      ],
+      [
+        "B",
+        195
+      ],
+      [
+        "B",
+        196
+      ],
+      [
+        "B",
+        197
+      ],
+      [
+        "B",
+        202
+      ],
+      [
+        "B",
+        205
+      ],
+      [
+        "B",
+        206
+      ],
+      [
+        "B",
+        207
+      ],
+      [
+        "B",
+        208
+      ],
+      [
+        "B",
+        211
+      ],
+      [
+        "B",
+        213
+      ],
+      [
+        "B",
+        214
+      ],
+      [
+        "B",
+        215
+      ],
+      [
+        "B",
+        216
+      ],
+      [
+        "B",
+        217
+      ],
+      [
+        "B",
+        241
+      ],
+      [
+        "B",
+        242
+      ],
+      [
+        "B",
+        243
+      ],
+      [
+        "B",
+        244
+      ],
+      [
+        "B",
+        245
+      ],
+      [
+        "B",
+        246
+      ],
+      [
+        "B",
+        247
+      ],
+      [
+        "B",
+        248
+      ],
+      [
+        "B",
+        249
+      ],
+      [
+        "B",
+        250
+      ],
+      [
+        "B",
+        278
+      ],
+      [
+        "B",
+        279
+      ],
+      [
+        "B",
+        280
+      ],
+      [
+        "B",
+        281
+      ],
+      [
+        "B",
+        282
+      ],
+      [
+        "B",
+        338
+      ],
+      [
+        "B",
+        340
+      ],
+      [
+        "B",
+        362
+      ],
+      [
+        "B",
+        363
+      ]
+    ],
+    "fit_count": 70,
+    "fit_rmsd_A": 0.9451885181732592,
+    "rotation": [
+      [
+        -0.31975542913374877,
+        -0.856976035760399,
+        -0.40416402017778896
+      ],
+      [
+        0.3209568245936343,
+        -0.49930594347016033,
+        0.8047859267315172
+      ],
+      [
+        -0.8914837522272774,
+        0.12761540807997918,
+        0.4347080742563527
+      ]
+    ],
+    "translation": [
+      108.10157227554402,
+      146.3633663623634,
+      191.64474289908947
+    ]
+  },
+  "paired_results": [
+    {
+      "seed": 1711,
+      "positive": {
+        "job": "GRGDSP_1711_p4",
+        "sequence": "GRGDSP",
+        "seed": 1711,
+        "shape": 7,
+        "score": -53.3549,
+        "vdw": 19.1065,
+        "elec": -342.724,
+        "desolv": -3.91658,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.5567838451272134,
+        "protein_contact_pairs": 23,
+        "acid_to_Mg_A": 1.5567838451272134,
+        "Arg_to_Asp268_A": 2.5137964321889994,
+        "initial_core_RMSD_A": 2.8019647927958524,
+        "core_backbone_RMSD_A": 3.637645661250574,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.0017382639337591244,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGDSP_1711_p4/aligned_complex.pdb"
+      },
+      "negative": {
+        "job": "GRGESP_1711_p3",
+        "sequence": "GRGESP",
+        "seed": 1711,
+        "shape": 1,
+        "score": -48.0509,
+        "vdw": 18.804,
+        "elec": -368.632,
+        "desolv": 6.87152,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.5459440943116565,
+        "protein_contact_pairs": 28,
+        "acid_to_Mg_A": 1.5459440943116565,
+        "Arg_to_Asp268_A": 3.984655794104655,
+        "initial_core_RMSD_A": 5.7511692748701755,
+        "core_backbone_RMSD_A": 4.89578455119356,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.0017374165216551064,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGESP_1711_p3/aligned_complex.pdb"
+      },
+      "negative_minus_positive": 5.304000000000002,
+      "discrimination": false
+    },
+    {
+      "seed": 2819,
+      "positive": {
+        "job": "GRGDSP_2819_p2",
+        "sequence": "GRGDSP",
+        "seed": 2819,
+        "shape": 6,
+        "score": -57.9445,
+        "vdw": 12.4271,
+        "elec": -367.738,
+        "desolv": 3.17594,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.554604374126826,
+        "protein_contact_pairs": 28,
+        "acid_to_Mg_A": 1.554604374126826,
+        "Arg_to_Asp268_A": 2.521671422527032,
+        "initial_core_RMSD_A": 3.0343364849929237,
+        "core_backbone_RMSD_A": 3.7462946374322637,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.0017362928440514478,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGDSP_2819_p2/aligned_complex.pdb"
+      },
+      "negative": {
+        "job": "GRGESP_2819_p3",
+        "sequence": "GRGESP",
+        "seed": 2819,
+        "shape": 3,
+        "score": -53.5727,
+        "vdw": 9.60573,
+        "elec": -307.759,
+        "desolv": -1.62661,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.4380024888599023,
+        "protein_contact_pairs": 27,
+        "acid_to_Mg_A": 1.4380024888599023,
+        "Arg_to_Asp268_A": 2.579001822259996,
+        "initial_core_RMSD_A": 4.03693160850091,
+        "core_backbone_RMSD_A": 3.9460405555085805,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.0017374789197199367,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGESP_2819_p3/aligned_complex.pdb"
+      },
+      "negative_minus_positive": 4.3718,
+      "discrimination": false
+    },
+    {
+      "seed": 3943,
+      "positive": {
+        "job": "GRGDSP_3943_p3",
+        "sequence": "GRGDSP",
+        "seed": 3943,
+        "shape": 3,
+        "score": -60.5788,
+        "vdw": 0.50993,
+        "elec": -327.902,
+        "desolv": 4.49164,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.5446288267082415,
+        "protein_contact_pairs": 35,
+        "acid_to_Mg_A": 1.5446288267082415,
+        "Arg_to_Asp268_A": 5.39621796102065,
+        "initial_core_RMSD_A": 5.14226496645571,
+        "core_backbone_RMSD_A": 4.958503986913724,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.001737236931892651,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGDSP_3943_p3/aligned_complex.pdb"
+      },
+      "negative": {
+        "job": "GRGESP_3943_p1",
+        "sequence": "GRGESP",
+        "seed": 3943,
+        "shape": 1,
+        "score": -54.2544,
+        "vdw": 32.6405,
+        "elec": -476.79,
+        "desolv": 8.46314,
+        "qualified": false,
+        "peptide_geometry": true,
+        "min_interheavy_A": 1.4632569840077936,
+        "protein_contact_pairs": 34,
+        "acid_to_Mg_A": 1.4632569840077934,
+        "Arg_to_Asp268_A": 2.5474771268947762,
+        "initial_core_RMSD_A": 5.612024478186879,
+        "core_backbone_RMSD_A": 4.80742999343284,
+        "joint_geometry": false,
+        "max_receptor_shift_after_PDB_roundtrip_A": 0.0017389608876252963,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-joint-sampling-20261119/jobs/GRGESP_3943_p1/aligned_complex.pdb"
+      },
+      "negative_minus_positive": 6.324400000000004,
+      "discrimination": false
+    }
+  ],
+  "n_refined": 24,
+  "n_qualified": 0,
+  "positive_direction_pairs": 0,
+  "positive_pose_recoveries": 0,
+  "joint_success": false,
+  "min_positive_RMSD_A": 2.8659681864009223,
+  "positive_joint_all": 0,
+  "max_exported_receptor_error_A": 0.0017416384306474261
+}

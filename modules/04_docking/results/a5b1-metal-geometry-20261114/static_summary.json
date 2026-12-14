@@ -1,0 +1,3354 @@
+{
+  "checks": {
+    "native_unpenalized": true,
+    "swapped_oxygen_labels_same_energy": true,
+    "native_matches_literal_guidance": true,
+    "known_Mg_loss_detected": true,
+    "actual_double_oxygen_pose_detected": true,
+    "synthetic_failures_detected": true,
+    "independent_resolved_geometry_compatible": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "pose": "native_reference",
+      "source_sha256": "1ca1f4802c27b4cb321a335dec1abc1c938e59c409440c4a8ddb8469e4a6f33f",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 0.0,
+          "all_pairs_within_guidance": true,
+          "squared_violation_sum_A2": 0.0,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.807767629623413,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.4303853511810303,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.493591785430908,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 1203.28,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 3.449735078445961,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.0895369052886963
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 1.5042088985443116
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.7459075450897217,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.85109806060791,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.129721164703369,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 0.0
+    },
+    {
+      "pose": "native_swapped",
+      "source_sha256": "6c86c4558a7a8baa228c47820746c8415cb00d0d24f20789606c3395ec4a2754",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 1203.28,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 3.449735078445961,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 1.5042088985443116
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.0895369052886963
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.7459075450897217,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.85109806060791,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 4.129721164703369,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 0.0,
+          "all_pairs_within_guidance": true,
+          "squared_violation_sum_A2": 0.0,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 2.807767629623413,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 2.4303853511810303,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 2.493591785430908,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 0.0
+    },
+    {
+      "pose": "synthetic_far",
+      "source_sha256": "85bd669241b8134d3d055b828f766ffe470d44a44b9dd44df4c5601829f3be40",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 8451.87,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 6091.420926080355,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 87.4049301147461,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 85.45755004882812,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 81.84144592285156,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 80.44755554199219,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 78.04755554199218
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 79.66757202148438,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 84.9135971069336,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 86.34362030029297,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 86.60973358154297,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 85.7995376586914,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 82.45849609375,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 80.1288070678711,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 80.74736785888672,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 8373.85,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 5970.2776860952745,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 87.4049301147461,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 85.45755004882812,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 81.84144592285156,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 80.44755554199219,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 79.66757202148438,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 77.26757202148437
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 84.9135971069336,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 86.34362030029297,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 86.60973358154297,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 85.7995376586914,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 81.66438293457031,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 79.3288803100586,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 79.965576171875,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 8373.85
+    },
+    {
+      "pose": "synthetic_occupied_direction",
+      "source_sha256": "92e7658a13cf824c638349aabcaea4c695362d2e3fd30ad1553349960ff57f49",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 764.86,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 4.754491196262814,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.0994951725006104,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 0.01952042058110237,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 2.180479579418898
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.0617575645446777,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.611639976501465,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 1141.03,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 3.073553354809597,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.0994951725006104,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.9005048274993896
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 1.5042088985443116
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.7459075450897217,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.85109806060791,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.129721164703369,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 764.86
+    },
+    {
+      "pose": "synthetic_overclose",
+      "source_sha256": "0a9df6bd99239683a6405f898c9e8c679670815d062b24166680ef2ef979b708",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 160.275,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 0.16027648433558686,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.399924635887146,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.40007536411285405
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.493496894836426,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.1856038570404053,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.014396142959594904
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.1970102787017822,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.002989721298217951
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 1320.23,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 4.822885581300774,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.399924635887146,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.600075364112854
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 1.5042088985443116
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 8.918560028076172,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.7459075450897217,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.85109806060791,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.129721164703369,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 160.275
+    },
+    {
+      "pose": "synthetic_wrong_Asn",
+      "source_sha256": "03b5557a0910f82a68bf9dbf7288a8a5d7edcb67177116a5a28b62bbf231cdc7",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 398.683,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 0.4902805539103517,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 2.099799633026123,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.7002003669738768
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.807767629623413,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.4303853511810303,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.493591785430908,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 1601.97,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 3.9400156323563125,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 8.851099967956543,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 6.049252986907959,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 5.708077907562256,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.9104630947113037,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.0895369052886963
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.9042088985443115,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 1.5042088985443116
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.326514720916748,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 2.099799633026123,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.7002003669738768
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.344368934631348,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.090590476989746,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.7459075450897217,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.85109806060791,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.129721164703369,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 398.683
+    },
+    {
+      "pose": "v1_local_metal_lost",
+      "source_sha256": "c651e2a19808b37a0638e977d03f5f98efea3fe5db801c4a3c75f8296f6c1d98",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 376.932,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 0.43956705509019467,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 9.304362297058105,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 5.054018020629883,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 6.26793098449707,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.0629985332489014,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.6629985332489015
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.5772318840026855,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.687372207641602,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 9.377046585083008,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.574760437011719,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.14445972442627,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.198988199234009,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.5798521041870117,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.8704917430877686,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 764.381,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 4.740338676717884,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 9.304362297058105,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 5.054018020629883,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 6.26793098449707,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 3.0629985332489014,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.5772318840026855,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 2.1772318840026856
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 7.687372207641602,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 9.377046585083008,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 10.574760437011719,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 11.14445972442627,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.8982067108154297,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.647170543670654,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 4.587334156036377,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 376.932
+    },
+    {
+      "pose": "wrong_dual_oxygen_score_first",
+      "source_sha256": "60467589388ccbb490bc511ab991e8ca5767bf6b70ec93c742fb5ccb5cc03316",
+      "branches": [
+        {
+          "near_oxygen": "OD1",
+          "CNS_geometry_energy": 589.875,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 1.510900484335027,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 7.107925891876221,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 5.619632720947266,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 6.234395980834961,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.797752857208252,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.0022471427917480913
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.770815134048462,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.229184865951538
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 8.89212417602539,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 9.631208419799805,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 11.634817123413086,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 12.478472709655762,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.994083881378174,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.365734577178955,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.459148406982422,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        },
+        {
+          "near_oxygen": "OD2",
+          "CNS_geometry_energy": 583.927,
+          "all_pairs_within_guidance": false,
+          "squared_violation_sum_A2": 1.446249948751531,
+          "pairs": [
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                1,
+                "O"
+              ],
+              "distance_A": 7.107925891876221,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                2,
+                "O"
+              ],
+              "distance_A": 5.619632720947266,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "O"
+              ],
+              "distance_A": 6.234395980834961,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 1.797752857208252,
+              "lower_A": 3.0,
+              "upper_A": 1000.0,
+              "violation_A": 1.202247142791748
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 1.770815134048462,
+              "lower_A": 1.8,
+              "upper_A": 2.4,
+              "violation_A": 0.02918486595153813
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "O"
+              ],
+              "distance_A": 8.89212417602539,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 9.631208419799805,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 11.634817123413086,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "right": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 12.478472709655762,
+              "lower_A": 2.8,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1132,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 3.8393070697784424,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1134,
+                "OG"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 2.7707769870758057,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            },
+            {
+              "left": [
+                "A",
+                1229,
+                "OE1"
+              ],
+              "right": [
+                "B",
+                3,
+                "OD2"
+              ],
+              "distance_A": 2.64046573638916,
+              "lower_A": 2.2,
+              "upper_A": 1000.0,
+              "violation_A": 0.0
+            }
+          ]
+        }
+      ],
+      "minimum_CNS_geometry_energy": 583.927
+    }
+  ],
+  "CNS_static_calls": [
+    {
+      "name": "native_reference_OD1",
+      "seconds": 0.5809207250000004,
+      "returncode": 0
+    },
+    {
+      "name": "native_reference_OD2",
+      "seconds": 0.42096739900000024,
+      "returncode": 0
+    },
+    {
+      "name": "native_swapped_OD1",
+      "seconds": 0.42807733499999934,
+      "returncode": 0
+    },
+    {
+      "name": "native_swapped_OD2",
+      "seconds": 0.4031077070000002,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_far_OD1",
+      "seconds": 0.39768109699999954,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_far_OD2",
+      "seconds": 0.4153014739999996,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_occupied_direction_OD1",
+      "seconds": 0.4100083139999988,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_occupied_direction_OD2",
+      "seconds": 0.4066118689999989,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_overclose_OD1",
+      "seconds": 0.415970509000001,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_overclose_OD2",
+      "seconds": 0.41733537700000056,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_wrong_Asn_OD1",
+      "seconds": 0.4044641690000006,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_wrong_Asn_OD2",
+      "seconds": 0.41311707399999875,
+      "returncode": 0
+    },
+    {
+      "name": "v1_local_metal_lost_OD1",
+      "seconds": 0.4085299870000014,
+      "returncode": 0
+    },
+    {
+      "name": "v1_local_metal_lost_OD2",
+      "seconds": 0.40824333000000124,
+      "returncode": 0
+    },
+    {
+      "name": "wrong_dual_oxygen_score_first_OD1",
+      "seconds": 0.40022887299999965,
+      "returncode": 0
+    },
+    {
+      "name": "wrong_dual_oxygen_score_first_OD2",
+      "seconds": 0.40538000999999824,
+      "returncode": 0
+    }
+  ],
+  "new_pose_sampling": 0,
+  "native_coordinates_used_for_diagnostics": true
+}

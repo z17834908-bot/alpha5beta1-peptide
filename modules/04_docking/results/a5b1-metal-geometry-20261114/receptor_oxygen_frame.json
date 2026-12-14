@@ -1,0 +1,27 @@
+{
+  "reference_source_sha256": "1ca1f4802c27b4cb321a335dec1abc1c938e59c409440c4a8ddb8469e4a6f33f",
+  "observed_receptor_neighbors": [
+    {
+      "beta1_residue": 132,
+      "atom": "OG",
+      "Mg_distance_A": 2.079976797103882,
+      "peptide_O_to_receptor_O_distance_A": 2.807767629623413,
+      "peptide_O_Mg_receptor_O_angle_degrees": 89.33230590820312
+    },
+    {
+      "beta1_residue": 134,
+      "atom": "OG",
+      "Mg_distance_A": 2.087141990661621,
+      "peptide_O_to_receptor_O_distance_A": 2.4303853511810303,
+      "peptide_O_Mg_receptor_O_angle_degrees": 74.73783874511719
+    },
+    {
+      "beta1_residue": 229,
+      "atom": "OE1",
+      "Mg_distance_A": 1.9193999767303467,
+      "peptide_O_to_receptor_O_distance_A": 2.493591785430908,
+      "peptide_O_Mg_receptor_O_angle_degrees": 81.24755096435547
+    }
+  ],
+  "unresolved_coordination_waters_added": false
+}

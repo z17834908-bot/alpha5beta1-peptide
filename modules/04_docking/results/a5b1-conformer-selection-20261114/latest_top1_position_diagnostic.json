@@ -1,0 +1,129 @@
+{
+  "diagnostic_only": true,
+  "no_new_docking_or_dynamics": true,
+  "used_for_selection": false,
+  "source_pose": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-conformer-selection-20261114/combined_poses/comparison_slot_3_rigidbody_64.pdb",
+  "source_pose_sha256": "60467589388ccbb490bc511ab991e8ca5767bf6b70ec93c742fb5ccb5cc03316",
+  "script_sha256": "4d7446192df2e2fcfba893ad7e79facbdda1a1dfddf0cce54ec3c5350c619913",
+  "reference_sha256": "4849e51b57820d2eb73ccfc1fb6658297a63ca531040658ee0750e318e3004ef",
+  "selection": "latest combined HADDOCK score first; no native reselection",
+  "alignment": "same 69 local receptor CA atoms as frozen evaluation; peptide not independently fitted",
+  "overall_core_RMSD_A": 5.16503042657822,
+  "per_residue": [
+    {
+      "residue": 1,
+      "name": "Arg",
+      "backbone_RMSD_A": 5.661494048795676,
+      "atom_errors_A": {
+        "N": 4.914114599646415,
+        "CA": 6.0464273379726645,
+        "C": 6.13306567948495,
+        "O": 5.466969816770346
+      },
+      "CA_reference": [
+        -30.988000869750977,
+        -66.61699676513672,
+        -37.82500076293945
+      ],
+      "CA_predicted_aligned": [
+        -31.785535944007513,
+        -63.75032386605902,
+        -32.56140808793056
+      ]
+    },
+    {
+      "residue": 2,
+      "name": "Gly",
+      "backbone_RMSD_A": 6.516365389096026,
+      "atom_errors_A": {
+        "N": 7.493522260022144,
+        "CA": 7.745976014467507,
+        "C": 5.411838914493919,
+        "O": 4.940754074253283
+      },
+      "CA_reference": [
+        -34.231998443603516,
+        -65.66600036621094,
+        -39.61899948120117
+      ],
+      "CA_predicted_aligned": [
+        -35.553984194392456,
+        -63.487230841431355,
+        -32.30425673457579
+      ]
+    },
+    {
+      "residue": 3,
+      "name": "Asp",
+      "backbone_RMSD_A": 3.436179244899436,
+      "atom_errors_A": {
+        "N": 4.639356053497715,
+        "CA": 2.5616058286947543,
+        "C": 2.892327397090556,
+        "O": 3.2830328094037036
+      },
+      "CA_reference": [
+        -37.5369987487793,
+        -66.07499694824219,
+        -37.7599983215332
+      ],
+      "CA_predicted_aligned": [
+        -36.71262186099355,
+        -65.05495281657238,
+        -35.559603552876084
+      ]
+    },
+    {
+      "residue": 4,
+      "name": "Asn",
+      "backbone_RMSD_A": 4.515229415885753,
+      "atom_errors_A": {
+        "N": 3.5897435037897285,
+        "CA": 5.080617066464721,
+        "C": 4.992975587780606,
+        "O": 4.233255637578926
+      },
+      "CA_reference": [
+        -37.13600158691406,
+        -69.18900299072266,
+        -35.5620002746582
+      ],
+      "CA_predicted_aligned": [
+        -33.23671418333473,
+        -66.11233518727401,
+        -36.63080462886091
+      ]
+    }
+  ],
+  "metal_contact": {
+    "reference_Asp_oxygen_to_Mg_A": {
+      "OD1": 1.910463116331307,
+      "OD2": 3.9042088506532577
+    },
+    "predicted_Asp_oxygen_to_Mg_A": {
+      "OD1": 1.797752857208252,
+      "OD2": 1.770815134048462
+    }
+  },
+  "Arg_anchor": [
+    {
+      "receptor_identity": {
+        "native_key": "C::227:",
+        "native_chain": "C",
+        "native_number": 227,
+        "native_icode": " ",
+        "native_name": "ASP",
+        "new_number": 227,
+        "new_name": "ASP",
+        "polymer": true
+      },
+      "reference_Arg_Asp_min_distance_A": 3.2780155296213978,
+      "predicted_Arg_Asp_min_distance_A": 2.564685106277466
+    }
+  ],
+  "contact_recall": 0.36,
+  "recovered_native_contact_count": 9,
+  "native_contact_count": 25,
+  "local_receptor_CA_RMSD_A": 0.04722005282095732,
+  "Pro_not_resolved_in_experimental_reference": true
+}

@@ -1,0 +1,7 @@
+{
+  "pilot": "trace-original-generic",
+  "supervisor_seconds": 40565.485,
+  "adapter_seconds": 53.328694961999986,
+  "difference_seconds": 40512.156305038,
+  "note": "Long startup/supervision interval observed before model logs; cause not established. Do not interpret the supervisor duration as GPU compute time."
+}

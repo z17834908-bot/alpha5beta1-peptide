@@ -1,0 +1,72 @@
+{
+  "posthoc": true,
+  "source": "Exact replay verified against all 12 selected starting coordinate sets",
+  "batches": [
+    {
+      "seed": 1711,
+      "shape": 1,
+      "total": 8192,
+      "rms_pass": 9,
+      "eligible": 203,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 2.1155468821698515,
+      "minimum_eligible_rms_A": 3.2031243986773474,
+      "selected_passing_rms": 0
+    },
+    {
+      "seed": 2819,
+      "shape": 1,
+      "total": 8192,
+      "rms_pass": 4,
+      "eligible": 195,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 2.2049592179288138,
+      "minimum_eligible_rms_A": 3.2374215944902067,
+      "selected_passing_rms": 0
+    },
+    {
+      "seed": 3943,
+      "shape": 1,
+      "total": 8192,
+      "rms_pass": 6,
+      "eligible": 222,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 2.1451505540087195,
+      "minimum_eligible_rms_A": 2.731500612386372,
+      "selected_passing_rms": 0
+    },
+    {
+      "seed": 1711,
+      "shape": 2,
+      "total": 8192,
+      "rms_pass": 15,
+      "eligible": 106,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 1.7004418852432133,
+      "minimum_eligible_rms_A": 3.5642088028776437,
+      "selected_passing_rms": 0
+    },
+    {
+      "seed": 2819,
+      "shape": 2,
+      "total": 8192,
+      "rms_pass": 5,
+      "eligible": 112,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 2.036010727646993,
+      "minimum_eligible_rms_A": 3.302708537045594,
+      "selected_passing_rms": 0
+    },
+    {
+      "seed": 3943,
+      "shape": 2,
+      "total": 8192,
+      "rms_pass": 4,
+      "eligible": 96,
+      "eligible_rms_pass": 0,
+      "minimum_rms_A": 2.2148217291998935,
+      "minimum_eligible_rms_A": 3.094977252631062,
+      "selected_passing_rms": 0
+    }
+  ]
+}

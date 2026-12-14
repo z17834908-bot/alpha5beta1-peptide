@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-12",
+  "copied_files_verified_by_sha256": 51,
+  "python_files_parsed": 11,
+  "input_and_model_checks_passed": 11,
+  "input_and_model_checks_failed": 0,
+  "gpu_inference_executed_for_packaging": false,
+  "historical_result_counts_verified": {
+    "attempts": 80,
+    "valid": 65,
+    "invalid": 15,
+    "identities": 65
+  },
+  "python_version": "3.11.16 (main, Sep 24 2026, 17:55:08) [MSC v.1944 64 bit (AMD64)]",
+  "note": "Checks use a temporary output directory; original campaign is read-only."
+}

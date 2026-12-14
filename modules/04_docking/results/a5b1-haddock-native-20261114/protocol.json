@@ -1,0 +1,39 @@
+{
+  "protocol_id": "a5b1-haddock-bound-reference-20261114-v1",
+  "scope": "Computational method calibration only; no wet-lab submission, synthesis or new candidate generation.",
+  "frozen_before_docking": true,
+  "receptor": "Resolved 3VI4 headpiece copies CD and AB, each retained as one mapped rigid receptor including five Ca2+, one Mg2+ and resolved covalently linked carbohydrates. Missing residues and Fab are not reconstructed.",
+  "ligand": "Full RGDNP independently generated from sequence using generic torsions. Evaluate only the experimentally resolved RGDN or RGD core. N/C termini charged; standard L residues and trans bonds. Native ligand coordinates never supplied to sampling or minimization.",
+  "input_gate": {
+    "all_native_heavy_atoms_accounted_for": true,
+    "ion_count_and_charge": "five CA2 and one MG2, each +2",
+    "native_glycosidic_bonds_preserved_in_PSF": true,
+    "no_undocumented_cross_chain_covalent_bonds": true,
+    "receptor_local_CA_RMSD_max_A": 1.0,
+    "ion_displacement_after_receptor_fit_max_A": 0.5
+  },
+  "initial_topology_pilot": "One CD receptor and one independent ligand conformer; validate chemistry and coordinates before docking.",
+  "sampling_plan": {
+    "conformers_per_copy": 16,
+    "rigidbody_models_per_condition_seed": 64,
+    "CNS_seeds": [20261114, 20261115],
+    "conditions": ["site-only prior from known receptor-contact residues, no native peptide atom-pair restraints", "center-of-mass-only ab-initio baseline without site prior"],
+    "copies": ["CD", "AB"],
+    "CPU_cores_per_job": 4,
+    "concurrent_jobs": 1,
+    "main_job_deadline_minutes": 30,
+    "refinement": "After measuring rigidbody cost, refine preselected score-ranked poses with receptor rigid and peptide flexible; freeze any resource-driven change before viewing native-pose metrics."
+  },
+  "pose_gate": {
+    "native_core_backbone_RMSD_after_local_receptor_fit_max_A": 2.5,
+    "native_protein_contact_recall_min": 0.5,
+    "severe_overlap_cutoff_A": 1.6,
+    "metal_oxygen_coordination_not_counted_as_generic_overlap": true,
+    "ranking": "Report top-1 and predeclared top-4 by HADDOCK score within each condition; never rank by native RMSD. Oracle best pose reported separately only as a sampling diagnostic.",
+    "repeatability": "Site-prior calibration requires acceptable score-ranked poses for both seeds in both native copies; only applies to this documented site-informed bound-receptor setting.",
+    "threshold_status": "Exploratory structural benchmark criteria, not affinity/activity thresholds or a sensitivity/specificity estimate."
+  },
+  "no_candidate_expansion_before_calibration": true,
+  "RGD_site_not_assumed_to_be_Gal3_mimic_site": true,
+  "binding_activation_or_Gal3_function_validated": false
+}

@@ -1,0 +1,4 @@
+{
+  "reason": "Ephemeral WSL /tmp directory disappeared between invocations; restore archived topology without rerunning generation.",
+  "persistent_scratch": "/mnt/e/peptide_scratch/a5b1_7nxd_topology_relax_20261119"
+}

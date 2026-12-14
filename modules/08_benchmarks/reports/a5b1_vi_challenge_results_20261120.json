@@ -1,0 +1,500 @@
+{
+  "free": {
+    "directory": "a5b1-vi-controls-20261120",
+    "protocol_sha256": "a288a9aab4be37c00b0b1a3b484e30f93a1d4bb6e7682f16c003c33bb4062d97",
+    "pose_ledger_sha256": "5ded000f77186762648537924dbde6b693699550ea91469524ae863433d97ab7",
+    "verified_poses": 384,
+    "peptides": {
+      "WT": {
+        "sequence": "THGRGFI",
+        "completed": 48,
+        "qualified": 38,
+        "score": -21.971,
+        "shape_winners": [
+          {
+            "job": "WT_s1_alpha5_glycan_r0",
+            "score": -15.9445,
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "job": "WT_s2_alpha5_glycan_r3",
+            "score": -32.1483,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "WT_s3_alpha5_glycan_r1",
+            "score": -16.4021,
+            "protein_pairs": 4,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "WT_s4_head_interface_r3",
+            "score": -27.5399,
+            "protein_pairs": 2,
+            "glycan_pairs": 6
+          }
+        ]
+      },
+      "T45A": {
+        "sequence": "AHGRGFI",
+        "completed": 48,
+        "qualified": 45,
+        "score": -28.00105,
+        "shape_winners": [
+          {
+            "job": "T45A_s1_alpha5_glycan_r1",
+            "score": -15.4996,
+            "protein_pairs": 7,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "T45A_s2_alpha5_glycan_r3",
+            "score": -31.7299,
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "T45A_s3_alpha5_glycan_r1",
+            "score": -24.2722,
+            "protein_pairs": 9,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "T45A_s4_head_interface_r3",
+            "score": -35.964,
+            "protein_pairs": 9,
+            "glycan_pairs": 4
+          }
+        ]
+      },
+      "H46A": {
+        "sequence": "TAGRGFI",
+        "completed": 48,
+        "qualified": 36,
+        "score": -19.605150000000002,
+        "shape_winners": [
+          {
+            "job": "H46A_s1_alpha5_glycan_r3",
+            "score": -21.3362,
+            "protein_pairs": 9,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "H46A_s2_alpha5_glycan_r3",
+            "score": -17.8741,
+            "protein_pairs": 2,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "H46A_s3_alpha5_glycan_r2",
+            "score": -15.5485,
+            "protein_pairs": 1,
+            "glycan_pairs": 2
+          },
+          {
+            "job": "H46A_s4_head_interface_r1",
+            "score": -37.5551,
+            "protein_pairs": 10,
+            "glycan_pairs": 4
+          }
+        ]
+      },
+      "G47A": {
+        "sequence": "THARGFI",
+        "completed": 48,
+        "qualified": 38,
+        "score": -26.3296,
+        "shape_winners": [
+          {
+            "job": "G47A_s1_alpha5_glycan_r0",
+            "score": -16.2479,
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "job": "G47A_s2_alpha5_glycan_r3",
+            "score": -34.8863,
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "G47A_s3_alpha5_glycan_r0",
+            "score": -17.7729,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "G47A_s4_head_interface_r3",
+            "score": -46.8141,
+            "protein_pairs": 14,
+            "glycan_pairs": 6
+          }
+        ]
+      },
+      "R48A": {
+        "sequence": "THGAGFI",
+        "completed": 48,
+        "qualified": 42,
+        "score": -25.84765,
+        "shape_winners": [
+          {
+            "job": "R48A_s1_head_interface_r3",
+            "score": -19.9437,
+            "protein_pairs": 0,
+            "glycan_pairs": 7
+          },
+          {
+            "job": "R48A_s2_alpha5_glycan_r3",
+            "score": -32.0395,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "R48A_s3_alpha5_glycan_r1",
+            "score": -23.8267,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "R48A_s4_head_interface_r3",
+            "score": -27.8686,
+            "protein_pairs": 5,
+            "glycan_pairs": 6
+          }
+        ]
+      },
+      "G49A": {
+        "sequence": "THGRAFI",
+        "completed": 48,
+        "qualified": 44,
+        "score": -27.52015,
+        "shape_winners": [
+          {
+            "job": "G49A_s1_alpha5_glycan_r1",
+            "score": -16.1697,
+            "protein_pairs": 3,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "G49A_s2_alpha5_glycan_r3",
+            "score": -32.9819,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "G49A_s3_alpha5_glycan_r1",
+            "score": -22.0584,
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "G49A_s4_head_interface_r3",
+            "score": -45.144,
+            "protein_pairs": 16,
+            "glycan_pairs": 3
+          }
+        ]
+      },
+      "F50A": {
+        "sequence": "THGRGAI",
+        "completed": 48,
+        "qualified": 45,
+        "score": -24.86085,
+        "shape_winners": [
+          {
+            "job": "F50A_s1_alpha5_glycan_r0",
+            "score": -13.4781,
+            "protein_pairs": 4,
+            "glycan_pairs": 2
+          },
+          {
+            "job": "F50A_s2_alpha5_glycan_r3",
+            "score": -27.5413,
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "F50A_s3_alpha5_glycan_r1",
+            "score": -22.1804,
+            "protein_pairs": 5,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "F50A_s4_head_interface_r3",
+            "score": -48.6391,
+            "protein_pairs": 17,
+            "glycan_pairs": 6
+          }
+        ]
+      },
+      "I51A": {
+        "sequence": "THGRGFA",
+        "completed": 48,
+        "qualified": 40,
+        "score": -16.75875,
+        "shape_winners": [
+          {
+            "job": "I51A_s1_alpha5_glycan_r0",
+            "score": -13.338,
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          },
+          {
+            "job": "I51A_s2_alpha5_glycan_r3",
+            "score": -34.5321,
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "I51A_s3_alpha5_glycan_r1",
+            "score": -20.1795,
+            "protein_pairs": 4,
+            "glycan_pairs": 6
+          },
+          {
+            "job": "I51A_s4_alpha5_glycan_r2",
+            "score": -10.5492,
+            "protein_pairs": 1,
+            "glycan_pairs": 2
+          }
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "active": "WT",
+        "loss": "H46A",
+        "primary": true,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "WT",
+        "loss": "R48A",
+        "primary": true,
+        "result": "reversed",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      },
+      {
+        "active": "T45A",
+        "loss": "H46A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "T45A",
+        "loss": "R48A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      },
+      {
+        "active": "G47A",
+        "loss": "H46A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "G47A",
+        "loss": "R48A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      },
+      {
+        "active": "G49A",
+        "loss": "H46A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "G49A",
+        "loss": "R48A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      },
+      {
+        "active": "F50A",
+        "loss": "H46A",
+        "primary": false,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "F50A",
+        "loss": "R48A",
+        "primary": false,
+        "result": "reversed",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      },
+      {
+        "active": "I51A",
+        "loss": "H46A",
+        "primary": false,
+        "result": "reversed",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "I51A",
+        "loss": "R48A",
+        "primary": false,
+        "result": "reversed",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      }
+    ],
+    "primary_counts": {
+      "correct": 1,
+      "reversed": 1
+    },
+    "all_pair_counts": {
+      "correct": 8,
+      "reversed": 4
+    }
+  },
+  "capped": {
+    "directory": "a5b1-vi-capped-20261120-v2",
+    "protocol_sha256": "233e2cbe519168c16e54e70a290fff4c451daccda4099a1e18c755ac8ed001d6",
+    "pose_ledger_sha256": "51dc8bcee2eb2696eafc85aecb99fd8151e85a182013f6fb55316896d3d373b5",
+    "verified_poses": 144,
+    "peptides": {
+      "WT": {
+        "sequence": "THGRGFI",
+        "completed": 48,
+        "qualified": 37,
+        "score": -21.94345,
+        "shape_winners": [
+          {
+            "job": "WT_s1_alpha5_glycan_r0",
+            "score": -18.7974,
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "WT_s2_alpha5_glycan_r3",
+            "score": -21.6748,
+            "protein_pairs": 3,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "WT_s3_alpha5_glycan_r0",
+            "score": -22.2121,
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "WT_s4_head_interface_r3",
+            "score": -29.5016,
+            "protein_pairs": 11,
+            "glycan_pairs": 4
+          }
+        ]
+      },
+      "H46A": {
+        "sequence": "TAGRGFI",
+        "completed": 48,
+        "qualified": 40,
+        "score": -20.35035,
+        "shape_winners": [
+          {
+            "job": "H46A_s1_alpha5_glycan_r1",
+            "score": -18.9003,
+            "protein_pairs": 7,
+            "glycan_pairs": 6
+          },
+          {
+            "job": "H46A_s2_alpha5_glycan_r3",
+            "score": -16.4701,
+            "protein_pairs": 1,
+            "glycan_pairs": 3
+          },
+          {
+            "job": "H46A_s3_alpha5_glycan_r0",
+            "score": -21.8004,
+            "protein_pairs": 6,
+            "glycan_pairs": 6
+          },
+          {
+            "job": "H46A_s4_head_interface_r1",
+            "score": -31.3458,
+            "protein_pairs": 15,
+            "glycan_pairs": 5
+          }
+        ]
+      },
+      "R48A": {
+        "sequence": "THGAGFI",
+        "completed": 48,
+        "qualified": 41,
+        "score": -18.7139,
+        "shape_winners": [
+          {
+            "job": "R48A_s1_alpha5_glycan_r0",
+            "score": -18.3024,
+            "protein_pairs": 9,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "R48A_s2_alpha5_glycan_r3",
+            "score": -16.9909,
+            "protein_pairs": 0,
+            "glycan_pairs": 4
+          },
+          {
+            "job": "R48A_s3_alpha5_glycan_r0",
+            "score": -22.2778,
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "job": "R48A_s4_alpha5_glycan_r3",
+            "score": -19.1254,
+            "protein_pairs": 4,
+            "glycan_pairs": 5
+          }
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "active": "WT",
+        "loss": "H46A",
+        "primary": true,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "tie"
+      },
+      {
+        "active": "WT",
+        "loss": "R48A",
+        "primary": true,
+        "result": "correct",
+        "length_baseline": "tie",
+        "charge_baseline": "correct"
+      }
+    ],
+    "primary_counts": {
+      "correct": 2
+    },
+    "all_pair_counts": {
+      "correct": 2
+    }
+  }
+}

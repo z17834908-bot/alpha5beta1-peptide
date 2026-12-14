@@ -1,0 +1,117 @@
+{
+  "diagnostic_only": true,
+  "native_core_only": true,
+  "hydrogens_and_unresolved_Pro_not_included": true,
+  "not_an_exact_CNS_restraint_energy_or_feasibility_test": true,
+  "rows": [
+    {
+      "receptor_residue": 159,
+      "native_heavy_atom_min_A": 3.6095776729662803,
+      "heavy_core_sum_r_minus6_effective_A": 2.9254078073223204,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 186,
+      "native_heavy_atom_min_A": 3.7863501289048442,
+      "heavy_core_sum_r_minus6_effective_A": 2.80973020768441,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 187,
+      "native_heavy_atom_min_A": 3.306118093580397,
+      "heavy_core_sum_r_minus6_effective_A": 2.0947141275537424,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 189,
+      "native_heavy_atom_min_A": 3.0845965741337418,
+      "heavy_core_sum_r_minus6_effective_A": 2.8061248259405414,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 221,
+      "native_heavy_atom_min_A": 2.91133844054551,
+      "heavy_core_sum_r_minus6_effective_A": 2.388096557522622,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 222,
+      "native_heavy_atom_min_A": 4.256640832211208,
+      "heavy_core_sum_r_minus6_effective_A": 3.5818064600623316,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 223,
+      "native_heavy_atom_min_A": 4.89630355192624,
+      "heavy_core_sum_r_minus6_effective_A": 3.5692375454677983,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 224,
+      "native_heavy_atom_min_A": 3.410970265210153,
+      "heavy_core_sum_r_minus6_effective_A": 2.5535396339971648,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 227,
+      "native_heavy_atom_min_A": 3.2780155296213978,
+      "heavy_core_sum_r_minus6_effective_A": 2.3944918315199066,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1132,
+      "native_heavy_atom_min_A": 2.8077677602819278,
+      "heavy_core_sum_r_minus6_effective_A": 2.30251637051923,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1133,
+      "native_heavy_atom_min_A": 3.214186367405099,
+      "heavy_core_sum_r_minus6_effective_A": 2.392540021758873,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1134,
+      "native_heavy_atom_min_A": 2.430385351491994,
+      "heavy_core_sum_r_minus6_effective_A": 2.153238226028751,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1223,
+      "native_heavy_atom_min_A": 4.1617218396258115,
+      "heavy_core_sum_r_minus6_effective_A": 3.320111415802361,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1224,
+      "native_heavy_atom_min_A": 3.6559453195883527,
+      "heavy_core_sum_r_minus6_effective_A": 2.484212238093313,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1225,
+      "native_heavy_atom_min_A": 3.742019495898346,
+      "heavy_core_sum_r_minus6_effective_A": 2.70922277483906,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1226,
+      "native_heavy_atom_min_A": 4.124438987137428,
+      "heavy_core_sum_r_minus6_effective_A": 2.7923229460454517,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1227,
+      "native_heavy_atom_min_A": 3.222458232554177,
+      "heavy_core_sum_r_minus6_effective_A": 2.2630674023433146,
+      "above_2A_heavy_core_only": true
+    },
+    {
+      "receptor_residue": 1229,
+      "native_heavy_atom_min_A": 2.493591928365264,
+      "heavy_core_sum_r_minus6_effective_A": 2.2823223809733144,
+      "above_2A_heavy_core_only": true
+    }
+  ],
+  "caution": "Core heavy-atom effective distances are an upper bound on the corresponding distance after adding all ligand and hydrogen atoms. Apparent violations cannot prove that the full AIR is incompatible; use this only to prioritize an exact restraint audit."
+}

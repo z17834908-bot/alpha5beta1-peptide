@@ -1,0 +1,11 @@
+{
+  "signature": "e36e55d3ecc15fa5935493feef4a28c2a003af84a268eaf67a4f69bd066f1898",
+  "project_mode": "research",
+  "sample_count": 5,
+  "generated_count": 4,
+  "unique_candidate_count": 4,
+  "executed_samples": 5,
+  "elapsed_seconds": 9.125,
+  "inference_verified": true,
+  "peak_cuda_memory_bytes": 2716415488
+}

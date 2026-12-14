@@ -1,0 +1,226 @@
+{
+  "parent": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115",
+  "jobs": [
+    {
+      "file": "repair_003_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_003_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "26d0ca34c664d1155e6268986cdbd86c479346732361d243090d7471af66b09e",
+      "execution_started_sha256": "1f9fcd40f71822b2657c1bbfe7e46ca0473345a9858007511b823eb06fe70919",
+      "supervision_sha256": "b252093d358b12f7485f0a2370db2e6bbbb895835640fc0df1a72d5580d837c4"
+    },
+    {
+      "file": "repair_003_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_003_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "b558116d55ce059eba2e8f37576be6599cd9cb29611f1f14a168fbe03ffac668",
+      "execution_started_sha256": "84184e2766a5fed5bce6b6024503a26e3bcf447f72f83018f746b0e962e93dc1",
+      "supervision_sha256": "e940b5ba1b51c31f8646058b2e554d9841d4c292c3b6695066c35bcb532e5cde"
+    },
+    {
+      "file": "repair_004_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_004_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "6b811db63f26c796e4aacf02e84f8e81436ed4527ee6a5e5d0e0f1b122353ea9",
+      "execution_started_sha256": "a92c8b39bd4b0cfed024fd5f92d6f1be4097f3b2bc19e9d40959a310b08dd8f4",
+      "supervision_sha256": "8986c9d43740a4ac9e10d99d8db37ed21b7d553680bb4eb3ad4ec99bb9625f0b"
+    },
+    {
+      "file": "repair_004_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_004_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "99da6d64c504200f8a4e1e75cd5726b3981dcb9e41f9dec3782d25184945fe9f",
+      "execution_started_sha256": "5feb94b76455ac6535dddee93afffba900f986f701305a759e83fd79233b6732",
+      "supervision_sha256": "dd5d28a76c837718cbdf5a9969b859ccdbd3f3d6da5fb0e4ae60ab6faf3e23e6"
+    },
+    {
+      "file": "repair_014_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_014_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "4f753737f767b52fdaef273f22840c42bb4d7892c3415a67d76a4294b30c24db",
+      "execution_started_sha256": "4ef15cf8c235f3b2b0c46e22954329e65572aeb2bf5b1bd8540a3d2e25399395",
+      "supervision_sha256": "99f3074f5ade18e44b97dad92a38d6c9516c06a41c89378d41571f4df66f632e"
+    },
+    {
+      "file": "repair_014_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_014_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "a2a24481967e34ad951ad34d5fe460f10aa647956e05ba74d946e25cbffcca75",
+      "execution_started_sha256": "8ebe7dc37ce798a99d6af2ff98408d097005a6fb4c8d167416f272c71407dd53",
+      "supervision_sha256": "ade46fb1b74656573a2a9ae8e3eb354db385312a999c851e1fc2718b96ba0425"
+    },
+    {
+      "file": "repair_023_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_023_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "ea3107fbee565b3e42a352c018b24e9047e621836c79aa0f77c9f6a2660a8df7",
+      "execution_started_sha256": "96290342232dddf5de80e9dc075175fcaebb9d6d492806d394a5e269a0012676",
+      "supervision_sha256": "3ffcf9a9f1e24b9b1e9dcddcc7a1660c7df2543f3468051232a43f8813788916"
+    },
+    {
+      "file": "repair_023_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_023_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "1208d3bded70b71020ce116001f82f92bdb2ffaa1a2b8c8e741b0bfd149f4b75",
+      "execution_started_sha256": "eca7c885040b4ca5ddffc8e8c5163bea7bca25e5fb753a9985b2898eb68240aa",
+      "supervision_sha256": "1b0a05d4326e3737e9f36835878ca85cf4487e152e74dce12ceb5acd680e1ccb"
+    },
+    {
+      "file": "repair_032_1.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_032_1_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "da10764ed7aacf7f774d5b5182e8c7d912c177484cbde06f4a7c9e47d819048c",
+      "execution_started_sha256": "fe962e766a1668f6baa190f047b029e75382313d10be08badebcc203cc2e709c",
+      "supervision_sha256": "36df357edbb24271849409fe64928b7d7b70dc3e0c91a4405e54f45d23340ae9"
+    },
+    {
+      "file": "repair_032_1.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_032_1_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "c3ed1762fba94aa6eed460dfefdfcb04f44fb924c6aa96662d3c7dfefa0fd9af",
+      "execution_started_sha256": "884eeecd501d795d8b37b407fa2f0c924ba5bf96b68ec0bb17bdff1f8d79f843",
+      "supervision_sha256": "f2023dd4e4ecf5f195e52fa80253408e4dbc917486643f6054facc348d1d7f16"
+    },
+    {
+      "file": "repair_038_1.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_038_1_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "5c0a68ec30ff2c416c8c219076aa9979bb32d0c74b4b724965cc63161d9b1c4c",
+      "execution_started_sha256": "d396a60a0b76babb18334bf705f6d564a69429d99f206d0ff3497366b2658b47",
+      "supervision_sha256": "d4b2d2061e1daf5772be619ff79d7dff58f6ec14a00a16842babc075f0f4e394"
+    },
+    {
+      "file": "repair_038_1.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_038_1_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "cf0d0a1a8368e24d2f5510247d162dd0485557ef97105d960fa438a89e82af05",
+      "execution_started_sha256": "6b50fdc7de7565d81fb2de0b51b59fef317bd604d50f47e23e63124be558d1bd",
+      "supervision_sha256": "036bcd070a2a9760d25f15a6d7fc8a71de3273f46ffaf08846a52ceafbb446bd"
+    },
+    {
+      "file": "repair_055_1.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_055_1_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "9038a05976250ad1a83a95e88ba26feaf3bb98c33b026dc0d5495e1036f40d3c",
+      "execution_started_sha256": "8d87c55969d198e7e657e815d234d31748c5bd115f13b682ccfdb2fc547ae534",
+      "supervision_sha256": "900e088f41cbfedd5c3fb1ae8b6130daf923b2afcd210f92bceb38e7b636c007"
+    },
+    {
+      "file": "repair_055_1.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_055_1_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "5cff3fa7b63c5d3121ce3827baa3299485957fcebc3c74371dcb92874f56f041",
+      "execution_started_sha256": "414a48da050dcb74ec43d3e8032dedf2920b2f542d577d9be9a641dd333be6f5",
+      "supervision_sha256": "6954c2103e514c1a5982edf7e4db1bf6558703d895d49fc13429700c616269c0"
+    },
+    {
+      "file": "repair_064_1.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_064_1_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "f069722ee2133fbad5ed0797e1263e2a15a1fee5bff98d92bc951deb17267002",
+      "execution_started_sha256": "4556d0b7b783633744af46008410fa5e576bac1d9d2ad0d60704decebc803d28",
+      "supervision_sha256": "abaff1339ba8bcd53c41d3fdff86fb46a031cf7b2f4870ec0c8e1bc3625b7365"
+    },
+    {
+      "file": "repair_064_1.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_064_1_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "e1c04001fc807a13207863af5a43732ebb04ccf6693739851d01c2eec9662982",
+      "execution_started_sha256": "286bb76b0539d72b619282909bb94182a1925a9aa0cf76ae7ba1f8054bc63110",
+      "supervision_sha256": "6c6e649e21a0bd8b7be2aec146892967b6347446ba5be12e0d0cc7b9aed5be28"
+    },
+    {
+      "file": "repair_068_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_068_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "cb9a398f8801c0ef0cd640441f28ae2ef236cb984c1851c94bb91a041e6f5d43",
+      "execution_started_sha256": "ceb9d008a1a03c5c54762e69a4f7d2d5a112ec3ed3590a9a96269b0ad8b12077",
+      "supervision_sha256": "0002e3064525ead1619b984c6c57d324c75f1a4c044c84f60378b83ca5e5574e"
+    },
+    {
+      "file": "repair_068_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_068_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "5c4d6b2a96ae0543f4f04831b8a04132c16fc0aa06e4ad23a50dcc024d5a2992",
+      "execution_started_sha256": "e2a34cd7697a3f1827b68f04206ff62e3920c957ef7c0785478a4a615a1fdd64",
+      "supervision_sha256": "347ffef51204891843ab55255d28814f49fe7489a5a7da2ef0abcb13f3040ff5"
+    },
+    {
+      "file": "repair_104_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_104_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "20b70b4deee01044d6ae2c128e45600953bbf9486829153649d65888a8d2c2a5",
+      "execution_started_sha256": "cfe3ac176b7f0ee24a2c869bde54c45af9e0122d60610b73cf1c88522ed52722",
+      "supervision_sha256": "349f013e2105ad2f94c35df98dc72b8cb05fdee1cd68ff77708864c16869d08e"
+    },
+    {
+      "file": "repair_104_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_104_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "3cf7568fc122fec77782a96c67a39a1d586d1e92cc705cbb665156ce4876e8db",
+      "execution_started_sha256": "67c93ae8a34da22a20ab11e8e9fba83a7aed6dea38c7f21a1c4b24cb7fbe1611",
+      "supervision_sha256": "2b3ce4ff2ccde93061218a0f52bcf93049e784d210895a895cbeb49a209494ac"
+    },
+    {
+      "file": "repair_111_1.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_111_1_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "377490b2cd9105d684faa1d09b67bfc5462bf5949c8c489ec23811652767d5e3",
+      "execution_started_sha256": "16b4c7fa40d34b366fe60662640d98c0bdc5a14a56c7e16485d79d06ea082cdc",
+      "supervision_sha256": "5fc7618b69617caeffc7c3672205d6910426ded6b9e486d09448639fec4245f4"
+    },
+    {
+      "file": "repair_111_1.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_111_1_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "3ed41502b30427134ee5d57258b62bb6d78c7d76dc6a2a46a68abee96d6618cf",
+      "execution_started_sha256": "ca2e642fd500c0b5f4dddbd72e822c4f043f91d844a41f8750de3e0c8ed8d72f",
+      "supervision_sha256": "3d4dc8847ec3cc69b5427ca65dd0199d488a6945752275f66d405c9dccb6ec13"
+    },
+    {
+      "file": "repair_116_2.pdb",
+      "branch": "OD1",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_116_2_OD1",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "60101a042998b248c2ebdd4ffa1ae8cbd2be3ec2484b098e5e9fc1f0e40eb09d",
+      "execution_started_sha256": "0d48b45944842d03b96d3f5b1fa754ae8b4e0ba2545266fa303a6f3a22c1c7e2",
+      "supervision_sha256": "aab9ed03d69779cf2b0c69bccfaf54494a49b8d8c18a627542b3300c8f8d17d1"
+    },
+    {
+      "file": "repair_116_2.pdb",
+      "branch": "OD2",
+      "case": "/mnt/e/生物信息学/peptide_runs/a5b1-coverage-repair-20261115/refine_jobs/repair_116_2_OD2",
+      "input_sha256": "6324a75911bfd2a067951a5c672eb1cbdcfdaf1fa6fa559d705a644631f652bb",
+      "output_sha256": "9a93927d6a6303213dafa8965d98e80b8a5328ef39453853d888dd06c21fa1f5",
+      "execution_started_sha256": "2307ad99c41b4637d21df0579565dbeb907754c1b41b4c7c4faaae86dfc57fc2",
+      "supervision_sha256": "9ad6c3ceacc20c0772aca872e97aa09afbc04844a2e377fb55076efc75b6555c"
+    }
+  ],
+  "parent_poses_sha256": "2bf6c95d396fbdca9801fc1f77d92addb439f5079fcbc6fee226f5ad96f3cd61",
+  "parent_refine_results_sha256": "693ca9f8c7194151b035a2e2d36d5bbd6b4dfe2a6af2bce21f6cf189700229fc",
+  "parent_protocol_sha256": "b9b458c388d68628e93d9a23f88da8088366d3e741cbde87cc15125e78571d2f",
+  "parent_summary_sha256": "6400252d0eeb7f4addaa178b9bf16095335304992a79540b51bc62b6c9b322d2",
+  "parent_initial_metrics_sha256": "bf78227e6ea0aaf059f80ac4169f53533587d63a00d7770d37ff2da357540e8c"
+}

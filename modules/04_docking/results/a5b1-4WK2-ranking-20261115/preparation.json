@@ -1,0 +1,25 @@
+{
+  "Mg": [
+    "A",
+    3006,
+    "MG+2"
+  ],
+  "source_sha256": "a9ddac3cccc5805ecd152490154faddd9a984f18d2fdcb90d5e50597b1b3404d",
+  "ion_counts": {
+    "CA2": 6,
+    "MG2": 1
+  },
+  "glycan_residues": 23,
+  "polymer_residues": 875,
+  "protocol_sha256": "ed30443e8f202bfe3be015ebeb2f6353753cfb4a46e2be862ff9c1945f10bfb7",
+  "official_EM_defaults_sha256": "b1ff5ea902d79ac9958ab5e24cb1dc0a07cbb47eb8c5e31a9a84470a4374196c",
+  "official_EM_defaults": {
+    "w_vdw": 1.0,
+    "w_elec": 0.2,
+    "w_desolv": 1.0,
+    "w_air": 0.1,
+    "w_bsa": 0.0
+  },
+  "old_template_sha256": "a4b31876eaa17cbc65793833be7e7e0181502945e0af763a79a872580447a1df",
+  "prepared_UTC": "2026-11-15T01:58:50.328765+00:00"
+}

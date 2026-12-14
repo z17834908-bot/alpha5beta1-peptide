@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "date": "2026-11-12",
+  "timezone": "Asia/Shanghai",
+  "unit_and_regression_tests": {
+    "passed": 63,
+    "failed": 0
+  },
+  "files_verified_by_sha256": 469,
+  "python_files_parsed": 22,
+  "formal_candidates": 9,
+  "formal_subunit_predictions_imported": 18,
+  "independent_directory_reanalysis_completed": true,
+  "reanalysis_metrics_files_identical": 6,
+  "model_records_equal_after_reference_path_normalization": true,
+  "gpu_inference_repeated_for_packaging": false,
+  "original_first_round_files_unchanged": 159,
+  "stage2_result_files_unchanged": 17,
+  "full_heterodimer_prediction_completed": false,
+  "target_specific_reference_pose_prediction_completed": false,
+  "prediction_scope": "complete single ectodomain+peptide with resolved-coordinate post-mapping only",
+  "held_candidates_are_not_proven_inactive": true,
+  "repository_branch": "codex/a5b1-stage3-structure-20261112"
+}

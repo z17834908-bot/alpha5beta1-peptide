@@ -1,0 +1,12 @@
+group	id	sequence	aa	ligand_origin	chemical_form	assay	signal	signal_unit	source_locator
+CCN2_FN	L08	IRTPKISKPIKFELSG	16	human CCN2 residues 257–272 P2	soluble unlabelled; acetyl/amide in cited synthesis	35 uM competition; FN coated at 4 ug/mL; purified integrin 1 ug/mL; 1 h	~0.10	A450, approximate visual reading	US20080125352A1 Fig 6C
+CCN2_FN	L09	GVCTDGR	7	human CCN2 residues 285–291 P5	soluble unlabelled; acetyl/amide in cited synthesis; cysteine redox unknown	35 uM competition; FN coated at 4 ug/mL; purified integrin 1 ug/mL; 1 h	~0.05	A450, approximate visual reading	US20080125352A1 Fig 6C
+CCN2_FN	no_add			no competitor		identical FN group	~0.10	A450, approximate visual reading	US20080125352A1 Fig 6C
+CCN2_reference	BSA			BSA-coated reference		BSA reference for the panel	~0.05–0.06	A450, approximate visual reading	US20080125352A1 Fig 6C
+FN_array	L01	GDSPASSKPISI	12	human FN-III 10	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	moderate	qualitative	US12202881B2 Example 2 sequence 5
+FN_array	L02	ITANSFTVHWIA	12	human FN-III 9	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	weak	qualitative	US12202881B2 Example 2 sequence 1
+FN_array	L03	SIELTNLLVRYS	12	mouse FN-III 9	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	moderate	qualitative	US12202881B2 Example 2 sequence 6
+FN_array	L04	TNLLVRYSPVKN	12	mouse FN-III 9	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	moderate	qualitative	US12202881B2 Example 2 sequence 7
+FN_array	L05	TTVRYYRITYGE	12	human FN-III 10	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	strong	qualitative	US12202881B2 Example 2 sequence 3
+FN_array	L06	VALNGREESPLL	12	human FN-III 9	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	very weak	qualitative	US12202881B2 Example 2 sequence 2
+FN_array	L07	YYRITYGETGGN	12	human FN-III 10	C-terminally tethered; N terminus free	recombinant human alpha5beta1 on peptide membrane	very strong	qualitative	US12202881B2 Example 2 sequence 4

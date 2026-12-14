@@ -1,0 +1,13 @@
+{
+  "prerequisite": "Both receptor structures pass the original GRGDSP numerical gate in the independent-seed 7NWL-guided search.",
+  "chemistry": "Linear all-L reduced monomers with free charged termini, Cys SH, neutral NE2-protonated His. Rebuild the six queued sequences and three Vi controls under the same assumption.",
+  "vi_controls": {"Vi_WT": "THGRGFI", "Vi_H46A": "TAGRGFI", "Vi_R48A": "THGAGFI"},
+  "vi_comparisons": "Within each receptor and seed, use the median of best protein-qualified scores per backbone recipe, across the three regions. Require all four recipes. Compare WT versus each weak competitor of the human alpha5beta1 assay (Zamora et al., JBC 2025 Fig. 1E). Experimental end caps are uncertain. Record directional checks separately from structural repeatability.",
+  "seeds": [3719, 7021, 9817],
+  "regions": ["alpha5_glycan", "beta1_glycan", "head_interface"],
+  "shape_phi_psi": [[-60, -40], [-75, 145], [-120, 130], [-95, 135]],
+  "shape4_center_turn": [[-60, -30], [-90, 0]],
+  "search": "The original peptide-1 three region centers and local receptor alignment. For each receptor, sequence, shape, region and seed, draw 4096 uniform orientations and translations within a 20 A ball. Use the previous geometric preselection and retain one valid pose per group. Require 1.8 A heavy atom clearance and exclude existing 7NXD masked contacts.",
+  "refinement": "Fixed receptor, archived generic CNS force field, two 100-step minimizations, no ligand restraints or metal-specific selection. Geometry >=1.6 A minimum inter-heavy distance, no masked contacts and at least three protein contact pairs within 5 A.",
+  "recurrence": "All qualified pairs in each region and receptor. Backbone RMSD <=4 A in a common receptor frame and Jaccard >=0.30 for protein residue pair contacts. Within-receptor recurrence requires three different shapes and at least two different seeds all pairwise compatible. Report cross-receptor matches, including the subset using different seeds and shapes and the subset connecting recurrent groups on both receptors. This is structural sensitivity, with activity predictions outside scope."
+}

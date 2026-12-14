@@ -1,0 +1,628 @@
+{
+  "new_rigidbody_sampling": 0,
+  "existing_starting_poses": 0,
+  "new_geometric_starting_poses": 52,
+  "new_score_jobs": 104,
+  "new_complex_local_refinements": 8,
+  "new_MD_steps": 0,
+  "experimental_peptide_coordinates_supplied_to_calculation": false,
+  "known_RGD_mechanism_priors": true,
+  "independent_blind_benchmark": false,
+  "native_answer_used_for_selection": false,
+  "selected_top4": [
+    {
+      "starting_pose": "anchor_01_1.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -235.944,
+        "native_core_backbone_rmsd_A": 3.7767453677376377,
+        "native_protein_residue_pair_contact_recall": 0.44,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 11,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.772623062133789
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.772623062133789,
+        "local_receptor_CA_rmsd_A": 0.000482652396732147,
+        "metal_max_displacement_A": 0.0007303571401936325,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_05_4.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -221.656,
+        "native_core_backbone_rmsd_A": 4.562428038288366,
+        "native_protein_residue_pair_contact_recall": 0.52,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 13,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7770280838012695
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7770280838012695,
+        "local_receptor_CA_rmsd_A": 0.0004803991651194425,
+        "metal_max_displacement_A": 0.0006325875328009291,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_07_4.pdb",
+      "branch": "OD2",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -208.52,
+        "native_core_backbone_rmsd_A": 1.964893128874862,
+        "native_protein_residue_pair_contact_recall": 0.8,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 20,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.7290347814559937
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.729034662246704,
+        "local_receptor_CA_rmsd_A": 0.0004983815594624337,
+        "metal_max_displacement_A": 0.000686980663665159,
+        "context_retained": true,
+        "passed": true
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": true
+    },
+    {
+      "starting_pose": "anchor_10_4.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -176.566,
+        "native_core_backbone_rmsd_A": 2.677094793783922,
+        "native_protein_residue_pair_contact_recall": 0.6,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 15,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7737746238708496
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.77377450466156,
+        "local_receptor_CA_rmsd_A": 0.00048085383348980023,
+        "metal_max_displacement_A": 0.0005818761623481252,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    }
+  ],
+  "all_eight_results": [
+    {
+      "starting_pose": "anchor_01_1.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -235.944,
+        "native_core_backbone_rmsd_A": 3.7767453677376377,
+        "native_protein_residue_pair_contact_recall": 0.44,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 11,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.772623062133789
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.772623062133789,
+        "local_receptor_CA_rmsd_A": 0.000482652396732147,
+        "metal_max_displacement_A": 0.0007303571401936325,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_01_1.pdb",
+      "branch": "OD2",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -235.304,
+        "native_core_backbone_rmsd_A": 3.538660138325859,
+        "native_protein_residue_pair_contact_recall": 0.48,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 12,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.7730897665023804
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7730897665023804,
+        "local_receptor_CA_rmsd_A": 0.0004907424572241506,
+        "metal_max_displacement_A": 0.0006918579131845693,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_05_4.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -221.656,
+        "native_core_backbone_rmsd_A": 4.562428038288366,
+        "native_protein_residue_pair_contact_recall": 0.52,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 13,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7770280838012695
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7770280838012695,
+        "local_receptor_CA_rmsd_A": 0.0004803991651194425,
+        "metal_max_displacement_A": 0.0006325875328009291,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_05_4.pdb",
+      "branch": "OD2",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -214.248,
+        "native_core_backbone_rmsd_A": 4.505093622263799,
+        "native_protein_residue_pair_contact_recall": 0.52,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 13,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.774886131286621
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.774886131286621,
+        "local_receptor_CA_rmsd_A": 0.000515620824164866,
+        "metal_max_displacement_A": 0.0007604456792832415,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_07_4.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -205.829,
+        "native_core_backbone_rmsd_A": 2.010907404929337,
+        "native_protein_residue_pair_contact_recall": 0.8,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 20,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7300937175750732
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7300937175750732,
+        "local_receptor_CA_rmsd_A": 0.0004666310564000596,
+        "metal_max_displacement_A": 0.0008385231325035039,
+        "context_retained": true,
+        "passed": true
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": true
+    },
+    {
+      "starting_pose": "anchor_07_4.pdb",
+      "branch": "OD2",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -208.52,
+        "native_core_backbone_rmsd_A": 1.964893128874862,
+        "native_protein_residue_pair_contact_recall": 0.8,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 20,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.7290347814559937
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.729034662246704,
+        "local_receptor_CA_rmsd_A": 0.0004983815594624337,
+        "metal_max_displacement_A": 0.000686980663665159,
+        "context_retained": true,
+        "passed": true
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": true
+    },
+    {
+      "starting_pose": "anchor_10_4.pdb",
+      "branch": "OD1",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -176.566,
+        "native_core_backbone_rmsd_A": 2.677094793783922,
+        "native_protein_residue_pair_contact_recall": 0.6,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 15,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD1"
+            ],
+            "distance_A": 1.7737746238708496
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.77377450466156,
+        "local_receptor_CA_rmsd_A": 0.00048085383348980023,
+        "metal_max_displacement_A": 0.0005818761623481252,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    },
+    {
+      "starting_pose": "anchor_10_4.pdb",
+      "branch": "OD2",
+      "geometry": {
+        "file": "flexref_1.pdb",
+        "checks": {
+          "full_sequence_and_numbering": true,
+          "all_full_ligand_heavy_atoms": true,
+          "finite_coordinates": true,
+          "peptide_CN_geometry": true,
+          "proline_ring_closed": true,
+          "L_amino_acid_chirality": true,
+          "no_heavy_atom_overlap_below_0_95A": true
+        },
+        "passed": true
+      },
+      "all_peptide_bonds_trans": true,
+      "evaluation": {
+        "file": "flexref_1.pdb",
+        "score": -174.307,
+        "native_core_backbone_rmsd_A": 2.7522097719237197,
+        "native_protein_residue_pair_contact_recall": 0.6,
+        "native_contact_pairs": 25,
+        "recovered_contact_pairs": 15,
+        "severe_overlap_count": 0,
+        "severe_overlaps": [],
+        "metal_oxygen_contacts": [
+          {
+            "metal": [
+              "A",
+              3010,
+              "MG+2"
+            ],
+            "ligand": [
+              "B",
+              3,
+              "OD2"
+            ],
+            "distance_A": 1.7619048357009888
+          }
+        ],
+        "Mg_Asp_OD_min_A": 1.7619048357009888,
+        "local_receptor_CA_rmsd_A": 0.00047237567800136157,
+        "metal_max_displacement_A": 0.0007708000129808542,
+        "context_retained": true,
+        "passed": false
+      },
+      "Asp_contact_passed": true,
+      "joint_passed": false
+    }
+  ],
+  "score_first_joint_passed": false,
+  "top4_joint_pass_count": 1,
+  "all_eight_joint_pass_count": 2,
+  "this_first_group_joint_gate_passed": true,
+  "full_reference_method_validated": false,
+  "new_candidate_runs": 0,
+  "candidate_count_retained": 9,
+  "candidate_rank_updated": false,
+  "candidate_ranking_approved": false,
+  "preselection_sha256": "2d8a1def5ccdc91a5450e7b5fa6a10f3a47fd16616cf8381f1ce04a43c389092",
+  "final_selection_sha256": "1e4b935e4c46a4e3ef946ad1ca1008ff11ea07b9aba45469889dceab9360d039",
+  "protocol_stop_completed": true
+}

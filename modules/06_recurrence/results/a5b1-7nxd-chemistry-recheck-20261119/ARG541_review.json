@@ -1,0 +1,51 @@
+{
+  "before": {
+    "chi_deg": [
+      -159.5265593922389,
+      43.33537361773067,
+      52.949198637984374,
+      101.64928373743678
+    ],
+    "guanidinium_plane_RMS_A": 0.0004333269041162955
+  },
+  "after": {
+    "chi_deg": [
+      -162.06191429235335,
+      113.30466216142278,
+      -106.81954140720698,
+      144.91453207060846
+    ],
+    "guanidinium_plane_RMS_A": 0.028823757328301693
+  },
+  "original_wwPDB_annotation": [
+    {
+      "attributes": {
+        "residue_inclusion": "0.2727",
+        "Q_score": "0.018",
+        "phi": "-125.7",
+        "psi": "125.5",
+        "rama": "Favored",
+        "num-H-reduce": "13",
+        "rota": "tpp80",
+        "model": "1",
+        "chain": "B",
+        "resnum": "521",
+        "said": "B",
+        "ent": "2",
+        "seq": "521",
+        "icode": " ",
+        "resname": "ARG",
+        "altcode": " "
+      },
+      "events": [
+        {
+          "type": "clash",
+          "atom": "H",
+          "dist": "1.53",
+          "clashmag": "0.73",
+          "cid": "1303"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "rule": "supplementary descriptive raw score order; original protein-contact-gated priority unchanged",
+  "order": [
+    8,
+    7,
+    5,
+    4,
+    2,
+    1,
+    6,
+    3,
+    9
+  ],
+  "rows": [
+    {
+      "index": 8,
+      "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+      "job": "c08_s1_head_interface_r0",
+      "score": -33.9866
+    },
+    {
+      "index": 7,
+      "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+      "job": "c07_s1_alpha5_glycan_r0",
+      "score": -27.0068
+    },
+    {
+      "index": 5,
+      "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+      "job": "c05_s1_alpha5_glycan_r0",
+      "score": -25.0385
+    },
+    {
+      "index": 4,
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "job": "c04_s1_head_interface_r1",
+      "score": -18.0126
+    },
+    {
+      "index": 2,
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "job": "c02_s2_alpha5_glycan_r1",
+      "score": -16.9544
+    },
+    {
+      "index": 1,
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "job": "c01_s2_alpha5_glycan_r0",
+      "score": -16.3204
+    },
+    {
+      "index": 6,
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "job": "c06_s2_alpha5_glycan_r0",
+      "score": -16.0414
+    },
+    {
+      "index": 3,
+      "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+      "job": "c03_s2_head_interface_r1",
+      "score": -15.5854
+    },
+    {
+      "index": 9,
+      "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+      "job": "c09_s1_alpha5_glycan_r0",
+      "score": -14.7477
+    }
+  ]
+}

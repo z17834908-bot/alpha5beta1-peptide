@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "audited_at": "2026-09-27T11:49:12+08:00",
+  "workspace": "E:\\生物信息学\\Script",
+  "resource_root": "E:\\生物信息学\\小肽设计资源包",
+  "inventory": {
+    "audited_file_count": 250,
+    "verified_bytes": 17038777208,
+    "bad_files": [],
+    "command": "python tools/build_asset_inventory.py --verify",
+    "exit_code": 0
+  },
+  "backends": [
+    {
+      "name": "PepMLM-650M",
+      "files_ready": true,
+      "inference_verified": false,
+      "required_assets": [
+        {
+          "path": "models/PepMLM-650M/pytorch_model.bin",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 2609625722,
+          "sha256": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770"
+        },
+        {
+          "path": "models/PepMLM-650M/config.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 775,
+          "sha256": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0"
+        },
+        {
+          "path": "models/PepMLM-650M/tokenizer_config.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 135,
+          "sha256": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2"
+        },
+        {
+          "path": "models/PepMLM-650M/special_tokens_map.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 125,
+          "sha256": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1"
+        },
+        {
+          "path": "models/PepMLM-650M/vocab.txt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 93,
+          "sha256": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        }
+      ],
+      "notes": [
+        "权重、配置、tokenizer文件齐备并通过SHA256/大小校验；未安装环境、未加载权重或推理。",
+        "展开源码未发现顶层LICENSE或环境依赖文件；后续分发需核对许可。"
+      ]
+    },
+    {
+      "name": "PepTune composite",
+      "files_ready": true,
+      "inference_verified": false,
+      "required_assets": [
+        {
+          "path": "models/PepTune/peptune-pretrained.ckpt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 1386966244,
+          "sha256": "b259f022c21121f5c755fed61230d6fdf2626ee4ab8a23df479b3cf553fd4aef"
+        },
+        {
+          "path": "models/PepTune-binding-affinity.pt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 132489414,
+          "sha256": "8daf2ce5ec84045e94bbe41b0a57669287ac937a2a51e97da1af36ae8dc5e16f"
+        },
+        {
+          "path": "models/PeptideCLM-23M-all/pytorch_model.bin",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 174524210,
+          "sha256": "b0c76524025a560bc429f50591dbf5555f638a977dcf79a55f52965ddec88669"
+        },
+        {
+          "path": "models/PeptideCLM-23M-all/config.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 573,
+          "sha256": "b70881cb61938c58aa983fafa4bc3aa6cbd158c3596575f804d863d9c960b968"
+        },
+        {
+          "path": "models/PeptideCLM-23M-all/generation_config.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 90,
+          "sha256": "d2a87bd30f9fcbeea76c64a8225d850fa45643a24965f31b863dcc1712b592bd"
+        },
+        {
+          "path": "models/ESM2/esm2_t33_650M_UR50D.pt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 2604537549,
+          "sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c"
+        },
+        {
+          "path": "models/ESM2/esm2_t33_650M_UR50D-contact-regression.pt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 3687,
+          "sha256": "8ffe6edbd4173dc8d45c2cd5cb27d43aad77ec26b4c768200c58ae1f96693575"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/functions/classifiers/hemolysis-xgboost.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 1932561,
+          "sha256": "69552199fa7722369211aa0e33adc9850816fb816f555ce9e207c73e0543b0ee"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/functions/classifiers/nonfouling-xgboost.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 645478,
+          "sha256": "08364879c255e236cf0a337505e99e36824f1a72090f5829d3f7870d4ca11644"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/functions/classifiers/permeability-xgboost.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 45249160,
+          "sha256": "7e5d8c84bdad75f7091b5b3963133d4b0ebd180ae45654618ca6c090eee0bc06"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/functions/classifiers/solubility-xgboost.json",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 196887,
+          "sha256": "3c6a534db85550c947d864aa5cf0b1a2862333bc50eb4b6d5053074cc7d66f02"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/tokenizer/__init__.py",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/tokenizer/my_tokenizers.py",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 19860,
+          "sha256": "ee3569a61961873fae1d13dc79e3299c64f9785d1c422861f48e9581f5fd8ff8"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/tokenizer/new_splits.txt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 716,
+          "sha256": "90446eadc9a1d8722be58b6b8e31c2756e0d321cd448cb5fae7538a33e3e3af4"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/tokenizer/new_vocab.txt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 2997,
+          "sha256": "179c459f6dcf1f21885900877a1dbc51cea37a227112e6777f1d0e08f91735d0"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/tokenizer/my_tokenizers.py",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 19042,
+          "sha256": "1a69a9a618c2d7c78a3de7a5ceca5487ac03c3a63959cfe747a003f70a69562b"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/tokenizer/new_splits.txt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 716,
+          "sha256": "90446eadc9a1d8722be58b6b8e31c2756e0d321cd448cb5fae7538a33e3e3af4"
+        },
+        {
+          "path": "sources/unpacked/PepTune/src/scoring/tokenizer/new_vocab.txt",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 2997,
+          "sha256": "179c459f6dcf1f21885900877a1dbc51cea37a227112e6777f1d0e08f91735d0"
+        }
+      ],
+      "notes": [
+        "覆盖主checkpoint、结合预测器、PeptideCLM、ESM2、4个性质分类器和两套tokenizer。",
+        "PepTune上游Python/CUDA组合与本机候选路线不同；环境与推理未验证。",
+        "上游tokenizer路径及自定义靶标参数由T13继续核查。"
+      ]
+    },
+    {
+      "name": "ColabFold + AlphaFold-Multimer v3 assets",
+      "files_ready": true,
+      "inference_verified": false,
+      "required_assets": [
+        {
+          "path": "sources/AlphaFold-c77e5d2a8961.zip",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 16757684,
+          "sha256": "af55d127cbd02dbad9e767445e8fc612f079d821401b1ddf9907ed314111098e"
+        },
+        {
+          "path": "sources/ColabFold-efbf31c37ced.zip",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 85340998,
+          "sha256": "c3f1e2ce0d23ba3229543f996ded39aba27e2a6450154d5b38dc98fa4aad389e"
+        },
+        {
+          "path": "sources/LocalColabFold-e2e8c4a834a3.zip",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 80879,
+          "sha256": "5c87e067d36b77192aaf5aff49f8975e911fb6caf40e9180c19e67a871536999"
+        },
+        {
+          "path": "models/AlphaFold/params/LICENSE",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 18657,
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        },
+        {
+          "path": "models/AlphaFold/params/params_model_1_multimer_v3.npz",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 373043148,
+          "sha256": "611da8fc7478928f68de12e8b226260ef1f4ce62bcc29b008572e52f4f212959"
+        },
+        {
+          "path": "models/AlphaFold/params/params_model_2_multimer_v3.npz",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 373043148,
+          "sha256": "51362b0844382ae0f5720c59b81dd13a43eea40fbf9995dd2573bdab88865378"
+        },
+        {
+          "path": "models/AlphaFold/params/params_model_3_multimer_v3.npz",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 373043148,
+          "sha256": "46d9bcad288edc7ad5a6362ee8e5f84307a69712e00e6c36b1ef9daf96ebc9ce"
+        },
+        {
+          "path": "models/AlphaFold/params/params_model_4_multimer_v3.npz",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 373043148,
+          "sha256": "59bdabd2d69c07fe26b37882d544acbd1b9f89f196828f4220da49e0610b572c"
+        },
+        {
+          "path": "models/AlphaFold/params/params_model_5_multimer_v3.npz",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 373043148,
+          "sha256": "917742be5a105d6b80f13f1f13f20459f27ec3fdcd34ea088b359f4502d6177f"
+        }
+      ],
+      "notes": [
+        "固定提交源码、参数LICENSE及5个Multimer v3参数齐备。",
+        "5个NPZ由NumPy成功打开，每个含330个数组；这不等于模型加载或推理。",
+        "结构wheelhouse依赖元数据完整，但WSL/GPU/JAX组合未运行验证。",
+        "选定路线不要求完整本地MSA数据库。"
+      ]
+    },
+    {
+      "name": "PepPrCLIP optional backend",
+      "files_ready": false,
+      "inference_verified": false,
+      "required_assets": [
+        {
+          "path": "sources/PepPrCLIP-b64e14ec80be.zip",
+          "exists": true,
+          "audit_status": "verified",
+          "size_bytes": 6741806,
+          "sha256": "be67aa6a24a8f51e53d2baae0697e5574917133cc87da45f27f80b25b57ddf37"
+        },
+        {
+          "path": null,
+          "exists": false,
+          "audit_status": "requires_user_authorization",
+          "size_bytes": null,
+          "sha256": null
+        }
+      ],
+      "notes": [
+        "仅源码齐备；官方权重需人工授权。",
+        "PepPrCLIP Hugging Face权重尚未获批，不绕过授权。"
+      ]
+    }
+  ],
+  "environment_static_audits": {
+    "generation": {
+      "status": "metadata_complete",
+      "selected_package_count": 111,
+      "missing_count": 0,
+      "conflict_count": 0,
+      "evidence_path": "manifests/wheelhouse_generation_audit.json"
+    },
+    "structure": {
+      "status": "metadata_complete",
+      "selected_package_count": 63,
+      "missing_count": 0,
+      "conflict_count": 0,
+      "evidence_path": "manifests/wheelhouse_structure_audit.json"
+    }
+  },
+  "formal_research_inputs": {
+    "files_ready": false,
+    "status": "not_approved_for_formal_research",
+    "path": "references/target_reference_unconfirmed",
+    "reason": "物种、构建体、链与设计区域尚未获研究团队确认。"
+  },
+  "source_revisions": [
+    {
+      "name": "AlphaFold",
+      "revision": "c77e5d2a8961d1a353632c462914ff0a32a950f6",
+      "archive": "sources/AlphaFold-c77e5d2a8961.zip",
+      "archive_verified": true
+    },
+    {
+      "name": "ColabFold",
+      "revision": "efbf31c37cedb38cd09c69c1b991910a9866480e",
+      "archive": "sources/ColabFold-efbf31c37ced.zip",
+      "archive_verified": true
+    },
+    {
+      "name": "LocalColabFold",
+      "revision": "e2e8c4a834a3d50ebaede3bb42786707fdc8f6ec",
+      "archive": "sources/LocalColabFold-e2e8c4a834a3.zip",
+      "archive_verified": true
+    },
+    {
+      "name": "PepMLM",
+      "revision": "3169c4920f8c383948e0a5d3a7c8f87e5e7d2436",
+      "archive": "sources/PepMLM-3169c4920f8c.zip",
+      "archive_verified": true
+    },
+    {
+      "name": "PepPrCLIP",
+      "revision": "b64e14ec80be9d153f48303f9c4ccdf980277567",
+      "archive": "sources/PepPrCLIP-b64e14ec80be.zip",
+      "archive_verified": true
+    },
+    {
+      "name": "PepTune",
+      "revision": "ce4daf00ade848cca7007b04b70ae9fe54ed2268",
+      "archive": "sources/PepTune-ce4daf00ade8.zip",
+      "archive_verified": true
+    }
+  ],
+  "license_scan": {
+    "license_files_found": {
+      "AlphaFold": [
+        "sources/unpacked/AlphaFold/LICENSE"
+      ],
+      "ColabFold": [
+        "sources/unpacked/ColabFold/LICENSE"
+      ],
+      "LocalColabFold": [
+        "sources/unpacked/LocalColabFold/LICENSE"
+      ],
+      "PepTune": [
+        "sources/unpacked/PepTune/LICENSE.md"
+      ]
+    },
+    "license_file_not_found": [
+      "PepMLM",
+      "PepPrCLIP"
+    ],
+    "note": "只记录展开目录中许可文件是否存在，不替代许可条款审查。"
+  },
+  "tool_runs": [
+    {
+      "command": "python tools/build_asset_inventory.py --verify",
+      "exit_code": 0,
+      "summary": "250 checked; bad=0"
+    },
+    {
+      "command": "python tools/audit_wheelhouse.py generation",
+      "exit_code": 0,
+      "summary": "metadata_complete; missing=0; conflicts=0"
+    },
+    {
+      "command": "python tools/audit_wheelhouse.py structure",
+      "exit_code": 0,
+      "summary": "metadata_complete; missing=0; conflicts=0"
+    },
+    {
+      "command": "numpy.load(..., allow_pickle=False) over five AlphaFold Multimer v3 NPZ files",
+      "exit_code": 0,
+      "summary": "all readable; 330 arrays each"
+    }
+  ]
+}

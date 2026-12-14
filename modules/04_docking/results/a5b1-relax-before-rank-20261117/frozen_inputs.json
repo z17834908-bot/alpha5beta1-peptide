@@ -1,0 +1,40 @@
+{
+  "protocol_sha256": "98e3517b8cdd2fd7d53ffefcddfaf8cc00e03eedf540b6a3d2e8d3daa8f27ea4",
+  "source_sha256": {
+    "/mnt/e/生物信息学/Script/config/a5b1_relax_before_rank_protocol_20261117.json": "98e3517b8cdd2fd7d53ffefcddfaf8cc00e03eedf540b6a3d2e8d3daa8f27ea4",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_anchor_placement.py": "60e28171487995782c7bd83c52ef28c4cfc1cdd8075981d262742c94fc6826d5",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_metal_geometry_control.py": "a70c01578f196709ace70b7be4a160537981825ac50b061767779eba1fefddd2",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_reference_ranking_check.py": "51e69d61cfa2d5f5f01dc97e3e1df5dc594cf15587814eb7610614aceffc2cfa",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_relax_before_rank.py": "d3e90af46a1b74fcc9c3f36cc9693e0f952cf153ae6a5fc493a3fa008e03e340",
+    "/mnt/e/生物信息学/Script/scripts/a5b1_unknown_start_reference.py": "361ad8fa922ccf2f1ea49faf13eb2c239d37bf8d2adeff23ecb687d2be39eece",
+    "/mnt/e/生物信息学/Script/scripts/audit_a5b1_conformer_selection.py": "11b7c945798eec77de274a8e7a1041f549645efc35f08dd516d5d86cc2cee165",
+    "/mnt/e/生物信息学/Script/scripts/audit_a5b1_haddock_native.py": "63bafe52757ced0dfe5871b9f6927fa96dd315e07853abb1a0ba297f04cccaf2",
+    "/mnt/e/生物信息学/Script/scripts/audit_a5b1_restraint_metal.py": "1388fafa39df47a41fa77d062aa4ec171d22478b517d4c31ede0a109ce246477",
+    "/mnt/e/生物信息学/Script/scripts/evaluate_a5b1_haddock_native.py": "ad4b75c3733531a723b0a3b4466ae8e3cba9e46c758b5a8272ab1a67c69e080c",
+    "/mnt/e/生物信息学/Script/scripts/manage_a5b1_diverse_control.py": "154e6ddb82ff2ad8ba002da70e8806febe279fdb2fec6fac4ed0a49a60c2b8c9",
+    "/mnt/e/生物信息学/Script/scripts/prepare_a5b1_rebuilt_rules.py": "b18cb080c883dad05256bdc7f5be023ef81e5bbdabfd15393f02b731a982e800",
+    "/mnt/e/生物信息学/Script/scripts/run_a5b1_haddock_native.py": "c6dc9e00c8b74e94e3bb8015cc4dbcc56a1c16a468fe7a74b19c7d22325b92c0",
+    "/mnt/e/生物信息学/Script/scripts/run_a5b1_native_start_diagnostic.py": "bc2002d57068ebda7d9661890468b0e24e1ec069500aad8723d8f7f9288fdf5b",
+    "/mnt/e/生物信息学/Script/scripts/summarize_a5b1_flexible_reference.py": "73332de4d748f0c78ccda531dc1fa183bc2fe9be50e6cf710f113acc49c00d23",
+    "/mnt/e/生物信息学/Script/scripts/summarize_a5b1_rebuilt_reference.py": "457ad22655280bf1d8818539f1de4d7ea8abb360ebec64d24445b9dabf97cdba"
+  },
+  "common": {
+    "geometry_OD1.tbl": "cdbe686d17f8e60c40d6f9464a1846fc130c7dbb0ec8ee8f4c9d55e0cec04ec9",
+    "geometry_OD2.tbl": "6545f82139ccdcc0192fccaf942cf07d322b6f8dd3b8b960d504aa5d9a72ccff",
+    "source_zero_MD.inp": "465617fb8519b911e8bab9a84c7501eb7923edf0248e7d551653f3efc8734f46",
+    "0_topoaa/peptide_ensemble_1_haddock.psf": "ca927ec1f650bca9ff52aefac8587901dde0ee641a5dbc25ae3da5cd5aed127e",
+    "0_topoaa/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+    "data/3_flexref/receptor_internal.tbl": "8ae42748c24c7a31e5b84faab184dae63642df35edec9490a8199032093d9f2c",
+    "data/3_flexref/site_prior.tbl": "a8a5a62fbf1d9403be17c7dd857ab4f66f956e02fb7c69efa939f25615467c0e"
+  },
+  "record_sha256": {
+    "poses.json": "2bf6c95d396fbdca9801fc1f77d92addb439f5079fcbc6fee226f5ad96f3cd61",
+    "preparation.json": "f1343622c09708ab1c67767a7f497f07bd6fa565ddd9dcc84de0168103e2947d",
+    "inputs/input_manifest.json": "e0dcbb5df8771b89a4424f736bbf90442ceaba50ac5ba7b795c923b833683257",
+    "reused_results.json": "693ca9f8c7194151b035a2e2d36d5bbd6b4dfe2a6af2bce21f6cf189700229fc",
+    "reuse_manifest.json": "26bd3f2fd4b6a0e8aff035a7e5f3a823bc44a53b653791334133dc945de0efea",
+    "schedule.json": "13fe7f260e6aea912c5d09481750000557362d9f917ed42173f895ba9e083950"
+  },
+  "cns_executable_sha256": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927",
+  "frozen_at_UTC": "2026-11-17T06:37:53.105626+00:00"
+}

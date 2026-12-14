@@ -1,0 +1,19 @@
+﻿计算分支	家族	肽A	肽B	判读范围	来源	实验较强者	方法	7NXD	4WK2	跨受体预测	方向核对
+calibration	uPAR	pair_A	pair_B	已披露校准	10.1074/jbc.M512311200 Fig 1D	pair_B	HADDOCK	pair_A	pair_B	abstain	弃权
+calibration	uPAR	pair_A	pair_B	已披露校准	10.1074/jbc.M512311200 Fig 1D	pair_B	BindCraft固定序列几何	pair_B	pair_A	abstain	弃权
+calibration	Vi	Vi_WT	Vi_H46A	已披露校准	10.1016/j.jbc.2025.110978 Fig 1E	Vi_WT	HADDOCK	Vi_WT	Vi_H46A	abstain	弃权
+calibration	Vi	Vi_WT	Vi_H46A	已披露校准	10.1016/j.jbc.2025.110978 Fig 1E	Vi_WT	BindCraft固定序列几何	abstain	Vi_H46A	abstain	弃权
+calibration	Vi	Vi_WT	Vi_R48A	已披露校准	10.1016/j.jbc.2025.110978 Fig 1E	Vi_WT	HADDOCK	Vi_WT	Vi_R48A	abstain	弃权
+calibration	Vi	Vi_WT	Vi_R48A	已披露校准	10.1016/j.jbc.2025.110978 Fig 1E	Vi_WT	BindCraft固定序列几何	Vi_WT	Vi_R48A	abstain	弃权
+external	AV	X01	X02	游离端代理；次级：竞争者剂量倍数未分别确认	CA3002956A1 Fig 12A	X01	HADDOCK	X01	X01	X01	符合方向
+external	AV	X01	X02	游离端代理；次级：竞争者剂量倍数未分别确认	CA3002956A1 Fig 12A	X01	BindCraft固定序列几何	X02	X02	X02	与方向相反
+external	AV	X01	X03	游离端代理；线性肽间缺可辨实验方向	Mardhian thesis Ch 5 Fig 3D		HADDOCK	X01	X01	X01	缺实验方向
+external	AV	X01	X03	游离端代理；线性肽间缺可辨实验方向	Mardhian thesis Ch 5 Fig 3D		BindCraft固定序列几何	abstain	X03	abstain	缺实验方向
+external	CCN2	L08	L09	游离端代理；同剂量可溶竞争	US20080125352A1 Fig 6C FN	L09	HADDOCK	L08	L08	L08	与方向相反
+external	CCN2	L08	L09	游离端代理；同剂量可溶竞争	US20080125352A1 Fig 6C FN	L09	BindCraft固定序列几何	L09	L08	abstain	弃权
+capped	AV	X01	X02	次级：竞争者剂量倍数未分别确认；X02端基按游离假设	CA3002956A1 Fig 12A	X01	HADDOCK	X01	X01	X01	符合方向
+capped	AV	X01	X02	次级：竞争者剂量倍数未分别确认；X02端基按游离假设	CA3002956A1 Fig 12A	X01	BindCraft固定序列几何	abstain	X02	abstain	弃权
+capped	AV	X01	X03	线性肽间缺可辨实验方向	Mardhian thesis Ch 5 Fig 3D		HADDOCK	X01	X01	X01	缺实验方向
+capped	AV	X01	X03	线性肽间缺可辨实验方向	Mardhian thesis Ch 5 Fig 3D		BindCraft固定序列几何	X01	X01	X01	缺实验方向
+capped	CCN2	L08	L09	同剂量可溶竞争	US20080125352A1 Fig 6C FN	L09	HADDOCK	L08	L08	L08	与方向相反
+capped	CCN2	L08	L09	同剂量可溶竞争	US20080125352A1 Fig 6C FN	L09	BindCraft固定序列几何	L08	L09	abstain	弃权

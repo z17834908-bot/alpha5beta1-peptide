@@ -1,0 +1,336 @@
+{
+  "rows": [
+    {
+      "index": 1,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 3.632397537052768
+    },
+    {
+      "index": 1,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 6.4272153742303395
+    },
+    {
+      "index": 1,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 11.832746766882305
+    },
+    {
+      "index": 1,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 6.266355623619192
+    },
+    {
+      "index": 1,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 10.727144255210616
+    },
+    {
+      "index": 1,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.506228830771434
+    },
+    {
+      "index": 2,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 3.1998941036584228
+    },
+    {
+      "index": 2,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.026840089936945
+    },
+    {
+      "index": 2,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 12.412247757470695
+    },
+    {
+      "index": 2,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.6320473335078765
+    },
+    {
+      "index": 2,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 12.445993604607585
+    },
+    {
+      "index": 2,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.661901765087453
+    },
+    {
+      "index": 3,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 3.3044208898767877
+    },
+    {
+      "index": 3,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 5.401089721916204
+    },
+    {
+      "index": 3,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 9.997928992132087
+    },
+    {
+      "index": 3,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 5.4581499501165744
+    },
+    {
+      "index": 3,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 8.679699584602751
+    },
+    {
+      "index": 3,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.258862182767037
+    },
+    {
+      "index": 4,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 3.89024237352456
+    },
+    {
+      "index": 4,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 3.3398783312701035
+    },
+    {
+      "index": 4,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.705240237261686
+    },
+    {
+      "index": 4,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 5.557609163560845
+    },
+    {
+      "index": 4,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 9.068867499364583
+    },
+    {
+      "index": 4,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.100507376850415
+    },
+    {
+      "index": 5,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 4.59647759037247
+    },
+    {
+      "index": 5,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 5.393865986819449
+    },
+    {
+      "index": 5,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 11.195639629327594
+    },
+    {
+      "index": 5,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.623490029953524
+    },
+    {
+      "index": 5,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 13.066776573548783
+    },
+    {
+      "index": 5,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.642079559726381
+    },
+    {
+      "index": 6,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 2.532732195597361
+    },
+    {
+      "index": 6,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 4.834566809840346
+    },
+    {
+      "index": 6,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 8.848328608372043
+    },
+    {
+      "index": 6,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 4.98056079406641
+    },
+    {
+      "index": 6,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 8.768822818645704
+    },
+    {
+      "index": 6,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.454498348540398
+    },
+    {
+      "index": 7,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 1.7763394760744422
+    },
+    {
+      "index": 7,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.093131253310778
+    },
+    {
+      "index": 7,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 11.240884005713223
+    },
+    {
+      "index": 7,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.573694312192994
+    },
+    {
+      "index": 7,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 11.771541689750299
+    },
+    {
+      "index": 7,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 6.799204942925149
+    },
+    {
+      "index": 8,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 2.8898078005833954
+    },
+    {
+      "index": 8,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.471196571613659
+    },
+    {
+      "index": 8,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 13.258538114275177
+    },
+    {
+      "index": 8,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.959213831333902
+    },
+    {
+      "index": 8,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 13.439929951301778
+    },
+    {
+      "index": 8,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.7089659766674075
+    },
+    {
+      "index": 9,
+      "shape_a": 1,
+      "shape_b": 2,
+      "backbone_fit_RMSD_A": 5.165113671989788
+    },
+    {
+      "index": 9,
+      "shape_a": 1,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 3.42583781446976
+    },
+    {
+      "index": 9,
+      "shape_a": 1,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 8.759854653291375
+    },
+    {
+      "index": 9,
+      "shape_a": 2,
+      "shape_b": 3,
+      "backbone_fit_RMSD_A": 7.218714742659489
+    },
+    {
+      "index": 9,
+      "shape_a": 2,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 12.680160525698195
+    },
+    {
+      "index": 9,
+      "shape_a": 3,
+      "shape_b": 4,
+      "backbone_fit_RMSD_A": 7.310561759527352
+    }
+  ],
+  "stats": {
+    "n": 54,
+    "min": 1.7763394760744422,
+    "median": 7.462847460077029,
+    "max": 13.439929951301778,
+    "q25": 5.395671920593638,
+    "q75": 8.828452160940458
+  }
+}

@@ -1,0 +1,904 @@
+{
+  "statistics": [
+    {
+      "conformer_id": 1,
+      "arm": "sidechain_only",
+      "transforms": 34560,
+      "clear": 479,
+      "exported": 2
+    },
+    {
+      "conformer_id": 2,
+      "arm": "sidechain_only",
+      "transforms": 59328,
+      "clear": 344,
+      "exported": 2
+    },
+    {
+      "conformer_id": 3,
+      "arm": "sidechain_only",
+      "transforms": 34560,
+      "clear": 398,
+      "exported": 2
+    },
+    {
+      "conformer_id": 4,
+      "arm": "sidechain_only",
+      "transforms": 5184,
+      "clear": 494,
+      "exported": 2
+    },
+    {
+      "conformer_id": 5,
+      "arm": "sidechain_only",
+      "transforms": 20160,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 6,
+      "arm": "sidechain_only",
+      "transforms": 28224,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 7,
+      "arm": "sidechain_only",
+      "transforms": 30528,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 8,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 9,
+      "arm": "sidechain_only",
+      "transforms": 62784,
+      "clear": 6,
+      "exported": 2
+    },
+    {
+      "conformer_id": 10,
+      "arm": "sidechain_only",
+      "transforms": 32256,
+      "clear": 98,
+      "exported": 2
+    },
+    {
+      "conformer_id": 11,
+      "arm": "sidechain_only",
+      "transforms": 65088,
+      "clear": 51,
+      "exported": 2
+    },
+    {
+      "conformer_id": 12,
+      "arm": "sidechain_only",
+      "transforms": 64512,
+      "clear": 56,
+      "exported": 2
+    },
+    {
+      "conformer_id": 13,
+      "arm": "sidechain_only",
+      "transforms": 24768,
+      "clear": 549,
+      "exported": 2
+    },
+    {
+      "conformer_id": 14,
+      "arm": "sidechain_only",
+      "transforms": 32832,
+      "clear": 1027,
+      "exported": 2
+    },
+    {
+      "conformer_id": 15,
+      "arm": "sidechain_only",
+      "transforms": 54144,
+      "clear": 376,
+      "exported": 2
+    },
+    {
+      "conformer_id": 16,
+      "arm": "sidechain_only",
+      "transforms": 66816,
+      "clear": 101,
+      "exported": 2
+    },
+    {
+      "conformer_id": 17,
+      "arm": "sidechain_only",
+      "transforms": 14976,
+      "clear": 108,
+      "exported": 2
+    },
+    {
+      "conformer_id": 18,
+      "arm": "sidechain_only",
+      "transforms": 576,
+      "clear": 3,
+      "exported": 1
+    },
+    {
+      "conformer_id": 19,
+      "arm": "sidechain_only",
+      "transforms": 25920,
+      "clear": 142,
+      "exported": 2
+    },
+    {
+      "conformer_id": 20,
+      "arm": "sidechain_only",
+      "transforms": 49536,
+      "clear": 27,
+      "exported": 2
+    },
+    {
+      "conformer_id": 21,
+      "arm": "sidechain_only",
+      "transforms": 27072,
+      "clear": 296,
+      "exported": 2
+    },
+    {
+      "conformer_id": 22,
+      "arm": "sidechain_only",
+      "transforms": 62784,
+      "clear": 61,
+      "exported": 2
+    },
+    {
+      "conformer_id": 23,
+      "arm": "sidechain_only",
+      "transforms": 3456,
+      "clear": 87,
+      "exported": 2
+    },
+    {
+      "conformer_id": 24,
+      "arm": "sidechain_only",
+      "transforms": 38016,
+      "clear": 86,
+      "exported": 2
+    },
+    {
+      "conformer_id": 25,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 26,
+      "arm": "sidechain_only",
+      "transforms": 44352,
+      "clear": 235,
+      "exported": 2
+    },
+    {
+      "conformer_id": 27,
+      "arm": "sidechain_only",
+      "transforms": 43200,
+      "clear": 246,
+      "exported": 2
+    },
+    {
+      "conformer_id": 28,
+      "arm": "sidechain_only",
+      "transforms": 37440,
+      "clear": 348,
+      "exported": 2
+    },
+    {
+      "conformer_id": 29,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 30,
+      "arm": "sidechain_only",
+      "transforms": 15552,
+      "clear": 1173,
+      "exported": 2
+    },
+    {
+      "conformer_id": 31,
+      "arm": "sidechain_only",
+      "transforms": 45504,
+      "clear": 946,
+      "exported": 2
+    },
+    {
+      "conformer_id": 32,
+      "arm": "sidechain_only",
+      "transforms": 6336,
+      "clear": 1011,
+      "exported": 2
+    },
+    {
+      "conformer_id": 33,
+      "arm": "sidechain_only",
+      "transforms": 67392,
+      "clear": 169,
+      "exported": 2
+    },
+    {
+      "conformer_id": 34,
+      "arm": "sidechain_only",
+      "transforms": 57024,
+      "clear": 345,
+      "exported": 2
+    },
+    {
+      "conformer_id": 35,
+      "arm": "sidechain_only",
+      "transforms": 38016,
+      "clear": 60,
+      "exported": 2
+    },
+    {
+      "conformer_id": 36,
+      "arm": "sidechain_only",
+      "transforms": 27072,
+      "clear": 121,
+      "exported": 2
+    },
+    {
+      "conformer_id": 37,
+      "arm": "sidechain_only",
+      "transforms": 66240,
+      "clear": 295,
+      "exported": 2
+    },
+    {
+      "conformer_id": 38,
+      "arm": "sidechain_only",
+      "transforms": 63360,
+      "clear": 150,
+      "exported": 2
+    },
+    {
+      "conformer_id": 39,
+      "arm": "sidechain_only",
+      "transforms": 60480,
+      "clear": 222,
+      "exported": 2
+    },
+    {
+      "conformer_id": 40,
+      "arm": "sidechain_only",
+      "transforms": 5760,
+      "clear": 208,
+      "exported": 2
+    },
+    {
+      "conformer_id": 41,
+      "arm": "sidechain_only",
+      "transforms": 14976,
+      "clear": 57,
+      "exported": 2
+    },
+    {
+      "conformer_id": 42,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 43,
+      "arm": "sidechain_only",
+      "transforms": 5184,
+      "clear": 121,
+      "exported": 2
+    },
+    {
+      "conformer_id": 44,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 45,
+      "arm": "sidechain_only",
+      "transforms": 36288,
+      "clear": 3,
+      "exported": 1
+    },
+    {
+      "conformer_id": 46,
+      "arm": "sidechain_only",
+      "transforms": 1728,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 47,
+      "arm": "sidechain_only",
+      "transforms": 68544,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 48,
+      "arm": "sidechain_only",
+      "transforms": 12096,
+      "clear": 1,
+      "exported": 1
+    },
+    {
+      "conformer_id": 49,
+      "arm": "sidechain_only",
+      "transforms": 36864,
+      "clear": 10,
+      "exported": 2
+    },
+    {
+      "conformer_id": 50,
+      "arm": "sidechain_only",
+      "transforms": 63936,
+      "clear": 1,
+      "exported": 1
+    },
+    {
+      "conformer_id": 51,
+      "arm": "sidechain_only",
+      "transforms": 67392,
+      "clear": 20,
+      "exported": 2
+    },
+    {
+      "conformer_id": 52,
+      "arm": "sidechain_only",
+      "transforms": 59328,
+      "clear": 48,
+      "exported": 2
+    },
+    {
+      "conformer_id": 53,
+      "arm": "sidechain_only",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 54,
+      "arm": "sidechain_only",
+      "transforms": 3456,
+      "clear": 2,
+      "exported": 1
+    },
+    {
+      "conformer_id": 55,
+      "arm": "sidechain_only",
+      "transforms": 50688,
+      "clear": 161,
+      "exported": 2
+    },
+    {
+      "conformer_id": 56,
+      "arm": "sidechain_only",
+      "transforms": 21888,
+      "clear": 320,
+      "exported": 2
+    },
+    {
+      "conformer_id": 57,
+      "arm": "sidechain_only",
+      "transforms": 4032,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 58,
+      "arm": "sidechain_only",
+      "transforms": 42048,
+      "clear": 10,
+      "exported": 2
+    },
+    {
+      "conformer_id": 59,
+      "arm": "sidechain_only",
+      "transforms": 49536,
+      "clear": 9,
+      "exported": 2
+    },
+    {
+      "conformer_id": 60,
+      "arm": "sidechain_only",
+      "transforms": 69120,
+      "clear": 1,
+      "exported": 1
+    },
+    {
+      "conformer_id": 61,
+      "arm": "sidechain_only",
+      "transforms": 4608,
+      "clear": 297,
+      "exported": 2
+    },
+    {
+      "conformer_id": 62,
+      "arm": "sidechain_only",
+      "transforms": 17856,
+      "clear": 1470,
+      "exported": 2
+    },
+    {
+      "conformer_id": 63,
+      "arm": "sidechain_only",
+      "transforms": 29952,
+      "clear": 1416,
+      "exported": 2
+    },
+    {
+      "conformer_id": 64,
+      "arm": "sidechain_only",
+      "transforms": 53568,
+      "clear": 1109,
+      "exported": 2
+    },
+    {
+      "conformer_id": 65,
+      "arm": "backbone_and_sidechain",
+      "transforms": 17856,
+      "clear": 232,
+      "exported": 2
+    },
+    {
+      "conformer_id": 66,
+      "arm": "backbone_and_sidechain",
+      "transforms": 34560,
+      "clear": 61,
+      "exported": 2
+    },
+    {
+      "conformer_id": 67,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 68,
+      "arm": "backbone_and_sidechain",
+      "transforms": 56448,
+      "clear": 322,
+      "exported": 2
+    },
+    {
+      "conformer_id": 69,
+      "arm": "backbone_and_sidechain",
+      "transforms": 66240,
+      "clear": 279,
+      "exported": 2
+    },
+    {
+      "conformer_id": 70,
+      "arm": "backbone_and_sidechain",
+      "transforms": 30528,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 71,
+      "arm": "backbone_and_sidechain",
+      "transforms": 54720,
+      "clear": 441,
+      "exported": 2
+    },
+    {
+      "conformer_id": 72,
+      "arm": "backbone_and_sidechain",
+      "transforms": 47808,
+      "clear": 11,
+      "exported": 2
+    },
+    {
+      "conformer_id": 73,
+      "arm": "backbone_and_sidechain",
+      "transforms": 58176,
+      "clear": 90,
+      "exported": 2
+    },
+    {
+      "conformer_id": 74,
+      "arm": "backbone_and_sidechain",
+      "transforms": 1152,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 75,
+      "arm": "backbone_and_sidechain",
+      "transforms": 12096,
+      "clear": 22,
+      "exported": 2
+    },
+    {
+      "conformer_id": 76,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 77,
+      "arm": "backbone_and_sidechain",
+      "transforms": 44352,
+      "clear": 3,
+      "exported": 2
+    },
+    {
+      "conformer_id": 78,
+      "arm": "backbone_and_sidechain",
+      "transforms": 13824,
+      "clear": 1116,
+      "exported": 2
+    },
+    {
+      "conformer_id": 79,
+      "arm": "backbone_and_sidechain",
+      "transforms": 66240,
+      "clear": 496,
+      "exported": 2
+    },
+    {
+      "conformer_id": 80,
+      "arm": "backbone_and_sidechain",
+      "transforms": 62208,
+      "clear": 425,
+      "exported": 2
+    },
+    {
+      "conformer_id": 81,
+      "arm": "backbone_and_sidechain",
+      "transforms": 66240,
+      "clear": 912,
+      "exported": 2
+    },
+    {
+      "conformer_id": 82,
+      "arm": "backbone_and_sidechain",
+      "transforms": 67392,
+      "clear": 545,
+      "exported": 2
+    },
+    {
+      "conformer_id": 83,
+      "arm": "backbone_and_sidechain",
+      "transforms": 49536,
+      "clear": 160,
+      "exported": 2
+    },
+    {
+      "conformer_id": 84,
+      "arm": "backbone_and_sidechain",
+      "transforms": 44352,
+      "clear": 500,
+      "exported": 2
+    },
+    {
+      "conformer_id": 85,
+      "arm": "backbone_and_sidechain",
+      "transforms": 6336,
+      "clear": 134,
+      "exported": 2
+    },
+    {
+      "conformer_id": 86,
+      "arm": "backbone_and_sidechain",
+      "transforms": 34560,
+      "clear": 58,
+      "exported": 2
+    },
+    {
+      "conformer_id": 87,
+      "arm": "backbone_and_sidechain",
+      "transforms": 65088,
+      "clear": 3,
+      "exported": 1
+    },
+    {
+      "conformer_id": 88,
+      "arm": "backbone_and_sidechain",
+      "transforms": 1152,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 89,
+      "arm": "backbone_and_sidechain",
+      "transforms": 29952,
+      "clear": 37,
+      "exported": 2
+    },
+    {
+      "conformer_id": 90,
+      "arm": "backbone_and_sidechain",
+      "transforms": 17280,
+      "clear": 1150,
+      "exported": 2
+    },
+    {
+      "conformer_id": 91,
+      "arm": "backbone_and_sidechain",
+      "transforms": 44928,
+      "clear": 1180,
+      "exported": 2
+    },
+    {
+      "conformer_id": 92,
+      "arm": "backbone_and_sidechain",
+      "transforms": 19584,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 93,
+      "arm": "backbone_and_sidechain",
+      "transforms": 11520,
+      "clear": 338,
+      "exported": 2
+    },
+    {
+      "conformer_id": 94,
+      "arm": "backbone_and_sidechain",
+      "transforms": 67968,
+      "clear": 14,
+      "exported": 2
+    },
+    {
+      "conformer_id": 95,
+      "arm": "backbone_and_sidechain",
+      "transforms": 55872,
+      "clear": 2,
+      "exported": 2
+    },
+    {
+      "conformer_id": 96,
+      "arm": "backbone_and_sidechain",
+      "transforms": 53568,
+      "clear": 124,
+      "exported": 2
+    },
+    {
+      "conformer_id": 97,
+      "arm": "backbone_and_sidechain",
+      "transforms": 62784,
+      "clear": 8,
+      "exported": 2
+    },
+    {
+      "conformer_id": 98,
+      "arm": "backbone_and_sidechain",
+      "transforms": 23040,
+      "clear": 60,
+      "exported": 2
+    },
+    {
+      "conformer_id": 99,
+      "arm": "backbone_and_sidechain",
+      "transforms": 12672,
+      "clear": 626,
+      "exported": 2
+    },
+    {
+      "conformer_id": 100,
+      "arm": "backbone_and_sidechain",
+      "transforms": 26496,
+      "clear": 146,
+      "exported": 2
+    },
+    {
+      "conformer_id": 101,
+      "arm": "backbone_and_sidechain",
+      "transforms": 56448,
+      "clear": 302,
+      "exported": 2
+    },
+    {
+      "conformer_id": 102,
+      "arm": "backbone_and_sidechain",
+      "transforms": 5184,
+      "clear": 196,
+      "exported": 2
+    },
+    {
+      "conformer_id": 103,
+      "arm": "backbone_and_sidechain",
+      "transforms": 40896,
+      "clear": 186,
+      "exported": 2
+    },
+    {
+      "conformer_id": 104,
+      "arm": "backbone_and_sidechain",
+      "transforms": 45504,
+      "clear": 261,
+      "exported": 2
+    },
+    {
+      "conformer_id": 105,
+      "arm": "backbone_and_sidechain",
+      "transforms": 1728,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 106,
+      "arm": "backbone_and_sidechain",
+      "transforms": 32832,
+      "clear": 31,
+      "exported": 2
+    },
+    {
+      "conformer_id": 107,
+      "arm": "backbone_and_sidechain",
+      "transforms": 65664,
+      "clear": 57,
+      "exported": 2
+    },
+    {
+      "conformer_id": 108,
+      "arm": "backbone_and_sidechain",
+      "transforms": 46656,
+      "clear": 7,
+      "exported": 1
+    },
+    {
+      "conformer_id": 109,
+      "arm": "backbone_and_sidechain",
+      "transforms": 8640,
+      "clear": 587,
+      "exported": 2
+    },
+    {
+      "conformer_id": 110,
+      "arm": "backbone_and_sidechain",
+      "transforms": 24192,
+      "clear": 126,
+      "exported": 2
+    },
+    {
+      "conformer_id": 111,
+      "arm": "backbone_and_sidechain",
+      "transforms": 23616,
+      "clear": 1373,
+      "exported": 2
+    },
+    {
+      "conformer_id": 112,
+      "arm": "backbone_and_sidechain",
+      "transforms": 50112,
+      "clear": 12,
+      "exported": 1
+    },
+    {
+      "conformer_id": 113,
+      "arm": "backbone_and_sidechain",
+      "transforms": 57024,
+      "clear": 304,
+      "exported": 2
+    },
+    {
+      "conformer_id": 114,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 115,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 116,
+      "arm": "backbone_and_sidechain",
+      "transforms": 41472,
+      "clear": 264,
+      "exported": 2
+    },
+    {
+      "conformer_id": 117,
+      "arm": "backbone_and_sidechain",
+      "transforms": 21312,
+      "clear": 84,
+      "exported": 2
+    },
+    {
+      "conformer_id": 118,
+      "arm": "backbone_and_sidechain",
+      "transforms": 20736,
+      "clear": 22,
+      "exported": 2
+    },
+    {
+      "conformer_id": 119,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 120,
+      "arm": "backbone_and_sidechain",
+      "transforms": 48960,
+      "clear": 65,
+      "exported": 2
+    },
+    {
+      "conformer_id": 121,
+      "arm": "backbone_and_sidechain",
+      "transforms": 43776,
+      "clear": 43,
+      "exported": 2
+    },
+    {
+      "conformer_id": 122,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 123,
+      "arm": "backbone_and_sidechain",
+      "transforms": 51840,
+      "clear": 54,
+      "exported": 2
+    },
+    {
+      "conformer_id": 124,
+      "arm": "backbone_and_sidechain",
+      "transforms": 0,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer_id": 125,
+      "arm": "backbone_and_sidechain",
+      "transforms": 62208,
+      "clear": 18,
+      "exported": 2
+    },
+    {
+      "conformer_id": 126,
+      "arm": "backbone_and_sidechain",
+      "transforms": 33408,
+      "clear": 99,
+      "exported": 2
+    },
+    {
+      "conformer_id": 127,
+      "arm": "backbone_and_sidechain",
+      "transforms": 65088,
+      "clear": 3,
+      "exported": 2
+    },
+    {
+      "conformer_id": 128,
+      "arm": "backbone_and_sidechain",
+      "transforms": 46656,
+      "clear": 224,
+      "exported": 2
+    }
+  ],
+  "exported": 199,
+  "transforms": 4349376,
+  "shapes_exported": 104,
+  "native_peptide_used": false
+}

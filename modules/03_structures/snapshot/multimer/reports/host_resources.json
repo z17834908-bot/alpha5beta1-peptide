@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-11-12T21:40:11.704771",
+  "os": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26200",
+    "machine": "AMD64",
+    "python_version": "3.9.13"
+  },
+  "cpu": {
+    "physical_cores": 16,
+    "logical_cores": 32,
+    "max_frequency_mhz": 2501.0,
+    "architecture": "AMD64",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "current_frequency_mhz": 2501.0
+  },
+  "memory": {
+    "total_gb": 31.3,
+    "available_gb": 14.21,
+    "used_gb": 17.09,
+    "percent_used": 54.6,
+    "swap_total_gb": 21.39,
+    "swap_available_gb": 16.45
+  },
+  "disk": {
+    "path": "E:\\\u751f\u7269\u4fe1\u606f\u5b66",
+    "total_gb": 244.14,
+    "available_gb": 90.03,
+    "used_gb": 154.11,
+    "percent_used": 63.1
+  },
+  "gpu": {
+    "nvidia_gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "memory_total_mb": 8151.0,
+        "memory_free_mb": 6439.0,
+        "driver_version": "582.05",
+        "compute_capability": "12.0",
+        "type": "NVIDIA",
+        "backend": "CUDA"
+      }
+    ],
+    "amd_gpus": [],
+    "apple_silicon": null,
+    "total_gpus": 1,
+    "available_backends": [
+      "CUDA"
+    ]
+  },
+  "recommendations": {
+    "parallel_processing": {
+      "strategy": "high_parallelism",
+      "suggested_workers": 30,
+      "libraries": [
+        "joblib",
+        "multiprocessing",
+        "dask"
+      ]
+    },
+    "memory_strategy": {
+      "strategy": "moderate_memory",
+      "libraries": [
+        "dask",
+        "zarr"
+      ],
+      "note": "Consider chunking for datasets > 2GB"
+    },
+    "gpu_acceleration": {
+      "available": true,
+      "backends": [
+        "CUDA"
+      ],
+      "suggested_libraries": [
+        "pytorch",
+        "tensorflow",
+        "jax",
+        "cupy",
+        "rapids"
+      ]
+    },
+    "large_data_handling": {
+      "strategy": "moderate_disk",
+      "libraries": [
+        "zarr",
+        "h5py",
+        "parquet"
+      ]
+    }
+  }
+}

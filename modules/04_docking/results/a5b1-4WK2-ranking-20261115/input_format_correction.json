@@ -1,0 +1,13 @@
+{
+  "reason": "CNS line-length truncation before producing a score or output coordinates",
+  "scientific_restraint_changed": false,
+  "whitespace_only_in_active_restraint": true,
+  "parameters_weights_grid_shapes_thresholds_changed": false,
+  "completed_calculations_repeated": 0,
+  "aborted_CNS_inputs": 1,
+  "native_metrics_read": false,
+  "source_code_change": "prepare emits the same regional selection on multiple CNS-compatible lines",
+  "protocol_sha256": "ed30443e8f202bfe3be015ebeb2f6353753cfb4a46e2be862ff9c1945f10bfb7",
+  "before_common_sha256": "9cd5818cb168bfe4736f26179b5a7c55e89e67a52851df8d9246d99c11322633",
+  "after_common_sha256": "a8a5a62fbf1d9403be17c7dd857ab4f66f956e02fb7c69efa939f25615467c0e"
+}

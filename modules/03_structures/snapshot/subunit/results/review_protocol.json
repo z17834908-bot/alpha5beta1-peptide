@@ -1,0 +1,11 @@
+{
+  "thresholds": {
+    "peptide_mean_plddt_min": 70,
+    "contact_peptide_residues_min": 3,
+    "bidirectional_contact_pair_pae_mean_max_A": 10,
+    "severe_overlap_pairs_max": 0
+  },
+  "site_jaccard_review_min": 0.5,
+  "threshold_status": "exploratory management heuristics, no biological validation",
+  "reference_coordinate_sha256": "6ab9462e3d9a601bc803c6da604269863458b599552dcea73184bae8c5cc1123"
+}

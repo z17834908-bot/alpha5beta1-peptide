@@ -1,0 +1,23 @@
+{
+  "project_mode": "research",
+  "input_status": "ready",
+  "target_version": "human-b1_mature-21-798-20261106",
+  "target_sha256": "bc66b09b7fb90d9d89d89fa74dcbbde0f21440e0d0d28435554c122c52e1bbdf",
+  "length_aa": 15,
+  "count": 10,
+  "top_k": 3,
+  "seed": 12000,
+  "round_id": "round_001_pilot",
+  "source_revision": "3169c4920f8c",
+  "file_hashes": {
+    "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+    "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+    "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+    "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+    "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+    "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+  },
+  "device": "cuda",
+  "torch_version": "2.7.1+cu128",
+  "signature": "9c08938cb28e89512c4373ca420c1dba1a6440d7e9ac097a7ee7466a3611860a"
+}

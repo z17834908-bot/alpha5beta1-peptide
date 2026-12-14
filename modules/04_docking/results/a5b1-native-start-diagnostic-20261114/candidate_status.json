@@ -1,0 +1,158 @@
+{
+  "source": "/mnt/e/生物信息学/peptide_runs/a5b1-calibration-20261114/candidate_evidence_update.csv",
+  "source_sha256": "726a9e50d229b1f7d99bfcb34abe7e1a83dceb4ba5122203c6d61ce16c531102",
+  "candidate_count": 9,
+  "candidates": [
+    {
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "sequence": "RCRRDLKRGLQAACT",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "sequence": "RCRDDLSAGLQAGCD",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+      "sequence": "GRRVSKLRERLAGDK",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "4",
+      "full_distinct_seeds": "2",
+      "full_models_tested": "model_1",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "sequence": "ARRPSKLLEGLACKK",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+      "sequence": "AQHGLYSALLLAGCD",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "sequence": "DDRKDYSAGLYAACK",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+      "sequence": "GGRPGYRARGHHGPC",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+      "sequence": "AGVGVYKRARHACAT",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    },
+    {
+      "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+      "sequence": "AVTPEYKRRRQAHAC",
+      "stage3_local_pose_status": "uncertain_local_pose_hold",
+      "full_completed_runs_total": "0",
+      "full_distinct_seeds": "0",
+      "full_models_tested": "not_run",
+      "current_decision": "retain_pose_uncertain_no_validated_recommendation",
+      "binding_or_activation_validated": "False",
+      "new_candidate_docking_runs_this_round": 0,
+      "native_benchmark_does_not_validate_this_candidate": true
+    }
+  ],
+  "flexible_reference_round": {
+    "new_candidate_runs": 0,
+    "candidate_rank_updated": false,
+    "known_reference_flexref_models": 8,
+    "known_reference_structural_passes": 0,
+    "known_reference_joint_passes": 0
+  },
+  "restraint_metal_audit": {
+    "new_candidate_runs": 0,
+    "candidate_rank_updated": false,
+    "calibration_passed": false
+  },
+  "rebuilt_reference_round": {
+    "profile": "rgd_mechanism_v1",
+    "new_rigidbody_reference_poses": 64,
+    "new_flexible_reference_poses": 4,
+    "reference_structural_passes": 0,
+    "reference_Asp_Mg_contact_count": 4,
+    "new_candidate_runs": 0,
+    "candidate_rank_updated": false,
+    "calibration_passed": false,
+    "candidate_count_retained": 9
+  },
+  "conformer_selection_control": {
+    "new_rigidbody_models": 0,
+    "new_flexible_models": 3,
+    "reused_flexible_models": 1,
+    "new_candidate_runs": 0,
+    "candidate_count_retained": 9,
+    "candidate_rank_updated": false,
+    "structural_pass_count": 0,
+    "Asp_contact_count": 4,
+    "joint_pass_count": 0,
+    "calibration_passed": false
+  },
+  "native_start_retention_diagnostics": {
+    "new_full_annealing_diagnostics": 1,
+    "new_local_minimum_controls": 1,
+    "new_MD_steps": 12000,
+    "new_candidate_runs": 0,
+    "joint_pass_count": 0,
+    "candidate_rank_updated": false
+  }
+}

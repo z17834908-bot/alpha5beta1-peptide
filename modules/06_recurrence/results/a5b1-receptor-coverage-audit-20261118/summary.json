@@ -1,0 +1,432 @@
+{
+  "candidates": [
+    {
+      "index": 1,
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "sequence": "RCRRDLKRGLQAACT",
+      "arm": "a5_ecto",
+      "role": "a5",
+      "target_start": 42,
+      "target_end": 995,
+      "target_length": 954,
+      "current_head_covered": 448,
+      "current_head_missing": "104-106,126,494-995",
+      "contact_site_Jaccard": 0.13636363636363635,
+      "contact_pair_Jaccard": 0.0,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "59,62,82,141,144-145,158-159,169,206,209-211,223-231,269,271-276,295,325,328,455",
+          "count": 33,
+          "head_covered": 33,
+          "within_original_design": 33,
+          "peptide_plddt": 30.948666666666664
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "139-141,157-161,169-174,204,206,229",
+          "count": 17,
+          "head_covered": 17,
+          "within_original_design": 17,
+          "peptide_plddt": 18.68666666666667
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 905,
+        "7NWL": 603,
+        "9P6S": 601
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 2,
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "sequence": "RCRDDLSAGLQAGCD",
+      "arm": "a5_ecto",
+      "role": "a5",
+      "target_start": 42,
+      "target_end": 995,
+      "target_length": 954,
+      "current_head_covered": 448,
+      "current_head_missing": "104-106,126,494-995",
+      "contact_site_Jaccard": 0.0,
+      "contact_pair_Jaccard": 0.0,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "62,141,158-159,170-172,206,209-210,224-225,227-228,269,271,274,295,328,391,455,458,479",
+          "count": 23,
+          "head_covered": 23,
+          "within_original_design": 23,
+          "peptide_plddt": 31.2
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "",
+          "count": 0,
+          "head_covered": 0,
+          "within_original_design": 0,
+          "peptide_plddt": 18.127333333333336
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 905,
+        "7NWL": 603,
+        "9P6S": 601
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 3,
+      "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+      "sequence": "GRRVSKLRERLAGDK",
+      "arm": "a5_head",
+      "role": "a5",
+      "target_start": 42,
+      "target_end": 664,
+      "target_length": 623,
+      "current_head_covered": 448,
+      "current_head_missing": "104-106,126,494-664",
+      "contact_site_Jaccard": 0.044444444444444446,
+      "contact_pair_Jaccard": 0.0,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "119-122,131-137,160-167,169-171,188,190-200,202,204,247-254",
+          "count": 44,
+          "head_covered": 44,
+          "within_original_design": 44,
+          "peptide_plddt": 21.58466666666667
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "167-169",
+          "count": 3,
+          "head_covered": 3,
+          "within_original_design": 3,
+          "peptide_plddt": 18.577333333333332
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 623,
+        "7NWL": 603,
+        "9P6S": 601
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 4,
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "sequence": "ARRPSKLLEGLACKK",
+      "arm": "a5_head",
+      "role": "a5",
+      "target_start": 42,
+      "target_end": 664,
+      "target_length": 623,
+      "current_head_covered": 448,
+      "current_head_missing": "104-106,126,494-664",
+      "contact_site_Jaccard": 0.02631578947368421,
+      "contact_pair_Jaccard": 0.013513513513513514,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "62,136,138-141,144,158-159,161,169-172,206,209,224-230,269-272,274,325,328,349,391,394,415-416,455,458,479",
+          "count": 38,
+          "head_covered": 38,
+          "within_original_design": 38,
+          "peptide_plddt": 41.62933333333334
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "159",
+          "count": 1,
+          "head_covered": 1,
+          "within_original_design": 1,
+          "peptide_plddt": 18.548666666666673
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 623,
+        "7NWL": 603,
+        "9P6S": 601
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 5,
+      "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+      "sequence": "AQHGLYSALLLAGCD",
+      "arm": "a5_nonhead_ecto",
+      "role": "a5",
+      "target_start": 665,
+      "target_end": 995,
+      "target_length": 331,
+      "current_head_covered": 0,
+      "current_head_missing": "665-995",
+      "contact_site_Jaccard": 0.0,
+      "contact_pair_Jaccard": 0.0,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "59,62,141,144-145,158-159,170-172,206,208-210,224-227,271,274,325,328,391,394,416,455,458,479",
+          "count": 28,
+          "head_covered": 28,
+          "within_original_design": 0,
+          "peptide_plddt": 34.81866666666667
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "",
+          "count": 0,
+          "head_covered": 0,
+          "within_original_design": 0,
+          "peptide_plddt": 17.553999999999995
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 282,
+        "7NWL": 0,
+        "9P6S": 0
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 6,
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "sequence": "DDRKDYSAGLYAACK",
+      "arm": "a5_nonhead_ecto",
+      "role": "a5",
+      "target_start": 665,
+      "target_end": 995,
+      "target_length": 331,
+      "current_head_covered": 0,
+      "current_head_missing": "665-995",
+      "contact_site_Jaccard": 0.21212121212121213,
+      "contact_pair_Jaccard": 0.0847457627118644,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "59,62,82,141,144-145,158,169,172,206,209,224-230,268-269,271,274,325,328,349,391,415-416,455,458,479",
+          "count": 31,
+          "head_covered": 31,
+          "within_original_design": 0,
+          "peptide_plddt": 43.54333333333334
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            42,
+            995
+          ],
+          "ranges": "59,62,82,141,391,416,455,978,980",
+          "count": 9,
+          "head_covered": 7,
+          "within_original_design": 2,
+          "peptide_plddt": 19.71933333333333
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 282,
+        "7NWL": 0,
+        "9P6S": 0
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 7,
+      "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+      "sequence": "GGRPGYRARGHHGPC",
+      "arm": "b1_ecto",
+      "role": "b1",
+      "target_start": 21,
+      "target_end": 728,
+      "target_length": 708,
+      "current_head_covered": 427,
+      "current_head_missing": "21-24,55-60,98-104,465-728",
+      "contact_site_Jaccard": 0.7446808510638298,
+      "contact_pair_Jaccard": 0.5882352941176471,
+      "historical_sites": [
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "150,152-158,189,195-197,202,205-208,211,242-249,278-281,283,338-342,360-364",
+          "count": 41,
+          "head_covered": 41,
+          "within_original_design": 41,
+          "peptide_plddt": 23.868666666666666
+        },
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "150,152-158,189,195,197,202,206-211,241,243-249,278-281,283,289,337-341,359-360,362-363",
+          "count": 41,
+          "head_covered": 41,
+          "within_original_design": 41,
+          "peptide_plddt": 23.066666666666666
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 690,
+        "7NWL": 441,
+        "9P6S": 440
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 8,
+      "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+      "sequence": "AGVGVYKRARHACAT",
+      "arm": "b1_nonhead_ecto",
+      "role": "b1",
+      "target_start": 466,
+      "target_end": 728,
+      "target_length": 263,
+      "current_head_covered": 0,
+      "current_head_missing": "466-728",
+      "contact_site_Jaccard": 0.6341463414634146,
+      "contact_pair_Jaccard": 0.3577981651376147,
+      "historical_sites": [
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "150-158,188,196,202,206-208,214,216,242-249,278-280,338-341",
+          "count": 32,
+          "head_covered": 32,
+          "within_original_design": 0,
+          "peptide_plddt": 23.423333333333336
+        },
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "152-158,189,194-197,202,206-208,243-249,278-281,283,338-343,362",
+          "count": 35,
+          "head_covered": 35,
+          "within_original_design": 0,
+          "peptide_plddt": 22.19666666666667
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 247,
+        "7NWL": 0,
+        "9P6S": 0
+      },
+      "no_new_binding_rank": true
+    },
+    {
+      "index": 9,
+      "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+      "sequence": "AVTPEYKRRRQAHAC",
+      "arm": "b1_nonhead_ecto",
+      "role": "b1",
+      "target_start": 466,
+      "target_end": 728,
+      "target_length": 263,
+      "current_head_covered": 0,
+      "current_head_missing": "466-728",
+      "contact_site_Jaccard": 0.6136363636363636,
+      "contact_pair_Jaccard": 0.4205607476635514,
+      "historical_sites": [
+        {
+          "seed": 20261113,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "150-158,188,194-197,202,206-211,213,216,241-249,278-280,289,338,340-341",
+          "count": 39,
+          "head_covered": 39,
+          "within_original_design": 0,
+          "peptide_plddt": 25.633333333333336
+        },
+        {
+          "seed": 20261112,
+          "actual_receptor_range": [
+            21,
+            728
+          ],
+          "ranges": "151-156,196-197,202,205-209,216,241-247,249,279-280,338-341,360-362",
+          "count": 32,
+          "head_covered": 32,
+          "within_original_design": 0,
+          "peptide_plddt": 23.246
+        }
+      ],
+      "experimental_target_coverage": {
+        "7NXD": 247,
+        "7NWL": 0,
+        "9P6S": 0
+      },
+      "no_new_binding_rank": true
+    }
+  ],
+  "new_docking_runs": 0,
+  "new_MD_runs": 0,
+  "new_predictions": 0,
+  "method_validated": false,
+  "total_candidates": 9,
+  "historical_structures": 18,
+  "zero_original_target_coverage": [
+    5,
+    6,
+    8,
+    9
+  ],
+  "experimental_panel_nonexhaustive": true,
+  "conditional_contexts_only": true
+}

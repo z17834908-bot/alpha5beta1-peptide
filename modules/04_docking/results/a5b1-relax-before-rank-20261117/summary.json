@@ -1,0 +1,577 @@
+{
+  "reference": "4WK2 / full GRGDSP / original RGD-core gates",
+  "development_repair_after_native_diagnosis": true,
+  "independent_validation_passed": false,
+  "reused_initial_starts": 199,
+  "initial_joint_pass_count": 14,
+  "new_local_minima": 374,
+  "reused_local_minima": 24,
+  "total_local_outputs": 398,
+  "new_scores": 0,
+  "new_MD_steps": 0,
+  "score_top1": {
+    "file": "repair_125_1.pdb",
+    "branch": "OD1",
+    "score": -92.2403,
+    "soft_geometry_violations": [
+      {
+        "left": [
+          "A",
+          3006,
+          "MG+2"
+        ],
+        "right": [
+          "B",
+          4,
+          "OD1"
+        ],
+        "distance_A": 1.7349097728729248,
+        "lower_A": 1.8,
+        "upper_A": 2.4,
+        "violation_A": 0.06509022712707524
+      },
+      {
+        "left": [
+          "A",
+          3006,
+          "MG+2"
+        ],
+        "right": [
+          "B",
+          4,
+          "OD2"
+        ],
+        "distance_A": 2.992732048034668,
+        "lower_A": 3.0,
+        "upper_A": 1000.0,
+        "violation_A": 0.007267951965332031
+      }
+    ],
+    "core_RMSD_A": 2.264075044055229,
+    "contacts_recovered": 21,
+    "contacts_total": 22,
+    "contact_recall": 0.9545454545454546,
+    "severe_overlap_count": 0,
+    "Asp_Mg_A": 1.7349097728729248,
+    "local_receptor_CA_RMSD_A": 0.0005009644486837761,
+    "metal_max_shift_A": 0.000566042225635196,
+    "context_passed": true,
+    "chemistry_passed": true,
+    "structural_passed": true,
+    "joint_passed": true
+  },
+  "score_top1_joint_passed": true,
+  "selected_top12": [
+    {
+      "file": "repair_125_1.pdb",
+      "branch": "OD1",
+      "score": -92.2403,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7349097728729248,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06509022712707524
+        },
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 2.992732048034668,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.007267951965332031
+        }
+      ],
+      "core_RMSD_A": 2.264075044055229,
+      "contacts_recovered": 21,
+      "contacts_total": 22,
+      "contact_recall": 0.9545454545454546,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7349097728729248,
+      "local_receptor_CA_RMSD_A": 0.0005009644486837761,
+      "metal_max_shift_A": 0.000566042225635196,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": true,
+      "joint_passed": true
+    },
+    {
+      "file": "repair_095_1.pdb",
+      "branch": "OD1",
+      "score": -89.0816,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.72894287109375,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.07105712890625004
+        }
+      ],
+      "core_RMSD_A": 3.8465409428331454,
+      "contacts_recovered": 11,
+      "contacts_total": 22,
+      "contact_recall": 0.5,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.72894287109375,
+      "local_receptor_CA_RMSD_A": 0.0004790448975249188,
+      "metal_max_shift_A": 0.0008211145314635451,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_036_1.pdb",
+      "branch": "OD2",
+      "score": -88.9298,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 2.9948971271514893,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.005102872848510742
+        },
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 1.733801245689392,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06619875431060795
+        }
+      ],
+      "core_RMSD_A": 2.3167217499213706,
+      "contacts_recovered": 15,
+      "contacts_total": 22,
+      "contact_recall": 0.6818181818181818,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.733801245689392,
+      "local_receptor_CA_RMSD_A": 0.000488324750625144,
+      "metal_max_shift_A": 0.0007520450368172499,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": true,
+      "joint_passed": true
+    },
+    {
+      "file": "repair_107_1.pdb",
+      "branch": "OD1",
+      "score": -88.2457,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7289481163024902,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.07105188369750981
+        }
+      ],
+      "core_RMSD_A": 2.6188655612446587,
+      "contacts_recovered": 18,
+      "contacts_total": 22,
+      "contact_recall": 0.8181818181818182,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7289481163024902,
+      "local_receptor_CA_RMSD_A": 0.0004795154106107413,
+      "metal_max_shift_A": 0.0006666886486916315,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_072_2.pdb",
+      "branch": "OD1",
+      "score": -87.7693,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.73179292678833,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06820707321166997
+        }
+      ],
+      "core_RMSD_A": 2.020618850770151,
+      "contacts_recovered": 21,
+      "contacts_total": 22,
+      "contact_recall": 0.9545454545454546,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.73179292678833,
+      "local_receptor_CA_RMSD_A": 0.0004923720112931548,
+      "metal_max_shift_A": 0.0006209316202673475,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": true,
+      "joint_passed": true
+    },
+    {
+      "file": "repair_128_2.pdb",
+      "branch": "OD1",
+      "score": -87.3429,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7417153120040894,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.05828468799591069
+        },
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 2.9941744804382324,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.005825519561767578
+        }
+      ],
+      "core_RMSD_A": 3.4755450327444173,
+      "contacts_recovered": 11,
+      "contacts_total": 22,
+      "contact_recall": 0.5,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7417153120040894,
+      "local_receptor_CA_RMSD_A": 0.0005101739336083436,
+      "metal_max_shift_A": 0.0007619696608722172,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_128_1.pdb",
+      "branch": "OD1",
+      "score": -86.9913,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7415297031402588,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.058470296859741255
+        },
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 2.9945387840270996,
+          "lower_A": 3.0,
+          "upper_A": 1000.0,
+          "violation_A": 0.005461215972900391
+        }
+      ],
+      "core_RMSD_A": 3.231787234136511,
+      "contacts_recovered": 12,
+      "contacts_total": 22,
+      "contact_recall": 0.5454545454545454,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7415297031402588,
+      "local_receptor_CA_RMSD_A": 0.000487822577890805,
+      "metal_max_shift_A": 0.0009482934307522372,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_028_1.pdb",
+      "branch": "OD2",
+      "score": -85.3411,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 1.7297263145446777,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.07027368545532231
+        }
+      ],
+      "core_RMSD_A": 3.4177162140216466,
+      "contacts_recovered": 10,
+      "contacts_total": 22,
+      "contact_recall": 0.45454545454545453,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7297263145446777,
+      "local_receptor_CA_RMSD_A": 0.0004943620971948155,
+      "metal_max_shift_A": 0.0006896982028566052,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_012_2.pdb",
+      "branch": "OD1",
+      "score": -85.3042,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7258453369140625,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.07415466308593754
+        }
+      ],
+      "core_RMSD_A": 2.720631064199061,
+      "contacts_recovered": 15,
+      "contacts_total": 22,
+      "contact_recall": 0.6818181818181818,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7258453369140625,
+      "local_receptor_CA_RMSD_A": 0.0004986864657623856,
+      "metal_max_shift_A": 0.0007191290587282733,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_011_1.pdb",
+      "branch": "OD1",
+      "score": -84.5605,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7350014448165894,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06499855518341069
+        }
+      ],
+      "core_RMSD_A": 2.6554844167166727,
+      "contacts_recovered": 19,
+      "contacts_total": 22,
+      "contact_recall": 0.8636363636363636,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7350014448165894,
+      "local_receptor_CA_RMSD_A": 0.000488821958480965,
+      "metal_max_shift_A": 0.0008451408713938547,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_026_2.pdb",
+      "branch": "OD2",
+      "score": -84.4451,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 1.7269299030303955,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.07307009696960454
+        }
+      ],
+      "core_RMSD_A": 3.3868595185731074,
+      "contacts_recovered": 11,
+      "contacts_total": 22,
+      "contact_recall": 0.5,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7269299030303955,
+      "local_receptor_CA_RMSD_A": 0.0005197830081930121,
+      "metal_max_shift_A": 0.0008697075818620812,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    {
+      "file": "repair_068_1.pdb",
+      "branch": "OD1",
+      "score": -83.929,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD1"
+          ],
+          "distance_A": 1.7316107749938965,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06838922500610356
+        }
+      ],
+      "core_RMSD_A": 2.564375672753057,
+      "contacts_recovered": 16,
+      "contacts_total": 22,
+      "contact_recall": 0.7272727272727273,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7316107749938965,
+      "local_receptor_CA_RMSD_A": 0.0004937243980340203,
+      "metal_max_shift_A": 0.0008257287730859736,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    }
+  ],
+  "selected_top12_joint_pass_count": 3,
+  "selected_all_joint_pass_count": 19,
+  "all_local_joint_pass_count": 40,
+  "first_passing_selected_rank": 1,
+  "initially_acceptable_selected_branch_retained": 11,
+  "initially_acceptable_either_branch_retained": 12,
+  "branch_choice_losses": [
+    {
+      "file": "repair_012_1.pdb",
+      "selected_branch": "OD2"
+    },
+    {
+      "file": "repair_125_2.pdb",
+      "selected_branch": "OD2"
+    },
+    {
+      "file": "repair_090_2.pdb",
+      "selected_branch": "OD1"
+    }
+  ],
+  "candidate_runs": 0,
+  "candidate_rank_updated": false,
+  "candidate_ranking_approved": false,
+  "full_method_validated": false,
+  "stop_completed": true,
+  "protocol_sha256": "98e3517b8cdd2fd7d53ffefcddfaf8cc00e03eedf540b6a3d2e8d3daa8f27ea4",
+  "final_ranking_sha256": "ad75de28138db64d0ada21d572a5c73777e126f97fd4fd7d56f6630c9259a289"
+}

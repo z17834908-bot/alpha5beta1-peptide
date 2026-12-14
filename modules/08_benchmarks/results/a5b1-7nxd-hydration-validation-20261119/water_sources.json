@@ -1,0 +1,21 @@
+{
+  "source": "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/4WK2.cif",
+  "sha256": "a9ddac3cccc5805ecd152490154faddd9a984f18d2fdcb90d5e50597b1b3404d",
+  "water_author_ids": [
+    605,
+    606
+  ],
+  "distance_Mg": [
+    2.0750602004362193,
+    2.068357965756718
+  ],
+  "water_to_protein_heavy": [
+    2.6720263111001046,
+    2.638334569658596
+  ],
+  "water_to_water": 2.5636177020681985,
+  "receptor_sha256": "8106d3a2565814c38c26dc0709cdcd64757b2faa9901e2ab103019020a8547aa",
+  "dry_psf_sha256": "a2ce488eb4b174a9afda964554933b00c0bbaa896869fe479794a6421583c510",
+  "wet_psf_sha256": "3c3ef1e2e67fa16f360481c9079fad0f22bdf0095ba02d343454e52896f2acb0",
+  "water_pdb_sha256": "44e20aea7a7836aee77542c8b1517c534e20decc7c8e483b201192c04f609c02"
+}

@@ -1,0 +1,8 @@
+{
+  "authoritative_result_directory": "E:/生物信息学/peptide_runs/a5b1-restraint-metal-audit-20261114-v5",
+  "report": "E:/生物信息学/Script/docs/a5b1_restraint_metal_audit_20261114.md",
+  "this_directory_status": "Initial diagnostic-script failure retained for provenance; not a scientific result.",
+  "v2_v3_v4_status": "Script debugging or intermediate static diagnostics, not independent docking repeats.",
+  "calibration_passed": false,
+  "candidate_rank_updated": false
+}

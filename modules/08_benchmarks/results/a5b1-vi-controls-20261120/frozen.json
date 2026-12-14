@@ -1,0 +1,17 @@
+{
+  "/mnt/e/生物信息学/Script/config/a5b1_vi_challenge_20261120.json": "a288a9aab4be37c00b0b1a3b484e30f93a1d4bb6e7682f16c003c33bb4062d97",
+  "/mnt/e/生物信息学/Script/scripts/challenge_a5b1_vi_controls.py": "c31a80362b6c0acd4992fbae6d1ecd2b061efe29de60bfd8f1c65fd098821dcc",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_candidate_robustness.py": "4b48322f8a8f053fe284a9cf9ae4a76b8b3ada41a6627b52869a92612ed9ce9b",
+  "/mnt/e/生物信息学/Script/scripts/a5b1_candidate_explore.py": "f0d682b5b6f4595f7dfc25cc9789545f12e489ed21712f9684c0e6ec2aad910e",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/protocol.json": "d7c687613d096320ee95d4450ed143e85f3d4c716375bf488ee3a41a1d8ae3df",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/regions.json": "d379df0705abaf23c364b335a3ab8ea199c54b360e6d3df883146f97d0ac989f",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/new_shapes/candidate_01/shape3/staged_relax.inp": "13c3a55bfc11782d94fe2980b971b8fa9fa7257a4a73389334d4c00156cc5283",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/inputs/input_manifest.json": "e0dcbb5df8771b89a4424f736bbf90442ceaba50ac5ba7b795c923b833683257",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/common/receptor_haddock.pdb": "f87c6f5d93511afcfa3670ba8a6dce67c340ae1c355021d3937245562dec5558",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/common/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/common/candidate.inp": "033300dce479d2a380c26b7060636b6378b906b4211f3c00209fd4175635dd82",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/common/candidate.inp": "d2aaa385d3da046bf5f45f9da9b7666dd5220783794a89aae0d96b54c9ac3185",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/common/receptor_haddock.pdb": "f87c6f5d93511afcfa3670ba8a6dce67c340ae1c355021d3937245562dec5558",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/common/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/protocol.json": "a288a9aab4be37c00b0b1a3b484e30f93a1d4bb6e7682f16c003c33bb4062d97"
+}

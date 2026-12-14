@@ -1,0 +1,10 @@
+﻿index,candidate_id,sequence,completed,new_completed,geometry_passed,contact_qualified,protein_qualified,glycan_qualified,primary_median_score,best_score,best_region,best_protein_score,robustness_flag,max_cluster_shape_support
+1,pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c,RCRRDLKRGLQAACT,48,36,48,35,9,30,-17.69135,-21.8678,alpha5_glycan,-21.8678,False,1
+2,pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70,RCRDDLSAGLQAGCD,48,36,48,37,12,34,-18.096,-19.7864,head_interface,-19.7864,False,1
+3,pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883,GRRVSKLRERLAGDK,48,36,48,24,5,19,-11.380785,-15.5854,head_interface,-14.5083,False,1
+4,pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918,ARRPSKLLEGLACKK,48,36,48,35,14,28,-17.79695,-20.615,alpha5_glycan,-20.615,False,1
+5,pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7,AQHGLYSALLLAGCD,48,36,48,38,11,32,-16.2947,-25.0385,alpha5_glycan,-25.0385,False,1
+6,pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c,DDRKDYSAGLYAACK,48,36,48,32,10,27,-16.9317,-22.795,alpha5_glycan,-22.795,False,1
+7,pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22,GGRPGYRARGHHGPC,48,36,48,29,10,21,-21.9366,-27.0068,alpha5_glycan,-27.0068,False,2
+8,pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3,AGVGVYKRARHACAT,48,36,48,35,13,28,-23.5967,-33.9866,head_interface,-33.9866,False,1
+9,pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f,AVTPEYKRRRQAHAC,48,36,48,28,7,24,-14.48765,-14.8856,alpha5_glycan,-14.8856,False,1

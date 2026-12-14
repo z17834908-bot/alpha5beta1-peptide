@@ -1,0 +1,66 @@
+﻿已有身份,候选ID,原序列,来源分支,原分组,Cys数,官方新设计预设提示含C,还原肽理论280nm摩尔消光系数_M-1cm-1,官方序列检查提示弱紫外吸收,单亚基模型肽pLDDT_0至100_逐种子,双亚基模型肽pLDDT_0至100_逐种子,历史同区域跨受体姿态对数,历史跨受体姿态联合达标对数,复核后用途
+,pep_de85680a44b85496e54e7fc13f09ee57ad340c5b56806efcdb0ac5618fb59707,TASEETLALLEAALA,a5_cytotail,胞内递送暂缓,0,否,0,是,,,,,胞内递送暂缓
+,pep_0c279f3f182d48a6854dfd44bcf96cbbc2ae3aa2c5897d33d8c3d280f006caea,ARVSPYGATEYAAAL,a5_cytotail,胞内递送暂缓,0,否,2980,否,,,,,胞内递送暂缓
+,pep_3f9b8afcc5ae18129a019eadbc4f384503353bbd4e0f21bbb853659eff723225,ARTPEYLSELLAAAY,a5_cytotail,胞内递送暂缓,0,否,2980,否,,,,,胞内递送暂缓
+,pep_f4f7540fe0919e2976159cb81d0b392c50ae935f034e2d3268cebdf4469e1d23,SAVEEALLLELELQY,a5_cytotail,胞内递送暂缓,0,否,1490,否,,,,,胞内递送暂缓
+,pep_912a17c1f1b91d684e717e5345aa8832fda71aefacac72e33f32f9c5aee365de,ASVPDYGAEEEYLAY,a5_cytotail,胞内递送暂缓,0,否,4470,否,,,,,胞内递送暂缓
+原 1 号,pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c,RCRRDLKRGLQAACT,a5_ecto,胞外结构审阅池,2,是,0,是,30.948667 / 18.686667,,374,0,优先与同组成打乱肽配对测直接结合
+原 2 号,pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70,RCRDDLSAGLQAGCD,a5_ecto,胞外结构审阅池,2,是,0,是,31.2 / 18.127333,,,,已有单亚基建模，保留待测
+,pep_bcafc90d1ef8b44c9636d124c53274afa629f147566960b1c67de5f0750de8b0,RRRGHLGRRLLGADD,a5_ecto,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_4882c62ec363d761d1b82be47b9b77098e8671bc9a56454ff3ec8f5ede733728,RRAGDYGAARQGGCD,a5_ecto,胞外结构审阅池,1,是,1490,否,,,,,胞外储备
+,pep_d9175be4379e931ff42245244370ccc6ea420ceed6a99afe3e7f98cbbcf0206d,RCRGDLGGRLQGGCT,a5_ecto,胞外结构审阅池,2,是,0,是,,,,,胞外储备，含 RGD 单列
+,pep_23dfa13334aa80dc5f3d96886a7fa55fa60c867d8016a901d0d38cc41d893210,ACRDGLKAGLLGGGD,a5_ecto,胞外结构审阅池,1,是,0,是,,,,,胞外储备
+,pep_cfc45cfc6a8a30464ab12bb44f1aca8a3c149020be0c3a70e3dfd1cb7d44045b,RCRRDLSARLQGCCT,a5_ecto,胞外结构审阅池,3,是,0,是,,,,,胞外储备
+,pep_ce58744b549ba9b74819a625029132c762d78b1f71bc73d3133b9e25b708ab52,QRADDLGRGLQGACC,a5_ecto,胞外结构审阅池,2,是,0,是,,,,,胞外储备
+储备代表 3,pep_db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5,ACRDGYSGGLLGAGT,a5_ecto,胞外结构审阅池,1,是,1490,否,,,432,0,已查双受体头部姿态，保留待测
+,pep_9904ce9a27fdb88646a7c0f9a03a843077c2dafa82b0e2b55570a2b90a2a4f2f,ACAGGMGGRLLAGDT,a5_ecto,胞外结构审阅池,1,是,0,是,,,,,胞外储备
+原 3 号,pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883,GRRVSKLRERLAGDK,a5_head,胞外结构审阅池,0,否,0,是,21.584667 / 18.577333,25.948667 / 17.258,,,已有单亚基建模，保留待测
+原 4 号,pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918,ARRPSKLLEGLACKK,a5_head,胞外结构审阅池,1,是,0,是,41.629333 / 18.548667,,386,0,已查双受体头部姿态，保留待测
+,pep_bc3e78b66fe77ac9da73bd577149737a71671567b348d8107706d512b1dc9c72,ARRPDYYLRRLLGKK,a5_head,胞外结构审阅池,0,否,2980,否,,,,,胞外储备
+,pep_38b46ea28cf6d8e66e3e099a3fd926acc2d8b8bcbceaf079d8cec5906f0f0348,TRAVSLAREHLACGD,a5_head,胞外结构审阅池,1,是,0,是,,,,,胞外储备
+储备代表 2,pep_8846fe779525abb7f15108cfc6767f5fa1e488751351589a6f05b5a81c219e78,ADAPEYYLRGLGLDD,a5_head,胞外结构审阅池,0,否,2980,否,,,432,0,已查双受体头部姿态，保留待测
+,pep_f9a3c7f2ec109b6a6029af1dfba435219a1d65bee5c242c0463f8f90fd9e2aa2,TRRPEYYREHHALGK,a5_head,胞外结构审阅池,0,否,2980,否,,,,,胞外储备
+,pep_e1234de753315076526c8e2c58ebf492865d8bfda88d9a4c8f22ace408e66f67,ARGVSLYLRGLLLDK,a5_head,胞外结构审阅池,0,否,1490,否,,,,,胞外储备
+,pep_57addf58d6b1e2b9e4f7f07ac50adaeeba79a180555a024b784fead8033cec34,TRRSEYYLGHLALGD,a5_head,胞外结构审阅池,0,否,2980,否,,,,,胞外储备
+,pep_58e53b230e0a47ab87e4f1d53f28b228b5bdb06c41d093eb6db14792b4ad6e1d,GSVPLLGAPSLAALK,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_b72ac78ab7c65eba9e43973e4c99ecb07dd53f7f3ca6ffbc8c4868c553e496b6,KSTPLGLAAKLLAGL,a5_mature,全亚基输入，位点可达性待核对,0,否,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_ac1dfe88e23f9a89da21831e3d8cdc28b21543737d486a03b07ff835533fb5b5,GSTPLLLAAKLAAGL,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_76013aa7363f0211e2b9675d7059be71621555671a5a995efd83dd0358190a99,QTTGPLSSAKLAAGL,a5_mature,全亚基输入，位点可达性待核对,0,否,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_0d4c1849860987e8c699e0147329396172f99f9561346fe298b224df399c0240,GSVPGLLARKLAGII,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_54d0562e9b7adaea27dce8e1d20b0c55c162768c4f9502c5da074774572cc330,QRPGPLLLAKLALGL,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_011d2b6a0f9bba1de531815cd950b43ee59a13e1946460b1d1edf466f656d09d,QTTPLLLARKSAAII,a5_mature,全亚基输入，位点可达性待核对,0,否,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_d3f4f1705ab2110b0dac63a8033fb02becef16440f4d408fde0530b490b7fc63,KRVPLLLARKLALIK,a5_mature,全亚基输入，位点可达性待核对,0,否,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_4277d9d95a4e2511589529d42d6ea5b20d34cdce4ea3482561d124dfc32d03ed,QSVPPGGSAFLALII,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_3ec7b8dcbcf77bcc415341b84d40933d0d0683f149528361001925a4f2d570f2,KRTPLLLLRFLGAII,a5_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+原 5 号,pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7,AQHGLYSALLLAGCD,a5_nonhead_ecto,胞外结构审阅池,1,是,1490,否,34.818667 / 17.554,,,,已有单亚基建模，保留待测
+原 6 号,pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c,DDRKDYSAGLYAACK,a5_nonhead_ecto,胞外结构审阅池,1,是,2980,否,43.543333 / 19.719333,,420,0,已查双受体头部姿态，保留待测
+储备代表 1,pep_9cd7722ffe958471f401c62cfed1aa72b8a56a4fa7ccd8bd7b4753555822b16b,TQWGHLSLAKQSADT,a5_nonhead_ecto,胞外结构审阅池,0,否,5500,否,,,408,0,已查双受体头部姿态，保留待测
+,pep_2daa134d9aab5f34eb7badc21ad6ec3bdeba9e72c50a5c9f0aa6aa73f3f0b713,DCHGHLALGLQTGCK,a5_nonhead_ecto,胞外结构审阅池,2,是,0,是,,,,,胞外储备
+,pep_994dcb1c08eaeb253b1dc9458735f1926b30ecfb1f49c9215a3b16821f86d210,AQWKLYALGYQSGCT,a5_nonhead_ecto,胞外结构审阅池,1,是,8480,否,,,,,胞外储备
+,pep_05fd4097a5887845dd21fb7d78956df0bf6cc0470cddb4f6f9234e8eac461f93,TRTDDYKKLKLILLK,b1_cytotail,胞内递送暂缓,0,否,1490,否,,,,,胞内递送暂缓
+,pep_a5a3bce9cd964c47c6abb01cd9e2f11118aa343e3689b566d0dcd695d0655803,IETDEKKKLLLIIKL,b1_cytotail,胞内递送暂缓,0,否,0,是,,,,,胞内递送暂缓
+,pep_8e9ae3d60dddf7d28a3ad4a64c1ce1d1a934168590729b166c6d29757a28ef42,TRVDKLLKLQLTIKK,b1_cytotail,胞内递送暂缓,0,否,0,是,,,,,胞内递送暂缓
+,pep_51523e3483a54d16189db86d94d10c8092a127282d3d4060df42d56b3f46e55b,TKTEEYQLLLLILKK,b1_cytotail,胞内递送暂缓,0,否,1490,否,,,,,胞内递送暂缓
+,pep_c3c2aa60d7b6214240af2684f4d9f8c4f9eeb8a231b29187647c5f3cd61f947d,TKTEDYQELLLILLL,b1_cytotail,胞内递送暂缓,0,否,1490,否,,,,,胞内递送暂缓
+原 7 号,pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22,GGRPGYRARGHHGPC,b1_ecto,胞外结构审阅池,1,是,1490,否,23.868667 / 23.066667,,,,已有单亚基建模，保留待测
+,pep_c97f22dbd9551aafe61419f2a88c3784c67bc3e297956a40234cb4419e17ddb5,GGRPGRGGRGHGCCK,b1_ecto,性质暂缓,2,是,0,是,,,,,性质暂缓
+,pep_55b22b94d5a81e1da672c820e6c158218265fbd19b390cc8d7cf4443d2b14779,GGGGELLRRGHLCPC,b1_ecto,性质暂缓,2,是,0,是,,,,,性质暂缓
+,pep_2bca6bff8848beae09c91f11bb24567a715bef740603b7de2d08efc838a2c657,GGGGELGRSKHLCPK,b1_ecto,性质暂缓,1,是,0,是,,,,,性质暂缓
+,pep_ea384fea7e48767c192b9097ff804eeb449c0c86d478d0c9ec6e87352397f05c,GGGGGLRRRGQHCCC,b1_ecto,性质暂缓,3,是,0,是,,,,,性质暂缓
+,pep_56ea6dee991431eb34ceeb7dcfa1c3f09c94a7b1a7c2d91f38b6553bb95852c5,QGKDDGRGGDGGGDC,b1_head,性质暂缓,1,是,0,是,,,,,性质暂缓
+,pep_89b9e449f5015d655edb1e055fe3ec15623b2ef2b200e7ce20d2539ee31abc64,GGTDDGGGGRGDDDD,b1_head,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_0688c0accf3dc76caaf59074570a4c1724d0aa16a5176197875a156f82007b42,QCGDDGRRLGDGDDD,b1_head,性质暂缓,1,是,0,是,,,,,性质暂缓
+,pep_fee78d02f0bd09d132dda233fa521a1003f95cd074759fa10959dcc8fbd0b537,KTTDEYKLKGGGAID,b1_mature,全亚基输入，位点可达性待核对,0,否,1490,否,,,,,全亚基输入，位点可达性待核对
+,pep_ff580295f0aa40ff0f1c75813e5b1577a7c85419364380c018a68053e60f2a19,CRTDDLKGLGKQGIC,b1_mature,全亚基输入，位点可达性待核对,2,是,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_0926cee85d5de8fa6d4fcc468be2ef59969f2e7311b135cf3b5ea0c19a1fb664,TRTDDKKGKGGGGIK,b1_mature,性质暂缓,0,否,0,是,,,,,性质暂缓
+,pep_3e66a79e91d2f8ce1a4a19775a266fbd7c1008fb96f84832566ddfddd20e022c,CRADDYLLKGGGIIC,b1_mature,全亚基输入，位点可达性待核对,2,是,1490,否,,,,,全亚基输入，位点可达性待核对
+,pep_97bc2edd6b00c560470964296d496c18633a79c828a18a14788788e6c640d100,KCVGKKLKLGKAIIC,b1_mature,全亚基输入，位点可达性待核对,2,是,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_0462207a83c97beec610ece0d602569b4b93283a523568e8e7c660584d6d72c9,CTTGDLLKKKGGIID,b1_mature,全亚基输入，位点可达性待核对,1,是,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_ab93aa2ad01307ad0d76a28895de650430fb9a78da6742fc6d95a8e3f27a0ecf,KRVGKKRKKKGGGPC,b1_mature,性质暂缓,1,是,0,是,,,,,性质暂缓
+,pep_ad7ba93e68e17b3bdc5795cf1a0ff0cd1e46a4a6dcb25b4f6579dd5ea589dd3e,CCTDDYLGLKQAAPK,b1_mature,全亚基输入，位点可达性待核对,2,是,1490,否,,,,,全亚基输入，位点可达性待核对
+,pep_26e0bc32fb8970e4cea874c1dab2358f6ffbe546ab7c312c5717c51086f46c84,KTTPKLKKGKGGAPC,b1_mature,全亚基输入，位点可达性待核对,1,是,0,是,,,,,全亚基输入，位点可达性待核对
+,pep_e2fbe7ae62681765f5c22c18b19f3be1b2aeb1daa19928432b36cf7f5052eb37,CRTDDYKKGFGGIID,b1_mature,全亚基输入，位点可达性待核对,1,是,1490,否,,,,,全亚基输入，位点可达性待核对
+原 8 号,pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3,AGVGVYKRARHACAT,b1_nonhead_ecto,胞外结构审阅池,1,是,1490,否,23.423333 / 22.196667,,,,已有单亚基建模，保留待测
+原 9 号,pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f,AVTPEYKRRRQAHAC,b1_nonhead_ecto,胞外结构审阅池,1,是,1490,否,25.633333 / 23.246,,,,已有单亚基建模，保留待测
+储备代表 4,pep_2e141006035bbbbce1c4e393538fd65aed1fb18295fba30011c328e0e9c3bfd9,GVTPVYLAARHHCAC,b1_nonhead_ecto,胞外结构审阅池,2,是,1490,否,,,432,0,已查双受体头部姿态，保留待测
+,pep_b5b121c5ac8fbd471b588eaa967f91e91ace2872a9ddd0f930cb388841b2ded7,AGVGEVKAARQHCCC,b1_nonhead_ecto,胞外结构审阅池,3,是,0,是,,,,,胞外储备

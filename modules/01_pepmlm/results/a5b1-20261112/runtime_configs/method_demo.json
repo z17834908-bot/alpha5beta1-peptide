@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "member_id": "A",
+  "model_dir": "E:\\生物信息学\\小肽设计资源包\\models\\PepMLM-650M",
+  "device": "cuda",
+  "length_aa": 15,
+  "top_k": 3,
+  "round_id": "method_demo_20261112",
+  "project_mode": "method_demo",
+  "input_status": "reference_unconfirmed",
+  "target_version": "upstream-pepnn-test-row1",
+  "target_fasta": "E:\\生物信息学\\小肽项目_三人协作资料包_2026-11-06\\shared\\demo\\target.fasta",
+  "target_sha256": "b20dada3657d45e5cc883ff8a357bccbed361d16d9fade1a5e501206941f78e7",
+  "count": 5,
+  "seed": 42,
+  "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\method_demo"
+}

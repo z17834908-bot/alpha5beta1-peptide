@@ -1,0 +1,74 @@
+{
+  "script_sha256": "962b221132c4c4b9af117d7d98a0f9b599770c000db9665baaf78a1e3714b4a0",
+  "source_inputs": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2",
+  "input_hashes": {
+    "input_manifest.json": "6cfbcdf7fc4ded16ea7035fbf24f73bd4cb06dac8e4cee9d4dca8c8641ffe9fc",
+    "metal_lower_bounds.tbl": "43bc96f7274b06e29562087406ee0d17d8eebbb7bfa01c28abc334e1d6a7f357",
+    "native_peptide_EVALUATION_ONLY.pdb": "4849e51b57820d2eb73ccfc1fb6658297a63ca531040658ee0750e318e3004ef",
+    "peptide_ensemble.pdb": "1e6ef4d190e832dee8cd85729859e589483451ff934bc4a3b35992d86925ec32",
+    "receptor.pdb": "30ba0be9bc9671e3e948527c75312f87f6ebba29948a8dbb65bd25b6b8590e3b",
+    "receptor_internal.tbl": "590f49ced459aea647b490abe4f95f79da04c443da768e3cba9ae698ee82dfd6",
+    "regional_only.tbl": "fa020c01d29ffd321153ae3b8f74b57fcd16a5bf331ddefb00cfaac7e333c62d",
+    "rules_profile.json": "71736ee42a5c0120e36eb3d1eb21e16068d202f949b11f5c3e082cb4c06081a3",
+    "site_prior.tbl": "271f6d2992820581ffd8e8adab04a056b33711cdc8e44fe068a51270c7c82063"
+  },
+  "heldout_download_url": "https://files.rcsb.org/download/4WK0.cif",
+  "heldout_sha256": "2fa91d4eaa08255cf55186980fc69cff16dd5e3093263a225473ae962cb75c42",
+  "static_calls": [
+    {
+      "name": "native_reference",
+      "seconds": 0.4494691940000006,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1",
+      "seconds": 0.4418398270000008,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2",
+      "seconds": 0.40386647599999925,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3",
+      "seconds": 0.40606707699999944,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4",
+      "seconds": 0.4393546869999998,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1",
+      "seconds": 0.42383163100000054,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2",
+      "seconds": 0.42768463999999895,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3",
+      "seconds": 0.42628595000000047,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4",
+      "seconds": 0.3936659899999988,
+      "returncode": 0
+    },
+    {
+      "name": "translated_reference",
+      "seconds": 0.406357866999997,
+      "returncode": 0
+    },
+    {
+      "name": "synthetic_oxygen_overlap",
+      "seconds": 0.4093893219999991,
+      "returncode": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+﻿a,b,method,7NXD,4WK2,prediction
+pair_A,pair_B,legacy_median,pair_A,pair_B,abstain
+pair_A,pair_B,geometry_pass,pair_B,pair_A,abstain
+pair_A,pair_B,geometry_selected,abstain,pair_A,abstain
+Vi_WT,Vi_H46A,legacy_median,Vi_WT,Vi_H46A,abstain
+Vi_WT,Vi_H46A,geometry_pass,abstain,Vi_H46A,abstain
+Vi_WT,Vi_H46A,geometry_selected,abstain,Vi_WT,abstain
+Vi_WT,Vi_R48A,legacy_median,Vi_WT,Vi_R48A,abstain
+Vi_WT,Vi_R48A,geometry_pass,Vi_WT,Vi_R48A,abstain
+Vi_WT,Vi_R48A,geometry_selected,abstain,abstain,abstain

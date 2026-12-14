@@ -1,0 +1,295 @@
+{
+  "campaign_id": "a5b1_huvec_pepmlm_20261112",
+  "mode": "check",
+  "manifest_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\campaign_manifest.json",
+  "passed": 11,
+  "failed": 0,
+  "results": [
+    {
+      "arm_id": "__demo__",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.452999999979511,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\method_demo.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check___demo__.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "method_demo",
+        "member": "A",
+        "target_length": 81,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\method_demo",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "a5_cytotail",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0310000000172295,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_cytotail.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_a5_cytotail.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 28,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\a5_cytotail\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "b1_cytotail",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.1719999999622814,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_cytotail.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_b1_cytotail.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 47,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\b1_cytotail\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "b1_nonhead_ecto",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0630000000237487,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_nonhead_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_b1_nonhead_ecto.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 263,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\b1_nonhead_ecto\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "a5_nonhead_ecto",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.0929999999934807,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_nonhead_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_a5_nonhead_ecto.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 331,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\a5_nonhead_ecto\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "b1_head",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_head.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_b1_head.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "B",
+        "target_length": 445,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\b1_head\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "a5_head",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.0939999999827705,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_head.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_a5_head.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "B",
+        "target_length": 623,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\a5_head\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "b1_ecto",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0310000000172295,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_b1_ecto.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 708,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\b1_ecto\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "b1_mature",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.125,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_mature.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_b1_mature.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "A",
+        "target_length": 778,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\b1_mature\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "a5_ecto",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 3.10999999998603,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_a5_ecto.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "C",
+        "target_length": 954,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\a5_ecto\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    },
+    {
+      "arm_id": "a5_mature",
+      "mode": "check",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 2.2179999999934807,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_mature.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\check_a5_mature.log",
+      "result": {
+        "input_model_check": "passed",
+        "mode": "research",
+        "member": "A",
+        "target_length": 1008,
+        "output_dir": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\arms\\a5_mature\\pilot",
+        "model_hashes": {
+          "config.json": "a31763470199c0234da80c6d8cb01afd4e2ba375c190eff1383b95983b741ac0",
+          "pytorch_model.bin": "8a3225bca1f9acd9f701ca2e46597c12bab92320e32b68f380ddf3b6d3b20770",
+          "README.md": "38ea253feb8759dc147431b3e1912bd2a07eb6fc81b9464e0e747ed0365cb36b",
+          "special_tokens_map.json": "3aedcd4211c0d43aec4e607ff60a63255f3174ead795e997350f09a5f8cd9ee1",
+          "tokenizer_config.json": "fac07b1a114706503e83ee3888669b233ade3fe7b12cc02fe6c655c32987b0a2",
+          "vocab.txt": "0b82cc0a7c7cf9e567b1e5892d793285b9fbae822c964ca48696f7db44598e03"
+        },
+        "gpu_or_inference_checked": false,
+        "approval_authenticity": "requires_human_review"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "project_mode": "method_demo",
+  "local_tests": "6 passed",
+  "wsl_completed": {
+    "status": "completed",
+    "started_at": "2026-11-03T04:00:47+00:00",
+    "cwd": "/mnt/e/生物信息学/peptide_runs/method_demos/t09-wsl-20261103",
+    "supervisor_pid": 1496,
+    "returncode": 0,
+    "peak_gpu_memory_bytes": null,
+    "pid": 1498,
+    "ended_at": "2026-11-03T04:00:47+00:00",
+    "wall_seconds": 0.37340131300015855
+  },
+  "wsl_cancelled": {
+    "status": "cancelled",
+    "started_at": "2026-11-03T04:00:48+00:00",
+    "cwd": "/mnt/e/生物信息学/peptide_runs/method_demos/t09-wsl-20261103",
+    "supervisor_pid": 1501,
+    "returncode": -9,
+    "peak_gpu_memory_bytes": null,
+    "pid": 1502,
+    "ended_at": "2026-11-03T04:00:48+00:00",
+    "wall_seconds": 0.12692656699982763
+  },
+  "wsl_timeout": {
+    "status": "timed_out",
+    "started_at": "2026-11-03T04:00:50+00:00",
+    "cwd": "/mnt/e/生物信息学/peptide_runs/method_demos/t09-wsl-20261103",
+    "supervisor_pid": 1505,
+    "returncode": -9,
+    "peak_gpu_memory_bytes": null,
+    "pid": 1506,
+    "ended_at": "2026-11-03T04:00:50+00:00",
+    "wall_seconds": 0.5309921630000645
+  },
+  "artifacts": [
+    {
+      "relative_path": "result.json",
+      "size_bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    }
+  ],
+  "inference_verified": false
+}

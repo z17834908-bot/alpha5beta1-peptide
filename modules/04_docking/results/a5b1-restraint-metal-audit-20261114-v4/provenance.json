@@ -1,0 +1,107 @@
+{
+  "inputs": {
+    "receptor.psf": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/receptor_haddock.psf",
+      "sha256": "e2b97794c83d201ef5f4d6078264f2f508d7a6938fc5cc97feb10b4f8a10cbb5"
+    },
+    "ligand.psf": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/peptide_ensemble_1_haddock.psf",
+      "sha256": "403b84253c4a110a54904e10f65c0b9736eeaa4dd6c85e8d455d691aa1c1143c"
+    },
+    "receptor.pdb": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/0_topoaa/receptor_haddock.pdb",
+      "sha256": "e4e2da77ae715fbdb72123d301bacdda37fe2c89ddf685d0b36d1ac0f5c8bbd5"
+    },
+    "patch_start.pdb": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/1_rigidbody/rigidbody_37.pdb",
+      "sha256": "9105121fbd2b6d93eb89bcef2c949813062e790606ed68f3da1e537cfc554fa0"
+    },
+    "site_prior.tbl": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/site_prior.tbl",
+      "sha256": "fc392043d5e266fe7aeb01e8315174f10e7172e5de0cae1480a17e268360844d"
+    },
+    "receptor_internal.tbl": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/receptor_internal.tbl",
+      "sha256": "590f49ced459aea647b490abe4f95f79da04c443da768e3cba9ae698ee82dfd6"
+    },
+    "native_core.pdb": {
+      "source": "/mnt/e/生物信息学/peptide_runs/a5b1-haddock-native-20261114/inputs_CD_v2/native_peptide_EVALUATION_ONLY.pdb",
+      "sha256": "4849e51b57820d2eb73ccfc1fb6658297a63ca531040658ee0750e318e3004ef"
+    }
+  },
+  "package_sources": {
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_noes.cns": "9cb0030057158db27e58df19cdae6681864592f64d95d2fd7de5227504553752",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/read_param.cns": "5d69840af5872f44226deee2ee689e0494cc965d865458abd3facd3cea690374",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/restrain-ions.cns": "ed581cd49fffc4a2438b7b24a1e884cc63727cd7ad548ef0d504c5584c1e6579",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/covalions.cns": "99ac3e09d68c32421277a5a78a6e09e22a9a8fc092f3d53b2483db04637d7b7a",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/modules/refinement/flexref/cns/scale_inter_final.cns": "58f9dc67fd51a7be7b1b23992fd605a7438d01fa48cd5ed65ba2efae1cb82cd4",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/ion.param": "86fd006434fdfb5a0d6bc9903759d127a0aa92de603f0d57deefd0c2715593ee",
+    "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/toppar/protein-allhdg5-4.param": "b3bc627a77019634180ad397259464b54b2d85ddf12934a3652284e47b162647"
+  },
+  "script_sha256": "aa74b4b0136242dc2f95e45f9561bde0fb42761191418f08f5af8c6102f3e986",
+  "CNS_executable": "/mnt/e/生物信息学/peptide_envs/haddock3-py311/lib/python3.11/site-packages/haddock/cns/bin/x86_64-linux.bin",
+  "CNS_sha256": "ce6b0c6b9d38e09991fb15431402e92cb38c723544b2dcca7a8dc28b66643927",
+  "calls": [
+    {
+      "name": "native_completion_1_static",
+      "seconds": 1.6714200740000251,
+      "returncode": 0
+    },
+    {
+      "name": "native_completion_2_static",
+      "seconds": 1.664364710999962,
+      "returncode": 0
+    },
+    {
+      "name": "native_completion_3_static",
+      "seconds": 1.612261697000008,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_1_static",
+      "seconds": 1.6832475690000024,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_2_static",
+      "seconds": 1.6384968510000135,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_3_static",
+      "seconds": 1.6329823280000255,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed48271_flexref_flexref_4_static",
+      "seconds": 1.660408383999993,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_1_static",
+      "seconds": 1.6038472989999946,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_2_static",
+      "seconds": 1.6399294770000097,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_3_static",
+      "seconds": 1.641499132999968,
+      "returncode": 0
+    },
+    {
+      "name": "CD_site_seed917_flexref_flexref_4_static",
+      "seconds": 1.6372905840000271,
+      "returncode": 0
+    },
+    {
+      "name": "isolated_Mg_oxygen_profile",
+      "seconds": 0.5219581380000022,
+      "returncode": 0
+    }
+  ],
+  "elapsed_seconds": 21.694831427999986
+}

@@ -1,0 +1,14 @@
+{
+  "cases": [
+    "native_reference",
+    "v1_local_metal_lost",
+    "wrong_dual_oxygen_score_first"
+  ],
+  "branches": [
+    "OD1",
+    "OD2"
+  ],
+  "script_sha256": "a70c01578f196709ace70b7be4a160537981825ac50b061767779eba1fefddd2",
+  "new_MD_steps": 0,
+  "candidate_runs": 0
+}

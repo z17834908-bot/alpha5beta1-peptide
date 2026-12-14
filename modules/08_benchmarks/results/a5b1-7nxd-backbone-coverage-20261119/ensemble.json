@@ -1,0 +1,11 @@
+{
+  "parent": "a5b1-7nxd-control-pilot-20261119",
+  "comparison": "Redistribute the same number of rigid transforms over eight backbone templates instead of two. Same sequences, receptor, pocket, transform streams, prefilter, selection, refinement and endpoints.",
+  "retained_shapes": [1, 2],
+  "torsions_phi_psi_deg": {"A": [-60,-40], "P": [-75,145], "B": [-120,130], "G": [80,10]},
+  "mixed_templates_in_order": ["PBGAPA","BBGPBP","ABPPAP","PAGBPP","BPAABP","PBGBAP","BAPBAP","AAGPBP","PBABPP","APGPAP"],
+  "template_rule": "Per-residue pairs in sequence order, all peptide omega angles trans, Pro phi fixed at -60. Same templates and isolated minimization for both sequences. Use the first six templates passing the parent chemistry audit for both controls. Retain both original relaxed shapes.",
+  "sampling": "Replay each parent transform stream of 8192 in four contiguous blocks of 2048. Stream 1 uses shape IDs 1,3,5,7; stream 2 uses 2,4,6,8. Pool all passing placements per stream, select two as in parent: ascending coarse score, ascending global draw for ties, >=2 A full backbone separation.",
+  "sampling_primary": "Count positive placements simultaneously within 2.5 A of the transferred 4WK2 RGD backbone and with minimum receptor-ligand heavy distance >=1.8 A, denominator 49152. Parent count zero. Count for raw, eligible, selected, and refined stages separately.",
+  "endpoint": "Preserve the parent score-discrimination and joint structural-recovery criteria exactly. No reference coordinates during selection. Technical repeats on a single experimental pair."
+}

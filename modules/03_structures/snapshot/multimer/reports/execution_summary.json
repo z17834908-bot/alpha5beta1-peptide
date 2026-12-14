@@ -1,0 +1,1388 @@
+{
+  "generated_utc": "2026-11-13T08:15:10.428380+00:00",
+  "pilots": [
+    {
+      "pilot": "compact-cuda_async-v3-control",
+      "kind": "control",
+      "allocator": "cuda_async",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:24:14.568788+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 81.92099999997299,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-control\\output\\official_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-control\\output\\official_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "d8acd98c394d32dccf3b32d5b64cd81f82972d65e26ab8b4c246c197cecb0e1d",
+              "pdb_sha256": "f4c4bf9582a92e6e3d1166d02b22b2a911b399fd772e226ee5ca1d2a51883d50",
+              "atoms": 1440,
+              "chains": {
+                "A": {
+                  "length": 93,
+                  "mean_plddt": 94.44247311827955,
+                  "min_plddt": 51.5
+                },
+                "B": {
+                  "length": 87,
+                  "mean_plddt": 93.3719540229885,
+                  "min_plddt": 28.16
+                }
+              },
+              "mean_plddt": 93.9250555555555,
+              "iptm": 0.88,
+              "ptm": 0.88,
+              "confidence_dimensions": [
+                180,
+                180
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 1884.0,
+        "host_available_min_GiB": 13.36117935180664,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:25:36.500001+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 92.2,
+          "ptm": 0.862,
+          "iptm": 0.849,
+          "log_line": "2026-11-12 22:25:29,899 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=92.2 pTM=0.862 ipTM=0.849"
+        },
+        {
+          "cycle": 1,
+          "plddt": 93.6,
+          "ptm": 0.88,
+          "iptm": 0.873,
+          "log_line": "2026-11-12 22:25:31,377 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=93.6 pTM=0.88 ipTM=0.873 tol=1.15"
+        },
+        {
+          "cycle": 2,
+          "plddt": 93.9,
+          "ptm": 0.881,
+          "iptm": 0.875,
+          "log_line": "2026-11-12 22:25:32,886 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=93.9 pTM=0.881 ipTM=0.875 tol=0.287"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-control\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 527236429,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 132452632,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 25165824,
+              "kind": "parameter 28, shape |f32[48,32,32,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 12582912,
+              "kind": "parameter 15, shape |f32[48,256,8,32]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-control\\supervision.json"
+    },
+    {
+      "pilot": "compact-cuda_async-v3-full",
+      "kind": "full",
+      "allocator": "cuda_async",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-13T07:40:27.834958+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 860.2030000000013,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full\\output\\a5_head_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full\\output\\a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "6044a19bcf6bf0de7060d1cd80657150f64526547acf3b598dc582c6e4b70662",
+              "pdb_sha256": "72f576493288fec0307f0069d7a7c9dc6ac9d71b7b0165187fcadf84848ef080",
+              "atoms": 12906,
+              "chains": {
+                "A": {
+                  "length": 954,
+                  "mean_plddt": 84.11339622641506,
+                  "min_plddt": 21.12
+                },
+                "B": {
+                  "length": 708,
+                  "mean_plddt": 75.117033898305,
+                  "min_plddt": 20.81
+                },
+                "C": {
+                  "length": 15,
+                  "mean_plddt": 25.948666666666664,
+                  "min_plddt": 17.45
+                }
+              },
+              "mean_plddt": 79.7950327966606,
+              "iptm": 0.6,
+              "ptm": 0.63,
+              "confidence_dimensions": [
+                1677,
+                1677
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 7536.0,
+        "host_available_min_GiB": 10.103679656982422,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-13T07:54:48.062751+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 75.4,
+          "ptm": 0.52,
+          "iptm": 0.343,
+          "log_line": "2026-11-13 15:45:11,785 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=75.4 pTM=0.52 ipTM=0.343"
+        },
+        {
+          "cycle": 1,
+          "plddt": 81.4,
+          "ptm": 0.659,
+          "iptm": 0.629,
+          "log_line": "2026-11-13 15:48:18,447 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=81.4 pTM=0.659 ipTM=0.629 tol=21"
+        },
+        {
+          "cycle": 2,
+          "plddt": 81.6,
+          "ptm": 0.672,
+          "iptm": 0.65,
+          "log_line": "2026-11-13 15:51:29,242 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=81.6 pTM=0.672 ipTM=0.65 tol=11"
+        },
+        {
+          "cycle": 3,
+          "plddt": 79.8,
+          "ptm": 0.626,
+          "iptm": 0.599,
+          "log_line": "2026-11-13 15:54:37,948 alphafold2_multimer_v3_model_1_seed_20261112 recycle=3 pLDDT=79.8 pTM=0.626 ipTM=0.599 tol=7.77"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 7400764799,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 5854016024,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 719956224,
+              "kind": "parameter 357, shape |f16[1677,1677,128]| at ShapeIndex {}, maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 359978112,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full\\supervision.json"
+    },
+    {
+      "pilot": "compact-cuda_async-v3-full-seed20261113",
+      "kind": "full",
+      "allocator": "cuda_async",
+      "status": "artifacts_validated",
+      "seed": 20261113,
+      "start_utc": "2026-11-13T07:55:34.547840+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 797.5940000000046,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full-seed20261113\\output\\a5_head_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full-seed20261113\\output\\a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+              "scores_sha256": "999aee112790f6345764fc1a26ff76f14becde1d45bfe191752ed9db5fb0f70c",
+              "pdb_sha256": "505f081a8b5ed350d39ee4b4abf3f426a38f05563001dbecd8271a73484b1b93",
+              "atoms": 12906,
+              "chains": {
+                "A": {
+                  "length": 954,
+                  "mean_plddt": 24.93126834381553,
+                  "min_plddt": 13.2
+                },
+                "B": {
+                  "length": 708,
+                  "mean_plddt": 35.076257062146894,
+                  "min_plddt": 15.66
+                },
+                "C": {
+                  "length": 15,
+                  "mean_plddt": 17.257999999999996,
+                  "min_plddt": 15.19
+                }
+              },
+              "mean_plddt": 29.145670840787137,
+              "iptm": 0.2,
+              "ptm": 0.22,
+              "confidence_dimensions": [
+                1677,
+                1677
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 7472.0,
+        "host_available_min_GiB": 11.064796447753906,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-13T08:08:52.188403+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 74.9,
+          "ptm": 0.601,
+          "iptm": 0.546,
+          "log_line": "2026-11-13 15:59:49,415 alphafold2_multimer_v3_model_1_seed_20261113 recycle=0 pLDDT=74.9 pTM=0.601 ipTM=0.546"
+        },
+        {
+          "cycle": 1,
+          "plddt": 80.0,
+          "ptm": 0.643,
+          "iptm": 0.635,
+          "log_line": "2026-11-13 16:02:47,672 alphafold2_multimer_v3_model_1_seed_20261113 recycle=1 pLDDT=80 pTM=0.643 ipTM=0.635 tol=14.6"
+        },
+        {
+          "cycle": 2,
+          "plddt": 81.4,
+          "ptm": 0.655,
+          "iptm": 0.641,
+          "log_line": "2026-11-13 16:05:45,889 alphafold2_multimer_v3_model_1_seed_20261113 recycle=2 pLDDT=81.4 pTM=0.655 ipTM=0.641 tol=10.7"
+        },
+        {
+          "cycle": 3,
+          "plddt": 29.1,
+          "ptm": 0.221,
+          "iptm": 0.205,
+          "log_line": "2026-11-13 16:08:43,442 alphafold2_multimer_v3_model_1_seed_20261113 recycle=3 pLDDT=29.1 pTM=0.221 ipTM=0.205 tol=39.2"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full-seed20261113\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 7400764799,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 5854016024,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 719956224,
+              "kind": "parameter 357, shape |f16[1677,1677,128]| at ShapeIndex {}, maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 359978112,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full-seed20261113\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-full-seed20261113\\supervision.json"
+    },
+    {
+      "pilot": "compact-cuda_async-v3-target",
+      "kind": "target",
+      "allocator": "cuda_async",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-13T08:09:44.554017+00:00",
+      "input_sha256": "56b4444ca120790d24b1386fc52242f3b8e338d11f45c0d9a474f2cbcb218896",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 266.984000000004,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-target\\output\\reference_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-target\\output\\reference_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "2010cd2a3e728caca495f3e8df9f59dd483b0062370005b57394ff47182861e0",
+              "pdb_sha256": "c651a0010f3126ed1a6874df268d4548aef61e3446ad1cdf1ad841a77e499d50",
+              "atoms": 8233,
+              "chains": {
+                "A": {
+                  "length": 623,
+                  "mean_plddt": 88.57545746388429,
+                  "min_plddt": 41.34
+                },
+                "B": {
+                  "length": 445,
+                  "mean_plddt": 89.0146966292135,
+                  "min_plddt": 25.95
+                },
+                "C": {
+                  "length": 5,
+                  "mean_plddt": 20.118000000000002,
+                  "min_plddt": 17.48
+                }
+              },
+              "mean_plddt": 88.43862068965507,
+              "iptm": 0.84,
+              "ptm": 0.86,
+              "confidence_dimensions": [
+                1073,
+                1073
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 3664.0,
+        "host_available_min_GiB": 12.947120666503906,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-13T08:14:11.556362+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 83.1,
+          "ptm": 0.833,
+          "iptm": 0.775,
+          "log_line": "2026-11-13 16:11:42,721 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=83.1 pTM=0.833 ipTM=0.775"
+        },
+        {
+          "cycle": 1,
+          "plddt": 87.5,
+          "ptm": 0.863,
+          "iptm": 0.834,
+          "log_line": "2026-11-13 16:12:29,856 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=87.5 pTM=0.863 ipTM=0.834 tol=1.73"
+        },
+        {
+          "cycle": 2,
+          "plddt": 88.5,
+          "ptm": 0.866,
+          "iptm": 0.83,
+          "log_line": "2026-11-13 16:13:17,558 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=88.5 pTM=0.866 ipTM=0.83 tol=0.683"
+        },
+        {
+          "cycle": 3,
+          "plddt": 88.4,
+          "ptm": 0.862,
+          "iptm": 0.839,
+          "log_line": "2026-11-13 16:14:05,373 alphafold2_multimer_v3_model_1_seed_20261112 recycle=3 pLDDT=88.4 pTM=0.862 ipTM=0.839 tol=0.418"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-target\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 3299091391,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 2425314584,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 294740224,
+              "kind": "parameter 357, shape |f16[1073,1073,128]| at ShapeIndex {}, maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 147370112,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-target\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-cuda_async-v3-target\\supervision.json"
+    },
+    {
+      "pilot": "compact-platform-control",
+      "kind": "control",
+      "allocator": "platform",
+      "status": "execution_error",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:10:25.615104+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "a08eb37133681cf71238af753b0eefbf501255635934fbe9966e4b5e64dd820f",
+      "supervision": {
+        "exit_code": 1,
+        "elapsed_seconds": 61.39100000000326,
+        "validation": {
+          "passed": false,
+          "reason": "missing_done_or_scores"
+        },
+        "gpu_sampled_peak_MiB": 4254.0,
+        "host_available_min_GiB": 14.60040283203125,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:11:27.003615+00:00"
+      },
+      "receipt_status": "failed",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [],
+      "hlo_profiles": [],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-control\\supervision.json"
+    },
+    {
+      "pilot": "compact-platform-v2-control",
+      "kind": "control",
+      "allocator": "platform",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:13:12.659623+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "67a82099322505ad68b7eb96a7762593432f14da8f70dbb15d30f594fa8b7efa",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 81.90700000000652,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-control\\output\\official_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-control\\output\\official_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "91ef57d3e5f4456c2bb800428c98b9646d597760050e3eafb939e374c758aeff",
+              "pdb_sha256": "5533cce3b7b98f1b507ad2127df90a2efcb2f283dbdfc5868d5d375ff2ea1d2d",
+              "atoms": 1440,
+              "chains": {
+                "A": {
+                  "length": 93,
+                  "mean_plddt": 94.50118279569887,
+                  "min_plddt": 52.28
+                },
+                "B": {
+                  "length": 87,
+                  "mean_plddt": 93.3549425287356,
+                  "min_plddt": 27.78
+                }
+              },
+              "mean_plddt": 93.94716666666662,
+              "iptm": 0.88,
+              "ptm": 0.88,
+              "confidence_dimensions": [
+                180,
+                180
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 4272.0,
+        "host_available_min_GiB": 13.188751220703125,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:14:34.580260+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 92.2,
+          "ptm": 0.862,
+          "iptm": 0.849,
+          "log_line": "2026-11-12 22:14:28,503 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=92.2 pTM=0.862 ipTM=0.849"
+        },
+        {
+          "cycle": 1,
+          "plddt": 93.6,
+          "ptm": 0.88,
+          "iptm": 0.873,
+          "log_line": "2026-11-12 22:14:30,027 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=93.6 pTM=0.88 ipTM=0.873 tol=1.16"
+        },
+        {
+          "cycle": 2,
+          "plddt": 93.9,
+          "ptm": 0.881,
+          "iptm": 0.875,
+          "log_line": "2026-11-12 22:14:31,523 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=93.9 pTM=0.881 ipTM=0.875 tol=0.271"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-control\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 527368549,
+          "largest_allocations": [
+            {
+              "allocation": 882,
+              "bytes": 124158232,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 25165824,
+              "kind": "parameter 28, shape |f32[48,32,32,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 12582912,
+              "kind": "parameter 15, shape |f32[48,256,8,32]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-control\\supervision.json"
+    },
+    {
+      "pilot": "compact-platform-v2-full",
+      "kind": "full",
+      "allocator": "platform",
+      "status": "gpu_oom",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:15:20.090152+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "67a82099322505ad68b7eb96a7762593432f14da8f70dbb15d30f594fa8b7efa",
+      "supervision": {
+        "exit_code": 1,
+        "elapsed_seconds": 97.26600000000326,
+        "validation": {
+          "passed": false,
+          "reason": "missing_done_or_scores"
+        },
+        "gpu_sampled_peak_MiB": 4270.0,
+        "host_available_min_GiB": 8.265914916992188,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:16:57.372262+00:00"
+      },
+      "receipt_status": "failed",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-full\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 8121951941,
+          "largest_allocations": [
+            {
+              "allocation": 882,
+              "bytes": 5854016024,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 719956224,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 719956224,
+              "kind": "parameter 357, shape |f16[1677,1677,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 359978112,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-full\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v2-full\\supervision.json"
+    },
+    {
+      "pilot": "compact-platform-v3-control",
+      "kind": "control",
+      "allocator": "platform",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:18:01.659889+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 81.875,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-control\\output\\official_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-control\\output\\official_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "d82233bc65bcd18d578dfd3069d7387e83d3c9a4de261476c2cd236788705d77",
+              "pdb_sha256": "bd1553f4ac75988cb56d50041d37ac021d39de8a484b4893e211e2a30e217e94",
+              "atoms": 1440,
+              "chains": {
+                "A": {
+                  "length": 93,
+                  "mean_plddt": 94.45150537634409,
+                  "min_plddt": 52.0
+                },
+                "B": {
+                  "length": 87,
+                  "mean_plddt": 93.37574712643676,
+                  "min_plddt": 28.33
+                }
+              },
+              "mean_plddt": 93.93155555555552,
+              "iptm": 0.88,
+              "ptm": 0.88,
+              "confidence_dimensions": [
+                180,
+                180
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 4272.0,
+        "host_available_min_GiB": 13.19124984741211,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:19:23.547126+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 92.2,
+          "ptm": 0.863,
+          "iptm": 0.849,
+          "log_line": "2026-11-12 22:19:14,807 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=92.2 pTM=0.863 ipTM=0.849"
+        },
+        {
+          "cycle": 1,
+          "plddt": 93.7,
+          "ptm": 0.88,
+          "iptm": 0.874,
+          "log_line": "2026-11-12 22:19:16,440 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=93.7 pTM=0.88 ipTM=0.874 tol=1.13"
+        },
+        {
+          "cycle": 2,
+          "plddt": 93.9,
+          "ptm": 0.881,
+          "iptm": 0.875,
+          "log_line": "2026-11-12 22:19:18,020 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=93.9 pTM=0.881 ipTM=0.875 tol=0.268"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-control\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 527236429,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 132452632,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 25165824,
+              "kind": "parameter 28, shape |f32[48,32,32,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 12582912,
+              "kind": "parameter 15, shape |f32[48,256,8,32]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-control\\supervision.json"
+    },
+    {
+      "pilot": "compact-platform-v3-full",
+      "kind": "full",
+      "allocator": "platform",
+      "status": "gpu_oom",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:20:32.240212+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "ef9fbf16b917218287b8e74cc32ec0bfed718960237f6fc939f50ff3a778120a",
+      "supervision": {
+        "exit_code": 1,
+        "elapsed_seconds": 97.21900000004098,
+        "validation": {
+          "passed": false,
+          "reason": "missing_done_or_scores"
+        },
+        "gpu_sampled_peak_MiB": 4270.0,
+        "host_available_min_GiB": 8.231582641601562,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:22:09.484926+00:00"
+      },
+      "receipt_status": "failed",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-full\\hlo\\module_0210.jit_compact_apply.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 7400764799,
+          "largest_allocations": [
+            {
+              "allocation": 879,
+              "bytes": 5854016024,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 719956224,
+              "kind": "parameter 357, shape |f16[1677,1677,128]| at ShapeIndex {}, maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 359978112,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": "device_float16_before_host_transfer",
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-full\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\compact-platform-v3-full\\supervision.json"
+    },
+    {
+      "pilot": "cuda_async-control",
+      "kind": "control",
+      "allocator": "cuda_async",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T13:39:21.380463+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "1d1a7f493914aab176120913a319c95e3a9ef71526a67d58ef491573d7486723",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 71.56300000002375,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-control\\output\\official_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-control\\output\\official_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "4ec11f4e83869aabfe372a7816fe50fe560f3f4123b472188ed80445330e9091",
+              "pdb_sha256": "26ae51ac636665baeb8de1b06599c57b88b862ee04050cdf806ae19cb26903fc",
+              "atoms": 1440,
+              "chains": {
+                "A": {
+                  "length": 93,
+                  "mean_plddt": 94.43698924731183,
+                  "min_plddt": 52.03
+                },
+                "B": {
+                  "length": 87,
+                  "mean_plddt": 93.36896551724136,
+                  "min_plddt": 28.36
+                }
+              },
+              "mean_plddt": 93.92077777777777,
+              "iptm": 0.88,
+              "ptm": 0.88,
+              "confidence_dimensions": [
+                180,
+                180
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 2076.0,
+        "host_available_min_GiB": 13.906539916992188,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T13:40:32.949539+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 92.2,
+          "ptm": 0.862,
+          "iptm": 0.849,
+          "log_line": "2026-11-12 21:40:24,295 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=92.2 pTM=0.862 ipTM=0.849"
+        },
+        {
+          "cycle": 1,
+          "plddt": 93.7,
+          "ptm": 0.88,
+          "iptm": 0.873,
+          "log_line": "2026-11-12 21:40:25,900 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=93.7 pTM=0.88 ipTM=0.873 tol=1.15"
+        },
+        {
+          "cycle": 2,
+          "plddt": 93.9,
+          "ptm": 0.881,
+          "iptm": 0.875,
+          "log_line": "2026-11-12 21:40:27,504 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=93.9 pTM=0.881 ipTM=0.875 tol=0.249"
+        }
+      ],
+      "hlo_profiles": [],
+      "experimental_adapter": null,
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-control\\supervision.json"
+    },
+    {
+      "pilot": "cuda_async-full",
+      "kind": "full",
+      "allocator": "cuda_async",
+      "status": "diagnostic_timeout",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T13:40:43.097218+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "1d1a7f493914aab176120913a319c95e3a9ef71526a67d58ef491573d7486723",
+      "supervision": {
+        "exit_code": 124,
+        "elapsed_seconds": 1200.9689999999828,
+        "validation": {
+          "passed": false,
+          "reason": "missing_done_or_scores"
+        },
+        "gpu_sampled_peak_MiB": 7724.0,
+        "host_available_min_GiB": 8.606246948242188,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:00:44.090096+00:00"
+      },
+      "receipt_status": "starting",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 75.2,
+          "ptm": 0.513,
+          "iptm": 0.326,
+          "log_line": "2026-11-12 21:50:00,344 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=75.2 pTM=0.513 ipTM=0.326"
+        },
+        {
+          "cycle": 1,
+          "plddt": 81.1,
+          "ptm": 0.656,
+          "iptm": 0.623,
+          "log_line": "2026-11-12 21:58:15,150 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=81.1 pTM=0.656 ipTM=0.623 tol=20.4"
+        }
+      ],
+      "hlo_profiles": [],
+      "experimental_adapter": null,
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-full\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\cuda_async-full\\supervision.json"
+    },
+    {
+      "pilot": "platform-control",
+      "kind": "control",
+      "allocator": "platform",
+      "status": "artifacts_validated",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:01:08.665504+00:00",
+      "input_sha256": "f5f75538f3d3dd4ad219c016f659d05f0a5729b0a0e919849f45425427d67ab0",
+      "adapter_sha256": "1d1a7f493914aab176120913a319c95e3a9ef71526a67d58ef491573d7486723",
+      "supervision": {
+        "exit_code": 0,
+        "elapsed_seconds": 81.98499999998603,
+        "validation": {
+          "passed": true,
+          "models": [
+            {
+              "scores": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-control\\output\\official_control_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+              "pdb": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-control\\output\\official_control_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+              "scores_sha256": "b572932428f79a5df61a0c0873eedb2745b9d22ffc92148a8d8b3d8facbb6a3e",
+              "pdb_sha256": "db142925dbd06ec1389293548d6ea7f77c4b9192489e29252d5035847e9f217c",
+              "atoms": 1440,
+              "chains": {
+                "A": {
+                  "length": 93,
+                  "mean_plddt": 94.44473118279569,
+                  "min_plddt": 52.12
+                },
+                "B": {
+                  "length": 87,
+                  "mean_plddt": 93.36459770114942,
+                  "min_plddt": 28.3
+                }
+              },
+              "mean_plddt": 93.92266666666663,
+              "iptm": 0.88,
+              "ptm": 0.88,
+              "confidence_dimensions": [
+                180,
+                180
+              ],
+              "finite_values": true,
+              "exact_chain_sequences": true
+            }
+          ]
+        },
+        "gpu_sampled_peak_MiB": 4272.0,
+        "host_available_min_GiB": 13.136966705322266,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:02:30.648712+00:00"
+      },
+      "receipt_status": "artifacts_present",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [
+        {
+          "cycle": 0,
+          "plddt": 92.3,
+          "ptm": 0.863,
+          "iptm": 0.85,
+          "log_line": "2026-11-12 22:02:23,070 alphafold2_multimer_v3_model_1_seed_20261112 recycle=0 pLDDT=92.3 pTM=0.863 ipTM=0.85"
+        },
+        {
+          "cycle": 1,
+          "plddt": 93.6,
+          "ptm": 0.88,
+          "iptm": 0.873,
+          "log_line": "2026-11-12 22:02:24,695 alphafold2_multimer_v3_model_1_seed_20261112 recycle=1 pLDDT=93.6 pTM=0.88 ipTM=0.873 tol=1.12"
+        },
+        {
+          "cycle": 2,
+          "plddt": 93.9,
+          "ptm": 0.881,
+          "iptm": 0.875,
+          "log_line": "2026-11-12 22:02:26,300 alphafold2_multimer_v3_model_1_seed_20261112 recycle=2 pLDDT=93.9 pTM=0.881 ipTM=0.875 tol=0.267"
+        }
+      ],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-control\\hlo\\module_0210.jit_apply_fn.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 531346305,
+          "largest_allocations": [
+            {
+              "allocation": 882,
+              "bytes": 115425816,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 50331648,
+              "kind": "parameter 26, shape |f32[48,1024,256]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 25165824,
+              "kind": "parameter 28, shape |f32[48,32,32,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 16588800,
+              "kind": "maybe-live-out:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": null,
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-control\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-control\\supervision.json"
+    },
+    {
+      "pilot": "platform-full",
+      "kind": "full",
+      "allocator": "platform",
+      "status": "gpu_oom",
+      "seed": 20261112,
+      "start_utc": "2026-11-12T14:03:52.377103+00:00",
+      "input_sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad",
+      "adapter_sha256": "1d1a7f493914aab176120913a319c95e3a9ef71526a67d58ef491573d7486723",
+      "supervision": {
+        "exit_code": 1,
+        "elapsed_seconds": 97.21900000004098,
+        "validation": {
+          "passed": false,
+          "reason": "missing_done_or_scores"
+        },
+        "gpu_sampled_peak_MiB": 4270.0,
+        "host_available_min_GiB": 8.296630859375,
+        "source_unchanged": true,
+        "adapter_unchanged": true,
+        "end_utc": "2026-11-12T14:05:29.632628+00:00"
+      },
+      "receipt_status": "failed",
+      "packages": {
+        "colabfold": "1.6.3",
+        "jax": "0.10.2",
+        "jaxlib": "0.10.2",
+        "alphafold-colabfold": "2.3.20"
+      },
+      "weight_hashes_verified": 5,
+      "partial_recycles": [],
+      "hlo_profiles": [
+        {
+          "report": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-full\\hlo\\module_0210.jit_apply_fn.sm_12.0a_gpu_after_optimizations-memory-usage-report.txt",
+          "compiler_total_allocation_bytes": 8492599071,
+          "largest_allocations": [
+            {
+              "allocation": 882,
+              "bytes": 5137205784,
+              "kind": "preallocated-temp:"
+            },
+            {
+              "allocation": 0,
+              "bytes": 1439912448,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 1,
+              "bytes": 719956224,
+              "kind": "maybe-live-out:"
+            },
+            {
+              "allocation": 2,
+              "bytes": 719956224,
+              "kind": "parameter 357, shape |f16[1677,1677,128]| at ShapeIndex {}:"
+            },
+            {
+              "allocation": 3,
+              "bytes": 50331648,
+              "kind": "parameter 24, shape |f32[48,256,1024]| at ShapeIndex {}:"
+            }
+          ]
+        }
+      ],
+      "experimental_adapter": null,
+      "job_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-full\\job.json",
+      "supervision_file": "E:\\生物信息学\\peptide_runs\\a5b1-memory-rerun-20261112\\platform-full\\supervision.json"
+    }
+  ],
+  "full_three_chain_predictions_completed": 2,
+  "generic_controls_completed": 5,
+  "target_controls_computationally_completed": 1,
+  "control_comparison": {
+    "historical_reference_scores_sha256": "4ec11f4e83869aabfe372a7816fe50fe560f3f4123b472188ed80445330e9091",
+    "controls": {
+      "cuda_async": {
+        "score_bytes_identical": true,
+        "pdb_bytes_identical": true,
+        "plddt_mean_delta": 0.0,
+        "plddt_abs_delta_max": 0.0,
+        "PAE_abs_delta_mean_A": 0.0,
+        "PAE_abs_delta_max_A": 0.0,
+        "global_alignment": {
+          "CA_rmsd_A": 1.0287298407695991e-14,
+          "CA_max_displacement_A": 2.1018137570293107e-14,
+          "CA_max_displacement_residue_1based": 32
+        },
+        "per_chain_alignment": {
+          "A": {
+            "CA_rmsd_A": 8.341494301339531e-15,
+            "CA_max_displacement_A": 1.6280579355608324e-14,
+            "CA_max_displacement_residue_1based": 92
+          },
+          "B": {
+            "CA_rmsd_A": 5.512840448191659e-15,
+            "CA_max_displacement_A": 1.2809491335957507e-14,
+            "CA_max_displacement_residue_1based": 85
+          }
+        }
+      },
+      "platform": {
+        "score_bytes_identical": false,
+        "pdb_bytes_identical": false,
+        "plddt_mean_delta": 0.001888888888888888,
+        "plddt_abs_delta_max": 0.3100000000000023,
+        "PAE_abs_delta_mean_A": 0.018904938271604933,
+        "PAE_abs_delta_max_A": 0.45000000000000284,
+        "global_alignment": {
+          "CA_rmsd_A": 0.028945041684513288,
+          "CA_max_displacement_A": 0.10724896106356044,
+          "CA_max_displacement_residue_1based": 180
+        },
+        "per_chain_alignment": {
+          "A": {
+            "CA_rmsd_A": 0.028064673463416064,
+            "CA_max_displacement_A": 0.06115790713864154,
+            "CA_max_displacement_residue_1based": 34
+          },
+          "B": {
+            "CA_rmsd_A": 0.02456736871283281,
+            "CA_max_displacement_A": 0.10690215622988301,
+            "CA_max_displacement_residue_1based": 87
+          }
+        }
+      },
+      "compact-platform-v2": {
+        "score_bytes_identical": false,
+        "pdb_bytes_identical": false,
+        "plddt_mean_delta": 0.02638888888888905,
+        "plddt_abs_delta_max": 0.8700000000000045,
+        "PAE_abs_delta_mean_A": 0.027331172839506177,
+        "PAE_abs_delta_max_A": 0.41000000000000014,
+        "global_alignment": {
+          "CA_rmsd_A": 0.04905486806862477,
+          "CA_max_displacement_A": 0.3208869986585694,
+          "CA_max_displacement_residue_1based": 178
+        },
+        "per_chain_alignment": {
+          "A": {
+            "CA_rmsd_A": 0.027994075707126954,
+            "CA_max_displacement_A": 0.06715878167789685,
+            "CA_max_displacement_residue_1based": 11
+          },
+          "B": {
+            "CA_rmsd_A": 0.05553898016288094,
+            "CA_max_displacement_A": 0.2844979037338982,
+            "CA_max_displacement_residue_1based": 85
+          }
+        }
+      },
+      "compact-platform-v3": {
+        "score_bytes_identical": false,
+        "pdb_bytes_identical": false,
+        "plddt_mean_delta": 0.010777777777777884,
+        "plddt_abs_delta_max": 0.37000000000000455,
+        "PAE_abs_delta_mean_A": 0.02291604938271605,
+        "PAE_abs_delta_max_A": 0.4299999999999997,
+        "global_alignment": {
+          "CA_rmsd_A": 0.030560875885371954,
+          "CA_max_displacement_A": 0.14280641570171057,
+          "CA_max_displacement_residue_1based": 177
+        },
+        "per_chain_alignment": {
+          "A": {
+            "CA_rmsd_A": 0.02450345459859699,
+            "CA_max_displacement_A": 0.07431430797749482,
+            "CA_max_displacement_residue_1based": 32
+          },
+          "B": {
+            "CA_rmsd_A": 0.032299269160703185,
+            "CA_max_displacement_A": 0.13480104520534933,
+            "CA_max_displacement_residue_1based": 84
+          }
+        }
+      },
+      "compact-cuda_async-v3": {
+        "score_bytes_identical": false,
+        "pdb_bytes_identical": false,
+        "plddt_mean_delta": 0.004277777777777775,
+        "plddt_abs_delta_max": 0.5900000000000034,
+        "PAE_abs_delta_mean_A": 0.02837376543209877,
+        "PAE_abs_delta_max_A": 0.5500000000000007,
+        "global_alignment": {
+          "CA_rmsd_A": 0.04503559725041902,
+          "CA_max_displacement_A": 0.22554492379476684,
+          "CA_max_displacement_residue_1based": 180
+        },
+        "per_chain_alignment": {
+          "A": {
+            "CA_rmsd_A": 0.037862262759688306,
+            "CA_max_displacement_A": 0.09455554401178443,
+            "CA_max_displacement_residue_1based": 32
+          },
+          "B": {
+            "CA_rmsd_A": 0.04795473345157008,
+            "CA_max_displacement_A": 0.22436818724876673,
+            "CA_max_displacement_residue_1based": 87
+          }
+        }
+      }
+    }
+  },
+  "candidate_biological_rejection_allowed": false,
+  "binding_or_activation_validated": false,
+  "compiler_memory_note": "Compiler allocation reports and 5-second whole-device samples are different measurements; neither is an exact total runtime minimum."
+}

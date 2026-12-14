@@ -1,0 +1,90 @@
+{
+  "verified_jobs": 314,
+  "unique_files_hashed": 955,
+  "matched_hydration_starts": 8,
+  "added_water_atoms": 6,
+  "project_candidates": [
+    {
+      "seq": "RCRRDLKRGLQAACT",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "RCRDDLSAGLQAGCD",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "GRRVSKLRERLAGDK",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "ARRPSKLLEGLACKK",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "AQHGLYSALLLAGCD",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "DDRKDYSAGLYAACK",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "GGRPGYRARGHHGPC",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "AGVGVYKRARHACAT",
+      "length": 15,
+      "has_rgd": false
+    },
+    {
+      "seq": "AVTPEYKRRRQAHAC",
+      "length": 15,
+      "has_rgd": false
+    }
+  ],
+  "nonrgd_mutation_region": [
+    {
+      "seed": 68711,
+      "min_peptide_to_S197_W198_A": 4.2170884505782045
+    },
+    {
+      "seed": 68713,
+      "min_peptide_to_S197_W198_A": 3.8953913795663664
+    },
+    {
+      "seed": 68729,
+      "min_peptide_to_S197_W198_A": 3.3845408846695904
+    }
+  ],
+  "extreme_cyclic_scores": [
+    {
+      "job": "GACRRETAWACGA_68729_p3",
+      "score": 251186.0,
+      "qualified": true,
+      "selected": false
+    }
+  ],
+  "decision": {
+    "final_seed_strict_poses": {
+      "GRGDSP": 3,
+      "RGDNP": 3
+    },
+    "final_energy_pairs": 2,
+    "nonrgd_pairs": 2,
+    "pose_supported": true,
+    "general_potency_ranking_supported": false
+  },
+  "protocols": {
+    "protocol.json": "f1279e33d2a5f6a2ea1518926be1d26743455c904f8b575dcb7aad2b5d75216c",
+    "budget_repeat_protocol.json": "f119576f1465b261ff8c2c7f8310be7cb16f851291dfd1038370fae7f8c91a19",
+    "final_repeat_protocol.json": "f80efed8b1b91457e8964875118b38d4a642777369191daa33cf04b75257cbfa"
+  }
+}

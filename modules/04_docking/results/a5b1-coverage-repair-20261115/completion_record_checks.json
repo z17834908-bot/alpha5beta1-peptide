@@ -1,0 +1,21 @@
+{
+  "completion_date": "2026-11-17",
+  "checks": {
+    "execution_verified": true,
+    "generated_and_final_counts_match": true,
+    "first_metrics_match": true,
+    "no_method_or_candidate_approval": true,
+    "candidate_list_order_and_fields_preserved": true,
+    "nine_candidates_retained": true,
+    "diagnostic_labels_do_not_replace_frozen_choices": true,
+    "frozen_repair_source_unchanged": true,
+    "frozen_reference_source_unchanged": true,
+    "tested_repair_file_unchanged": true,
+    "tested_reference_file_unchanged": true,
+    "detailed_report_completed": true
+  },
+  "all_checks_passed": true,
+  "new_simulations_on_completion_date": 0,
+  "related_tests_reused_without_reexecution": 14,
+  "record_scope": "Post-evaluation documentation and unchanged-source checks; scientific top1 still failed"
+}

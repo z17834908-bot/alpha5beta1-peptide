@@ -1,0 +1,279 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:liverbio:peptide:config:v1",
+  "title": "Peptide pipeline configuration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "project_mode": {
+      "type": "string",
+      "enum": [
+        "method_demo",
+        "research"
+      ]
+    },
+    "target_file": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "backend": {
+          "type": "string",
+          "enum": [
+            "pepmlm",
+            "pepprclip",
+            "import"
+          ]
+        },
+        "model_dir": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_candidates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "length_aa": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "integer",
+              "minimum": 2
+            },
+            {
+              "type": "integer",
+              "minimum": 2
+            }
+          ],
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "max_attempts": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "batch_size": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "backend",
+        "target_candidates",
+        "length_aa",
+        "max_attempts",
+        "batch_size"
+      ]
+    },
+    "optimization": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "backend": {
+          "type": "string",
+          "enum": [
+            "peptune",
+            "none"
+          ]
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "capability_checked",
+            "independent_generation",
+            "disabled"
+          ]
+        }
+      },
+      "required": [
+        "backend",
+        "mode"
+      ]
+    },
+    "selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "property_evaluation_limit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "structure_candidate_limit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reserve_candidate_limit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "experiment_candidate_limit": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "property_evaluation_limit",
+        "structure_candidate_limit",
+        "reserve_candidate_limit",
+        "experiment_candidate_limit"
+      ]
+    },
+    "compute_budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_gpu_hours": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_cpu_hours": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_cost": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "type": "string",
+          "enum": [
+            "CNY",
+            "USD",
+            "EUR"
+          ]
+        }
+      },
+      "required": [
+        "max_gpu_hours",
+        "max_cpu_hours",
+        "max_cost",
+        "currency"
+      ]
+    },
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "backend": {
+          "type": "string",
+          "enum": [
+            "colabfold",
+            "import",
+            "none"
+          ]
+        },
+        "model_type": {
+          "type": "string",
+          "enum": [
+            "alphafold2_multimer_v3"
+          ]
+        },
+        "params_dir": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1024
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "execution": {
+          "type": "string",
+          "enum": [
+            "local_wsl",
+            "external",
+            "import_results",
+            "disabled"
+          ]
+        }
+      },
+      "required": [
+        "backend",
+        "execution"
+      ]
+    },
+    "iteration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "default_strategy": {
+          "type": "string",
+          "enum": [
+            "rules",
+            "expert",
+            "bayesian",
+            "none"
+          ]
+        },
+        "enable_unvalidated_learning": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "default_strategy",
+        "enable_unvalidated_learning"
+      ]
+    },
+    "output_dir": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_mode",
+    "target_file",
+    "seed",
+    "generation",
+    "optimization",
+    "selection",
+    "compute_budget",
+    "structure",
+    "iteration",
+    "output_dir"
+  ]
+}

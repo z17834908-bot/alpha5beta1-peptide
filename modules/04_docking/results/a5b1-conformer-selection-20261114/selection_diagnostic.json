@@ -1,0 +1,196 @@
+{
+  "completed_existing_poses": 64,
+  "original_conformer_count": 16,
+  "topology_conformer_count": 16,
+  "before_pairwise_core_RMSD_range_A": [
+    0.38240410175102274,
+    3.215204216142065
+  ],
+  "after_pairwise_core_RMSD_range_A": [
+    0.3824038334737572,
+    3.2152048138213862
+  ],
+  "max_intrinsic_core_change_during_topology_A": 1.3733867322866358e-05,
+  "max_intrinsic_core_change_during_rigidbody_A": 0.0005474629046702919,
+  "original_score_top4_conformer_ids": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "diverse_top4_conformer_ids": [
+    1,
+    6,
+    10,
+    16
+  ],
+  "diverse_top4_files": [
+    "rigidbody_1.pdb",
+    "rigidbody_48.pdb",
+    "rigidbody_64.pdb",
+    "rigidbody_29.pdb"
+  ],
+  "diverse_top4_original_score_ranks": [
+    1,
+    5,
+    6,
+    10
+  ],
+  "diverse_top4_native_errors_diagnostic_only_A": [
+    2.895647961078282,
+    4.243252503056889,
+    4.143774629446153,
+    3.4933387310409034
+  ],
+  "selected_minimum_mutual_starting_core_RMSD_A": 1.1366883982860176,
+  "per_conformer": [
+    {
+      "id": 1,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -20.6329,
+      "best_score_pose": "rigidbody_1.pdb",
+      "best_score_global_rank": 1,
+      "native_core_error_of_best_score_pose_A": 2.895647961078282,
+      "best_native_core_error_in_group_diagnostic_only_A": 2.8954861358706157
+    },
+    {
+      "id": 2,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -8.60335,
+      "best_score_pose": "rigidbody_7.pdb",
+      "best_score_global_rank": 50,
+      "native_core_error_of_best_score_pose_A": 4.535695072839254,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.535695072839254
+    },
+    {
+      "id": 3,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -5.21475,
+      "best_score_pose": "rigidbody_36.pdb",
+      "best_score_global_rank": 57,
+      "native_core_error_of_best_score_pose_A": 3.5001119595470205,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.5001119595470205
+    },
+    {
+      "id": 4,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -12.4738,
+      "best_score_pose": "rigidbody_38.pdb",
+      "best_score_global_rank": 37,
+      "native_core_error_of_best_score_pose_A": 2.841124669932237,
+      "best_native_core_error_in_group_diagnostic_only_A": 2.841124669932237
+    },
+    {
+      "id": 5,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -12.5508,
+      "best_score_pose": "rigidbody_43.pdb",
+      "best_score_global_rank": 35,
+      "native_core_error_of_best_score_pose_A": 4.952143896462234,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.951531972221265
+    },
+    {
+      "id": 6,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -18.211,
+      "best_score_pose": "rigidbody_48.pdb",
+      "best_score_global_rank": 5,
+      "native_core_error_of_best_score_pose_A": 4.243252503056889,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.243252503056889
+    },
+    {
+      "id": 7,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -10.133,
+      "best_score_pose": "rigidbody_52.pdb",
+      "best_score_global_rank": 42,
+      "native_core_error_of_best_score_pose_A": 3.2658205881041176,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.2655185069782364
+    },
+    {
+      "id": 8,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -13.6405,
+      "best_score_pose": "rigidbody_55.pdb",
+      "best_score_global_rank": 28,
+      "native_core_error_of_best_score_pose_A": 4.896639820420078,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.803657017419844
+    },
+    {
+      "id": 9,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -14.6046,
+      "best_score_pose": "rigidbody_58.pdb",
+      "best_score_global_rank": 24,
+      "native_core_error_of_best_score_pose_A": 3.5063255178811685,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.506286891970459
+    },
+    {
+      "id": 10,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -18.1557,
+      "best_score_pose": "rigidbody_64.pdb",
+      "best_score_global_rank": 6,
+      "native_core_error_of_best_score_pose_A": 4.143774629446153,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.9532283736583773
+    },
+    {
+      "id": 11,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -17.6096,
+      "best_score_pose": "rigidbody_12.pdb",
+      "best_score_global_rank": 11,
+      "native_core_error_of_best_score_pose_A": 3.3569707114488168,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.326819552886518
+    },
+    {
+      "id": 12,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -13.5624,
+      "best_score_pose": "rigidbody_14.pdb",
+      "best_score_global_rank": 29,
+      "native_core_error_of_best_score_pose_A": 4.222946249622605,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.218668544102396
+    },
+    {
+      "id": 13,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -17.5813,
+      "best_score_pose": "rigidbody_20.pdb",
+      "best_score_global_rank": 12,
+      "native_core_error_of_best_score_pose_A": 4.813544841179733,
+      "best_native_core_error_in_group_diagnostic_only_A": 4.128316474466387
+    },
+    {
+      "id": 14,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -13.1263,
+      "best_score_pose": "rigidbody_24.pdb",
+      "best_score_global_rank": 33,
+      "native_core_error_of_best_score_pose_A": 3.709359941625031,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.708777124626597
+    },
+    {
+      "id": 15,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -15.1361,
+      "best_score_pose": "rigidbody_26.pdb",
+      "best_score_global_rank": 20,
+      "native_core_error_of_best_score_pose_A": 3.638421164791104,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.638421164791104
+    },
+    {
+      "id": 16,
+      "actual_pose_count": 4,
+      "best_HADDOCK_score": -17.7354,
+      "best_score_pose": "rigidbody_29.pdb",
+      "best_score_global_rank": 10,
+      "native_core_error_of_best_score_pose_A": 3.4933387310409034,
+      "best_native_core_error_in_group_diagnostic_only_A": 3.4933387310409034
+    }
+  ],
+  "new_sampling": 0,
+  "new_candidate_runs": 0,
+  "candidate_rank_updated": false,
+  "selection_saved_before_native_metrics_loaded": true
+}

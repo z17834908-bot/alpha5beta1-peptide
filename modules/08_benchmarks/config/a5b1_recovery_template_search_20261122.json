@@ -1,0 +1,8 @@
+{
+  "seeds": [18181, 24671, 33083],
+  "draws_per_seed": 240,
+  "shortlist_per_seed": 12,
+  "search": "Reuse sequence-built GRGDSP topology and the archived 7NWL motif-conditioned torsion sampler on both receptors. Perturb motif, flanks and placement independently per seed. Use only 7NWL ligand coordinates as the search template. Use the existing prescore and heavy-atom diversity. Require clearance >=1.8 A and respect the 7NXD exclusion mask.",
+  "refinement": "Corrected 100-step fixed-receptor local minimization without ligand restraints or modeled first-shell water.",
+  "primary": "Retain the original geometry eligibility and HADDOCK score rules. Freeze winners before reading 4WK2 experimental ligand coordinates. Quantify pool coverage, shortlist coverage, endpoint recoveries and winner recoveries separately."
+}

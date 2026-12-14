@@ -1,0 +1,344 @@
+[
+  {
+    "seed": 75161,
+    "positive": {
+      "job": "GRGDSP_75161_p1",
+      "seq": "GRGDSP",
+      "seed": 75161,
+      "score": -35.8098,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_75161_p1/jobs/GRGDSP_75161_p1/aligned_complex.pdb",
+      "sha256": "34014460a5d6d1bd5c8c2f8d6a3536c5f2af983884ed54a6b130d153080b0be1",
+      "qualified": true,
+      "strict_contacts": true,
+      "acid_Mg": 2.1554660748896106,
+      "salt": 2.677425815965773,
+      "first_two_oxygens": [
+        [
+          2.1554660748896106,
+          4,
+          "OD1"
+        ],
+        [
+          4.174376719942753,
+          4,
+          "O"
+        ]
+      ],
+      "min_gap": 2.1554660748896106,
+      "protein_residue_pairs": 22,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "negative": {
+      "job": "GRGESP_75161_p1",
+      "seq": "GRGESP",
+      "seed": 75161,
+      "score": -34.3314,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_75161_p1/jobs/GRGESP_75161_p1/aligned_complex.pdb",
+      "sha256": "25d813b637b265aa82bf4ad2115d5fd940a8ebcb0815539787327a10e72b3efa",
+      "qualified": true,
+      "strict_contacts": true,
+      "acid_Mg": 2.180866341617485,
+      "salt": 2.6932201915179426,
+      "first_two_oxygens": [
+        [
+          2.180866341617485,
+          4,
+          "OE1"
+        ],
+        [
+          3.8408565450951055,
+          4,
+          "OE2"
+        ]
+      ],
+      "min_gap": 2.180866341617485,
+      "protein_residue_pairs": 24,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "passed": true,
+    "structures": {
+      "GRGDSP": {
+        "4WK2": {
+          "core_n": 12,
+          "core": 1.5292392023744519,
+          "arg_n": 7,
+          "arg": 0.7399668857669905,
+          "asp_n": 4,
+          "asp": 1.3723967654836755,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      },
+      "RGDNP": {
+        "G": {
+          "core_n": 12,
+          "core": 1.3797745659171545,
+          "arg_n": 7,
+          "arg": 1.3098472234052831,
+          "asp_n": 4,
+          "asp": 1.7344583037650285,
+          "joint": true,
+          "joint_and_contacts": true
+        },
+        "I": {
+          "core_n": 12,
+          "core": 1.145331535223879,
+          "arg_n": 7,
+          "arg": 0.9271384280091958,
+          "asp_n": 4,
+          "asp": 1.6125708277387814,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      }
+    }
+  },
+  {
+    "seed": 75169,
+    "positive": {
+      "job": "GRGDSP_75169_p1",
+      "seq": "GRGDSP",
+      "seed": 75169,
+      "score": -39.163,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_75169_p1/jobs/GRGDSP_75169_p1/aligned_complex.pdb",
+      "sha256": "35a6bc3d8433a6b1382033da3f23b639bea0dfb50144732610d1508a5425e064",
+      "qualified": true,
+      "strict_contacts": true,
+      "acid_Mg": 2.138034143787217,
+      "salt": 2.6823409552105795,
+      "first_two_oxygens": [
+        [
+          2.138034143787217,
+          4,
+          "OD1"
+        ],
+        [
+          4.316538080452884,
+          4,
+          "OD2"
+        ]
+      ],
+      "min_gap": 2.138034143787217,
+      "protein_residue_pairs": 23,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "negative": {
+      "job": "GRGESP_75169_p6",
+      "seq": "GRGESP",
+      "seed": 75169,
+      "score": -25.0097,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_75169_p6/jobs/GRGESP_75169_p6/aligned_complex.pdb",
+      "sha256": "68b58f0b5327d7a76e6d345b4d193f5cdb16a8884986dc4bc49117c42b71c79b",
+      "qualified": true,
+      "strict_contacts": true,
+      "acid_Mg": 2.2225759829531038,
+      "salt": 3.0695160856395622,
+      "first_two_oxygens": [
+        [
+          2.2225759829531038,
+          4,
+          "OE1"
+        ],
+        [
+          4.059470285640728,
+          4,
+          "OE2"
+        ]
+      ],
+      "min_gap": 2.2225759829531038,
+      "protein_residue_pairs": 26,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "passed": true,
+    "structures": {
+      "GRGDSP": {
+        "4WK2": {
+          "core_n": 12,
+          "core": 1.2963389346911824,
+          "arg_n": 7,
+          "arg": 0.7183901807501906,
+          "asp_n": 4,
+          "asp": 1.3097804416824768,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      },
+      "RGDNP": {
+        "G": {
+          "core_n": 12,
+          "core": 1.4741971154861286,
+          "arg_n": 7,
+          "arg": 1.3790116466502191,
+          "asp_n": 4,
+          "asp": 1.8002033692373922,
+          "joint": true,
+          "joint_and_contacts": true
+        },
+        "I": {
+          "core_n": 12,
+          "core": 1.2359867420817618,
+          "arg_n": 7,
+          "arg": 0.9922852956354129,
+          "asp_n": 4,
+          "asp": 1.6714381813678265,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      }
+    }
+  },
+  {
+    "seed": 75181,
+    "positive": {
+      "job": "GRGDSP_75181_p6",
+      "seq": "GRGDSP",
+      "seed": 75181,
+      "score": -35.5754,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_75181_p6/jobs/GRGDSP_75181_p6/aligned_complex.pdb",
+      "sha256": "53236da7d05386f31c1406d4b280197ba4ca0656c4966fb91cf0c0bda6aebff0",
+      "qualified": true,
+      "strict_contacts": true,
+      "acid_Mg": 2.1326195159943397,
+      "salt": 2.7264810654027993,
+      "first_two_oxygens": [
+        [
+          2.1326195159943397,
+          4,
+          "OD1"
+        ],
+        [
+          4.27751575099379,
+          4,
+          "OD2"
+        ]
+      ],
+      "min_gap": 2.1326195159943397,
+      "protein_residue_pairs": 23,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "negative": {
+      "job": "GRGESP_75181_p6",
+      "seq": "GRGESP",
+      "seed": 75181,
+      "score": -40.2047,
+      "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_75181_p6/jobs/GRGESP_75181_p6/aligned_complex.pdb",
+      "sha256": "1e97a82afb17f2fbd694fe28c7fa093baaf8fdf3ab714a90dcfa134bb9c99c41",
+      "qualified": true,
+      "strict_contacts": false,
+      "acid_Mg": 2.842689571514982,
+      "salt": 2.769928157913126,
+      "first_two_oxygens": [
+        [
+          2.842689571514982,
+          4,
+          "OE2"
+        ],
+        [
+          4.379468803405256,
+          4,
+          "OE1"
+        ]
+      ],
+      "min_gap": 2.740576581670358,
+      "protein_residue_pairs": 24,
+      "peptide_checks": {
+        "sequence": true,
+        "count": true,
+        "atoms": true,
+        "finite": true,
+        "L": true,
+        "peptide_bonds": true,
+        "trans": true,
+        "no_severe_internal_clash": true,
+        "pro_ring": true
+      }
+    },
+    "passed": false,
+    "structures": {
+      "GRGDSP": {
+        "4WK2": {
+          "core_n": 12,
+          "core": 1.6679743081486404,
+          "arg_n": 7,
+          "arg": 0.6890253337502051,
+          "asp_n": 4,
+          "asp": 1.3465246549806116,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      },
+      "RGDNP": {
+        "G": {
+          "core_n": 12,
+          "core": 1.5886453159614817,
+          "arg_n": 7,
+          "arg": 1.4324069350018733,
+          "asp_n": 4,
+          "asp": 1.7748629053129317,
+          "joint": true,
+          "joint_and_contacts": true
+        },
+        "I": {
+          "core_n": 12,
+          "core": 1.4097569839790152,
+          "arg_n": 7,
+          "arg": 1.0769550873518783,
+          "asp_n": 4,
+          "asp": 1.686512865427184,
+          "joint": true,
+          "joint_and_contacts": true
+        }
+      }
+    }
+  }
+]

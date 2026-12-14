@@ -1,0 +1,5 @@
+{
+  "trigger": "In the prespecified carboxylate-only diagnostic, Gly3 carbonyl O became the closest peptide O to Mg in two of the three known-hit endpoints.",
+  "design": "Keep all prior selections and parameters. Apply the same isolated-pair derivative calculation at 2.08 A to the CNS backbone carbonyl type O in a separate sensitivity model. Retain the carboxylate override. Verify the unchanged carboxylate test at 2.08 A and repeat the same three known-hit and six paired starts. Treat this as an exploratory check, no additional tuning.",
+  "evaluation": "Record closest donor identity, single ligand-O coordination window, salt contact, original 4WK2 criteria for positives, and the three paired directions as in the primary protocol."
+}

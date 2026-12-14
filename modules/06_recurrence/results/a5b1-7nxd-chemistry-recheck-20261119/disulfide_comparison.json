@@ -1,0 +1,21 @@
+{
+  "experimental_references": [
+    {
+      "pdb": "7NXD",
+      "source_sha256": "cc23d56ec752cdb121d3b952dfa5164b91ccbcc0313731c67897473889a6c555",
+      "SS_distance_A": 2.3033552169799805
+    },
+    {
+      "pdb": "7NWL",
+      "source_sha256": "6ab9462e3d9a601bc803c6da604269863458b599552dcea73184bae8c5cc1123",
+      "SS_distance_A": 2.031309127807617
+    },
+    {
+      "pdb": "9P6S",
+      "source_sha256": "97af95329dd3d11b9f28edad64f8b2a869ba16df303e3b3956a98b1358a7bb46",
+      "SS_distance_A": 2.027104377746582
+    }
+  ],
+  "relaxed_distance_A": 2.0475215911865234,
+  "comparison": "7NWL and 7NXD are related structures from the same study; 9P6S is an additional structure. Conformational context differs."
+}

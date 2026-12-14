@@ -1,0 +1,84 @@
+{
+  "source_sha256": "d63551b3b189cb18a1a4295ea3c22165a0412765acc5a9dbb6b6a9c4aa7527a9",
+  "queue_sha256": "099f5984195188b95f4c5db002504f5975da33d8d5ee28840a6da50098a83d20",
+  "queued": [
+    {
+      "original_number": "",
+      "status": "queued_diversity_representative",
+      "diversity_order": "3",
+      "min_mismatches_at_selection": "9",
+      "arm_id": "a5_ecto",
+      "sample_index": "9",
+      "sequence": "ACRDGYSGGLLGAGT",
+      "candidate_id": "pep_db1a3eb11f3ea23bdf603d84a0d47c1dd4c8249ec4200ae1710d771c0e2d2fd5",
+      "ppl_rank_within_arm": "9",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[2]"
+    },
+    {
+      "original_number": "4",
+      "status": "queued_original",
+      "diversity_order": "",
+      "min_mismatches_at_selection": "",
+      "arm_id": "a5_head",
+      "sample_index": "6",
+      "sequence": "ARRPSKLLEGLACKK",
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "ppl_rank_within_arm": "2",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[13]"
+    },
+    {
+      "original_number": "",
+      "status": "queued_diversity_representative",
+      "diversity_order": "2",
+      "min_mismatches_at_selection": "10",
+      "arm_id": "a5_head",
+      "sample_index": "0",
+      "sequence": "ADAPEYYLRGLGLDD",
+      "candidate_id": "pep_8846fe779525abb7f15108cfc6767f5fa1e488751351589a6f05b5a81c219e78",
+      "ppl_rank_within_arm": "5",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[]"
+    },
+    {
+      "original_number": "6",
+      "status": "queued_original",
+      "diversity_order": "",
+      "min_mismatches_at_selection": "",
+      "arm_id": "a5_nonhead_ecto",
+      "sample_index": "4",
+      "sequence": "DDRKDYSAGLYAACK",
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "ppl_rank_within_arm": "2",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[14]"
+    },
+    {
+      "original_number": "",
+      "status": "queued_diversity_representative",
+      "diversity_order": "1",
+      "min_mismatches_at_selection": "11",
+      "arm_id": "a5_nonhead_ecto",
+      "sample_index": "0",
+      "sequence": "TQWGHLSLAKQSADT",
+      "candidate_id": "pep_9cd7722ffe958471f401c62cfed1aa72b8a56a4fa7ccd8bd7b4753555822b16b",
+      "ppl_rank_within_arm": "3",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[]"
+    },
+    {
+      "original_number": "",
+      "status": "queued_diversity_representative",
+      "diversity_order": "4",
+      "min_mismatches_at_selection": "8",
+      "arm_id": "b1_nonhead_ecto",
+      "sample_index": "4",
+      "sequence": "GVTPVYLAARHHCAC",
+      "candidate_id": "pep_2e141006035bbbbce1c4e393538fd65aed1fb18295fba30011c328e0e9c3bfd9",
+      "ppl_rank_within_arm": "3",
+      "chemistry_assumption": "free_N_free_C_linear_all_L_reduced_no_disulfide",
+      "cysteine_positions_1based": "[13, 15]"
+    }
+  ]
+}

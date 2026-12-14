@@ -1,0 +1,9 @@
+{
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329623/",
+  "positive": "GACRRETAWACGA",
+  "negative": "GACRRETADACGA",
+  "chemistry": "Full experimental sequences, oxidized cysteines 3 and 11. Use free charged termini as model assumption. Negative experimental readout is on human-alpha5/zebrafish-beta1-1 chimera; this is a related-target qualitative challenge.",
+  "design": "Build an identical budget of four or more chemically qualified disulfide conformers per ligand using ETKDGv3 and MMFF94s. For each of three fresh seeds try equal random translations/rotations in the same 7NXD cleft for both ligands, retaining four different backbones by a common contact/overlap score. Use the two fixed waters and same corrected CNS force field; all peptide atoms free. Neither fibronectin template, ligand-atom anchors nor RGD contact constraints are used.",
+  "seeds": [68711, 68713, 68729],
+  "acceptance": "Validate ligand chirality, trans amides, cystine topology and SG distance 1.85-2.25 A, heavy receptor/peptide gap >=1.6 A, at least three protein residue contacts within 5 A and at least one ligand heavy atom within 8 A of the pocket midpoint. Lowest energy among qualified endpoints, explicit missing output if none. Favorable direction required in all three seeds. Even a pass is a single related-target contrast, not an independently validated ranker for non-RGD candidates."
+}

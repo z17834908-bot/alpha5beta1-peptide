@@ -1,0 +1,49 @@
+{
+  "protocol_id": "a5b1-full-ecto-structure-pilot-v1",
+  "receptor_lengths": [
+    954,
+    708
+  ],
+  "peptide_length": 15,
+  "pilot": {
+    "msa_mode": "single_sequence",
+    "models": [
+      1
+    ],
+    "seeds": [
+      20261112
+    ],
+    "num_recycle": 1,
+    "max_msa": "16:32",
+    "purpose": "resource feasibility only; no biological candidate elimination"
+  },
+  "subsequent_screen_if_feasible": {
+    "msa_mode": "receptor MSA cached once; peptide single sequence",
+    "models": [
+      1
+    ],
+    "seeds": [
+      20261112,
+      20261113
+    ],
+    "num_recycle": 3
+  },
+  "interface_measurements": {
+    "contact_heavy_atom_max_A": 5.0,
+    "severe_overlap_min_A": 2.0,
+    "peptide_metrics_separate_from_receptor_pair": true
+  },
+  "provisional_review_thresholds": {
+    "peptide_mean_plddt_min": 70,
+    "contact_peptide_residues_min": 3,
+    "bidirectional_contact_pair_pae_mean_max_A": 10,
+    "severe_overlap_pairs_max": 0,
+    "independent_seed_contact_site_confirmation_required": true
+  },
+  "threshold_status": "Analyst-selected review heuristics; not validated affinity/activity classifiers",
+  "no_truncation": true,
+  "no_unified_memory_oversubscription": true,
+  "sources": [
+    "https://github.com/sokrypton/ColabFold"
+  ]
+}

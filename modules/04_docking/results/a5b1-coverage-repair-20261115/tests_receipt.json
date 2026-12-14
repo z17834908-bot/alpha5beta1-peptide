@@ -1,0 +1,10 @@
+{
+  "repair_unit_tests": 5,
+  "repair_unit_tests_passed": 5,
+  "reference_regression_tests": 9,
+  "reference_regression_tests_passed": 9,
+  "skipped": 0,
+  "receipt_source": "Completed unittest tool outputs in this chat; no re-execution for this receipt",
+  "repair_test_sha256": "ECACDCB20F4142AB4840B52163F77ECFC39706D3A426AB36D17201B51791D9F8",
+  "reference_test_sha256": "E752E5BA4423EA6C7219AC758AD61DCF0F784CFD7473CA65893092EB2A340867"
+}

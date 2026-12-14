@@ -1,0 +1,52 @@
+{
+  "id": "rgd_mechanism_v1",
+  "purpose": "RGD-specific mechanism-guided prototype; no candidate ranking",
+  "created_after_prior_failed_calibrations": true,
+  "parameter_search": false,
+  "regional_AIRs": 1,
+  "regional_SUM_upper_A": 2.0,
+  "Arg_anchor_SUM_upper_A": 3.5,
+  "Asp_Mg_SUM_upper_A": 2.4,
+  "individual_oxygen_Mg_lower_guidance_A": 1.8,
+  "oxygen_lower_bound_force_constant": 1000,
+  "force_constant_is_exploratory": true,
+  "installed_force_field_modified": false,
+  "literal_Mg_distance_gate_A": [
+    1.6,
+    3.0
+  ],
+  "structural_gate": "Unchanged 2.5A core RMSD, contact recall>=0.5, no <1.6A overlap, context and full chemistry intact",
+  "prior_information": [
+    "Known RGD site region from earlier native contact list; grouped as alternatives.",
+    "Arg side chain toward alpha5 Asp227; Asp side chain toward MIDAS Mg.",
+    "Broad analyst-chosen tolerances and lower-distance guard; not fitted force-field parameters."
+  ],
+  "native_peptide_atom_coordinates_supplied_to_docking": false,
+  "static_controls": [
+    "3VI4 CD full diagnostic reference",
+    "eight frozen failed flexref poses",
+    "translated reference",
+    "artificial isolated oxygen overlap"
+  ],
+  "additional_geometric_control": "4WK0 resolved RGD, downloaded before parameter freeze but no distances inspected",
+  "new_sampling_if_static_controls_pass": {
+    "seed917": 64,
+    "top_score_selected_flexref": 4,
+    "seed48271_only_if_first_joint_gate_passes": 64,
+    "maximum_new_rigidbody_models": 128,
+    "maximum_new_flexible_models": 8,
+    "ncores": 4,
+    "minutes_per_job": 30,
+    "reuse_original_topology": true
+  },
+  "stop_rule": "Stop if static controls fail; after first CD pair of stages, stop if joint pose+coordination gate has zero pass.",
+  "candidate_count_retained": 9,
+  "new_candidate_runs": 0,
+  "Gal3_function_validated": false,
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3317794/",
+    "https://www.rcsb.org/structure/4WK0",
+    "https://www.bonvinlab.org/software/bpg/restraints/",
+    "https://www.nature.com/articles/s41467-025-62320-w"
+  ]
+}

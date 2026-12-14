@@ -1,0 +1,37 @@
+[
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\full_size_calibrated\\a5_head_s2.a3m",
+    "bytes": 40464829,
+    "sha256": "da88466d02ccf310dc66fd95b1dd63653570be120118db7698f827a9105551ad"
+  },
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\quality_control\\target_RGDNP_headpiece\\reference_control.a3m",
+    "bytes": 26478460,
+    "sha256": "56b4444ca120790d24b1386fc52242f3b8e338d11f45c0d9a474f2cbcb218896"
+  },
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\quality_control\\target_RGDNP_headpiece\\control.json",
+    "bytes": 2372,
+    "sha256": "e31ec4eb6a0ae8578426af14a42812e00d3bb7fb4b095692701a210e7e703fc9"
+  },
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-stage3-20261112\\manifest.json",
+    "bytes": 42330,
+    "sha256": "edfb0856d60d146b7b4d3af97b2aefdc66feee65f27fed401fc6da40f0f96181"
+  },
+  {
+    "path": "E:\\生物信息学\\α5β1_第三步筛选_核心代码_20261112\\references\\3VI4.cif",
+    "bytes": 2488516,
+    "sha256": "db3c6f6cf8fd45bc5c9bc790b9940c39fb1cfb0f791892b70cdcddff00c2688d"
+  },
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-calibration-20261114\\installed_source_snapshots\\alphafold_model.py",
+    "bytes": 7461,
+    "sha256": "1f4a3406d74b7f2c335076b8c76ceb6ef2bd0e586ec43df8a9b4047d7abb1f48"
+  },
+  {
+    "path": "E:\\生物信息学\\peptide_runs\\a5b1-calibration-20261114\\installed_source_snapshots\\colabfold_batch.py",
+    "bytes": 94154,
+    "sha256": "a65a1fb4301ae82de8b307a8d698f327a79b8fa66c8f053f4ddeff52c87020c4"
+  }
+]

@@ -1,0 +1,2618 @@
+{
+  "checks": {
+    "total_432": true,
+    "unique_432": true,
+    "every_candidate_48": true,
+    "every_candidate_36_new": true,
+    "reused_108": true,
+    "parent_artifacts_unchanged": true,
+    "sources_unchanged": true,
+    "original_26_preserved": true,
+    "prepared_36_passed": true,
+    "source_and_protocol_frozen": true,
+    "method_flags_not_promoted": true,
+    "identical_CNS_input_to_parent": true,
+    "same_chemical_topology_across_four_shapes": true,
+    "all_432_runtime_checks": true,
+    "exactly_324_new_CNS_outputs": true,
+    "identical_shape_region_orientation_grid": true
+  },
+  "all_passed": true,
+  "parent_file_count": 3076,
+  "runtime": [
+    {
+      "job": "c01_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.033740022000018
+    },
+    {
+      "job": "c01_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.661080954999989
+    },
+    {
+      "job": "c01_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.591143270999993
+    },
+    {
+      "job": "c01_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.147030220999994
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.688597541999997
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.689113429000002
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.211423304000007
+    },
+    {
+      "job": "c01_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.097498336000001
+    },
+    {
+      "job": "c01_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.660567684
+    },
+    {
+      "job": "c01_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.53859550300001
+    },
+    {
+      "job": "c01_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.617004588000015
+    },
+    {
+      "job": "c01_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.607038458999995
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.036060988000003
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.606900005
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.624670589999994
+    },
+    {
+      "job": "c01_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.532671481999984
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.605950465000006
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.710033871000007
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.547639577999973
+    },
+    {
+      "job": "c01_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.64565000600004
+    },
+    {
+      "job": "c01_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.608300839999998
+    },
+    {
+      "job": "c01_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.630005937999982
+    },
+    {
+      "job": "c01_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529923467999993
+    },
+    {
+      "job": "c01_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.583564188000025
+    },
+    {
+      "job": "c01_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.593975764999982
+    },
+    {
+      "job": "c01_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 13.687694944000043
+    },
+    {
+      "job": "c01_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.587581774
+    },
+    {
+      "job": "c01_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.541016925000008
+    },
+    {
+      "job": "c01_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.687468724999974
+    },
+    {
+      "job": "c01_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.570926905000078
+    },
+    {
+      "job": "c01_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.137856041999953
+    },
+    {
+      "job": "c01_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.037505951000071
+    },
+    {
+      "job": "c01_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.19715997600008
+    },
+    {
+      "job": "c01_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.113394631000006
+    },
+    {
+      "job": "c01_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.165498008999975
+    },
+    {
+      "job": "c01_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.215119314000049
+    },
+    {
+      "job": "c01_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.128221633000067
+    },
+    {
+      "job": "c01_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.622025856999926
+    },
+    {
+      "job": "c01_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.548532754999997
+    },
+    {
+      "job": "c01_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.561734420999983
+    },
+    {
+      "job": "c01_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530063178999967
+    },
+    {
+      "job": "c01_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.549156267000058
+    },
+    {
+      "job": "c01_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530506644999946
+    },
+    {
+      "job": "c01_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529045802000041
+    },
+    {
+      "job": "c01_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.571273997999924
+    },
+    {
+      "job": "c01_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.695114718000013
+    },
+    {
+      "job": "c01_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.657244034999962
+    },
+    {
+      "job": "c01_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.651304338000045
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.097794069000003
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.661770497999981
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.169232414
+    },
+    {
+      "job": "c02_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.109314536
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.534361106000006
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.54147457000002
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.21141584099999
+    },
+    {
+      "job": "c02_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.208298197000005
+    },
+    {
+      "job": "c02_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.096245704999973
+    },
+    {
+      "job": "c02_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.541656179
+    },
+    {
+      "job": "c02_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53908129200002
+    },
+    {
+      "job": "c02_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.637764868999994
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.701244195999976
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.661948965000022
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.583133366999988
+    },
+    {
+      "job": "c02_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530917815999999
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.536023993000015
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.64240369800001
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.615816448000032
+    },
+    {
+      "job": "c02_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.594077236000032
+    },
+    {
+      "job": "c02_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.616783318999978
+    },
+    {
+      "job": "c02_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.61429986600001
+    },
+    {
+      "job": "c02_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.055456176000007
+    },
+    {
+      "job": "c02_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53107166899997
+    },
+    {
+      "job": "c02_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.629992248000008
+    },
+    {
+      "job": "c02_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.587843734000046
+    },
+    {
+      "job": "c02_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.612323930999992
+    },
+    {
+      "job": "c02_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.543853947999992
+    },
+    {
+      "job": "c02_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.639121065999973
+    },
+    {
+      "job": "c02_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.663006378999967
+    },
+    {
+      "job": "c02_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.64214529100002
+    },
+    {
+      "job": "c02_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.661922167000057
+    },
+    {
+      "job": "c02_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.06581548400004
+    },
+    {
+      "job": "c02_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.053009003000057
+    },
+    {
+      "job": "c02_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.044431395999936
+    },
+    {
+      "job": "c02_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.534004768000045
+    },
+    {
+      "job": "c02_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.081125679000024
+    },
+    {
+      "job": "c02_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.795291629000076
+    },
+    {
+      "job": "c02_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.606690020999963
+    },
+    {
+      "job": "c02_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.237924120999992
+    },
+    {
+      "job": "c02_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.554351459000031
+    },
+    {
+      "job": "c02_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.659730415000013
+    },
+    {
+      "job": "c02_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.599699089000069
+    },
+    {
+      "job": "c02_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.570914518999984
+    },
+    {
+      "job": "c02_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.19710145299996
+    },
+    {
+      "job": "c02_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531108565999943
+    },
+    {
+      "job": "c02_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531940321999969
+    },
+    {
+      "job": "c02_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529598077999935
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.54591005399999
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.639636316999997
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.573622811
+    },
+    {
+      "job": "c03_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.109745141999994
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.655889975000036
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.655281215999992
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.173011095000007
+    },
+    {
+      "job": "c03_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.223981237000004
+    },
+    {
+      "job": "c03_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.582083799000031
+    },
+    {
+      "job": "c03_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.494724597000015
+    },
+    {
+      "job": "c03_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530342047999994
+    },
+    {
+      "job": "c03_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.623318970000014
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.624892235999994
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.53953278299997
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.583868011999982
+    },
+    {
+      "job": "c03_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.65223843199999
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.624669041999994
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.55957319600003
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.571194297999966
+    },
+    {
+      "job": "c03_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.588243759999955
+    },
+    {
+      "job": "c03_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.116936382999995
+    },
+    {
+      "job": "c03_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.582039380000026
+    },
+    {
+      "job": "c03_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.541510165999966
+    },
+    {
+      "job": "c03_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53235839399997
+    },
+    {
+      "job": "c03_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53477324399995
+    },
+    {
+      "job": "c03_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53642689100002
+    },
+    {
+      "job": "c03_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531168957999967
+    },
+    {
+      "job": "c03_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.69594250099999
+    },
+    {
+      "job": "c03_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.534464627999967
+    },
+    {
+      "job": "c03_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.730706748999978
+    },
+    {
+      "job": "c03_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.818865007
+    },
+    {
+      "job": "c03_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.112779885999998
+    },
+    {
+      "job": "c03_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.142361175000019
+    },
+    {
+      "job": "c03_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.213617427999907
+    },
+    {
+      "job": "c03_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.114544904000013
+    },
+    {
+      "job": "c03_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.146754205999969
+    },
+    {
+      "job": "c03_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.196499223999922
+    },
+    {
+      "job": "c03_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530113736999965
+    },
+    {
+      "job": "c03_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.539005957000086
+    },
+    {
+      "job": "c03_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.538030165999999
+    },
+    {
+      "job": "c03_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529272743000092
+    },
+    {
+      "job": "c03_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.534087261999957
+    },
+    {
+      "job": "c03_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.54031003099999
+    },
+    {
+      "job": "c03_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.551704133000044
+    },
+    {
+      "job": "c03_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53240775100005
+    },
+    {
+      "job": "c03_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.676109739000026
+    },
+    {
+      "job": "c03_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531008143999998
+    },
+    {
+      "job": "c03_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.594496224000068
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.581827031999978
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.795023943999979
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.644804803999996
+    },
+    {
+      "job": "c04_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.158923596999998
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.534977604000005
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.807090377000009
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.166783685000013
+    },
+    {
+      "job": "c04_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.100792017999993
+    },
+    {
+      "job": "c04_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.772103442999992
+    },
+    {
+      "job": "c04_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.142483962000028
+    },
+    {
+      "job": "c04_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529849576999993
+    },
+    {
+      "job": "c04_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.774396719999999
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.110153226999955
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.67276777799998
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.533610065000005
+    },
+    {
+      "job": "c04_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.528974012999981
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.673081670999977
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.130442783999968
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.571553445999996
+    },
+    {
+      "job": "c04_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.528724211999986
+    },
+    {
+      "job": "c04_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.625317285000051
+    },
+    {
+      "job": "c04_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.641016950999983
+    },
+    {
+      "job": "c04_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.55984767000001
+    },
+    {
+      "job": "c04_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.59727572600002
+    },
+    {
+      "job": "c04_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.570014619000005
+    },
+    {
+      "job": "c04_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.66109282900004
+    },
+    {
+      "job": "c04_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.543228693999993
+    },
+    {
+      "job": "c04_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.57128493099998
+    },
+    {
+      "job": "c04_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.651163660000009
+    },
+    {
+      "job": "c04_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.54129849800006
+    },
+    {
+      "job": "c04_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.08132127600004
+    },
+    {
+      "job": "c04_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.032915642000034
+    },
+    {
+      "job": "c04_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 13.71360218999996
+    },
+    {
+      "job": "c04_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.534686087000068
+    },
+    {
+      "job": "c04_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.07205610799997
+    },
+    {
+      "job": "c04_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.032933899
+    },
+    {
+      "job": "c04_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.034557455000026
+    },
+    {
+      "job": "c04_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.700438787999929
+    },
+    {
+      "job": "c04_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.736108689000048
+    },
+    {
+      "job": "c04_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.675911248000034
+    },
+    {
+      "job": "c04_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.556419303999974
+    },
+    {
+      "job": "c04_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.64522767599999
+    },
+    {
+      "job": "c04_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.733023684000045
+    },
+    {
+      "job": "c04_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.123391406999986
+    },
+    {
+      "job": "c04_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.178179476999958
+    },
+    {
+      "job": "c04_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.721183802999917
+    },
+    {
+      "job": "c04_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529748643000062
+    },
+    {
+      "job": "c04_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.053991214999996
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.641307681
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.664418050999984
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.228834810999999
+    },
+    {
+      "job": "c05_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.140179149000005
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.625857996000036
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.699803621000001
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.188327088999998
+    },
+    {
+      "job": "c05_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.100885618000007
+    },
+    {
+      "job": "c05_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.701944566999998
+    },
+    {
+      "job": "c05_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.616769825999995
+    },
+    {
+      "job": "c05_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.565877870999998
+    },
+    {
+      "job": "c05_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.61370542100002
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.627203500000007
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.60473497800001
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.645041263999985
+    },
+    {
+      "job": "c05_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.601509015000033
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.607264769999972
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.621564949999993
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.191021215000035
+    },
+    {
+      "job": "c05_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.532402017000038
+    },
+    {
+      "job": "c05_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.619661713000028
+    },
+    {
+      "job": "c05_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.736740820000023
+    },
+    {
+      "job": "c05_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.541443463999997
+    },
+    {
+      "job": "c05_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.568631664000009
+    },
+    {
+      "job": "c05_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.562412800999994
+    },
+    {
+      "job": "c05_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.659030891999976
+    },
+    {
+      "job": "c05_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.604751093999994
+    },
+    {
+      "job": "c05_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.642640314999994
+    },
+    {
+      "job": "c05_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.67828419400007
+    },
+    {
+      "job": "c05_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.586316069999953
+    },
+    {
+      "job": "c05_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.204842743000086
+    },
+    {
+      "job": "c05_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.040002991999927
+    },
+    {
+      "job": "c05_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.03178685399996
+    },
+    {
+      "job": "c05_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.082715682000071
+    },
+    {
+      "job": "c05_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.221862650000048
+    },
+    {
+      "job": "c05_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.19726644299999
+    },
+    {
+      "job": "c05_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.708625876000042
+    },
+    {
+      "job": "c05_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.685517415999925
+    },
+    {
+      "job": "c05_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.668438692999985
+    },
+    {
+      "job": "c05_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530071699000018
+    },
+    {
+      "job": "c05_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540721279999957
+    },
+    {
+      "job": "c05_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530974563999962
+    },
+    {
+      "job": "c05_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.533989421000001
+    },
+    {
+      "job": "c05_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531793606000065
+    },
+    {
+      "job": "c05_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531280080999977
+    },
+    {
+      "job": "c05_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540093298999977
+    },
+    {
+      "job": "c05_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.617476574999955
+    },
+    {
+      "job": "c05_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.564366056999916
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.736291109000035
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.13467082599999
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.534833495
+    },
+    {
+      "job": "c06_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.145604219999996
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.64362296600001
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.036480636999954
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.188715213000009
+    },
+    {
+      "job": "c06_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.687846637999996
+    },
+    {
+      "job": "c06_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.54093702099999
+    },
+    {
+      "job": "c06_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.123279547000038
+    },
+    {
+      "job": "c06_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.668034732999985
+    },
+    {
+      "job": "c06_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.57585065500001
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 13.102106089000017
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.588308623999978
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.582683691
+    },
+    {
+      "job": "c06_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.624174155999981
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.597596504000023
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.065306600999975
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.179511414999979
+    },
+    {
+      "job": "c06_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.535918986000013
+    },
+    {
+      "job": "c06_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.613360177999994
+    },
+    {
+      "job": "c06_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.098734924000041
+    },
+    {
+      "job": "c06_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.560468627999967
+    },
+    {
+      "job": "c06_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531849611999974
+    },
+    {
+      "job": "c06_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.644134828999995
+    },
+    {
+      "job": "c06_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.62493216200005
+    },
+    {
+      "job": "c06_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.562250452
+    },
+    {
+      "job": "c06_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.554585958000018
+    },
+    {
+      "job": "c06_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.719931081000027
+    },
+    {
+      "job": "c06_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.628960386000017
+    },
+    {
+      "job": "c06_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.670321051000087
+    },
+    {
+      "job": "c06_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.71254619399997
+    },
+    {
+      "job": "c06_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.075701984000034
+    },
+    {
+      "job": "c06_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.24296372899994
+    },
+    {
+      "job": "c06_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.555289850999998
+    },
+    {
+      "job": "c06_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.084677564000003
+    },
+    {
+      "job": "c06_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.547216123000112
+    },
+    {
+      "job": "c06_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.561853608999968
+    },
+    {
+      "job": "c06_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.566999614999986
+    },
+    {
+      "job": "c06_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.168757113999959
+    },
+    {
+      "job": "c06_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.564195358000006
+    },
+    {
+      "job": "c06_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.597994942000014
+    },
+    {
+      "job": "c06_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.709098947999905
+    },
+    {
+      "job": "c06_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.62673017499992
+    },
+    {
+      "job": "c06_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.681571078000047
+    },
+    {
+      "job": "c06_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.592305464999981
+    },
+    {
+      "job": "c06_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531101279999916
+    },
+    {
+      "job": "c06_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.572971848999941
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.09665456199997
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.587639720000027
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.032027005999993
+    },
+    {
+      "job": "c07_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.145426934
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.625756172999957
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.533728358000019
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.216231086000022
+    },
+    {
+      "job": "c07_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.68884061
+    },
+    {
+      "job": "c07_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.033271057999968
+    },
+    {
+      "job": "c07_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.534624694000001
+    },
+    {
+      "job": "c07_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.115168358000005
+    },
+    {
+      "job": "c07_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.11761119000002
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.581393590000005
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.034508871000014
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.600615725999972
+    },
+    {
+      "job": "c07_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.561227143999986
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.533703631000037
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.531871825999986
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.668660143000011
+    },
+    {
+      "job": "c07_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.571187398000006
+    },
+    {
+      "job": "c07_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.544376997000029
+    },
+    {
+      "job": "c07_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.03479193000004
+    },
+    {
+      "job": "c07_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.61415353000001
+    },
+    {
+      "job": "c07_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.588894584000002
+    },
+    {
+      "job": "c07_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.570438828000022
+    },
+    {
+      "job": "c07_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.600937308000027
+    },
+    {
+      "job": "c07_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530594589999964
+    },
+    {
+      "job": "c07_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.63659460499997
+    },
+    {
+      "job": "c07_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.594088987999953
+    },
+    {
+      "job": "c07_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.545569965999903
+    },
+    {
+      "job": "c07_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.195408285000099
+    },
+    {
+      "job": "c07_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.11221574199999
+    },
+    {
+      "job": "c07_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.034582033999982
+    },
+    {
+      "job": "c07_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.06005000999994
+    },
+    {
+      "job": "c07_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.083830240000111
+    },
+    {
+      "job": "c07_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.758540982999989
+    },
+    {
+      "job": "c07_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.70719771600011
+    },
+    {
+      "job": "c07_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.577213723
+    },
+    {
+      "job": "c07_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.684277945999952
+    },
+    {
+      "job": "c07_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53252084899998
+    },
+    {
+      "job": "c07_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540824882999914
+    },
+    {
+      "job": "c07_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53891791000001
+    },
+    {
+      "job": "c07_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.54095441000004
+    },
+    {
+      "job": "c07_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540722568999968
+    },
+    {
+      "job": "c07_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529837189999967
+    },
+    {
+      "job": "c07_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.60761778999995
+    },
+    {
+      "job": "c07_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540116473000012
+    },
+    {
+      "job": "c07_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.741687348000141
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.032798516000014
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.033335684000008
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.03090865
+    },
+    {
+      "job": "c08_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.098636725999995
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.531259687999977
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.53308273700003
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.208721349000001
+    },
+    {
+      "job": "c08_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.60967941300001
+    },
+    {
+      "job": "c08_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.034178150000002
+    },
+    {
+      "job": "c08_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.532611232000022
+    },
+    {
+      "job": "c08_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.098563251000002
+    },
+    {
+      "job": "c08_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.528823354999986
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.03126475700003
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.043189139999981
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.57946854299999
+    },
+    {
+      "job": "c08_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.564023913000028
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.058460943
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.116825900000038
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.14355911299998
+    },
+    {
+      "job": "c08_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529639973999963
+    },
+    {
+      "job": "c08_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.092057369000031
+    },
+    {
+      "job": "c08_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.126554633000012
+    },
+    {
+      "job": "c08_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530889717999969
+    },
+    {
+      "job": "c08_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.09204031500002
+    },
+    {
+      "job": "c08_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.544679936000023
+    },
+    {
+      "job": "c08_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.652827889999969
+    },
+    {
+      "job": "c08_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.554034386000012
+    },
+    {
+      "job": "c08_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.033868835000021
+    },
+    {
+      "job": "c08_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.578358434000052
+    },
+    {
+      "job": "c08_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.594019158000037
+    },
+    {
+      "job": "c08_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.122231849000059
+    },
+    {
+      "job": "c08_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.179064623000045
+    },
+    {
+      "job": "c08_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.67530105100002
+    },
+    {
+      "job": "c08_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.03632350600003
+    },
+    {
+      "job": "c08_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.120840159999943
+    },
+    {
+      "job": "c08_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.047831610999992
+    },
+    {
+      "job": "c08_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.57316012199999
+    },
+    {
+      "job": "c08_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.557850453000015
+    },
+    {
+      "job": "c08_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.567982776999997
+    },
+    {
+      "job": "c08_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.537621779999995
+    },
+    {
+      "job": "c08_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.540360520000036
+    },
+    {
+      "job": "c08_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531635062000078
+    },
+    {
+      "job": "c08_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.61273285499999
+    },
+    {
+      "job": "c08_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.588474547999908
+    },
+    {
+      "job": "c08_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.669554336000033
+    },
+    {
+      "job": "c08_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.559459629000003
+    },
+    {
+      "job": "c08_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.627308959000061
+    },
+    {
+      "job": "c08_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53223157399998
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.03504786000002
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.533190196000021
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.064945434999998
+    },
+    {
+      "job": "c09_s1_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.123647501000008
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.606636399999957
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.12372773200002
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.106578149
+    },
+    {
+      "job": "c09_s1_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.609289531000002
+    },
+    {
+      "job": "c09_s1_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.632589099999961
+    },
+    {
+      "job": "c09_s1_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.531770214999995
+    },
+    {
+      "job": "c09_s1_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.609907980000003
+    },
+    {
+      "job": "c09_s1_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.53211528899999
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.036197779999952
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 12.124159188000021
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.600316513000024
+    },
+    {
+      "job": "c09_s2_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.529973200999962
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.585220558999936
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.636758738000026
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531355953999991
+    },
+    {
+      "job": "c09_s2_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.569615247000002
+    },
+    {
+      "job": "c09_s2_head_interface_r0",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.618939108000063
+    },
+    {
+      "job": "c09_s2_head_interface_r1",
+      "reused": true,
+      "passed": true,
+      "seconds": 11.12420142399992
+    },
+    {
+      "job": "c09_s2_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.57844916900001
+    },
+    {
+      "job": "c09_s2_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.579946308999979
+    },
+    {
+      "job": "c09_s3_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.564176255000007
+    },
+    {
+      "job": "c09_s3_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.563327270999991
+    },
+    {
+      "job": "c09_s3_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.603281183999968
+    },
+    {
+      "job": "c09_s3_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.532237683999995
+    },
+    {
+      "job": "c09_s3_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.587574588000052
+    },
+    {
+      "job": "c09_s3_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.614970375999974
+    },
+    {
+      "job": "c09_s3_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.187242484999956
+    },
+    {
+      "job": "c09_s3_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.077399710999998
+    },
+    {
+      "job": "c09_s3_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.044605788000013
+    },
+    {
+      "job": "c09_s3_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.032679323000025
+    },
+    {
+      "job": "c09_s3_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.103267990000063
+    },
+    {
+      "job": "c09_s3_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 12.200403896000012
+    },
+    {
+      "job": "c09_s4_alpha5_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.724880689999964
+    },
+    {
+      "job": "c09_s4_alpha5_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.717217994999942
+    },
+    {
+      "job": "c09_s4_alpha5_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.685074793000013
+    },
+    {
+      "job": "c09_s4_alpha5_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530661007000049
+    },
+    {
+      "job": "c09_s4_beta1_glycan_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.577774505999969
+    },
+    {
+      "job": "c09_s4_beta1_glycan_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.530538439999987
+    },
+    {
+      "job": "c09_s4_beta1_glycan_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531616973000041
+    },
+    {
+      "job": "c09_s4_beta1_glycan_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.596294066000041
+    },
+    {
+      "job": "c09_s4_head_interface_r0",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.531032473999971
+    },
+    {
+      "job": "c09_s4_head_interface_r1",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.599515076000102
+    },
+    {
+      "job": "c09_s4_head_interface_r2",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.581625699999904
+    },
+    {
+      "job": "c09_s4_head_interface_r3",
+      "reused": false,
+      "passed": true,
+      "seconds": 11.573997581999947
+    }
+  ],
+  "new_active_job_seconds": 3800.232135868998,
+  "new_reference_runs": 0
+}

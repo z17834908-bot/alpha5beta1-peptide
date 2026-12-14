@@ -1,0 +1,44 @@
+{
+  "reason": "Audit found original design arm and later prediction receptor are different for six candidates. This is an audited provenance finding, not a changed scientific acceptance threshold.",
+  "initial_assumption_in_protocol": "historical receptor must exactly equal target input",
+  "correction": "Original PepMLM target and actual historical receptor are mapped independently. All actual historical receptors must exactly match production manifest and canonical full ectodomain sequence.",
+  "experimental_mapping": "Use deposited UniProt/author numbering; sequence alignment is a cross-check and its gap ambiguities are recorded.",
+  "sequence_hash_note": "runtime target_sha256 hashes sequence text, not FASTA file bytes; frozen file hashes are checked separately.",
+  "additional_sources": {
+    "/mnt/e/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/manifest.json": "a813de855b6a2d698bb8aba5f61ddacfe61edc0043a4485af4a51d2ca6aa5e13",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/4WK2.cif": "a9ddac3cccc5805ecd152490154faddd9a984f18d2fdcb90d5e50597b1b3404d",
+    "/mnt/e/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/inputs/input_manifest.json": "e0dcbb5df8771b89a4424f736bbf90442ceaba50ac5ba7b795c923b833683257"
+  },
+  "current_head_declared_sequence_differences": [
+    {
+      "align_id": "1",
+      "pdbx_pdb_id_code": "4WK2",
+      "mon_id": "VAL",
+      "pdbx_pdb_strand_id": "A",
+      "seq_num": "451",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "P08648",
+      "db_mon_id": "ILE",
+      "pdbx_seq_db_seq_num": "492",
+      "details": "engineered mutation",
+      "pdbx_auth_seq_num": "451",
+      "pdbx_ordinal": "1"
+    },
+    {
+      "align_id": "2",
+      "pdbx_pdb_id_code": "4WK2",
+      "mon_id": "THR",
+      "pdbx_pdb_strand_id": "B",
+      "seq_num": "195",
+      "pdbx_pdb_ins_code": "?",
+      "pdbx_seq_db_name": "UNP",
+      "pdbx_seq_db_accession_code": "P05556",
+      "db_mon_id": "SER",
+      "pdbx_seq_db_seq_num": "215",
+      "details": "conflict",
+      "pdbx_auth_seq_num": "195",
+      "pdbx_ordinal": "2"
+    }
+  ]
+}

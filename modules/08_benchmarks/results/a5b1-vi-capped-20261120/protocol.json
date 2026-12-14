@@ -1,0 +1,12 @@
+{
+  "parent": "a288a9aab4be37c00b0b1a3b484e30f93a1d4bb6e7682f16c003c33bb4062d97",
+  "reference": "10.1007/s10456-021-09800-x, Peptide synthesis; 2025 assay lot caps unreported",
+  "labels": [
+    "WT",
+    "H46A",
+    "R48A"
+  ],
+  "chemistry": "Ac-[seven L amino acids]-NH2, neutral HISE, explicit ACE/CTN",
+  "criteria": "Same four shape median, scoring, sampling, quality checks. Caps count as ligand contacts; additionally verify cap bonds, atoms, clashes and topology. Compare WT with H46A and R48A only. Do not replace the free-ends results.",
+  "reason": "Same-team peptide methods used both caps; chemistry sensitivity specified before inspecting free score results."
+}

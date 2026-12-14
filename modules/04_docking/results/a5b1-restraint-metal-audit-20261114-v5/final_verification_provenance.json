@@ -1,0 +1,44 @@
+{
+  "test_cases": 24,
+  "skipped": 0,
+  "passed": true,
+  "scientific_calibration_passed": false,
+  "files": [
+    {
+      "path": "E:\\生物信息学\\Script\\scripts\\audit_a5b1_restraint_metal.py",
+      "sha256": "1388fafa39df47a41fa77d062aa4ec171d22478b517d4c31ede0a109ce246477"
+    },
+    {
+      "path": "E:\\生物信息学\\Script\\scripts\\evaluate_a5b1_haddock_native.py",
+      "sha256": "ad4b75c3733531a723b0a3b4466ae8e3cba9e46c758b5a8272ab1a67c69e080c"
+    },
+    {
+      "path": "E:\\生物信息学\\Script\\tests\\test_a5b1_restraint_metal.py",
+      "sha256": "2c33893e2566fe8de887f32e75fab77a6ed50af26e50de5b08844e7a04e16642"
+    },
+    {
+      "path": "E:\\生物信息学\\Script\\tests\\test_a5b1_haddock_native.py",
+      "sha256": "630b3e9877d632b572c1a29fc0cabacfcb7df3ff6ade0c455ae6ae7fa97b6aec"
+    },
+    {
+      "path": "E:\\生物信息学\\Script\\docs\\a5b1_restraint_metal_audit_20261114.md",
+      "sha256": "10af4668dc33da5a0fcea6b7d3975b86177eb8a443af0644ffbd02389a7c0876"
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-restraint-metal-audit-20261114-v5\\audit_summary.json",
+      "sha256": "bf11bfbf7125acd1c3451fa1766177cc5524009f10e2a42e1655321088f712db"
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-restraint-metal-audit-20261114-v5\\verification.json",
+      "sha256": "5481a200b9a39d58150437f0cb0da8e297527e08ca88e197355e30be3e59e72c"
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-restraint-metal-audit-20261114-v5\\tests_audit.log",
+      "sha256": "6f3df8f58259c30fae4dd5c73dacfbe4a4cb213c37bc9d4a0cf44d3b11bb8890"
+    },
+    {
+      "path": "E:\\生物信息学\\peptide_runs\\a5b1-restraint-metal-audit-20261114-v5\\tests_native.log",
+      "sha256": "5f3b8f1ee612b900dbb9ebcbac594531654dd94d41b856d8fec547cd117662f3"
+    }
+  ]
+}

@@ -1,0 +1,1297 @@
+{
+  "native_answer_diagnostic_only": true,
+  "used_for_selection": false,
+  "initial_coverage": [
+    {
+      "folder": "/mnt/e/生物信息学/peptide_runs/a5b1-unknown-start-reference-20261115",
+      "diagnostic_only": true,
+      "used_for_selection": false,
+      "frozen_final_selection_sha256": "398be150b3640fc0e14053030802c3d0744923b8505bf701f7dc3ff92bee300d",
+      "starting_pose_count": 64,
+      "starting_pose_structural_and_Asp_pass_count": 0,
+      "minimum_initial_core_RMSD_A_diagnostic_only": 2.841124669932237,
+      "rows": [
+        {
+          "file": "rigidbody_1.pdb",
+          "core_RMSD_A": 2.895647961078282,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.2383012771606445,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 6,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_10.pdb",
+          "core_RMSD_A": 3.3569664815216096,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.761986255645752,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 10,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_11.pdb",
+          "core_RMSD_A": 3.326819552886518,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.7259678840637207,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 12,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_12.pdb",
+          "core_RMSD_A": 3.3569707114488168,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.7626988887786865,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 11,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_13.pdb",
+          "core_RMSD_A": 4.220854307190461,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.642902374267578,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 16,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_14.pdb",
+          "core_RMSD_A": 4.222946249622605,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.642169713973999,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 15,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_15.pdb",
+          "core_RMSD_A": 4.218668544102396,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6433827877044678,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 14,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_16.pdb",
+          "core_RMSD_A": 4.22182996276445,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6415157318115234,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 13,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "rigidbody_17.pdb",
+          "core_RMSD_A": 4.128342498726152,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.723496437072754,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 20,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_18.pdb",
+          "core_RMSD_A": 4.6167677630471,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.275827646255493,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 41,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_19.pdb",
+          "core_RMSD_A": 4.128316474466387,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.723496437072754,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 19,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_2.pdb",
+          "core_RMSD_A": 2.895654257649433,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.2395451068878174,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 8,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_20.pdb",
+          "core_RMSD_A": 4.813544841179733,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.28259015083313,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 31,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_21.pdb",
+          "core_RMSD_A": 3.708777124626597,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.706772565841675,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 46,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_22.pdb",
+          "core_RMSD_A": 3.709531187330772,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.70672607421875,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 45,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_23.pdb",
+          "core_RMSD_A": 4.187991390742155,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 3.4599409103393555,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 42,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_24.pdb",
+          "core_RMSD_A": 3.709359941625031,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.706162214279175,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 44,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_25.pdb",
+          "core_RMSD_A": 3.6393375001107855,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.3073792457580566,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 38,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_26.pdb",
+          "core_RMSD_A": 3.638421164791104,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.3060262203216553,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 37,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_27.pdb",
+          "core_RMSD_A": 3.640291197091866,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.30802845954895,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 40,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_28.pdb",
+          "core_RMSD_A": 3.6389926098886836,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 3.3073792457580566,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 39,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_29.pdb",
+          "core_RMSD_A": 3.4933387310409034,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.9377012252807617,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 29,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_3.pdb",
+          "core_RMSD_A": 2.8954861358706157,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.2376229763031006,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 7,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_30.pdb",
+          "core_RMSD_A": 3.493606612767292,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.938384771347046,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 30,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_31.pdb",
+          "core_RMSD_A": 3.926923514313932,
+          "native_contact_recall": 0.32,
+          "Asp_Mg_A": 3.646583080291748,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 51,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_32.pdb",
+          "core_RMSD_A": 3.926832804962149,
+          "native_contact_recall": 0.32,
+          "Asp_Mg_A": 3.645859718322754,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 50,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_33.pdb",
+          "core_RMSD_A": 3.575260919105592,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.607111930847168,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 48,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_34.pdb",
+          "core_RMSD_A": 3.575676772351518,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.60837459564209,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 49,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_35.pdb",
+          "core_RMSD_A": 3.5745925179177447,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.607433795928955,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 47,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_36.pdb",
+          "core_RMSD_A": 3.5001119595470205,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 3.4597272872924805,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 43,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_37.pdb",
+          "core_RMSD_A": 3.6250622145169054,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.761603832244873,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 53,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_38.pdb",
+          "core_RMSD_A": 2.841124669932237,
+          "native_contact_recall": 0.56,
+          "Asp_Mg_A": 3.1053709983825684,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 36,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_39.pdb",
+          "core_RMSD_A": 3.6247556129654375,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.762070894241333,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 52,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_4.pdb",
+          "core_RMSD_A": 2.8960382143246353,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.2377309799194336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 5,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "rigidbody_40.pdb",
+          "core_RMSD_A": 3.624659031504502,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.762070894241333,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 54,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_41.pdb",
+          "core_RMSD_A": 4.956072279787138,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.5502049922943115,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 1,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "rigidbody_42.pdb",
+          "core_RMSD_A": 4.951531972221265,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.5489189624786377,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 3,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_43.pdb",
+          "core_RMSD_A": 4.952143896462234,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.5497517585754395,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 4,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_44.pdb",
+          "core_RMSD_A": 4.953140251672773,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.5495948791503906,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 2,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_45.pdb",
+          "core_RMSD_A": 4.243418600693521,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.8635146617889404,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 17,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_46.pdb",
+          "core_RMSD_A": 5.485799157174614,
+          "native_contact_recall": 0.28,
+          "Asp_Mg_A": 3.6479105949401855,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 56,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_47.pdb",
+          "core_RMSD_A": 5.485868337001544,
+          "native_contact_recall": 0.28,
+          "Asp_Mg_A": 3.6473522186279297,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 55,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_48.pdb",
+          "core_RMSD_A": 4.243252503056889,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.8642799854278564,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 18,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_49.pdb",
+          "core_RMSD_A": 3.2655185069782364,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6557881832122803,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 24,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_5.pdb",
+          "core_RMSD_A": 6.466692464774526,
+          "native_contact_recall": 0.24,
+          "Asp_Mg_A": 8.086796760559082,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 62,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_50.pdb",
+          "core_RMSD_A": 3.265579025356342,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6557881832122803,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 23,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_51.pdb",
+          "core_RMSD_A": 3.2661161333374595,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6561036109924316,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 21,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_52.pdb",
+          "core_RMSD_A": 3.2658205881041176,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.6564126014709473,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 22,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_53.pdb",
+          "core_RMSD_A": 5.3427588269140145,
+          "native_contact_recall": 0.2,
+          "Asp_Mg_A": 5.397825717926025,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 58,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_54.pdb",
+          "core_RMSD_A": 4.803657017419844,
+          "native_contact_recall": 0.24,
+          "Asp_Mg_A": 6.327369213104248,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 59,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_55.pdb",
+          "core_RMSD_A": 4.896639820420078,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 7.463185787200928,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 61,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_56.pdb",
+          "core_RMSD_A": 7.130853671795674,
+          "native_contact_recall": 0.12,
+          "Asp_Mg_A": 6.221658229827881,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 60,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_57.pdb",
+          "core_RMSD_A": 3.5063257160243433,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9865875244140625,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 25,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_58.pdb",
+          "core_RMSD_A": 3.5063255178811685,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9871103763580322,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 28,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_59.pdb",
+          "core_RMSD_A": 3.5063849671952636,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9871103763580322,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 27,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_6.pdb",
+          "core_RMSD_A": 6.466423885375774,
+          "native_contact_recall": 0.24,
+          "Asp_Mg_A": 8.087265968322754,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 63,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_60.pdb",
+          "core_RMSD_A": 3.506286891970459,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9865875244140625,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 26,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_61.pdb",
+          "core_RMSD_A": 4.143748907455757,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9817633628845215,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 32,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_62.pdb",
+          "core_RMSD_A": 3.9532283736583773,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 3.0714547634124756,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 35,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_63.pdb",
+          "core_RMSD_A": 4.143678110878412,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.983055353164673,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 34,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_64.pdb",
+          "core_RMSD_A": 4.143774629446153,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.9833998680114746,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 33,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_7.pdb",
+          "core_RMSD_A": 4.535695072839254,
+          "native_contact_recall": 0.24,
+          "Asp_Mg_A": 4.391558647155762,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 57,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_8.pdb",
+          "core_RMSD_A": 6.466430836354507,
+          "native_contact_recall": 0.24,
+          "Asp_Mg_A": 8.087865829467773,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 64,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "rigidbody_9.pdb",
+          "core_RMSD_A": 3.3579499745568917,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.7640695571899414,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 9,
+          "selected_for_local_refinement": true
+        }
+      ]
+    },
+    {
+      "folder": "/mnt/e/生物信息学/peptide_runs/a5b1-anchor-placement-20261115",
+      "diagnostic_only": true,
+      "used_for_selection": false,
+      "frozen_final_selection_sha256": "1e4b935e4c46a4e3ef946ad1ca1008ff11ea07b9aba45469889dceab9360d039",
+      "starting_pose_count": 52,
+      "starting_pose_structural_and_Asp_pass_count": 1,
+      "minimum_initial_core_RMSD_A_diagnostic_only": 2.3001870775191846,
+      "rows": [
+        {
+          "file": "anchor_01_1.pdb",
+          "core_RMSD_A": 3.6977911757981503,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 5,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "anchor_01_2.pdb",
+          "core_RMSD_A": 3.6287290382204445,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 10,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_01_3.pdb",
+          "core_RMSD_A": 4.468060563650455,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000094413757324,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 27,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_01_4.pdb",
+          "core_RMSD_A": 3.0712264600943096,
+          "native_contact_recall": 0.68,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 23,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_03_1.pdb",
+          "core_RMSD_A": 3.637825770346087,
+          "native_contact_recall": 0.68,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 17,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_03_2.pdb",
+          "core_RMSD_A": 4.89065515114285,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 29,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_03_3.pdb",
+          "core_RMSD_A": 4.038385785079585,
+          "native_contact_recall": 0.56,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 42,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_03_4.pdb",
+          "core_RMSD_A": 4.364003140786034,
+          "native_contact_recall": 0.56,
+          "Asp_Mg_A": 2.1000819206237793,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 40,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_04_1.pdb",
+          "core_RMSD_A": 6.170450174511686,
+          "native_contact_recall": 0.32,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 25,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_04_2.pdb",
+          "core_RMSD_A": 4.962116569478137,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 21,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_04_3.pdb",
+          "core_RMSD_A": 3.550896826494486,
+          "native_contact_recall": 0.84,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 37,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_04_4.pdb",
+          "core_RMSD_A": 3.852222840240983,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 34,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_05_1.pdb",
+          "core_RMSD_A": 5.992387378689141,
+          "native_contact_recall": 0.32,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 3,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_05_2.pdb",
+          "core_RMSD_A": 5.489696222743297,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 14,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_05_3.pdb",
+          "core_RMSD_A": 4.759404478193985,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 2,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_05_4.pdb",
+          "core_RMSD_A": 4.497613853344532,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 1,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "anchor_06_1.pdb",
+          "core_RMSD_A": 5.097810033610207,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 19,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_06_2.pdb",
+          "core_RMSD_A": 4.662928598596874,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 50,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_06_3.pdb",
+          "core_RMSD_A": 5.57928128634177,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 52,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_07_1.pdb",
+          "core_RMSD_A": 4.1568882716665625,
+          "native_contact_recall": 0.76,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 18,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_07_2.pdb",
+          "core_RMSD_A": 5.525264369571029,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.0995068550109863,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 11,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_07_3.pdb",
+          "core_RMSD_A": 3.100607956924651,
+          "native_contact_recall": 0.8,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 13,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_07_4.pdb",
+          "core_RMSD_A": 2.3001870775191846,
+          "native_contact_recall": 0.76,
+          "Asp_Mg_A": 2.1000094413757324,
+          "original_structural_gate": true,
+          "structural_and_Asp_gate": true,
+          "raw_score_rank": 6,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "anchor_09_1.pdb",
+          "core_RMSD_A": 4.113546384317906,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 44,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_09_2.pdb",
+          "core_RMSD_A": 5.781627409920218,
+          "native_contact_recall": 0.32,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 32,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_09_3.pdb",
+          "core_RMSD_A": 5.676496080654833,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 49,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_09_4.pdb",
+          "core_RMSD_A": 3.162127694378374,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 38,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_10_1.pdb",
+          "core_RMSD_A": 3.1793223613177837,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 8,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_10_2.pdb",
+          "core_RMSD_A": 4.9602503389289385,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.1004443168640137,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 12,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_10_3.pdb",
+          "core_RMSD_A": 3.79115565039478,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 7,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_10_4.pdb",
+          "core_RMSD_A": 2.914961601859976,
+          "native_contact_recall": 0.56,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 4,
+          "selected_for_local_refinement": true
+        },
+        {
+          "file": "anchor_11_1.pdb",
+          "core_RMSD_A": 5.327532571892293,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 24,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_11_2.pdb",
+          "core_RMSD_A": 2.828447131213919,
+          "native_contact_recall": 0.72,
+          "Asp_Mg_A": 2.1004443168640137,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 28,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_11_3.pdb",
+          "core_RMSD_A": 3.907393928606466,
+          "native_contact_recall": 0.64,
+          "Asp_Mg_A": 2.1004443168640137,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 22,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_11_4.pdb",
+          "core_RMSD_A": 6.1263193650155845,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 41,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_12_1.pdb",
+          "core_RMSD_A": 3.9295387761277385,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 9,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_12_2.pdb",
+          "core_RMSD_A": 4.599569648774365,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 35,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_12_3.pdb",
+          "core_RMSD_A": 3.753073970360193,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 15,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_12_4.pdb",
+          "core_RMSD_A": 4.923828171435673,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 36,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_13_1.pdb",
+          "core_RMSD_A": 4.241648521752588,
+          "native_contact_recall": 0.48,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 39,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_13_2.pdb",
+          "core_RMSD_A": 4.248486115671046,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 16,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_13_3.pdb",
+          "core_RMSD_A": 3.750032364311149,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 30,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_13_4.pdb",
+          "core_RMSD_A": 4.724318688629858,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 33,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_14_1.pdb",
+          "core_RMSD_A": 5.29455027117022,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 26,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_14_2.pdb",
+          "core_RMSD_A": 2.7977036334618535,
+          "native_contact_recall": 0.68,
+          "Asp_Mg_A": 2.1000146865844727,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 20,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_14_3.pdb",
+          "core_RMSD_A": 3.7183051614598983,
+          "native_contact_recall": 0.68,
+          "Asp_Mg_A": 2.1004443168640137,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 31,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_15_1.pdb",
+          "core_RMSD_A": 4.1686808245740385,
+          "native_contact_recall": 0.6,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 48,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_15_2.pdb",
+          "core_RMSD_A": 5.0573066854309685,
+          "native_contact_recall": 0.44,
+          "Asp_Mg_A": 2.0998306274414062,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 45,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_15_3.pdb",
+          "core_RMSD_A": 5.319294305129586,
+          "native_contact_recall": 0.4,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 43,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_15_4.pdb",
+          "core_RMSD_A": 5.9370078369376476,
+          "native_contact_recall": 0.36,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 46,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_16_1.pdb",
+          "core_RMSD_A": 3.770915990858685,
+          "native_contact_recall": 0.76,
+          "Asp_Mg_A": 2.100296974182129,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 47,
+          "selected_for_local_refinement": false
+        },
+        {
+          "file": "anchor_16_2.pdb",
+          "core_RMSD_A": 4.44241857261627,
+          "native_contact_recall": 0.52,
+          "Asp_Mg_A": 2.0994253158569336,
+          "original_structural_gate": false,
+          "structural_and_Asp_gate": false,
+          "raw_score_rank": 51,
+          "selected_for_local_refinement": false
+        }
+      ]
+    }
+  ],
+  "final_score_components": [
+    {
+      "rank": 1,
+      "pose": "anchor_01_1.pdb",
+      "branch": "OD1",
+      "score": -235.944,
+      "weighted_terms": {
+        "vdw": 8.40036,
+        "elec": -236.825,
+        "desolv": -0.44364,
+        "air": 0.0711643,
+        "bsa": -7.147100000000001
+      }
+    },
+    {
+      "rank": 2,
+      "pose": "anchor_05_4.pdb",
+      "branch": "OD1",
+      "score": -221.656,
+      "weighted_terms": {
+        "vdw": 13.9038,
+        "elec": -237.444,
+        "desolv": 8.20012,
+        "air": 0.0546271,
+        "bsa": -6.370900000000001
+      }
+    },
+    {
+      "rank": 3,
+      "pose": "anchor_07_4.pdb",
+      "branch": "OD2",
+      "score": -208.52,
+      "weighted_terms": {
+        "vdw": -22.7892,
+        "elec": -178.914,
+        "desolv": 1.14452,
+        "air": 0.510425,
+        "bsa": -8.47176
+      }
+    },
+    {
+      "rank": 4,
+      "pose": "anchor_10_4.pdb",
+      "branch": "OD1",
+      "score": -176.566,
+      "weighted_terms": {
+        "vdw": -5.39431,
+        "elec": -163.538,
+        "desolv": -0.478983,
+        "air": 0.0936488,
+        "bsa": -7.248200000000001
+      }
+    }
+  ],
+  "score_first_vs_passing_pose": {
+    "score_first_rank": 1,
+    "passing_pose_rank": 3,
+    "rank_1_minus_passing_pose_score": -27.423999999999978,
+    "weighted_term_differences": {
+      "vdw": 31.18956,
+      "elec": -57.911,
+      "desolv": -1.58816,
+      "air": -0.4392607,
+      "bsa": 1.3246599999999988
+    }
+  },
+  "final_per_residue_backbone_errors": [
+    {
+      "rank": 1,
+      "pose": "anchor_01_1.pdb",
+      "RGDN_backbone_errors_A": {
+        "1": 3.3151087269608808,
+        "2": 5.46058430161982,
+        "3": 2.5087540867550766,
+        "4": 3.154908625686569
+      }
+    },
+    {
+      "rank": 2,
+      "pose": "anchor_05_4.pdb",
+      "RGDN_backbone_errors_A": {
+        "1": 5.462081826308532,
+        "2": 5.287709679616633,
+        "3": 4.058898143585687,
+        "4": 2.999021964746938
+      }
+    },
+    {
+      "rank": 3,
+      "pose": "anchor_07_4.pdb",
+      "RGDN_backbone_errors_A": {
+        "1": 1.8103560015678812,
+        "2": 1.6030734813177074,
+        "3": 1.4668142522971568,
+        "4": 2.7284505753155197
+      }
+    },
+    {
+      "rank": 4,
+      "pose": "anchor_10_4.pdb",
+      "RGDN_backbone_errors_A": {
+        "1": 2.2190754171248006,
+        "2": 3.93974085262277,
+        "3": 2.1701106405947583,
+        "4": 1.8740630337544488
+      }
+    }
+  ],
+  "no_new_CNS_or_pose_optimization": true
+}

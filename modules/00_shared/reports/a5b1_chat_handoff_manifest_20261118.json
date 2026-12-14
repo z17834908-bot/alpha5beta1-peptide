@@ -1,0 +1,1366 @@
+{
+  "date": "2026-11-18",
+  "checked_at": "2026-11-18T10:25:42.6392560+08:00",
+  "purpose": "新会话交接；仅核对既有归档，没有新算对接或动力学",
+  "latest_handoff_path": "E:/生物信息学/Script/docs/a5b1_new_chat_handoff_20261118.md",
+  "repository": "E:/生物信息学/Script",
+  "scientific_base_commit": "9eff392",
+  "handoff_branch": "codex/a5b1-chat-handoff-20261118",
+  "candidate_count": 9,
+  "historical_chain_count": 18,
+  "total_unique_candidate_outputs": 432,
+  "first_round_outputs": 108,
+  "second_round_new_outputs": 324,
+  "second_round_reused_outputs": 108,
+  "per_candidate_outputs": 48,
+  "new_docking_runs_this_handoff": 0,
+  "new_reference_runs_this_handoff": 0,
+  "method_validated": false,
+  "independent_reference_validation_complete": false,
+  "Gal3_function_proven": false,
+  "heuristic_robust_candidates": [],
+  "primary_median_order": [
+    8,
+    7,
+    2,
+    4,
+    1,
+    6,
+    5,
+    9,
+    3
+  ],
+  "best_individual_order": [
+    8,
+    7,
+    5,
+    6,
+    1,
+    4,
+    2,
+    3,
+    9
+  ],
+  "latest_summary_path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/summary.json",
+  "primary_score_definition": "四种形状各取接触合格最好分数，再取中位数；不是亲和力",
+  "latest_status": "432份已完成；8、7号分数靠前；无候选达到预设跨三形状姿态一致性规则；原9条全部保留",
+  "fresh_archive_integrity": {
+    "preservation_records_checked": 26,
+    "candidate_aligned_outputs_checked": 432,
+    "candidate_raw_outputs_checked": 432,
+    "historical_chain_records_checked": 18,
+    "candidate_ID_and_sequence_matches": 9,
+    "per_candidate_counts_equal": true,
+    "source_fasta_unchanged": true,
+    "hash_mismatches": [],
+    "note": "只重读文件并比对SHA256；未重跑旧计算、几何检查或全部3076份父批次核验"
+  },
+  "previous_batch_verification": {
+    "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/final_verification.json",
+    "all_passed": true,
+    "check_count": 16,
+    "checks": {
+      "total_432": true,
+      "unique_432": true,
+      "every_candidate_48": true,
+      "every_candidate_36_new": true,
+      "reused_108": true,
+      "parent_artifacts_unchanged": true,
+      "sources_unchanged": true,
+      "original_26_preserved": true,
+      "prepared_36_passed": true,
+      "source_and_protocol_frozen": true,
+      "method_flags_not_promoted": true,
+      "identical_CNS_input_to_parent": true,
+      "same_chemical_topology_across_four_shapes": true,
+      "all_432_runtime_checks": true,
+      "exactly_324_new_CNS_outputs": true,
+      "identical_shape_region_orientation_grid": true
+    },
+    "parent_file_count": 3076,
+    "provenance": "既有批次核验结果，本交接仅核对其文件哈希并读取"
+  },
+  "next_session": {
+    "first_action": "完整阅读AGENTS.md和新交接；从既有432份归档分析未收敛的主要缺口",
+    "new_protocol_fixed": false,
+    "instruction": "事前固定有限且公平的新电脑验证；新假设明确记录；不为了阳性结果改变旧门槛",
+    "preserve_originals": true,
+    "reinstall_environment": false,
+    "rerun_completed_calculations": false,
+    "apply_RGD_constraints_to_candidates": false
+  },
+  "source_files": [
+    {
+      "path": "E:/生物信息学/Script/config/a5b1_retained_candidates_20261114.fasta",
+      "sha256": "38d1083fa0d667d5555cd9cc77081401417f54c853f25355daf1323ac6eed412"
+    },
+    {
+      "path": "E:/生物信息学/Script/config/a5b1_screening_gate_20261114.json",
+      "sha256": "2315357ae76dbdd2f6aebea8b5158f4dcff341c054520c4b92f2a2b61b4609a6"
+    },
+    {
+      "path": "E:/生物信息学/Script/docs/a5b1_candidate_handoff_manifest_20261117.json",
+      "sha256": "39242be6146dc21baddd2994c3e48470b00beb997cc45e7903af0f11c1372c81"
+    },
+    {
+      "path": "E:/生物信息学/Script/docs/a5b1_candidate_explore_report_20261117.md",
+      "sha256": "725e298e6db8aaf8585567a21ee915139c79c0eca450c04e95fd759f0e958f4b"
+    },
+    {
+      "path": "E:/生物信息学/Script/docs/a5b1_candidate_robustness_report_20261117.md",
+      "sha256": "74eed6acad015e0e3b40b5febdfc10fc201e355546bec0e866d2dc157beaf292"
+    },
+    {
+      "path": "E:/生物信息学/Script/docs/a5b1_candidate_robustness_summary_20261117.json",
+      "sha256": "5a6475b0e9ce58488db4a73a8e860df75acc59209c4e048303cd267e2d0b3849"
+    },
+    {
+      "path": "E:/生物信息学/Script/docs/a5b1_new_chat_handoff_20261118.md",
+      "sha256": "f67550887808e6da5c0067bccff0ffeffd715e25a31e528828c5132263dadd7e"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-relax-before-rank-20261117/summary.json",
+      "sha256": "8dc822787a2a6ab8a3133b950528b0f2c2f758cd3953571f83dca9a9fc34dbf9"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-explore-20261117/summary.json",
+      "sha256": "3adb6927f1526f81d5af24281f04142be400232772575dd2a942028e0bc59942"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-explore-20261117/final_verification.json",
+      "sha256": "bee54c03accd6fa0be0edcc08787c4b41e6e7e28a4fe2dcf74775c1ad554a592"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.pdb",
+      "sha256": "f87c6f5d93511afcfa3670ba8a6dce67c340ae1c355021d3937245562dec5558"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-4WK2-ranking-20261115/topology_job/run/0_topoaa/receptor_haddock.psf",
+      "sha256": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/protocol.json",
+      "sha256": "d7c687613d096320ee95d4450ed143e85f3d4c716375bf488ee3a41a1d8ae3df"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/summary.json",
+      "sha256": "1f5a45838379cfae50ec960a77099350eccb33d69152f30016dfd20ad99764fe"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/results.json",
+      "sha256": "de632a0ee36a4c81f0d0e05c1c2755e18504e19c24f88af56874061f2b01ef01"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/all_metrics.json",
+      "sha256": "7cf1e304957a4efef942e7c517c3fda9ab2e82a5114704194f12b928964cb61d"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/final_verification.json",
+      "sha256": "45ddc6384d3102f85d21c30bf6aaee7a4c2451daf4c650e0984abaecdb1d3099"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/clusters.json",
+      "sha256": "bb9514dfeab1cc86ed588a6980f045fd93c58ed60a0124a7e7fc29e36476483d"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/shape_manifest.json",
+      "sha256": "38b8dff254cf1886c9b6a489f2f72f3c17781dada2300f17e27f7c1870c3f7e5"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/shape_diversity.json",
+      "sha256": "c01fc307d18cf8a3ef0b032947b24cadecb435c05834e9cd44c61cb18ac4d00e"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/shape_score_ranges.json",
+      "sha256": "195adcc6d9b847b1f81e21adb8eaf8d0f530c174ec0fe5e012083b4d21f8ed35"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/poses.json",
+      "sha256": "7b87de757e344be9d5668717bc21332dbeb10ecc85bd2589ae1282a4341df02a"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/reused_results.json",
+      "sha256": "4fc792b14b1fb65dc9d3500ffcf844341a58000965ada56502769668b9d5f6c2"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/frozen_run.json",
+      "sha256": "afc975bc336fea8b0c760f55cf8017bcddc5b43e8954685daebd64ec27c84871"
+    },
+    {
+      "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/frozen_parent.json",
+      "sha256": "be534a1419bcf03b97f504ce839f40d8a7310879283ee4d67613650b2802e8f4"
+    }
+  ],
+  "candidates": [
+    {
+      "inventory_index_not_rank": 1,
+      "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+      "sequence": "RCRRDLKRGLQAACT",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261112.pdb",
+          "peptide_sha256": "805f2fcbabf1022755d0cd6ce06333b3674183a5898b51cc97d1d2f6b85cc8eb",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "6e148958aa95c06507784688ea80b48025032f6973b4b3334205e3e86a5e132f",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_01_seed20261113.pdb",
+          "peptide_sha256": "4edb8c029e930a950d279a0e31d89442e341fd9da37b16448df40d2a48b5f3ce",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "3347d9c1bfdc9c5396e6a0beba1ac57ba9996978ab482506776c714914f364f8",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s0_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 1,
+        "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+        "sequence": "RCRRDLKRGLQAACT",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 9,
+        "glycan_qualified": 30,
+        "primary_median_score": -17.69135,
+        "best_score": -21.8678,
+        "best_job": "c01_s4_alpha5_glycan_r3",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -21.8678,
+        "best_protein_job": "c01_s4_alpha5_glycan_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c01_s1_alpha5_glycan_r2",
+            "score": -12.6604,
+            "region": "alpha5_glycan",
+            "protein_pairs": 2,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 2,
+            "job": "c01_s2_head_interface_r3",
+            "score": -19.2622,
+            "region": "head_interface",
+            "protein_pairs": 4,
+            "glycan_pairs": 10
+          },
+          {
+            "shape": 3,
+            "job": "c01_s3_head_interface_r3",
+            "score": -16.1205,
+            "region": "head_interface",
+            "protein_pairs": 2,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c01_s4_alpha5_glycan_r3",
+            "score": -21.8678,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 8,
+            "glycan_qualified": 8,
+            "best_score": -21.8678
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 0,
+            "glycan_qualified": 11,
+            "best_score": -12.4787
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 1,
+            "glycan_qualified": 11,
+            "best_score": -19.2622
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_01_best_contact_complex.pdb",
+          "sha256": "c1e321b0444de307046857a3875797259a2038a345fa7e6482b533ad2c3faa94"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_01_best_contact_peptide.pdb",
+          "sha256": "74adcc33b337fa5918fc1a223dd29948af708f8b369d873c0ae1eeab3abb047c"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_01_best_contacts.json",
+          "sha256": "838a78ca7784e2a0f2d31617c61661c78603dcb5c4f9ee05c84380d5cad284ce"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_01_best_protein_complex.pdb",
+          "sha256": "c1e321b0444de307046857a3875797259a2038a345fa7e6482b533ad2c3faa94"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_01_best_protein_peptide.pdb",
+          "sha256": "74adcc33b337fa5918fc1a223dd29948af708f8b369d873c0ae1eeab3abb047c"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 2,
+      "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+      "sequence": "RCRDDLSAGLQAGCD",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261112.pdb",
+          "peptide_sha256": "e7ade5750e93e3d52fa9f5c1b83f6da5a37e09b6cf2a319071cf86cb8392d23a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "56ce6b8e165bccb2aac15b330b36ccde3c6e323273b9ecf6d3d126a6d8f4767c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_02_seed20261113.pdb",
+          "peptide_sha256": "89a9db76b2ce5e068799e7851533ec9f6ffb131bc3ffee3f88829d93946fc9ff",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "5dea24c3c1a3a5c995a81f06b47ab0f73c39688d876bbe2c69751b69e7562dd4",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_ecto_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 2,
+        "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+        "sequence": "RCRDDLSAGLQAGCD",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 37,
+        "protein_qualified": 12,
+        "glycan_qualified": 34,
+        "primary_median_score": -18.096,
+        "best_score": -19.7864,
+        "best_job": "c02_s2_head_interface_r3",
+        "best_region": "head_interface",
+        "best_protein_score": -19.7864,
+        "best_protein_job": "c02_s2_head_interface_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c02_s1_alpha5_glycan_r3",
+            "score": -13.1475,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 2,
+            "job": "c02_s2_head_interface_r3",
+            "score": -19.7864,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 7
+          },
+          {
+            "shape": 3,
+            "job": "c02_s3_head_interface_r3",
+            "score": -19.3777,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c02_s4_alpha5_glycan_r3",
+            "score": -16.8143,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 10,
+            "glycan_qualified": 10,
+            "best_score": -16.9544
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 0,
+            "glycan_qualified": 12,
+            "best_score": -7.93163
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 2,
+            "glycan_qualified": 12,
+            "best_score": -19.7864
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_02_best_contact_complex.pdb",
+          "sha256": "d8e481645ae0eab7e24048d42bbc21999ad82a7a6b9d703e51ad34f3533b06f9"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_02_best_contact_peptide.pdb",
+          "sha256": "598a1f474324b795c60273f34bb1f553747ce6cf327ed30e4b627d13b0f07bfc"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_02_best_contacts.json",
+          "sha256": "f757dcbe06cc1a5a70e3248379575dfc84289ef35f22c9d0f0d14bf2e4c73db6"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_02_best_protein_complex.pdb",
+          "sha256": "d8e481645ae0eab7e24048d42bbc21999ad82a7a6b9d703e51ad34f3533b06f9"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_02_best_protein_peptide.pdb",
+          "sha256": "598a1f474324b795c60273f34bb1f553747ce6cf327ed30e4b627d13b0f07bfc"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 3,
+      "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+      "sequence": "GRRVSKLRERLAGDK",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261112.pdb",
+          "peptide_sha256": "12edf11b5284de48e16bf26431d8f8438848e4450e3bd09f7ff51452bad5f3e2",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "59b30f0708f38d01fd4877150ac2d135d416edb8f93df6190ebc6a92884262f3",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_03_seed20261113.pdb",
+          "peptide_sha256": "1fa82b39f92c06390a3675692abce198b00eb46c498d22cae1bb1176df2de60a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "1a7f28084726fa4e49ebf52d53b8c7313a4425b603de5b972439080ddee71018",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 3,
+        "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+        "sequence": "GRRVSKLRERLAGDK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 24,
+        "protein_qualified": 5,
+        "glycan_qualified": 19,
+        "primary_median_score": -11.380785,
+        "best_score": -15.5854,
+        "best_job": "c03_s2_head_interface_r1",
+        "best_region": "head_interface",
+        "best_protein_score": -14.5083,
+        "best_protein_job": "c03_s1_alpha5_glycan_r3",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c03_s1_alpha5_glycan_r3",
+            "score": -14.5083,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 2,
+            "job": "c03_s2_head_interface_r1",
+            "score": -15.5854,
+            "region": "head_interface",
+            "protein_pairs": 2,
+            "glycan_pairs": 7
+          },
+          {
+            "shape": 3,
+            "job": "c03_s3_head_interface_r2",
+            "score": -8.13474,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c03_s4_head_interface_r2",
+            "score": -8.25327,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 6,
+            "protein_qualified": 4,
+            "glycan_qualified": 1,
+            "best_score": -14.5083
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 6,
+            "protein_qualified": 0,
+            "glycan_qualified": 6,
+            "best_score": -12.5343
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 1,
+            "glycan_qualified": 12,
+            "best_score": -15.5854
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_03_best_contact_complex.pdb",
+          "sha256": "35c119b125bdcb4deb419f425d4dca439fc1c1b7e71f5072bd1d7217e5f6b5a2"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_03_best_contact_peptide.pdb",
+          "sha256": "df819c8c64369a0619f01df208c1e44fd8c022097bc0b9c63eeb2a64f9970a82"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_03_best_contacts.json",
+          "sha256": "60871a943015e878c9700febea3cb628fcf2c1f5d005eed54cfb5e797a1a317c"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_03_best_protein_complex.pdb",
+          "sha256": "352e31d854a70ee9013a27d50acc47b26e860cfc742853c0e01b695d38321143"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_03_best_protein_peptide.pdb",
+          "sha256": "83239c90b2cb12ca57a57fdf536300c853c07babe4c24786ac2ee23d8d22234a"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 4,
+      "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+      "sequence": "ARRPSKLLEGLACKK",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261112.pdb",
+          "peptide_sha256": "327d04c7ca65a16c9db5149b7a2b6b768980300c62170702ce44376fee29fdbd",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "4928d2cc31cbff6f22a34557630f163fcc812293503618167420a5998ce31116",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_04_seed20261113.pdb",
+          "peptide_sha256": "2d584b1ddf292c858ed14cdcc9adad21c59cd12a87dad85b0c84c570028a2aee",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "d3b4ca32291434ce467885355d8d3971917f424da103191bd3d6f427c740e85f",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_head_s6_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 4,
+        "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+        "sequence": "ARRPSKLLEGLACKK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 14,
+        "glycan_qualified": 28,
+        "primary_median_score": -17.79695,
+        "best_score": -20.615,
+        "best_job": "c04_s2_alpha5_glycan_r2",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -20.615,
+        "best_protein_job": "c04_s2_alpha5_glycan_r2",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c04_s1_head_interface_r1",
+            "score": -18.0126,
+            "region": "head_interface",
+            "protein_pairs": 3,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c04_s2_alpha5_glycan_r2",
+            "score": -20.615,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 3,
+            "job": "c04_s3_alpha5_glycan_r2",
+            "score": -17.5813,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 4,
+            "job": "c04_s4_alpha5_glycan_r1",
+            "score": -17.4665,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 10,
+            "glycan_qualified": 8,
+            "best_score": -20.615
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 8,
+            "protein_qualified": 0,
+            "glycan_qualified": 8,
+            "best_score": -9.86155
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 4,
+            "glycan_qualified": 12,
+            "best_score": -18.0126
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_04_best_contact_complex.pdb",
+          "sha256": "14ddd443cdf061bd8d9d43735b70e073a2825154a0ac94a4374705dd1bad82dc"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_04_best_contact_peptide.pdb",
+          "sha256": "d6fb1d6d04e0f6c5f3d9cffc1979035bc937dbd34cd3457507528768af9e2260"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_04_best_contacts.json",
+          "sha256": "7666dcde56135039da9a81d4d3650fb7d10e4f3178057701bf3e557bdb74b5d1"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_04_best_protein_complex.pdb",
+          "sha256": "14ddd443cdf061bd8d9d43735b70e073a2825154a0ac94a4374705dd1bad82dc"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_04_best_protein_peptide.pdb",
+          "sha256": "d6fb1d6d04e0f6c5f3d9cffc1979035bc937dbd34cd3457507528768af9e2260"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 5,
+      "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+      "sequence": "AQHGLYSALLLAGCD",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261112.pdb",
+          "peptide_sha256": "9b9d921d5f8efab9e4c9dafd1ed97a62ff99807cbd88a9e5c0ebec5827650ade",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "3edfe091ff9fd49e74d33f4418d48b3e7b380ba3e283897b70f6a3371732de30",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_05_seed20261113.pdb",
+          "peptide_sha256": "1b5e83652dd35617bcbc941b75ca71981491dc524f91c805b2f10c1123b258de",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "80e8d5497dd0b44091ce9937c246c2d89449129e7f7e1f7e1a1e545f9feb8640",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s2_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 5,
+        "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+        "sequence": "AQHGLYSALLLAGCD",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 38,
+        "protein_qualified": 11,
+        "glycan_qualified": 32,
+        "primary_median_score": -16.2947,
+        "best_score": -25.0385,
+        "best_job": "c05_s1_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -25.0385,
+        "best_protein_job": "c05_s1_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c05_s1_alpha5_glycan_r0",
+            "score": -25.0385,
+            "region": "alpha5_glycan",
+            "protein_pairs": 11,
+            "glycan_pairs": 6
+          },
+          {
+            "shape": 2,
+            "job": "c05_s2_alpha5_glycan_r3",
+            "score": -12.7627,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c05_s3_alpha5_glycan_r0",
+            "score": -19.8267,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 4,
+            "job": "c05_s4_beta1_glycan_r3",
+            "score": -10.5693,
+            "region": "beta1_glycan",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 8,
+            "glycan_qualified": 9,
+            "best_score": -25.0385
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 0,
+            "glycan_qualified": 10,
+            "best_score": -10.5693
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 14,
+            "protein_qualified": 3,
+            "glycan_qualified": 13,
+            "best_score": -18.0518
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_05_best_contact_complex.pdb",
+          "sha256": "b25c5462ced3efa06582e44daa8f6c7002d5781e3b5206ceb0f6163c87ace2c8"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_05_best_contact_peptide.pdb",
+          "sha256": "3c9d61672e3496649fdc8fe87413fb5ac9151d47e1e90745855f6b90774ba2b3"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_05_best_contacts.json",
+          "sha256": "15ea0510baa458cd5f9e6ff788979df3164db34f9e0df271bb792980e8e806c5"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_05_best_protein_complex.pdb",
+          "sha256": "b25c5462ced3efa06582e44daa8f6c7002d5781e3b5206ceb0f6163c87ace2c8"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_05_best_protein_peptide.pdb",
+          "sha256": "3c9d61672e3496649fdc8fe87413fb5ac9151d47e1e90745855f6b90774ba2b3"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 6,
+      "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+      "sequence": "DDRKDYSAGLYAACK",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261112.pdb",
+          "peptide_sha256": "cf459d7a7539fc8f00f0bd91e759f9bc19828371f99b5dee8aaa80c3299bc186",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "05fb98a523d27a7bf6255da984156f1557fc1309df36b99ccdc5fdeddd14468c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_06_seed20261113.pdb",
+          "peptide_sha256": "4f8800e4573fdbfab74b79ccffce14351619c390eae35d1b0d011bb1bbc43fa1",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "6a919c43f353c457451b5130dd500da2c0b336af56f32493b18a077182f78753",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/a5_nonhead_ecto_s4_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 6,
+        "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+        "sequence": "DDRKDYSAGLYAACK",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 32,
+        "protein_qualified": 10,
+        "glycan_qualified": 27,
+        "primary_median_score": -16.9317,
+        "best_score": -22.795,
+        "best_job": "c06_s3_alpha5_glycan_r1",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -22.795,
+        "best_protein_job": "c06_s3_alpha5_glycan_r1",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c06_s1_head_interface_r3",
+            "score": -15.3495,
+            "region": "head_interface",
+            "protein_pairs": 0,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c06_s2_alpha5_glycan_r0",
+            "score": -16.0414,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c06_s3_alpha5_glycan_r1",
+            "score": -22.795,
+            "region": "alpha5_glycan",
+            "protein_pairs": 5,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 4,
+            "job": "c06_s4_alpha5_glycan_r2",
+            "score": -17.822,
+            "region": "alpha5_glycan",
+            "protein_pairs": 9,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 8,
+            "glycan_qualified": 8,
+            "best_score": -22.795
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 0,
+            "glycan_qualified": 9,
+            "best_score": -15.1751
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 2,
+            "glycan_qualified": 10,
+            "best_score": -15.3985
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_06_best_contact_complex.pdb",
+          "sha256": "596c368b1b8c44e82b60ca683eaa8d071934b6aa24f660b84ccaf28b3bfd3206"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_06_best_contact_peptide.pdb",
+          "sha256": "b9b8beb64d9ca645d26b39d4a5c81926eb9df0ec2a4a344566940ba146369845"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_06_best_contacts.json",
+          "sha256": "28b95995d8ce6ecefebd15591eaadf6a01229305479117ead35f210c69aa414b"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_06_best_protein_complex.pdb",
+          "sha256": "596c368b1b8c44e82b60ca683eaa8d071934b6aa24f660b84ccaf28b3bfd3206"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_06_best_protein_peptide.pdb",
+          "sha256": "b9b8beb64d9ca645d26b39d4a5c81926eb9df0ec2a4a344566940ba146369845"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 7,
+      "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+      "sequence": "GGRPGYRARGHHGPC",
+      "historical_chains": [
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261112.pdb",
+          "peptide_sha256": "8d6c5e0c2e5f402d9428a5f4327c926716bebb6d964f35ce508a3ff9fc6db65a",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "30062196cc060b366fc99a308877e5f96355f99dbb595930a27f358f08c43c9a",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_07_seed20261113.pdb",
+          "peptide_sha256": "d6e321b1e89c6116db356786f31bf1c6fe235590f062b52dbb4cd6712829f551",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "7d193127c35741ff6edb21d1b2f9f72ce94075df96d47ba7e95bc19727eeb40c",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_ecto_s1_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 7,
+        "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+        "sequence": "GGRPGYRARGHHGPC",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 29,
+        "protein_qualified": 10,
+        "glycan_qualified": 21,
+        "primary_median_score": -21.9366,
+        "best_score": -27.0068,
+        "best_job": "c07_s1_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -27.0068,
+        "best_protein_job": "c07_s1_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c07_s1_alpha5_glycan_r0",
+            "score": -27.0068,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 2,
+            "job": "c07_s2_alpha5_glycan_r1",
+            "score": -22.4779,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 5
+          },
+          {
+            "shape": 3,
+            "job": "c07_s3_beta1_glycan_r0",
+            "score": -11.6222,
+            "region": "beta1_glycan",
+            "protein_pairs": 0,
+            "glycan_pairs": 4
+          },
+          {
+            "shape": 4,
+            "job": "c07_s4_alpha5_glycan_r0",
+            "score": -21.3953,
+            "region": "alpha5_glycan",
+            "protein_pairs": 10,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 2,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 11,
+            "protein_qualified": 9,
+            "glycan_qualified": 4,
+            "best_score": -27.0068
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 0,
+            "glycan_qualified": 9,
+            "best_score": -14.8647
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 9,
+            "protein_qualified": 1,
+            "glycan_qualified": 8,
+            "best_score": -14.9427
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_07_best_contact_complex.pdb",
+          "sha256": "5ffdba8a4cb12080de5a0829bccda9f3b84f8294a9563fc832eccaa42dcad04d"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_07_best_contact_peptide.pdb",
+          "sha256": "229ea005d153b3488c37d29d04d4ff6346aceff6a228896cf57481758ce44123"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_07_best_contacts.json",
+          "sha256": "f61391f44c772882f5f2f04dc7c8f280c7b4fa37d2e7096c362bf8f5caa1cd5b"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_07_best_protein_complex.pdb",
+          "sha256": "5ffdba8a4cb12080de5a0829bccda9f3b84f8294a9563fc832eccaa42dcad04d"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_07_best_protein_peptide.pdb",
+          "sha256": "229ea005d153b3488c37d29d04d4ff6346aceff6a228896cf57481758ce44123"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 8,
+      "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+      "sequence": "AGVGVYKRARHACAT",
+      "historical_chains": [
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261113.pdb",
+          "peptide_sha256": "e4453a560dd6bf3f6f5958d242381b049e6d07bc9b8fd60dda22aff113b70480",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "dbae880f5f939a13012a1dde79bfc23fa38321709737be3670471bc1785fb375",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_08_seed20261112.pdb",
+          "peptide_sha256": "d6f9b709f6cc69c065f1b32091bc0e36e2a568a05cd3425d40f478b466323ffa",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "639c4c15dbe5a18be272f261791e4dcadb51b03330b73c8baed72cc5b408a2be",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s0_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 8,
+        "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+        "sequence": "AGVGVYKRARHACAT",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 35,
+        "protein_qualified": 13,
+        "glycan_qualified": 28,
+        "primary_median_score": -23.5967,
+        "best_score": -33.9866,
+        "best_job": "c08_s1_head_interface_r0",
+        "best_region": "head_interface",
+        "best_protein_score": -33.9866,
+        "best_protein_job": "c08_s1_head_interface_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c08_s1_head_interface_r0",
+            "score": -33.9866,
+            "region": "head_interface",
+            "protein_pairs": 3,
+            "glycan_pairs": 16
+          },
+          {
+            "shape": 2,
+            "job": "c08_s2_alpha5_glycan_r3",
+            "score": -12.666,
+            "region": "alpha5_glycan",
+            "protein_pairs": 3,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c08_s3_alpha5_glycan_r1",
+            "score": -22.6051,
+            "region": "alpha5_glycan",
+            "protein_pairs": 8,
+            "glycan_pairs": 2
+          },
+          {
+            "shape": 4,
+            "job": "c08_s4_alpha5_glycan_r3",
+            "score": -24.5883,
+            "region": "alpha5_glycan",
+            "protein_pairs": 7,
+            "glycan_pairs": 4
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 12,
+            "protein_qualified": 9,
+            "glycan_qualified": 7,
+            "best_score": -24.5883
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 0,
+            "glycan_qualified": 10,
+            "best_score": -13.3888
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 13,
+            "protein_qualified": 4,
+            "glycan_qualified": 11,
+            "best_score": -33.9866
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_08_best_contact_complex.pdb",
+          "sha256": "91bd1fe9ea518a272e2ba6d4f09bcc7a0ec6c9ad76bcb2a922d3b869888984bb"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_08_best_contact_peptide.pdb",
+          "sha256": "55b991b516c89d3006a11092866b0b89aed906d23857274ba590fa968fde21e8"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_08_best_contacts.json",
+          "sha256": "8164df5550c9a5ad4ccb98e0f113ee64c4af9c8befead570596a46723f741262"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_08_best_protein_complex.pdb",
+          "sha256": "91bd1fe9ea518a272e2ba6d4f09bcc7a0ec6c9ad76bcb2a922d3b869888984bb"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_08_best_protein_peptide.pdb",
+          "sha256": "55b991b516c89d3006a11092866b0b89aed906d23857274ba590fa968fde21e8"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    },
+    {
+      "inventory_index_not_rank": 9,
+      "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+      "sequence": "AVTPEYKRRRQAHAC",
+      "historical_chains": [
+        {
+          "seed_label": 20261113,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261113.pdb",
+          "peptide_sha256": "81e547b3c9bbfb50cf1cd51a96d0b1865722aa8234734b27c6fab93227cabf04",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "fd7b91f1d3798a71759209e4172712a064d2a5d25639de02e205c458a54aebe8",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_scores_rank_001_alphafold2_multimer_v3_model_1_seed_20261113.json",
+          "validated_binding_pose": false
+        },
+        {
+          "seed_label": 20261112,
+          "peptide_path": "E:/生物信息学/peptide_runs/a5b1-healthcheck-preserve-20261114/preserved_candidates/peptide_chains/candidate_09_seed20261112.pdb",
+          "peptide_sha256": "97c824f692d8c3b29245d11a0aa13f3f7da1af15e847519a15b8ea540daa6967",
+          "sequence_matches": true,
+          "original_chain_id": "B",
+          "original_prediction_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_unrelaxed_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.pdb",
+          "original_prediction_exists": true,
+          "original_prediction_sha256_at_preservation": "09aaa7c0fd2f33fe15638d0f2d5825368d44820249d0ebe2a5f7f8138e000d2e",
+          "original_score_path": "E:/生物信息学/α5β1_第三步筛选_核心代码_20261112/production/predictions/b1_nonhead_ecto_s3_scores_rank_002_alphafold2_multimer_v3_model_1_seed_20261112.json",
+          "validated_binding_pose": false
+        }
+      ],
+      "current_result": {
+        "index": 9,
+        "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+        "sequence": "AVTPEYKRRRQAHAC",
+        "completed": 48,
+        "new_completed": 36,
+        "geometry_passed": 48,
+        "contact_qualified": 28,
+        "protein_qualified": 7,
+        "glycan_qualified": 24,
+        "primary_median_score": -14.48765,
+        "best_score": -14.8856,
+        "best_job": "c09_s3_alpha5_glycan_r0",
+        "best_region": "alpha5_glycan",
+        "best_protein_score": -14.8856,
+        "best_protein_job": "c09_s3_alpha5_glycan_r0",
+        "shape_best": [
+          {
+            "shape": 1,
+            "job": "c09_s1_alpha5_glycan_r0",
+            "score": -14.7477,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 2,
+            "job": "c09_s2_alpha5_glycan_r2",
+            "score": -14.2276,
+            "region": "alpha5_glycan",
+            "protein_pairs": 6,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 3,
+            "job": "c09_s3_alpha5_glycan_r0",
+            "score": -14.8856,
+            "region": "alpha5_glycan",
+            "protein_pairs": 4,
+            "glycan_pairs": 3
+          },
+          {
+            "shape": 4,
+            "job": "c09_s4_head_interface_r1",
+            "score": -14.2231,
+            "region": "head_interface",
+            "protein_pairs": 5,
+            "glycan_pairs": 3
+          }
+        ],
+        "robustness_flag": false,
+        "max_cluster_shape_support": 1,
+        "by_region": {
+          "alpha5_glycan": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 6,
+            "glycan_qualified": 6,
+            "best_score": -14.8856
+          },
+          "beta1_glycan": {
+            "completed": 16,
+            "contact_qualified": 8,
+            "protein_qualified": 0,
+            "glycan_qualified": 8,
+            "best_score": -13.7799
+          },
+          "head_interface": {
+            "completed": 16,
+            "contact_qualified": 10,
+            "protein_qualified": 1,
+            "glycan_qualified": 10,
+            "best_score": -14.2231
+          }
+        }
+      },
+      "representatives": [
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_09_best_contact_complex.pdb",
+          "sha256": "f66bc372a2da459c7232c419c26dd68134c79fda1b399d56de9c4f764c47ccd4"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_09_best_contact_peptide.pdb",
+          "sha256": "43c929d7f673a40425900280fdf535d13ade1220190f2a8866fb12b64eaac6c8"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_09_best_contacts.json",
+          "sha256": "06560e2febb5c951cee2662b342bc3bbfee136819f38c5e282b93ee3622d60ee"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_09_best_protein_complex.pdb",
+          "sha256": "f66bc372a2da459c7232c419c26dd68134c79fda1b399d56de9c4f764c47ccd4"
+        },
+        {
+          "path": "E:/生物信息学/peptide_runs/a5b1-candidate-robustness-20261117/representatives/candidate_09_best_protein_peptide.pdb",
+          "sha256": "43c929d7f673a40425900280fdf535d13ade1220190f2a8866fb12b64eaac6c8"
+        }
+      ],
+      "decision": "retain_all_nine_exploratory_pose_uncertain"
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "archive": [
+    {
+      "index": 1,
+      "sequence": "RCRRDLKRGLQAACT",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c01_s1_alpha5_glycan_r2",
+          "shape": 1,
+          "score": -12.6604,
+          "region": "alpha5_glycan",
+          "protein_pairs": 2,
+          "glycan_pairs": 2,
+          "motif_protein_positions": [
+            3
+          ],
+          "motif_salt_pairs": [],
+          "SS_A": 3.812
+        },
+        {
+          "job": "c01_s2_head_interface_r3",
+          "shape": 2,
+          "score": -19.2622,
+          "region": "head_interface",
+          "protein_pairs": 4,
+          "glycan_pairs": 10,
+          "motif_protein_positions": [
+            4,
+            7
+          ],
+          "motif_salt_pairs": [],
+          "SS_A": 10.491
+        },
+        {
+          "job": "c01_s3_head_interface_r3",
+          "shape": 3,
+          "score": -16.1205,
+          "region": "head_interface",
+          "protein_pairs": 2,
+          "glycan_pairs": 6,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": [],
+          "SS_A": 17.732
+        },
+        {
+          "job": "c01_s4_alpha5_glycan_r3",
+          "shape": 4,
+          "score": -21.8678,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            7,
+            8
+          ],
+          "motif_salt_pairs": [
+            [
+              8,
+              "A",
+              31
+            ]
+          ],
+          "SS_A": 36.708
+        }
+      ],
+      "geometry": 48,
+      "eligible": 35,
+      "protein_eligible": 9,
+      "median": -17.6913,
+      "protein_median": null,
+      "protein_eligible_winners": 2,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 2,
+      "sequence": "RCRDDLSAGLQAGCD",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c02_s1_alpha5_glycan_r3",
+          "shape": 1,
+          "score": -13.1475,
+          "region": "alpha5_glycan",
+          "protein_pairs": 7,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            3,
+            5
+          ],
+          "motif_salt_pairs": [
+            [
+              3,
+              "A",
+              31
+            ]
+          ],
+          "SS_A": 8.375,
+          "RDD_oxygen_Mg_A": 57.447
+        },
+        {
+          "job": "c02_s2_head_interface_r3",
+          "shape": 2,
+          "score": -19.7864,
+          "region": "head_interface",
+          "protein_pairs": 5,
+          "glycan_pairs": 7,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": [],
+          "SS_A": 9.364,
+          "RDD_oxygen_Mg_A": 22.754
+        },
+        {
+          "job": "c02_s3_head_interface_r3",
+          "shape": 3,
+          "score": -19.3777,
+          "region": "head_interface",
+          "protein_pairs": 5,
+          "glycan_pairs": 6,
+          "motif_protein_positions": [
+            5
+          ],
+          "motif_salt_pairs": [],
+          "SS_A": 19.81,
+          "RDD_oxygen_Mg_A": 24.555
+        },
+        {
+          "job": "c02_s4_alpha5_glycan_r3",
+          "shape": 4,
+          "score": -16.8143,
+          "region": "alpha5_glycan",
+          "protein_pairs": 5,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": [],
+          "SS_A": 38.248,
+          "RDD_oxygen_Mg_A": 53.543
+        }
+      ],
+      "geometry": 48,
+      "eligible": 37,
+      "protein_eligible": 12,
+      "median": -18.096,
+      "protein_median": -18.096,
+      "protein_eligible_winners": 4,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 3,
+      "sequence": "GRRVSKLRERLAGDK",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c03_s1_alpha5_glycan_r3",
+          "shape": 1,
+          "score": -14.5083,
+          "region": "alpha5_glycan",
+          "protein_pairs": 4,
+          "glycan_pairs": 2,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c03_s2_head_interface_r1",
+          "shape": 2,
+          "score": -15.5854,
+          "region": "head_interface",
+          "protein_pairs": 2,
+          "glycan_pairs": 7,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c03_s3_head_interface_r2",
+          "shape": 3,
+          "score": -8.13474,
+          "region": "head_interface",
+          "protein_pairs": 0,
+          "glycan_pairs": 6,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c03_s4_head_interface_r2",
+          "shape": 4,
+          "score": -8.25327,
+          "region": "head_interface",
+          "protein_pairs": 0,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        }
+      ],
+      "geometry": 48,
+      "eligible": 24,
+      "protein_eligible": 5,
+      "median": -11.3808,
+      "protein_median": null,
+      "protein_eligible_winners": 1,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 4,
+      "sequence": "ARRPSKLLEGLACKK",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c04_s1_head_interface_r1",
+          "shape": 1,
+          "score": -18.0126,
+          "region": "head_interface",
+          "protein_pairs": 3,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [
+            15
+          ],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c04_s2_alpha5_glycan_r2",
+          "shape": 2,
+          "score": -20.615,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [
+            2
+          ],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c04_s3_alpha5_glycan_r2",
+          "shape": 3,
+          "score": -17.5813,
+          "region": "alpha5_glycan",
+          "protein_pairs": 7,
+          "glycan_pairs": 6,
+          "motif_protein_positions": [
+            3,
+            14
+          ],
+          "motif_salt_pairs": [
+            [
+              14,
+              "A",
+              31
+            ]
+          ]
+        },
+        {
+          "job": "c04_s4_alpha5_glycan_r1",
+          "shape": 4,
+          "score": -17.4665,
+          "region": "alpha5_glycan",
+          "protein_pairs": 4,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            2
+          ],
+          "motif_salt_pairs": [
+            [
+              2,
+              "A",
+              198
+            ]
+          ]
+        }
+      ],
+      "geometry": 48,
+      "eligible": 35,
+      "protein_eligible": 14,
+      "median": -17.7969,
+      "protein_median": -17.7969,
+      "protein_eligible_winners": 4,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 5,
+      "sequence": "AQHGLYSALLLAGCD",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c05_s1_alpha5_glycan_r0",
+          "shape": 1,
+          "score": -25.0385,
+          "region": "alpha5_glycan",
+          "protein_pairs": 11,
+          "glycan_pairs": 6,
+          "motif_protein_positions": [
+            11
+          ],
+          "motif_salt_pairs": [],
+          "LLL_SASA": {
+            "free_A2": 340.4,
+            "complex_A2": 265.18,
+            "buried_fraction": 0.221
+          }
+        },
+        {
+          "job": "c05_s2_alpha5_glycan_r3",
+          "shape": 2,
+          "score": -12.7627,
+          "region": "alpha5_glycan",
+          "protein_pairs": 5,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [
+            11
+          ],
+          "motif_salt_pairs": [],
+          "LLL_SASA": {
+            "free_A2": 296.88,
+            "complex_A2": 215.86,
+            "buried_fraction": 0.2729
+          }
+        },
+        {
+          "job": "c05_s3_alpha5_glycan_r0",
+          "shape": 3,
+          "score": -19.8267,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            10,
+            11
+          ],
+          "motif_salt_pairs": [],
+          "LLL_SASA": {
+            "free_A2": 335.62,
+            "complex_A2": 252.6,
+            "buried_fraction": 0.2474
+          }
+        },
+        {
+          "job": "c05_s4_beta1_glycan_r3",
+          "shape": 4,
+          "score": -10.5693,
+          "region": "beta1_glycan",
+          "protein_pairs": 0,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": [],
+          "LLL_SASA": {
+            "free_A2": 390.72,
+            "complex_A2": 339.9,
+            "buried_fraction": 0.1301
+          }
+        }
+      ],
+      "geometry": 48,
+      "eligible": 38,
+      "protein_eligible": 11,
+      "median": -16.2947,
+      "protein_median": -16.2947,
+      "protein_eligible_winners": 3,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 6,
+      "sequence": "DDRKDYSAGLYAACK",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c06_s1_head_interface_r3",
+          "shape": 1,
+          "score": -15.3495,
+          "region": "head_interface",
+          "protein_pairs": 0,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": [],
+          "DD_to_RK_A": 2.526
+        },
+        {
+          "job": "c06_s2_alpha5_glycan_r0",
+          "shape": 2,
+          "score": -16.0414,
+          "region": "alpha5_glycan",
+          "protein_pairs": 5,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [
+            4
+          ],
+          "motif_salt_pairs": [
+            [
+              4,
+              "A",
+              31
+            ]
+          ],
+          "DD_to_RK_A": 2.556
+        },
+        {
+          "job": "c06_s3_alpha5_glycan_r1",
+          "shape": 3,
+          "score": -22.795,
+          "region": "alpha5_glycan",
+          "protein_pairs": 5,
+          "glycan_pairs": 2,
+          "motif_protein_positions": [
+            4
+          ],
+          "motif_salt_pairs": [
+            [
+              4,
+              "A",
+              140
+            ]
+          ],
+          "DD_to_RK_A": 2.592
+        },
+        {
+          "job": "c06_s4_alpha5_glycan_r2",
+          "shape": 4,
+          "score": -17.822,
+          "region": "alpha5_glycan",
+          "protein_pairs": 9,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            4
+          ],
+          "motif_salt_pairs": [],
+          "DD_to_RK_A": 8.521
+        }
+      ],
+      "geometry": 48,
+      "eligible": 32,
+      "protein_eligible": 10,
+      "median": -16.9317,
+      "protein_median": -16.9317,
+      "protein_eligible_winners": 3,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 7,
+      "sequence": "GGRPGYRARGHHGPC",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c07_s1_alpha5_glycan_r0",
+          "shape": 1,
+          "score": -27.0068,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [
+            12
+          ],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c07_s2_alpha5_glycan_r1",
+          "shape": 2,
+          "score": -22.4779,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 5,
+          "motif_protein_positions": [
+            7
+          ],
+          "motif_salt_pairs": [
+            [
+              7,
+              "A",
+              31
+            ]
+          ]
+        },
+        {
+          "job": "c07_s3_beta1_glycan_r0",
+          "shape": 3,
+          "score": -11.6222,
+          "region": "beta1_glycan",
+          "protein_pairs": 0,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c07_s4_alpha5_glycan_r0",
+          "shape": 4,
+          "score": -21.3953,
+          "region": "alpha5_glycan",
+          "protein_pairs": 10,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            9,
+            11
+          ],
+          "motif_salt_pairs": []
+        }
+      ],
+      "geometry": 48,
+      "eligible": 29,
+      "protein_eligible": 10,
+      "median": -21.9366,
+      "protein_median": -21.9366,
+      "protein_eligible_winners": 3,
+      "max_cluster_shapes": 2
+    },
+    {
+      "index": 8,
+      "sequence": "AGVGVYKRARHACAT",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c08_s1_head_interface_r0",
+          "shape": 1,
+          "score": -33.9866,
+          "region": "head_interface",
+          "protein_pairs": 3,
+          "glycan_pairs": 16,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c08_s2_alpha5_glycan_r3",
+          "shape": 2,
+          "score": -12.666,
+          "region": "alpha5_glycan",
+          "protein_pairs": 3,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c08_s3_alpha5_glycan_r1",
+          "shape": 3,
+          "score": -22.6051,
+          "region": "alpha5_glycan",
+          "protein_pairs": 8,
+          "glycan_pairs": 2,
+          "motif_protein_positions": [
+            7
+          ],
+          "motif_salt_pairs": [
+            [
+              7,
+              "A",
+              140
+            ]
+          ]
+        },
+        {
+          "job": "c08_s4_alpha5_glycan_r3",
+          "shape": 4,
+          "score": -24.5883,
+          "region": "alpha5_glycan",
+          "protein_pairs": 7,
+          "glycan_pairs": 4,
+          "motif_protein_positions": [
+            8
+          ],
+          "motif_salt_pairs": []
+        }
+      ],
+      "geometry": 48,
+      "eligible": 35,
+      "protein_eligible": 13,
+      "median": -23.5967,
+      "protein_median": -23.5967,
+      "protein_eligible_winners": 4,
+      "max_cluster_shapes": 1
+    },
+    {
+      "index": 9,
+      "sequence": "AVTPEYKRRRQAHAC",
+      "completed": 48,
+      "shape_winners": [
+        {
+          "job": "c09_s1_alpha5_glycan_r0",
+          "shape": 1,
+          "score": -14.7477,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [
+            7,
+            10
+          ],
+          "motif_salt_pairs": [
+            [
+              7,
+              "A",
+              31
+            ],
+            [
+              10,
+              "A",
+              140
+            ]
+          ]
+        },
+        {
+          "job": "c09_s2_alpha5_glycan_r2",
+          "shape": 2,
+          "score": -14.2276,
+          "region": "alpha5_glycan",
+          "protein_pairs": 6,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c09_s3_alpha5_glycan_r0",
+          "shape": 3,
+          "score": -14.8856,
+          "region": "alpha5_glycan",
+          "protein_pairs": 4,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [],
+          "motif_salt_pairs": []
+        },
+        {
+          "job": "c09_s4_head_interface_r1",
+          "shape": 4,
+          "score": -14.2231,
+          "region": "head_interface",
+          "protein_pairs": 5,
+          "glycan_pairs": 3,
+          "motif_protein_positions": [
+            10
+          ],
+          "motif_salt_pairs": []
+        }
+      ],
+      "geometry": 48,
+      "eligible": 28,
+      "protein_eligible": 7,
+      "median": -14.4877,
+      "protein_median": -14.4877,
+      "protein_eligible_winners": 4,
+      "max_cluster_shapes": 1
+    }
+  ]
+}

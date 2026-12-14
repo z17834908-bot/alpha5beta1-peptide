@@ -1,0 +1,403 @@
+{
+  "native_answer_used": false,
+  "selected": [
+    {
+      "file": "anchor_05_4.pdb",
+      "conformer_id": 5,
+      "score": -78.6296,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "a806a3b8ff6969cfd49033acdaaef1b92f2cdeb893dd034a57c25a6bc9179b8a"
+    },
+    {
+      "file": "anchor_10_4.pdb",
+      "conformer_id": 10,
+      "score": 180.351,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "d977dc52dfc2c86e2ad3f5bcb2b54c5575e27f761b8a896ba80db26884248633"
+    },
+    {
+      "file": "anchor_01_1.pdb",
+      "conformer_id": 1,
+      "score": 190.815,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "83c31720f79a2333e86594b620f52b5a45e1a46ef2c2bfd4daf7a0eae9b3a1c9"
+    },
+    {
+      "file": "anchor_07_4.pdb",
+      "conformer_id": 7,
+      "score": 228.562,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "a859905669b1462546835eade6882e0ebf777d192350716752b34b349f33f063"
+    }
+  ],
+  "all_starting_poses_rescored": [
+    {
+      "file": "anchor_05_4.pdb",
+      "conformer_id": 5,
+      "score": -78.6296,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "a806a3b8ff6969cfd49033acdaaef1b92f2cdeb893dd034a57c25a6bc9179b8a"
+    },
+    {
+      "file": "anchor_05_3.pdb",
+      "conformer_id": 5,
+      "score": -19.5355,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "39853d8ac9f1105fb80a6038fe93071b45090b5b1cdb20080cd2b50852b1d7b8"
+    },
+    {
+      "file": "anchor_05_1.pdb",
+      "conformer_id": 5,
+      "score": 157.974,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "dc01a4419198de398ffc71c002fe651e1efb130990887d8e802d784f6855daf3"
+    },
+    {
+      "file": "anchor_10_4.pdb",
+      "conformer_id": 10,
+      "score": 180.351,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "d977dc52dfc2c86e2ad3f5bcb2b54c5575e27f761b8a896ba80db26884248633"
+    },
+    {
+      "file": "anchor_01_1.pdb",
+      "conformer_id": 1,
+      "score": 190.815,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "83c31720f79a2333e86594b620f52b5a45e1a46ef2c2bfd4daf7a0eae9b3a1c9"
+    },
+    {
+      "file": "anchor_07_4.pdb",
+      "conformer_id": 7,
+      "score": 228.562,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "a859905669b1462546835eade6882e0ebf777d192350716752b34b349f33f063"
+    },
+    {
+      "file": "anchor_10_3.pdb",
+      "conformer_id": 10,
+      "score": 263.758,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "b8bed919f2b4486234a51f7b712c541a36b29a445d99370fe8da497ddae3c840"
+    },
+    {
+      "file": "anchor_10_1.pdb",
+      "conformer_id": 10,
+      "score": 410.435,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "cb1453bcedfd97ce5140be7105eb4a284b5ba57a18d94ac8b387d87ba5a928b7"
+    },
+    {
+      "file": "anchor_12_1.pdb",
+      "conformer_id": 12,
+      "score": 477.089,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "25e4761539c698027dc005c756f99b163e287ca2daac43eb7eafaf2179988d37"
+    },
+    {
+      "file": "anchor_01_2.pdb",
+      "conformer_id": 1,
+      "score": 577.39,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "3b14701662f08d7c90761052d377c781039d3d9e5fd0d6844405dd4acfe3365e"
+    },
+    {
+      "file": "anchor_07_2.pdb",
+      "conformer_id": 7,
+      "score": 610.04,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "1b4f60fb447a1f2dd1ba3f1b7a25dff21c01f760a81626f06040139ad799e22b"
+    },
+    {
+      "file": "anchor_10_2.pdb",
+      "conformer_id": 10,
+      "score": 618.613,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "6a507dec5422001c7d0f645806be7319286f0c718e82a3a048d7e29b9cb1e71a"
+    },
+    {
+      "file": "anchor_07_3.pdb",
+      "conformer_id": 7,
+      "score": 666.499,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "4941ff7da81ecc79c227b7e8258c0ee4ee11a981a48901f22eaba8c618a26492"
+    },
+    {
+      "file": "anchor_05_2.pdb",
+      "conformer_id": 5,
+      "score": 704.327,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "9506effbe4edb3ec5ae2550ce069822f3d705ebbc533f3daac4a31e0579272b1"
+    },
+    {
+      "file": "anchor_12_3.pdb",
+      "conformer_id": 12,
+      "score": 903.005,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "fd506c3ab5a56195c1c406d79bd15c697f50626410b2134c99f48a2e40ae6d32"
+    },
+    {
+      "file": "anchor_13_2.pdb",
+      "conformer_id": 13,
+      "score": 1126.7,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "e717da356c63f855de670ee8dc8678a6b0d12277dadfba7e5d2d81ef5759dbe0"
+    },
+    {
+      "file": "anchor_03_1.pdb",
+      "conformer_id": 3,
+      "score": 1134.6,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "7e5ff94ca1594c4794c99d05ec11ac4390ac25a2d82b39c63426ea58277daa6d"
+    },
+    {
+      "file": "anchor_07_1.pdb",
+      "conformer_id": 7,
+      "score": 1207.73,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "1d94f8cbbf27f02a36a55575a842c3795a084c071dc09852e3976c76a4a182a0"
+    },
+    {
+      "file": "anchor_06_1.pdb",
+      "conformer_id": 6,
+      "score": 1218.48,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "eb7a588b6dc91ae8b0b5dde9361b8e958f38ff8223e70d2f972ccaa0acf389c6"
+    },
+    {
+      "file": "anchor_14_2.pdb",
+      "conformer_id": 14,
+      "score": 1244.86,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "fefd155719ebaaf4644921fc898a361bff355db4a7417f9500baeadde2ed2526"
+    },
+    {
+      "file": "anchor_04_2.pdb",
+      "conformer_id": 4,
+      "score": 1286.09,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "46034f1f34944a548a02d332b4ac0a3410e944229cd5ba2a09f38bcec62b26f1"
+    },
+    {
+      "file": "anchor_11_3.pdb",
+      "conformer_id": 11,
+      "score": 1287.17,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "adf402945b44a4132c56cbe8ae51e906852bda58e0217ab5fa84d4fe996276da"
+    },
+    {
+      "file": "anchor_01_4.pdb",
+      "conformer_id": 1,
+      "score": 1393.39,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "52df27b7a87534199dcbbb013caf0c4683f15c6cdbf555290e3ac56ecc2a80e1"
+    },
+    {
+      "file": "anchor_11_1.pdb",
+      "conformer_id": 11,
+      "score": 1441.05,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "a67149ff00b361fa95f8da71f8dca5b3c8824e404be1bf736bd6efcce4936acb"
+    },
+    {
+      "file": "anchor_04_1.pdb",
+      "conformer_id": 4,
+      "score": 1475.34,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "8ec098c62e0e036d5a3775b28628bbf9e429d4f771ccdc029bb688c751d32908"
+    },
+    {
+      "file": "anchor_14_1.pdb",
+      "conformer_id": 14,
+      "score": 1498.77,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "e7341dbef81697230df012302c86c1dddc85a579f2e93aca077244d401c3d924"
+    },
+    {
+      "file": "anchor_01_3.pdb",
+      "conformer_id": 1,
+      "score": 1725.87,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "63379e4ff1d89a574c72ac94e496693780c5ed931ddb0747b6b065b4d0407c9f"
+    },
+    {
+      "file": "anchor_11_2.pdb",
+      "conformer_id": 11,
+      "score": 1838.82,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "3ea9d69f789cf034d5ce85320c384b8c5272ac48fbefad6f60c83eee4dbd8472"
+    },
+    {
+      "file": "anchor_03_2.pdb",
+      "conformer_id": 3,
+      "score": 2555.05,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "f48b2354425d6eda507c510f995b74f3e6d3cd94e80820c7413bdb7133d09362"
+    },
+    {
+      "file": "anchor_13_3.pdb",
+      "conformer_id": 13,
+      "score": 2870.04,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "e55f35ec71bff0ac4e729df0d1dcd4344e1e52dc95d9a5b1c7dcfc0ecf0cd39d"
+    },
+    {
+      "file": "anchor_14_3.pdb",
+      "conformer_id": 14,
+      "score": 3035.83,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "c20e288806a3b0477490498e10e09c72d0f0038e054142cb6f1ca0d73f1478ae"
+    },
+    {
+      "file": "anchor_09_2.pdb",
+      "conformer_id": 9,
+      "score": 3130.44,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "cf9f35304796ae3e64613261ebf571ba988242c4c214fef0fc69e747b676087d"
+    },
+    {
+      "file": "anchor_13_4.pdb",
+      "conformer_id": 13,
+      "score": 3375.84,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "733dd0e35f3085cd465c2e0dbf47bf8d62684dc3311fdd0bef46440c5bbca4f8"
+    },
+    {
+      "file": "anchor_04_4.pdb",
+      "conformer_id": 4,
+      "score": 3521.26,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "5cf9aabdf50b48f6aff90c96aa4342fafc3fb1c7d0fe52ae8f0b4de5dd1db990"
+    },
+    {
+      "file": "anchor_12_2.pdb",
+      "conformer_id": 12,
+      "score": 3624.91,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "2b36c00192dd43b49c286ee662f25e86d050ec51caa63a3cc22ba073cd4a6af6"
+    },
+    {
+      "file": "anchor_12_4.pdb",
+      "conformer_id": 12,
+      "score": 3823.33,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "f5880a63dd9df06f55718bb8b5675d3a4d2529aacac85b3ca077e8c11a5dd72c"
+    },
+    {
+      "file": "anchor_04_3.pdb",
+      "conformer_id": 4,
+      "score": 4062.94,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "327d0d34557718f81ae341354037bbc7aecce3f63080c5106d221b2cd9f5410f"
+    },
+    {
+      "file": "anchor_09_4.pdb",
+      "conformer_id": 9,
+      "score": 4253.99,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "ffe50932f159fc5c1cf37ddfec19002c7f3fa6c7d790c965010861569ea601e3"
+    },
+    {
+      "file": "anchor_13_1.pdb",
+      "conformer_id": 13,
+      "score": 4444.06,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "81413efd327df8768b7b6b5f1fb356fcb11581b88ec168a668ea6836a7fd2ed7"
+    },
+    {
+      "file": "anchor_03_4.pdb",
+      "conformer_id": 3,
+      "score": 4561.91,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "c2539577905f4d2a8424e4b6c7228dafb60a39557feb736cf8a07f56d5494a44"
+    },
+    {
+      "file": "anchor_11_4.pdb",
+      "conformer_id": 11,
+      "score": 4742.41,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "8c830a919fb9c76011d4fa5fbea06e54ef97a8e7cf716510411028a7dd5530ef"
+    },
+    {
+      "file": "anchor_03_3.pdb",
+      "conformer_id": 3,
+      "score": 5301.47,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "9d26d323019e0ea945291a5bd30462ab0cb15d8d2fa8a7d9d63f08d0c5a34644"
+    },
+    {
+      "file": "anchor_15_3.pdb",
+      "conformer_id": 15,
+      "score": 6279.9,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "3fa845d3f7bca40e6f900b8ea66e2fabb42a978b6f357e3dcb7e5eac7dca7e21"
+    },
+    {
+      "file": "anchor_09_1.pdb",
+      "conformer_id": 9,
+      "score": 8351.04,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "8d3fc6a7d1cff32716073045e98103c6960e9c397ef921384d9ac4f118ad45fc"
+    },
+    {
+      "file": "anchor_15_2.pdb",
+      "conformer_id": 15,
+      "score": 8474.32,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "cb98b5cd1cfd485b1d284bd78ccd82dcaa433bbcfbce793e4d5a273c2656817e"
+    },
+    {
+      "file": "anchor_15_4.pdb",
+      "conformer_id": 15,
+      "score": 8476.82,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "bd04b1244b984f782f18aff9cbfea18a8417a7051f7996cf2efefbb3524c28a4"
+    },
+    {
+      "file": "anchor_16_1.pdb",
+      "conformer_id": 16,
+      "score": 15181.9,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "1244f333fa93beb956c4b10f03fa586954386b33ddbfd6db53263ec0b3104e7b"
+    },
+    {
+      "file": "anchor_15_1.pdb",
+      "conformer_id": 15,
+      "score": 17135.1,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "172156c70840b7841c7b2d0a1139e8e93549872a4d574fa22ea1e7b354d1c117"
+    },
+    {
+      "file": "anchor_09_3.pdb",
+      "conformer_id": 9,
+      "score": 18442.3,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "22585c9f30e0eb4a158500720eb7b1355f2488899f249272d8e6f5adcf5ef219"
+    },
+    {
+      "file": "anchor_06_2.pdb",
+      "conformer_id": 6,
+      "score": 29261.2,
+      "best_scoring_branch": "OD1",
+      "source_sha256": "4ec597d4487221e4ed9c9a6b5d9c6e341bd7e589fe39f622f3481bb6858fe05f"
+    },
+    {
+      "file": "anchor_16_2.pdb",
+      "conformer_id": 16,
+      "score": 29879.4,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "cc9f830ff82059bb957abdf35059ee7d2ff21f34014e2a914e3e0a4da31c7ea0"
+    },
+    {
+      "file": "anchor_06_3.pdb",
+      "conformer_id": 6,
+      "score": 45218.6,
+      "best_scoring_branch": "OD2",
+      "source_sha256": "267e586a84320eb26b964ddf46cdeb4a47a617420dc78067c2b54a78ef5bbbe2"
+    }
+  ],
+  "starting_pose_count": 52,
+  "scoring_results_sha256": "4eedcd2f30613786c61704c4f38bbdd2d024152ae874466f8ffce97ce9d02e58",
+  "protocol_sha256": "672b7cb5b06fb3dfafb6d71995f6053310e797588d74804461c45e7d4ecbd6cc",
+  "starting_shapes_sha256": "712055141a1e21ad191be15aaabc5277953ad7de881f576af7b80945b8360c12"
+}

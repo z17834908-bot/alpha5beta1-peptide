@@ -1,0 +1,8 @@
+{
+  "authoritative_result_directory": "E:/生物信息学/peptide_runs/a5b1-rule-rebuild-20261114/checked_v1",
+  "report": "E:/生物信息学/Script/docs/a5b1_rebuilt_reference_report_20261114.md",
+  "this_directory_status": "Initial static diagnostic caught unquoted ion-name empty selections; no sampling performed at this level. Corrected selections are in checked_v1.",
+  "new_sampling_in_checked_v1": {"rigidbody": 64, "flexref": 4},
+  "reference_calibration_passed": false,
+  "candidate_rank_updated": false
+}

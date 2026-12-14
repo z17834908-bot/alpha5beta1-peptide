@@ -1,0 +1,2 @@
+﻿arm_id_1,sequence_1,candidate_id_1,arm_id_2,sequence_2,candidate_id_2,position_identity,matching_positions,length_aa,same_arm
+a5_mature,KSTPLGLAAKLLAGL,pep_b72ac78ab7c65eba9e43973e4c99ecb07dd53f7f3ca6ffbc8c4868c553e496b6,a5_mature,GSTPLLLAAKLAAGL,pep_ac1dfe88e23f9a89da21831e3d8cdc28b21543737d486a03b07ff835533fb5b5,0.8,12,15,True

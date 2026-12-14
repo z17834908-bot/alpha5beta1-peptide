@@ -1,0 +1,11 @@
+{
+  "project_mode": "method_demo",
+  "source_path": "E:\\生物信息学\\小肽设计资源包\\sources\\unpacked\\PepMLM\\data\\pepnn_test.csv",
+  "source_sha256": "68d351578bf78fdfe19d67ce0e1040cd6288d60beaa6fefe6fc9e00b3ca40e0a",
+  "source_revision": "3169c4920f8c",
+  "csv_data_row": 1,
+  "pdb": "6VME",
+  "receptor_chain": "B",
+  "sequence": "QSENNDIDEVIIPTAPLYKQILNLYAEENAIEDTIFYLGEALRRGVIDLDVFLKHVRLLSRKQFQLRALMQKARKTAGLSD",
+  "scientific_claim": "Public engineering example; binding/function of generated peptides is unverified."
+}

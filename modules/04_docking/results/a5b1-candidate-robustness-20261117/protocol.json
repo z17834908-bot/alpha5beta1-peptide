@@ -1,0 +1,65 @@
+{
+  "id": "a5b1_candidate_shape_orientation_expansion_v1",
+  "scope": "exploratory sensitivity, not independent method validation",
+  "chemistry": {
+    "assumption": true,
+    "stereochemistry": "standard L; Gly achiral",
+    "form": "linear",
+    "Cys": "reduced SH; no S-S bonds",
+    "N_terminus": "NH3+",
+    "C_terminus": "COO-",
+    "Asp_Glu": "negative",
+    "Lys_Arg": "positive",
+    "His": "neutral NE2-protonated HISE",
+    "pH": "nominal near-neutral model, not a pKa calculation"
+  },
+  "receptor": "unchanged archived 4WK2 head PDB/PSF; sugars and 6Ca+1Mg fixed",
+  "regions": "same three predefined landmarks, no reference/candidate coordinate restraints",
+  "shapes": {
+    "1": "prior repaired history seed20261112",
+    "2": "prior repaired history seed20261113",
+    "3": "sequence-built initial alpha-like phi=-60 psi=-40",
+    "4": "sequence-built initial extended phi=-75 psi=145"
+  },
+  "generated_shapes_are": "sensitivity probes, not independent predictions or equilibrated solution structures",
+  "new_shape_preparation": "sequence-specific topology; all new shapes 500 bonded-only plus 2000 full-forcefield isolated minimization; no extra score-guided retries",
+  "orientation_yaw_roll_degrees": [
+    [
+      0,
+      0
+    ],
+    [
+      90,
+      0
+    ],
+    [
+      180,
+      180
+    ],
+    [
+      270,
+      180
+    ]
+  ],
+  "placement": "same principal-axis frame and outward-ray 0..80 A in .25 A steps; minimum initial receptor-peptide heavy distance 2.6 A",
+  "total_per_candidate": 48,
+  "total": 432,
+  "reused_results": 108,
+  "new_jobs": 324,
+  "same_CNS_input_as_parent": true,
+  "minimization": "2 stages, <=500 steps/stage; 0 MD steps; standard scoring free-energy subroutine retained",
+  "score": "vdw + .2*elec + desolv; no AIR; ascending score then job ID",
+  "workers": 4,
+  "per_job_timeout_seconds": 180,
+  "active_batch_seconds": 7200,
+  "invalid_geometry": "sequence/heavy atoms/L/trans/CN/internal clashes or receptor deformation >.003A or interface heavy overlap <1.6A",
+  "contact_handling": "geometry-valid >=3 protein+glycan residue pairs is contact-qualified; additionally report protein>=3 and glycan>=3, never discard glycan-only as biological failure",
+  "primary_comparison": "median of best contact-qualified score from each of four shapes, all regions pooled; require all four shapes represented",
+  "secondary_comparison": "best individual score and protein-contact-only best score; not interchangeable with primary ranking",
+  "cluster_rule": "within each candidate/region: best 3 contact-qualified results per shape, within 10 score units of regional best; deterministic score-ordered complete-link clustering; all backbone pair RMSD <=4 A in receptor frame AND all contact Jaccard >=.30",
+  "robustness_flag": "cluster covers >=3 distinct starting shapes and includes a generated shape; heuristic sensitivity flag only, not affinity/function/validation",
+  "stopping": "no additional starts or altered thresholds after results; execution failures preserved and batch stops dispatching; completed artifacts collected rather than rerun",
+  "no_new_reference_calculations": true,
+  "method_validation_flags_unchanged": true,
+  "frozen_UTC": "2026-11-17T14:22:57.463689+00:00"
+}

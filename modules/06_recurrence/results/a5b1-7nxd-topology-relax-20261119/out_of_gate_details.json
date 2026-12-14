@@ -1,0 +1,319 @@
+{
+  "displacements": [
+    {
+      "atom": [
+        1541,
+        "CD"
+      ],
+      "displacement_A": 1.5014472007751465,
+      "fixed": false,
+      "residue": {
+        "source": "B:521::ARG",
+        "output_chain": "D",
+        "output_number": 541,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 521,
+        "canonical": 541,
+        "polymer": true,
+        "cns_number": 1541,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        1541,
+        "NH2"
+      ],
+      "displacement_A": 1.9740854501724243,
+      "fixed": false,
+      "residue": {
+        "source": "B:521::ARG",
+        "output_chain": "D",
+        "output_number": 541,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 521,
+        "canonical": 541,
+        "polymer": true,
+        "cns_number": 1541,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3006,
+        "C8"
+      ],
+      "displacement_A": 1.622167944908142,
+      "fixed": false,
+      "residue": {
+        "source": "A:1106::NAG",
+        "output_chain": "G",
+        "output_number": 2006,
+        "name": "NAG",
+        "source_chain": "A",
+        "source_author_number": 1106,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3006,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3006,
+        "N2"
+      ],
+      "displacement_A": 1.5664865970611572,
+      "fixed": false,
+      "residue": {
+        "source": "A:1106::NAG",
+        "output_chain": "G",
+        "output_number": 2006,
+        "name": "NAG",
+        "source_chain": "A",
+        "source_author_number": 1106,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3006,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3006,
+        "O7"
+      ],
+      "displacement_A": 1.642562747001648,
+      "fixed": false,
+      "residue": {
+        "source": "A:1106::NAG",
+        "output_chain": "G",
+        "output_number": 2006,
+        "name": "NAG",
+        "source_chain": "A",
+        "source_author_number": 1106,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3006,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3014,
+        "C8"
+      ],
+      "displacement_A": 1.5191712379455566,
+      "fixed": false,
+      "residue": {
+        "source": "D:2::NAG",
+        "output_chain": "G",
+        "output_number": 2014,
+        "name": "NAG",
+        "source_chain": "D",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3014,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3017,
+        "C8"
+      ],
+      "displacement_A": 1.535500168800354,
+      "fixed": false,
+      "residue": {
+        "source": "E:1::NAG",
+        "output_chain": "G",
+        "output_number": 2017,
+        "name": "NAG",
+        "source_chain": "E",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3017,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3020,
+        "C8"
+      ],
+      "displacement_A": 1.7088621854782104,
+      "fixed": false,
+      "residue": {
+        "source": "F:1::NAG",
+        "output_chain": "G",
+        "output_number": 2020,
+        "name": "NAG",
+        "source_chain": "F",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3020,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3023,
+        "C8"
+      ],
+      "displacement_A": 1.6708017587661743,
+      "fixed": false,
+      "residue": {
+        "source": "G:2::NAG",
+        "output_chain": "G",
+        "output_number": 2023,
+        "name": "NAG",
+        "source_chain": "G",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3023,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3029,
+        "C8"
+      ],
+      "displacement_A": 1.6451011896133423,
+      "fixed": false,
+      "residue": {
+        "source": "H:2::NAG",
+        "output_chain": "G",
+        "output_number": 2029,
+        "name": "NAG",
+        "source_chain": "H",
+        "source_author_number": 2,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3029,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3032,
+        "C8"
+      ],
+      "displacement_A": 1.5438531637191772,
+      "fixed": false,
+      "residue": {
+        "source": "J:1::NAG",
+        "output_chain": "G",
+        "output_number": 2032,
+        "name": "NAG",
+        "source_chain": "J",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3032,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3034,
+        "C8"
+      ],
+      "displacement_A": 1.576582908630371,
+      "fixed": false,
+      "residue": {
+        "source": "K:1::NAG",
+        "output_chain": "G",
+        "output_number": 2034,
+        "name": "NAG",
+        "source_chain": "K",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3034,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3041,
+        "C8"
+      ],
+      "displacement_A": 1.7322436571121216,
+      "fixed": false,
+      "residue": {
+        "source": "N:1::NAG",
+        "output_chain": "G",
+        "output_number": 2041,
+        "name": "NAG",
+        "source_chain": "N",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3041,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    },
+    {
+      "atom": [
+        3043,
+        "C8"
+      ],
+      "displacement_A": 1.501395344734192,
+      "fixed": false,
+      "residue": {
+        "source": "O:1::NAG",
+        "output_chain": "G",
+        "output_number": 2043,
+        "name": "NAG",
+        "source_chain": "O",
+        "source_author_number": 1,
+        "canonical": null,
+        "polymer": false,
+        "cns_number": 3043,
+        "cns_name": "NAG",
+        "atom_renames": {}
+      }
+    }
+  ],
+  "covalent_changes": [
+    {
+      "id": "disulf16",
+      "type": "disulf",
+      "ends": [
+        [
+          1401,
+          "SG"
+        ],
+        [
+          1415,
+          "SG"
+        ]
+      ],
+      "observed_distance_A": 2.3033552169799805,
+      "initial_A": 2.3033552169799805,
+      "final_A": 2.0475215911865234,
+      "change_A": 0.25583362579345703
+    }
+  ],
+  "interpretation": "Exceeding source-preservation limits is not automatically chemical damage. The C401-C415 bridge shortens toward the installed S-S target 2.030 A; still not promoted under the frozen gate."
+}

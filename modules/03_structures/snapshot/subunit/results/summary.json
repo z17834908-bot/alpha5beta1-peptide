@@ -1,0 +1,11 @@
+{
+  "candidate_count": 9,
+  "successfully_imported_predictions": 18,
+  "status_counts": {
+    "uncertain_local_pose_hold": 9
+  },
+  "full_heterodimer_predictions_successful": 0,
+  "binding_validated_candidates": 0,
+  "scope": "two-chain single-subunit fallback with resolved-coordinate post-mapping",
+  "number_of_seeds_is_not_biological_n": true
+}

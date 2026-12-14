@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "original_files_unchanged": true,
+    "parameters_unchanged": true,
+    "new_topology_matches_all_declared_bonds": true,
+    "all_topology_atoms_retained": true,
+    "observed_coordinates_restored_before_completion": true,
+    "fixed_atoms_preserved": true,
+    "heavy_displacement_bounded": false,
+    "covalent_distances_preserved": false,
+    "metal_geometry_preserved": true,
+    "peptide_CN_geometry": true,
+    "stereocenter_signs_preserved": true,
+    "overlap_count_nonincreasing": true,
+    "same_potential_energy_decreases": true
+  },
+  "all_geometry_gates_passed": false,
+  "frozen_file_count": 1859,
+  "changed_originals": [],
+  "topology": {
+    "atom_count": 17485,
+    "observed_atoms": 12805,
+    "generated_heavy_atoms": 12805,
+    "extra_heavy_atoms": [],
+    "expected_cross_residue_bonds": 1666,
+    "actual_cross_residue_bonds": 1666,
+    "extra_cross_residue_bonds": [],
+    "missing_cross_residue_bonds": [],
+    "total_charge": -16.000000000000412,
+    "all_passed": true
+  },
+  "fixed_atom_max_displacement_A": 0.0,
+  "observed_heavy_max_displacement_A": 1.9740854501724243,
+  "observed_heavy_RMS_displacement_A": 0.14793385210148427,
+  "crosslink_max_distance_change_A": 0.25583362579345703,
+  "metal_max_distance_change_A": 0.0,
+  "stereocenters_checked": 1796,
+  "chirality_sign_changes": 0,
+  "peptide_bonds_checked": 1589,
+  "heavy_overlap_before": 2893,
+  "heavy_overlap_after": 2419,
+  "heavy_overlap_metric": "Bondi-radius overlap >0.4 A; observed heavy atoms only, covalent/1-3 pairs and all metals excluded; not MolProbity clashscore.",
+  "fixed_region_overlap_after": 965,
+  "boundary_excluded_residue_count": 89,
+  "energy": {
+    "columns": [
+      "total",
+      "bond",
+      "angle",
+      "dihedral",
+      "improper",
+      "vdw"
+    ],
+    "values": {
+      "INITIAL": [
+        470749.0,
+        109013.0,
+        125902.0,
+        8712.03,
+        219500.0,
+        7621.32
+      ],
+      "H_COMPLETE": [
+        143509.0,
+        2572.36,
+        9509.62,
+        8627.77,
+        115033.0,
+        7766.38
+      ],
+      "BEFORE": [
+        143510.0,
+        2572.69,
+        9510.11,
+        8627.77,
+        115033.0,
+        7766.48
+      ],
+      "AFTER": [
+        18353.8,
+        2200.36,
+        5910.88,
+        8596.51,
+        1424.65,
+        -2580.72
+      ]
+    },
+    "note": "Same CNS geometry-only potential; no electrostatic, solvent, affinity or docking score."
+  },
+  "displacement_outlier_count": 14,
+  "crosslink_change_outlier_count": 1,
+  "no_new_docking": true,
+  "no_MD": true,
+  "method_validated": false,
+  "docking_ready": false,
+  "status": "failed_geometry_prototype",
+  "limits": [
+    "Incomplete neutral fragment ends are a fixed boundary approximation, not complete chemical caps.",
+    "Missing loops, membrane and glycan extensions remain unresolved.",
+    "No independent post-relaxation MolProbity or cryo-EM density validation. Official deposited clashscore cannot be assigned to the relaxed model.",
+    "Geometry-only minimization omits solvent/electrostatics. No binding, affinity or activation claim."
+  ]
+}

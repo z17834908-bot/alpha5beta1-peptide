@@ -1,0 +1,932 @@
+{
+  "checks": {
+    "frozen_inputs_sources_and_prior": true,
+    "total_180": true,
+    "unique_180": true,
+    "equal_20_per_candidate": true,
+    "four_controls_per_candidate": true,
+    "sixteen_probes_per_candidate": true,
+    "no_new_ranking": true,
+    "flags_not_promoted": true,
+    "original_26_preserved": true,
+    "identical_CNS_input": true,
+    "poses_frozen": true,
+    "failure_log_empty": true,
+    "exactly_180_raw_outputs": true,
+    "handoff_all_source_hashes_unchanged": true,
+    "parents_follow_frozen_selection": true,
+    "equal_shape_variant_grid": true,
+    "all_180_runtime_and_provenance": false,
+    "invalid_geometry_not_qualified": true,
+    "controls_resume_parent_endpoint": true,
+    "all_144_probes_in_analysis": true
+  },
+  "all_passed": false,
+  "prior_files_checked": 1359,
+  "archived_source_files_checked": 25,
+  "runtime": [
+    {
+      "job": "c01_s1_control",
+      "passed": true,
+      "seconds": 12.135608823000013
+    },
+    {
+      "job": "c01_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.133682059999984
+    },
+    {
+      "job": "c01_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.10915086899999
+    },
+    {
+      "job": "c01_s1_psi5_m60",
+      "passed": true,
+      "seconds": 12.101769106000006
+    },
+    {
+      "job": "c01_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.586230133000015
+    },
+    {
+      "job": "c01_s2_control",
+      "passed": true,
+      "seconds": 11.592172186000028
+    },
+    {
+      "job": "c01_s2_psi10_m60",
+      "passed": true,
+      "seconds": 12.032411169999989
+    },
+    {
+      "job": "c01_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.531028448999962
+    },
+    {
+      "job": "c01_s2_psi5_m60",
+      "passed": true,
+      "seconds": 12.055793816000005
+    },
+    {
+      "job": "c01_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.557524048000005
+    },
+    {
+      "job": "c01_s3_control",
+      "passed": true,
+      "seconds": 11.576023548000023
+    },
+    {
+      "job": "c01_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.074366145999988
+    },
+    {
+      "job": "c01_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.548032098000022
+    },
+    {
+      "job": "c01_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.570743206000031
+    },
+    {
+      "job": "c01_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.628017034000095
+    },
+    {
+      "job": "c01_s4_control",
+      "passed": true,
+      "seconds": 11.637955681999983
+    },
+    {
+      "job": "c01_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.550601016999963
+    },
+    {
+      "job": "c01_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.629821744999958
+    },
+    {
+      "job": "c01_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.594905652999955
+    },
+    {
+      "job": "c01_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.532026732999952
+    },
+    {
+      "job": "c02_s1_control",
+      "passed": true,
+      "seconds": 12.190355815000004
+    },
+    {
+      "job": "c02_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.178746330999985
+    },
+    {
+      "job": "c02_s1_psi10_p60",
+      "passed": true,
+      "seconds": 11.55097188900001
+    },
+    {
+      "job": "c02_s1_psi5_m60",
+      "passed": true,
+      "seconds": 12.033187976999983
+    },
+    {
+      "job": "c02_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.555306610000002
+    },
+    {
+      "job": "c02_s2_control",
+      "passed": true,
+      "seconds": 11.55110560999998
+    },
+    {
+      "job": "c02_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.590845451999996
+    },
+    {
+      "job": "c02_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.534518397
+    },
+    {
+      "job": "c02_s2_psi5_m60",
+      "passed": true,
+      "seconds": 11.53427257300001
+    },
+    {
+      "job": "c02_s2_psi5_p60",
+      "passed": true,
+      "seconds": 12.712590036999984
+    },
+    {
+      "job": "c02_s3_control",
+      "passed": true,
+      "seconds": 11.53009258100002
+    },
+    {
+      "job": "c02_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.534904267999991
+    },
+    {
+      "job": "c02_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.53201708399996
+    },
+    {
+      "job": "c02_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.609589803999995
+    },
+    {
+      "job": "c02_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.538056645999973
+    },
+    {
+      "job": "c02_s4_control",
+      "passed": true,
+      "seconds": 11.143439508000029
+    },
+    {
+      "job": "c02_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.103185359000008
+    },
+    {
+      "job": "c02_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.541744153999957
+    },
+    {
+      "job": "c02_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.555568094999899
+    },
+    {
+      "job": "c02_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.532498100999987
+    },
+    {
+      "job": "c03_s1_control",
+      "passed": true,
+      "seconds": 12.189746603999993
+    },
+    {
+      "job": "c03_s1_psi10_m60",
+      "passed": true,
+      "seconds": 11.676900629000016
+    },
+    {
+      "job": "c03_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.063988352999985
+    },
+    {
+      "job": "c03_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.559735832000001
+    },
+    {
+      "job": "c03_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.692412879000017
+    },
+    {
+      "job": "c03_s2_control",
+      "passed": true,
+      "seconds": 11.089765892999992
+    },
+    {
+      "job": "c03_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.62330134399997
+    },
+    {
+      "job": "c03_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.658320824999976
+    },
+    {
+      "job": "c03_s2_psi5_m60",
+      "passed": true,
+      "seconds": 11.533438477000004
+    },
+    {
+      "job": "c03_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.533074180000028
+    },
+    {
+      "job": "c03_s3_control",
+      "passed": true,
+      "seconds": 11.077505943000006
+    },
+    {
+      "job": "c03_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.648806803000014
+    },
+    {
+      "job": "c03_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.596452316000011
+    },
+    {
+      "job": "c03_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.62010154699999
+    },
+    {
+      "job": "c03_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.530701470000054
+    },
+    {
+      "job": "c03_s4_control",
+      "passed": true,
+      "seconds": 11.029048232000036
+    },
+    {
+      "job": "c03_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.568738868000082
+    },
+    {
+      "job": "c03_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.613987594000037
+    },
+    {
+      "job": "c03_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.03037984699995
+    },
+    {
+      "job": "c03_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.54245748599999
+    },
+    {
+      "job": "c04_s1_control",
+      "passed": true,
+      "seconds": 12.11646014499999
+    },
+    {
+      "job": "c04_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.550884513
+    },
+    {
+      "job": "c04_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.039572991
+    },
+    {
+      "job": "c04_s1_psi5_m60",
+      "passed": true,
+      "seconds": 12.06253230499999
+    },
+    {
+      "job": "c04_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.595359567000003
+    },
+    {
+      "job": "c04_s2_control",
+      "passed": true,
+      "seconds": 11.604738365000003
+    },
+    {
+      "job": "c04_s2_psi10_m60",
+      "passed": true,
+      "seconds": 12.09773893199997
+    },
+    {
+      "job": "c04_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.565933585999971
+    },
+    {
+      "job": "c04_s2_psi5_m60",
+      "passed": true,
+      "seconds": 11.563164604000008
+    },
+    {
+      "job": "c04_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.706130610999992
+    },
+    {
+      "job": "c04_s3_control",
+      "passed": true,
+      "seconds": 11.321646998999995
+    },
+    {
+      "job": "c04_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.60243327500001
+    },
+    {
+      "job": "c04_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.556579051000028
+    },
+    {
+      "job": "c04_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.587431940000045
+    },
+    {
+      "job": "c04_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.55267896700002
+    },
+    {
+      "job": "c04_s4_control",
+      "passed": true,
+      "seconds": 11.583155601000044
+    },
+    {
+      "job": "c04_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.561427342999991
+    },
+    {
+      "job": "c04_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.594691710000006
+    },
+    {
+      "job": "c04_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.140379931000098
+    },
+    {
+      "job": "c04_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.264667598000074
+    },
+    {
+      "job": "c05_s1_control",
+      "passed": true,
+      "seconds": 12.177412078000003
+    },
+    {
+      "job": "c05_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.535744408
+    },
+    {
+      "job": "c05_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.123197841000007
+    },
+    {
+      "job": "c05_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.585060134999992
+    },
+    {
+      "job": "c05_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.606658544999988
+    },
+    {
+      "job": "c05_s2_control",
+      "passed": true,
+      "seconds": 11.143056397999999
+    },
+    {
+      "job": "c05_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.715613209999958
+    },
+    {
+      "job": "c05_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.613239913999962
+    },
+    {
+      "job": "c05_s2_psi5_m60",
+      "passed": true,
+      "seconds": 11.583051421999983
+    },
+    {
+      "job": "c05_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.63175804399998
+    },
+    {
+      "job": "c05_s3_control",
+      "passed": true,
+      "seconds": 11.667144847000031
+    },
+    {
+      "job": "c05_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.590935235000018
+    },
+    {
+      "job": "c05_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.087232330000006
+    },
+    {
+      "job": "c05_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.598254340999972
+    },
+    {
+      "job": "c05_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.585530234999965
+    },
+    {
+      "job": "c05_s4_control",
+      "passed": true,
+      "seconds": 11.058498644999986
+    },
+    {
+      "job": "c05_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.600588967000022
+    },
+    {
+      "job": "c05_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.102711031999888
+    },
+    {
+      "job": "c05_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.143035183000052
+    },
+    {
+      "job": "c05_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.564081321000003
+    },
+    {
+      "job": "c06_s1_control",
+      "passed": true,
+      "seconds": 12.10530712900001
+    },
+    {
+      "job": "c06_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.099806399000016
+    },
+    {
+      "job": "c06_s1_psi10_p60",
+      "passed": true,
+      "seconds": 2.512403555999981
+    },
+    {
+      "job": "c06_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.614829654000005
+    },
+    {
+      "job": "c06_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.033662669000023
+    },
+    {
+      "job": "c06_s2_control",
+      "passed": true,
+      "seconds": 11.576845060999972
+    },
+    {
+      "job": "c06_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.691660860000013
+    },
+    {
+      "job": "c06_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.551674306999985
+    },
+    {
+      "job": "c06_s2_psi5_m60",
+      "passed": true,
+      "seconds": 12.079931477999992
+    },
+    {
+      "job": "c06_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.770145210999999
+    },
+    {
+      "job": "c06_s3_control",
+      "passed": true,
+      "seconds": 11.17452561600004
+    },
+    {
+      "job": "c06_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.530958932000033
+    },
+    {
+      "job": "c06_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.542671693999978
+    },
+    {
+      "job": "c06_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.601593475000016
+    },
+    {
+      "job": "c06_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.542044618999967
+    },
+    {
+      "job": "c06_s4_control",
+      "passed": true,
+      "seconds": 11.030082923999998
+    },
+    {
+      "job": "c06_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.575512274000062
+    },
+    {
+      "job": "c06_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.56040809000001
+    },
+    {
+      "job": "c06_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.085102883000104
+    },
+    {
+      "job": "c06_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.532055327999956
+    },
+    {
+      "job": "c07_s1_control",
+      "passed": true,
+      "seconds": 12.113546138000004
+    },
+    {
+      "job": "c07_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.045183879999996
+    },
+    {
+      "job": "c07_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.033143578999983
+    },
+    {
+      "job": "c07_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.559083286999993
+    },
+    {
+      "job": "c07_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.589996327000051
+    },
+    {
+      "job": "c07_s2_control",
+      "passed": true,
+      "seconds": 11.530421957000044
+    },
+    {
+      "job": "c07_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.133525920000011
+    },
+    {
+      "job": "c07_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.658419191000007
+    },
+    {
+      "job": "c07_s2_psi5_m60",
+      "passed": true,
+      "seconds": 12.090143687000023
+    },
+    {
+      "job": "c07_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.553879565999978
+    },
+    {
+      "job": "c07_s3_control",
+      "passed": true,
+      "seconds": 11.145852757
+    },
+    {
+      "job": "c07_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.617218335000018
+    },
+    {
+      "job": "c07_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.628781588000038
+    },
+    {
+      "job": "c07_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.028474029999984
+    },
+    {
+      "job": "c07_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.534251443000016
+    },
+    {
+      "job": "c07_s4_control",
+      "passed": true,
+      "seconds": 11.561835410000072
+    },
+    {
+      "job": "c07_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.640352741000015
+    },
+    {
+      "job": "c07_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.131089578000001
+    },
+    {
+      "job": "c07_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.043059875999916
+    },
+    {
+      "job": "c07_s4_psi5_p60",
+      "passed": false,
+      "seconds": 3.5141745180000044
+    },
+    {
+      "job": "c08_s1_control",
+      "passed": true,
+      "seconds": 12.117718953000008
+    },
+    {
+      "job": "c08_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.162128829000011
+    },
+    {
+      "job": "c08_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.074158093999984
+    },
+    {
+      "job": "c08_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.529724417000011
+    },
+    {
+      "job": "c08_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.529777201000002
+    },
+    {
+      "job": "c08_s2_control",
+      "passed": true,
+      "seconds": 11.07567618600001
+    },
+    {
+      "job": "c08_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.55192404600001
+    },
+    {
+      "job": "c08_s2_psi10_p60",
+      "passed": true,
+      "seconds": 12.04739992499998
+    },
+    {
+      "job": "c08_s2_psi5_m60",
+      "passed": true,
+      "seconds": 12.043071472999998
+    },
+    {
+      "job": "c08_s2_psi5_p60",
+      "passed": true,
+      "seconds": 11.071574216999977
+    },
+    {
+      "job": "c08_s3_control",
+      "passed": true,
+      "seconds": 11.602077831999964
+    },
+    {
+      "job": "c08_s3_psi10_m60",
+      "passed": true,
+      "seconds": 12.07470352599995
+    },
+    {
+      "job": "c08_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.533060335000016
+    },
+    {
+      "job": "c08_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.52944062599994
+    },
+    {
+      "job": "c08_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.702536296000062
+    },
+    {
+      "job": "c08_s4_control",
+      "passed": true,
+      "seconds": 11.549126759999922
+    },
+    {
+      "job": "c08_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.531029875999934
+    },
+    {
+      "job": "c08_s4_psi10_p60",
+      "passed": true,
+      "seconds": 11.028745368999921
+    },
+    {
+      "job": "c08_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.530396896999946
+    },
+    {
+      "job": "c08_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.625697609999975
+    },
+    {
+      "job": "c09_s1_control",
+      "passed": true,
+      "seconds": 12.156000573
+    },
+    {
+      "job": "c09_s1_psi10_m60",
+      "passed": true,
+      "seconds": 12.177104286999992
+    },
+    {
+      "job": "c09_s1_psi10_p60",
+      "passed": true,
+      "seconds": 12.032276471000017
+    },
+    {
+      "job": "c09_s1_psi5_m60",
+      "passed": true,
+      "seconds": 11.596204584999981
+    },
+    {
+      "job": "c09_s1_psi5_p60",
+      "passed": true,
+      "seconds": 11.596470243000056
+    },
+    {
+      "job": "c09_s2_control",
+      "passed": true,
+      "seconds": 11.116497944999992
+    },
+    {
+      "job": "c09_s2_psi10_m60",
+      "passed": true,
+      "seconds": 11.528818967999996
+    },
+    {
+      "job": "c09_s2_psi10_p60",
+      "passed": true,
+      "seconds": 11.584737601999961
+    },
+    {
+      "job": "c09_s2_psi5_m60",
+      "passed": true,
+      "seconds": 11.583104745000014
+    },
+    {
+      "job": "c09_s2_psi5_p60",
+      "passed": true,
+      "seconds": 12.115636637999955
+    },
+    {
+      "job": "c09_s3_control",
+      "passed": true,
+      "seconds": 11.11562244999999
+    },
+    {
+      "job": "c09_s3_psi10_m60",
+      "passed": true,
+      "seconds": 11.084621320999986
+    },
+    {
+      "job": "c09_s3_psi10_p60",
+      "passed": true,
+      "seconds": 11.559142543000007
+    },
+    {
+      "job": "c09_s3_psi5_m60",
+      "passed": true,
+      "seconds": 11.570485969999993
+    },
+    {
+      "job": "c09_s3_psi5_p60",
+      "passed": true,
+      "seconds": 11.578759924999986
+    },
+    {
+      "job": "c09_s4_control",
+      "passed": true,
+      "seconds": 11.066663145999996
+    },
+    {
+      "job": "c09_s4_psi10_m60",
+      "passed": true,
+      "seconds": 11.655711786999973
+    },
+    {
+      "job": "c09_s4_psi10_p60",
+      "passed": false,
+      "seconds": 3.5140031999999337
+    },
+    {
+      "job": "c09_s4_psi5_m60",
+      "passed": true,
+      "seconds": 11.536574642999994
+    },
+    {
+      "job": "c09_s4_psi5_p60",
+      "passed": true,
+      "seconds": 11.656100346000017
+    }
+  ],
+  "cumulative_job_seconds": 2065.588298923,
+  "new_reference_calculations": 0,
+  "verification_script_sha256": "966bb1a45c5dbe6d1c6b16a15ad6a44027a38f4130143e1ef638cdb73273fd93"
+}

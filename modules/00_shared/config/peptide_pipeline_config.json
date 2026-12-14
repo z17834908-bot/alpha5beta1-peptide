@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "project_mode": "method_demo",
+  "target_file": "targets/reference/target.json",
+  "seed": 42,
+  "generation": {
+    "backend": "pepmlm",
+    "model_dir": null,
+    "target_candidates": 300,
+    "length_aa": [10, 20],
+    "max_attempts": 3000,
+    "batch_size": 1
+  },
+  "optimization": {
+    "backend": "peptune",
+    "mode": "capability_checked"
+  },
+  "selection": {
+    "property_evaluation_limit": 100,
+    "structure_candidate_limit": 10,
+    "reserve_candidate_limit": 5,
+    "experiment_candidate_limit": 3
+  },
+  "compute_budget": {
+    "max_gpu_hours": null,
+    "max_cpu_hours": null,
+    "max_cost": null,
+    "currency": "CNY"
+  },
+  "structure": {
+    "backend": "colabfold",
+    "model_type": "alphafold2_multimer_v3",
+    "params_dir": null,
+    "execution": "external"
+  },
+  "iteration": {
+    "default_strategy": "rules",
+    "enable_unvalidated_learning": false
+  },
+  "output_dir": "rounds/round_001"
+}

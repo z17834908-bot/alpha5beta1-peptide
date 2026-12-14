@@ -1,0 +1,11 @@
+{
+  "seeds": [1711, 2819, 3943],
+  "parents_per_sequence": 8,
+  "torsion_proposals_per_parent": 128,
+  "orientation_attempts_per_proposal": 1024,
+  "design": "Known-site, two-contact guided proposal for both GRGDSP and GRGESP. Use archived eight shapes. Perturb phi/psi of residues 2-5 within 25 degrees of each parent and sample Arg2 and acid4 chi angles. Keep trans bonds, Pro ring and all bond lengths. Reject internal nonbonded heavy pairs below 1.6 A, excluding 1-2 and 1-3.",
+  "placement": "Sample a target for one acid oxygen at 2.0-2.4 A from receptor Mg. Find the circle satisfying the fixed ligand N-O span and a 2.7-3.6 A Arg N to receptor Asp268 O distance. Random circle azimuth and whole-ligand twist. Sample equivalent atom names. Require other ligand oxygens at least 2.8 A from Mg, all inter-heavy distances at least 1.8 A, and at least three distinct protein-peptide residue pairs within 5 A for eligible hits.",
+  "selection": "Per peptide and seed choose four eligible poses by parent pilot coarse contact/repulsion score, in ascending order, requiring 2 A full-backbone separation. Use the unchanged parent fixed-receptor, restraint-free refinement and HADDOCK ranking. Archive all eligible placements before looking at the reference. Equal attempt budgets for the two peptides. This proposal budget exceeds the eight-backbone pilot.",
+  "success": "In the fixed receptor frame require the RGD core backbone RMSD <=2.5 A and both Arg2 and Asp4 sidechain-heavy RMSDs <=2.5 A to the aligned deposited 4WK2 coordinates, allowing exchange of the two chemically equivalent terminal atoms. Also require the existing two contact windows and steric/chemical checks. Report eligible pool, four selected starts, all refined and score winners separately. Report all three seeds. Keep parent pose and negative-control gates as separate outcomes.",
+  "diagnostic": "After ranking is frozen, if the pool has stringent joint hits, export the best coarse-scoring such positive per seed and refine it from the archived coordinates. This explicitly retrospective check measures survival of a known hit, separately from prospective selection. No tuning or replacement on results."
+}

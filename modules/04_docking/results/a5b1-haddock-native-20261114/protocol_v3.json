@@ -1,0 +1,9 @@
+{
+  "protocol_id": "a5b1-haddock-bound-reference-20261114-v3",
+  "parent": "protocol_v2.json",
+  "frozen_before_native_pose_evaluation": true,
+  "resource_observation": "Initial CPU4 rigid-body job produced 25 of 64 models in about 3 minutes; no native pose metrics inspected.",
+  "refinement": "Take exactly top 4 per rigid-body job using ascending HADDOCK score, not native geometry. Perform HADDOCK emref with 200 steps per round, receptor nseg1=0, ligand nseg2=1 residues 1:5, sampling_factor=1, same prior condition and receptor-internal restraints. This is local energy minimization, not full flexible molecular-dynamics sampling.",
+  "evaluation": "Evaluate rigid-body top1/top4 and all 4 refined poses separately. Report each job/copy/seed, native RMSD, native protein-ligand residue-pair contact recall at 5 A, metal geometry and severe overlap below 1.6 A. Do not tune conditions using native-answer metrics.",
+  "scope_limit": "64 rigid-body trials per job and local minimization are a bounded exploratory calibration. Failure does not disprove RGDNP binding or candidate function."
+}

@@ -1,0 +1,2209 @@
+{
+  "reference": "3VI4 CD receptor + independently generated full RGDNP; resolved RGDN evaluated",
+  "formal_CNS_stream_probe": {
+    "base_seeds": [
+      917,
+      48271
+    ],
+    "sampling_per_base": 64,
+    "requested_models": 128,
+    "reported_streams": 128,
+    "distinct_stream_fingerprints": 128,
+    "passed": true,
+    "rows": [
+      {
+        "requested_seed": 918,
+        "first_three_random_values": [
+          0.007184607,
+          0.751689,
+          0.645686
+        ]
+      },
+      {
+        "requested_seed": 919,
+        "first_three_random_values": [
+          0.007192433,
+          0.883227,
+          0.401291
+        ]
+      },
+      {
+        "requested_seed": 920,
+        "first_three_random_values": [
+          0.00720026,
+          0.01476509,
+          0.156896
+        ]
+      },
+      {
+        "requested_seed": 921,
+        "first_three_random_values": [
+          0.007208086,
+          0.146303,
+          0.912502
+        ]
+      },
+      {
+        "requested_seed": 922,
+        "first_three_random_values": [
+          0.007215912,
+          0.277841,
+          0.668107
+        ]
+      },
+      {
+        "requested_seed": 923,
+        "first_three_random_values": [
+          0.007223739,
+          0.409378,
+          0.423712
+        ]
+      },
+      {
+        "requested_seed": 924,
+        "first_three_random_values": [
+          0.007231565,
+          0.540916,
+          0.179318
+        ]
+      },
+      {
+        "requested_seed": 925,
+        "first_three_random_values": [
+          0.007239391,
+          0.672454,
+          0.934923
+        ]
+      },
+      {
+        "requested_seed": 926,
+        "first_three_random_values": [
+          0.007247218,
+          0.803992,
+          0.690528
+        ]
+      },
+      {
+        "requested_seed": 927,
+        "first_three_random_values": [
+          0.007255044,
+          0.93553,
+          0.446134
+        ]
+      },
+      {
+        "requested_seed": 928,
+        "first_three_random_values": [
+          0.00726287,
+          0.06706739,
+          0.201739
+        ]
+      },
+      {
+        "requested_seed": 929,
+        "first_three_random_values": [
+          0.007270697,
+          0.198605,
+          0.957344
+        ]
+      },
+      {
+        "requested_seed": 930,
+        "first_three_random_values": [
+          0.007278523,
+          0.330143,
+          0.71295
+        ]
+      },
+      {
+        "requested_seed": 931,
+        "first_three_random_values": [
+          0.00728635,
+          0.461681,
+          0.468555
+        ]
+      },
+      {
+        "requested_seed": 932,
+        "first_three_random_values": [
+          0.007294176,
+          0.593219,
+          0.22416
+        ]
+      },
+      {
+        "requested_seed": 933,
+        "first_three_random_values": [
+          0.007302002,
+          0.724756,
+          0.979766
+        ]
+      },
+      {
+        "requested_seed": 934,
+        "first_three_random_values": [
+          0.007309829,
+          0.856294,
+          0.735371
+        ]
+      },
+      {
+        "requested_seed": 935,
+        "first_three_random_values": [
+          0.007317655,
+          0.987832,
+          0.490976
+        ]
+      },
+      {
+        "requested_seed": 936,
+        "first_three_random_values": [
+          0.007325481,
+          0.11937,
+          0.246582
+        ]
+      },
+      {
+        "requested_seed": 937,
+        "first_three_random_values": [
+          0.007333308,
+          0.250907,
+          0.002186897
+        ]
+      },
+      {
+        "requested_seed": 938,
+        "first_three_random_values": [
+          0.007341134,
+          0.382445,
+          0.757792
+        ]
+      },
+      {
+        "requested_seed": 939,
+        "first_three_random_values": [
+          0.007348961,
+          0.513983,
+          0.513398
+        ]
+      },
+      {
+        "requested_seed": 940,
+        "first_three_random_values": [
+          0.007356787,
+          0.645521,
+          0.269003
+        ]
+      },
+      {
+        "requested_seed": 941,
+        "first_three_random_values": [
+          0.007364613,
+          0.777059,
+          0.02460818
+        ]
+      },
+      {
+        "requested_seed": 942,
+        "first_three_random_values": [
+          0.00737244,
+          0.908596,
+          0.780213
+        ]
+      },
+      {
+        "requested_seed": 943,
+        "first_three_random_values": [
+          0.007380266,
+          0.04013422,
+          0.535819
+        ]
+      },
+      {
+        "requested_seed": 944,
+        "first_three_random_values": [
+          0.007388092,
+          0.171672,
+          0.291424
+        ]
+      },
+      {
+        "requested_seed": 945,
+        "first_three_random_values": [
+          0.007395919,
+          0.30321,
+          0.04702947
+        ]
+      },
+      {
+        "requested_seed": 946,
+        "first_three_random_values": [
+          0.007403745,
+          0.434748,
+          0.802635
+        ]
+      },
+      {
+        "requested_seed": 947,
+        "first_three_random_values": [
+          0.007411571,
+          0.566285,
+          0.55824
+        ]
+      },
+      {
+        "requested_seed": 948,
+        "first_three_random_values": [
+          0.007419398,
+          0.697823,
+          0.313845
+        ]
+      },
+      {
+        "requested_seed": 949,
+        "first_three_random_values": [
+          0.007427224,
+          0.829361,
+          0.06945076
+        ]
+      },
+      {
+        "requested_seed": 950,
+        "first_three_random_values": [
+          0.007435051,
+          0.960899,
+          0.825056
+        ]
+      },
+      {
+        "requested_seed": 951,
+        "first_three_random_values": [
+          0.007442877,
+          0.09243652,
+          0.580661
+        ]
+      },
+      {
+        "requested_seed": 952,
+        "first_three_random_values": [
+          0.007450703,
+          0.223974,
+          0.336267
+        ]
+      },
+      {
+        "requested_seed": 953,
+        "first_three_random_values": [
+          0.00745853,
+          0.355512,
+          0.09187205
+        ]
+      },
+      {
+        "requested_seed": 954,
+        "first_three_random_values": [
+          0.007466356,
+          0.48705,
+          0.847477
+        ]
+      },
+      {
+        "requested_seed": 955,
+        "first_three_random_values": [
+          0.007474182,
+          0.618588,
+          0.603083
+        ]
+      },
+      {
+        "requested_seed": 956,
+        "first_three_random_values": [
+          0.007482009,
+          0.750125,
+          0.358688
+        ]
+      },
+      {
+        "requested_seed": 957,
+        "first_three_random_values": [
+          0.007489835,
+          0.881663,
+          0.114293
+        ]
+      },
+      {
+        "requested_seed": 958,
+        "first_three_random_values": [
+          0.007497662,
+          0.01320104,
+          0.869899
+        ]
+      },
+      {
+        "requested_seed": 959,
+        "first_three_random_values": [
+          0.007505488,
+          0.144739,
+          0.625504
+        ]
+      },
+      {
+        "requested_seed": 960,
+        "first_three_random_values": [
+          0.007513314,
+          0.276277,
+          0.381109
+        ]
+      },
+      {
+        "requested_seed": 961,
+        "first_three_random_values": [
+          0.007521141,
+          0.407814,
+          0.136715
+        ]
+      },
+      {
+        "requested_seed": 962,
+        "first_three_random_values": [
+          0.007528967,
+          0.539352,
+          0.89232
+        ]
+      },
+      {
+        "requested_seed": 963,
+        "first_three_random_values": [
+          0.007536793,
+          0.67089,
+          0.647925
+        ]
+      },
+      {
+        "requested_seed": 964,
+        "first_three_random_values": [
+          0.00754462,
+          0.802428,
+          0.403531
+        ]
+      },
+      {
+        "requested_seed": 965,
+        "first_three_random_values": [
+          0.007552446,
+          0.933966,
+          0.159136
+        ]
+      },
+      {
+        "requested_seed": 966,
+        "first_three_random_values": [
+          0.007560272,
+          0.06550334,
+          0.914741
+        ]
+      },
+      {
+        "requested_seed": 967,
+        "first_three_random_values": [
+          0.007568099,
+          0.197041,
+          0.670347
+        ]
+      },
+      {
+        "requested_seed": 968,
+        "first_three_random_values": [
+          0.007575925,
+          0.328579,
+          0.425952
+        ]
+      },
+      {
+        "requested_seed": 969,
+        "first_three_random_values": [
+          0.007583752,
+          0.460117,
+          0.181557
+        ]
+      },
+      {
+        "requested_seed": 970,
+        "first_three_random_values": [
+          0.007591578,
+          0.591654,
+          0.937163
+        ]
+      },
+      {
+        "requested_seed": 971,
+        "first_three_random_values": [
+          0.007599404,
+          0.723192,
+          0.692768
+        ]
+      },
+      {
+        "requested_seed": 972,
+        "first_three_random_values": [
+          0.007607231,
+          0.85473,
+          0.448373
+        ]
+      },
+      {
+        "requested_seed": 973,
+        "first_three_random_values": [
+          0.007615057,
+          0.986268,
+          0.203978
+        ]
+      },
+      {
+        "requested_seed": 974,
+        "first_three_random_values": [
+          0.007622883,
+          0.117806,
+          0.959584
+        ]
+      },
+      {
+        "requested_seed": 975,
+        "first_three_random_values": [
+          0.00763071,
+          0.249343,
+          0.715189
+        ]
+      },
+      {
+        "requested_seed": 976,
+        "first_three_random_values": [
+          0.007638536,
+          0.380881,
+          0.470794
+        ]
+      },
+      {
+        "requested_seed": 977,
+        "first_three_random_values": [
+          0.007646363,
+          0.512419,
+          0.2264
+        ]
+      },
+      {
+        "requested_seed": 978,
+        "first_three_random_values": [
+          0.007654189,
+          0.643957,
+          0.982005
+        ]
+      },
+      {
+        "requested_seed": 979,
+        "first_three_random_values": [
+          0.007662015,
+          0.775495,
+          0.73761
+        ]
+      },
+      {
+        "requested_seed": 980,
+        "first_three_random_values": [
+          0.007669842,
+          0.907032,
+          0.493216
+        ]
+      },
+      {
+        "requested_seed": 981,
+        "first_three_random_values": [
+          0.007677668,
+          0.03857017,
+          0.248821
+        ]
+      },
+      {
+        "requested_seed": 48272,
+        "first_three_random_values": [
+          0.377794,
+          0.592109,
+          0.580113
+        ]
+      },
+      {
+        "requested_seed": 48273,
+        "first_three_random_values": [
+          0.377802,
+          0.723647,
+          0.335718
+        ]
+      },
+      {
+        "requested_seed": 48274,
+        "first_three_random_values": [
+          0.37781,
+          0.855185,
+          0.09132364
+        ]
+      },
+      {
+        "requested_seed": 48275,
+        "first_three_random_values": [
+          0.377818,
+          0.986723,
+          0.846929
+        ]
+      },
+      {
+        "requested_seed": 48276,
+        "first_three_random_values": [
+          0.377826,
+          0.11826,
+          0.602534
+        ]
+      },
+      {
+        "requested_seed": 48277,
+        "first_three_random_values": [
+          0.377834,
+          0.249798,
+          0.35814
+        ]
+      },
+      {
+        "requested_seed": 48278,
+        "first_three_random_values": [
+          0.377841,
+          0.381336,
+          0.113745
+        ]
+      },
+      {
+        "requested_seed": 48279,
+        "first_three_random_values": [
+          0.377849,
+          0.512874,
+          0.86935
+        ]
+      },
+      {
+        "requested_seed": 48280,
+        "first_three_random_values": [
+          0.377857,
+          0.644412,
+          0.624956
+        ]
+      },
+      {
+        "requested_seed": 48281,
+        "first_three_random_values": [
+          0.377865,
+          0.775949,
+          0.380561
+        ]
+      },
+      {
+        "requested_seed": 48282,
+        "first_three_random_values": [
+          0.377873,
+          0.907487,
+          0.136166
+        ]
+      },
+      {
+        "requested_seed": 48283,
+        "first_three_random_values": [
+          0.377881,
+          0.03902492,
+          0.891772
+        ]
+      },
+      {
+        "requested_seed": 48284,
+        "first_three_random_values": [
+          0.377888,
+          0.170563,
+          0.647377
+        ]
+      },
+      {
+        "requested_seed": 48285,
+        "first_three_random_values": [
+          0.377896,
+          0.3021,
+          0.402982
+        ]
+      },
+      {
+        "requested_seed": 48286,
+        "first_three_random_values": [
+          0.377904,
+          0.433638,
+          0.158588
+        ]
+      },
+      {
+        "requested_seed": 48287,
+        "first_three_random_values": [
+          0.377912,
+          0.565176,
+          0.914193
+        ]
+      },
+      {
+        "requested_seed": 48288,
+        "first_three_random_values": [
+          0.37792,
+          0.696714,
+          0.669798
+        ]
+      },
+      {
+        "requested_seed": 48289,
+        "first_three_random_values": [
+          0.377928,
+          0.828252,
+          0.425403
+        ]
+      },
+      {
+        "requested_seed": 48290,
+        "first_three_random_values": [
+          0.377935,
+          0.959789,
+          0.181009
+        ]
+      },
+      {
+        "requested_seed": 48291,
+        "first_three_random_values": [
+          0.377943,
+          0.09132722,
+          0.936614
+        ]
+      },
+      {
+        "requested_seed": 48292,
+        "first_three_random_values": [
+          0.377951,
+          0.222865,
+          0.692219
+        ]
+      },
+      {
+        "requested_seed": 48293,
+        "first_three_random_values": [
+          0.377959,
+          0.354403,
+          0.447825
+        ]
+      },
+      {
+        "requested_seed": 48294,
+        "first_three_random_values": [
+          0.377967,
+          0.485941,
+          0.20343
+        ]
+      },
+      {
+        "requested_seed": 48295,
+        "first_three_random_values": [
+          0.377974,
+          0.617478,
+          0.959035
+        ]
+      },
+      {
+        "requested_seed": 48296,
+        "first_three_random_values": [
+          0.377982,
+          0.749016,
+          0.714641
+        ]
+      },
+      {
+        "requested_seed": 48297,
+        "first_three_random_values": [
+          0.37799,
+          0.880554,
+          0.470246
+        ]
+      },
+      {
+        "requested_seed": 48298,
+        "first_three_random_values": [
+          0.377998,
+          0.01209174,
+          0.225851
+        ]
+      },
+      {
+        "requested_seed": 48299,
+        "first_three_random_values": [
+          0.378006,
+          0.14363,
+          0.981457
+        ]
+      },
+      {
+        "requested_seed": 48300,
+        "first_three_random_values": [
+          0.378014,
+          0.275167,
+          0.737062
+        ]
+      },
+      {
+        "requested_seed": 48301,
+        "first_three_random_values": [
+          0.378021,
+          0.406705,
+          0.492667
+        ]
+      },
+      {
+        "requested_seed": 48302,
+        "first_three_random_values": [
+          0.378029,
+          0.538243,
+          0.248273
+        ]
+      },
+      {
+        "requested_seed": 48303,
+        "first_three_random_values": [
+          0.378037,
+          0.669781,
+          0.003877987
+        ]
+      },
+      {
+        "requested_seed": 48304,
+        "first_three_random_values": [
+          0.378045,
+          0.801318,
+          0.759483
+        ]
+      },
+      {
+        "requested_seed": 48305,
+        "first_three_random_values": [
+          0.378053,
+          0.932856,
+          0.515089
+        ]
+      },
+      {
+        "requested_seed": 48306,
+        "first_three_random_values": [
+          0.378061,
+          0.06439404,
+          0.270694
+        ]
+      },
+      {
+        "requested_seed": 48307,
+        "first_three_random_values": [
+          0.378068,
+          0.195932,
+          0.02629927
+        ]
+      },
+      {
+        "requested_seed": 48308,
+        "first_three_random_values": [
+          0.378076,
+          0.32747,
+          0.781905
+        ]
+      },
+      {
+        "requested_seed": 48309,
+        "first_three_random_values": [
+          0.378084,
+          0.459007,
+          0.53751
+        ]
+      },
+      {
+        "requested_seed": 48310,
+        "first_three_random_values": [
+          0.378092,
+          0.590545,
+          0.293115
+        ]
+      },
+      {
+        "requested_seed": 48311,
+        "first_three_random_values": [
+          0.3781,
+          0.722083,
+          0.04872056
+        ]
+      },
+      {
+        "requested_seed": 48312,
+        "first_three_random_values": [
+          0.378108,
+          0.853621,
+          0.804326
+        ]
+      },
+      {
+        "requested_seed": 48313,
+        "first_three_random_values": [
+          0.378115,
+          0.985159,
+          0.559931
+        ]
+      },
+      {
+        "requested_seed": 48314,
+        "first_three_random_values": [
+          0.378123,
+          0.116696,
+          0.315537
+        ]
+      },
+      {
+        "requested_seed": 48315,
+        "first_three_random_values": [
+          0.378131,
+          0.248234,
+          0.07114185
+        ]
+      },
+      {
+        "requested_seed": 48316,
+        "first_three_random_values": [
+          0.378139,
+          0.379772,
+          0.826747
+        ]
+      },
+      {
+        "requested_seed": 48317,
+        "first_three_random_values": [
+          0.378147,
+          0.51131,
+          0.582352
+        ]
+      },
+      {
+        "requested_seed": 48318,
+        "first_three_random_values": [
+          0.378154,
+          0.642847,
+          0.337958
+        ]
+      },
+      {
+        "requested_seed": 48319,
+        "first_three_random_values": [
+          0.378162,
+          0.774385,
+          0.09356314
+        ]
+      },
+      {
+        "requested_seed": 48320,
+        "first_three_random_values": [
+          0.37817,
+          0.905923,
+          0.849168
+        ]
+      },
+      {
+        "requested_seed": 48321,
+        "first_three_random_values": [
+          0.378178,
+          0.03746086,
+          0.604774
+        ]
+      },
+      {
+        "requested_seed": 48322,
+        "first_three_random_values": [
+          0.378186,
+          0.168999,
+          0.360379
+        ]
+      },
+      {
+        "requested_seed": 48323,
+        "first_three_random_values": [
+          0.378194,
+          0.300536,
+          0.115984
+        ]
+      },
+      {
+        "requested_seed": 48324,
+        "first_three_random_values": [
+          0.378201,
+          0.432074,
+          0.87159
+        ]
+      },
+      {
+        "requested_seed": 48325,
+        "first_three_random_values": [
+          0.378209,
+          0.563612,
+          0.627195
+        ]
+      },
+      {
+        "requested_seed": 48326,
+        "first_three_random_values": [
+          0.378217,
+          0.69515,
+          0.3828
+        ]
+      },
+      {
+        "requested_seed": 48327,
+        "first_three_random_values": [
+          0.378225,
+          0.826688,
+          0.138406
+        ]
+      },
+      {
+        "requested_seed": 48328,
+        "first_three_random_values": [
+          0.378233,
+          0.958225,
+          0.894011
+        ]
+      },
+      {
+        "requested_seed": 48329,
+        "first_three_random_values": [
+          0.378241,
+          0.08976317,
+          0.649616
+        ]
+      },
+      {
+        "requested_seed": 48330,
+        "first_three_random_values": [
+          0.378248,
+          0.221301,
+          0.405222
+        ]
+      },
+      {
+        "requested_seed": 48331,
+        "first_three_random_values": [
+          0.378256,
+          0.352839,
+          0.160827
+        ]
+      },
+      {
+        "requested_seed": 48332,
+        "first_three_random_values": [
+          0.378264,
+          0.484377,
+          0.916432
+        ]
+      },
+      {
+        "requested_seed": 48333,
+        "first_three_random_values": [
+          0.378272,
+          0.615914,
+          0.672038
+        ]
+      },
+      {
+        "requested_seed": 48334,
+        "first_three_random_values": [
+          0.37828,
+          0.747452,
+          0.427643
+        ]
+      },
+      {
+        "requested_seed": 48335,
+        "first_three_random_values": [
+          0.378288,
+          0.87899,
+          0.183248
+        ]
+      }
+    ]
+  },
+  "formal_rigidbody_jobs": 2,
+  "formal_rigidbody_models": 128,
+  "formal_refinement_jobs": 2,
+  "formal_refined_models": 8,
+  "formal_execution_and_input_gates_passed": true,
+  "CD_site_prior_necessary_pose_gate_passed": false,
+  "broader_matrix_stopped_for_futility": true,
+  "AB_site_and_blind_baselines_executed": false,
+  "calibration_passed": false,
+  "diagnostic_rigidbody_models_excluded": 128,
+  "diagnostic_refined_models_excluded": 4,
+  "jobs": [
+    {
+      "name": "CD_site_seed20261114",
+      "stage": "rigidbody",
+      "seed": 20261114,
+      "condition": "site",
+      "formal_safe_seed_job": false,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 404.310447683,
+        "sampled_process_tree_RSS_peak_bytes": 1002450944,
+        "sampled_available_memory_min_bytes": 14903832576,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 64,
+      "coordinate_file_unique_count": 19,
+      "full_ligand_geometry_gate_passed": null,
+      "evaluation": {
+        "models": 64,
+        "top1": {
+          "rank": 1,
+          "file": "rigidbody_17.pdb",
+          "score": -16.751,
+          "native_core_backbone_rmsd_A": 4.18144431514503,
+          "native_protein_residue_pair_contact_recall": 0.44,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 11,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [],
+          "Mg_Asp_OD_min_A": 11.56920337677002,
+          "local_receptor_CA_rmsd_A": 0.0004778111712160835,
+          "metal_max_displacement_A": 0.0007144390078279477,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "rigidbody_17.pdb",
+            "score": -16.751,
+            "native_core_backbone_rmsd_A": 4.18144431514503,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004778111712160835,
+            "metal_max_displacement_A": 0.0007144390078279477,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "rigidbody_18.pdb",
+            "score": -16.751,
+            "native_core_backbone_rmsd_A": 4.18144431514503,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004778111712160835,
+            "metal_max_displacement_A": 0.0007144390078279477,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "rigidbody_19.pdb",
+            "score": -16.751,
+            "native_core_backbone_rmsd_A": 4.18144431514503,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004778111712160835,
+            "metal_max_displacement_A": 0.0007144390078279477,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "rigidbody_20.pdb",
+            "score": -16.751,
+            "native_core_backbone_rmsd_A": 4.18144431514503,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004778111712160835,
+            "metal_max_displacement_A": 0.0007144390078279477,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 17,
+          "file": "rigidbody_52.pdb",
+          "score": -8.83818,
+          "native_core_backbone_rmsd_A": 2.688935955427475,
+          "native_protein_residue_pair_contact_recall": 0.64,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 16,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [],
+          "Mg_Asp_OD_min_A": 4.084131717681885,
+          "local_receptor_CA_rmsd_A": 0.0004774990227610155,
+          "metal_max_displacement_A": 0.0007614421437477176,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "CD_site_seed20261114_refine",
+      "stage": "refine",
+      "seed": 20261114,
+      "condition": "site",
+      "formal_safe_seed_job": false,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 28.913393137999996,
+        "sampled_process_tree_RSS_peak_bytes": 876732416,
+        "sampled_available_memory_min_bytes": 15037063168,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 4,
+      "coordinate_file_unique_count": 1,
+      "full_ligand_geometry_gate_passed": null,
+      "evaluation": {
+        "models": 4,
+        "top1": {
+          "rank": 1,
+          "file": "emref_1.pdb",
+          "score": -54.6032,
+          "native_core_backbone_rmsd_A": 4.420313154062626,
+          "native_protein_residue_pair_contact_recall": 0.4,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 10,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 1.808721899986267
+            }
+          ],
+          "Mg_Asp_OD_min_A": 10.660637855529785,
+          "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+          "metal_max_displacement_A": 0.0011382688700212191,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "emref_1.pdb",
+            "score": -54.6032,
+            "native_core_backbone_rmsd_A": 4.420313154062626,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.808721899986267
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.660637855529785,
+            "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+            "metal_max_displacement_A": 0.0011382688700212191,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "emref_2.pdb",
+            "score": -54.6032,
+            "native_core_backbone_rmsd_A": 4.420313154062626,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.808721899986267
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.660637855529785,
+            "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+            "metal_max_displacement_A": 0.0011382688700212191,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "emref_3.pdb",
+            "score": -54.6032,
+            "native_core_backbone_rmsd_A": 4.420313154062626,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.808721899986267
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.660637855529785,
+            "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+            "metal_max_displacement_A": 0.0011382688700212191,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "emref_4.pdb",
+            "score": -54.6032,
+            "native_core_backbone_rmsd_A": 4.420313154062626,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.808721899986267
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.660637855529785,
+            "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+            "metal_max_displacement_A": 0.0011382688700212191,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 1,
+          "file": "emref_1.pdb",
+          "score": -54.6032,
+          "native_core_backbone_rmsd_A": 4.420313154062626,
+          "native_protein_residue_pair_contact_recall": 0.4,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 10,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 1.808721899986267
+            }
+          ],
+          "Mg_Asp_OD_min_A": 10.660637855529785,
+          "local_receptor_CA_rmsd_A": 0.0006941760872253198,
+          "metal_max_displacement_A": 0.0011382688700212191,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "CD_site_seed20261115",
+      "stage": "rigidbody",
+      "seed": 20261115,
+      "condition": "site",
+      "formal_safe_seed_job": false,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 409.30504275999994,
+        "sampled_process_tree_RSS_peak_bytes": 1005330432,
+        "sampled_available_memory_min_bytes": 14857437184,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 64,
+      "coordinate_file_unique_count": 22,
+      "full_ligand_geometry_gate_passed": null,
+      "evaluation": null
+    },
+    {
+      "name": "CD_site_seed48271",
+      "stage": "rigidbody",
+      "seed": 48271,
+      "condition": "site",
+      "formal_safe_seed_job": true,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 404.278891637,
+        "sampled_process_tree_RSS_peak_bytes": 1006043136,
+        "sampled_available_memory_min_bytes": 14858465280,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 64,
+      "coordinate_file_unique_count": 64,
+      "full_ligand_geometry_gate_passed": true,
+      "evaluation": {
+        "models": 64,
+        "top1": {
+          "rank": 1,
+          "file": "rigidbody_37.pdb",
+          "score": -17.8362,
+          "native_core_backbone_rmsd_A": 3.9753882669402407,
+          "native_protein_residue_pair_contact_recall": 0.4,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 10,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 2.330864429473877
+            }
+          ],
+          "Mg_Asp_OD_min_A": 12.561553955078125,
+          "local_receptor_CA_rmsd_A": 0.0004785774239592447,
+          "metal_max_displacement_A": 0.0006994208673019674,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "coordinate_file_unique_count": 64,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "rigidbody_37.pdb",
+            "score": -17.8362,
+            "native_core_backbone_rmsd_A": 3.9753882669402407,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 2.330864429473877
+              }
+            ],
+            "Mg_Asp_OD_min_A": 12.561553955078125,
+            "local_receptor_CA_rmsd_A": 0.0004785774239592447,
+            "metal_max_displacement_A": 0.0006994208673019674,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "rigidbody_30.pdb",
+            "score": -17.411,
+            "native_core_backbone_rmsd_A": 4.32018564065791,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 2.931189775466919
+              }
+            ],
+            "Mg_Asp_OD_min_A": 7.862308025360107,
+            "local_receptor_CA_rmsd_A": 0.0004768642867746104,
+            "metal_max_displacement_A": 0.0007784906795961884,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "rigidbody_18.pdb",
+            "score": -17.0748,
+            "native_core_backbone_rmsd_A": 4.181448330319932,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004769486328033017,
+            "metal_max_displacement_A": 0.0007281536445568727,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "rigidbody_17.pdb",
+            "score": -16.9571,
+            "native_core_backbone_rmsd_A": 4.1814170173700935,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.0004782679504495002,
+            "metal_max_displacement_A": 0.0007262669111004377,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 29,
+          "file": "rigidbody_24.pdb",
+          "score": -6.08038,
+          "native_core_backbone_rmsd_A": 2.594796226700262,
+          "native_protein_residue_pair_contact_recall": 0.76,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 19,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [],
+          "Mg_Asp_OD_min_A": 4.5711140632629395,
+          "local_receptor_CA_rmsd_A": 0.0004758995646230508,
+          "metal_max_displacement_A": 0.0007474565445551635,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "CD_site_seed48271_refine",
+      "stage": "refine",
+      "seed": 48271,
+      "condition": "site",
+      "formal_safe_seed_job": true,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 34.01802787899999,
+        "sampled_process_tree_RSS_peak_bytes": 876478464,
+        "sampled_available_memory_min_bytes": 14972710912,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 4,
+      "coordinate_file_unique_count": 4,
+      "full_ligand_geometry_gate_passed": true,
+      "evaluation": {
+        "models": 4,
+        "top1": {
+          "rank": 1,
+          "file": "emref_1.pdb",
+          "score": -59.2496,
+          "native_core_backbone_rmsd_A": 3.159952518965887,
+          "native_protein_residue_pair_contact_recall": 0.56,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 14,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 1.6316955089569092
+            }
+          ],
+          "Mg_Asp_OD_min_A": 11.988123893737793,
+          "local_receptor_CA_rmsd_A": 0.0006495026619212907,
+          "metal_max_displacement_A": 0.000822857507226368,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "coordinate_file_unique_count": 4,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "emref_1.pdb",
+            "score": -59.2496,
+            "native_core_backbone_rmsd_A": 3.159952518965887,
+            "native_protein_residue_pair_contact_recall": 0.56,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 14,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "O"
+                ],
+                "distance_A": 1.6316955089569092
+              }
+            ],
+            "Mg_Asp_OD_min_A": 11.988123893737793,
+            "local_receptor_CA_rmsd_A": 0.0006495026619212907,
+            "metal_max_displacement_A": 0.000822857507226368,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "emref_3.pdb",
+            "score": -53.8474,
+            "native_core_backbone_rmsd_A": 4.424086034424688,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.7826042175292969
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.686957359313965,
+            "local_receptor_CA_rmsd_A": 0.0006780371532390063,
+            "metal_max_displacement_A": 0.0012314792286138856,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "emref_4.pdb",
+            "score": -53.3039,
+            "native_core_backbone_rmsd_A": 4.430877708428332,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.7990847826004028
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.685476303100586,
+            "local_receptor_CA_rmsd_A": 0.000700482349539346,
+            "metal_max_displacement_A": 0.0011176427894974965,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "emref_2.pdb",
+            "score": -42.8545,
+            "native_core_backbone_rmsd_A": 4.464747666414408,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "O"
+                ],
+                "distance_A": 1.7530988454818726
+              }
+            ],
+            "Mg_Asp_OD_min_A": 7.461614608764648,
+            "local_receptor_CA_rmsd_A": 0.0006549617641662247,
+            "metal_max_displacement_A": 0.0010817794816554496,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 1,
+          "file": "emref_1.pdb",
+          "score": -59.2496,
+          "native_core_backbone_rmsd_A": 3.159952518965887,
+          "native_protein_residue_pair_contact_recall": 0.56,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 14,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 1.6316955089569092
+            }
+          ],
+          "Mg_Asp_OD_min_A": 11.988123893737793,
+          "local_receptor_CA_rmsd_A": 0.0006495026619212907,
+          "metal_max_displacement_A": 0.000822857507226368,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "CD_site_seed917",
+      "stage": "rigidbody",
+      "seed": 917,
+      "condition": "site",
+      "formal_safe_seed_job": true,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 414.3869632650001,
+        "sampled_process_tree_RSS_peak_bytes": 1011576832,
+        "sampled_available_memory_min_bytes": 14866792448,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 64,
+      "coordinate_file_unique_count": 64,
+      "full_ligand_geometry_gate_passed": true,
+      "evaluation": {
+        "models": 64,
+        "top1": {
+          "rank": 1,
+          "file": "rigidbody_37.pdb",
+          "score": -18.1013,
+          "native_core_backbone_rmsd_A": 3.9756000546122783,
+          "native_protein_residue_pair_contact_recall": 0.4,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 10,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "OXT"
+              ],
+              "distance_A": 2.330864429473877
+            }
+          ],
+          "Mg_Asp_OD_min_A": 12.561553955078125,
+          "local_receptor_CA_rmsd_A": 0.00048036977055466936,
+          "metal_max_displacement_A": 0.0007275906450018484,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "coordinate_file_unique_count": 64,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "rigidbody_37.pdb",
+            "score": -18.1013,
+            "native_core_backbone_rmsd_A": 3.9756000546122783,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 2.330864429473877
+              }
+            ],
+            "Mg_Asp_OD_min_A": 12.561553955078125,
+            "local_receptor_CA_rmsd_A": 0.00048036977055466936,
+            "metal_max_displacement_A": 0.0007275906450018484,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "rigidbody_20.pdb",
+            "score": -17.0284,
+            "native_core_backbone_rmsd_A": 4.1813220671011315,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.568750381469727,
+            "local_receptor_CA_rmsd_A": 0.0004756134048936575,
+            "metal_max_displacement_A": 0.0007391648829550262,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "rigidbody_18.pdb",
+            "score": -16.8392,
+            "native_core_backbone_rmsd_A": 4.181448023310793,
+            "native_protein_residue_pair_contact_recall": 0.44,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 11,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 11.56920337677002,
+            "local_receptor_CA_rmsd_A": 0.00047865533861135996,
+            "metal_max_displacement_A": 0.000698707489515636,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "rigidbody_14.pdb",
+            "score": -16.8165,
+            "native_core_backbone_rmsd_A": 3.759147369119398,
+            "native_protein_residue_pair_contact_recall": 0.56,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 14,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [],
+            "Mg_Asp_OD_min_A": 8.482843399047852,
+            "local_receptor_CA_rmsd_A": 0.0004780923799105998,
+            "metal_max_displacement_A": 0.0006896690370272402,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 6,
+          "file": "rigidbody_1.pdb",
+          "score": -16.402,
+          "native_core_backbone_rmsd_A": 3.039884962075744,
+          "native_protein_residue_pair_contact_recall": 0.68,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 17,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                3,
+                "OD1"
+              ],
+              "distance_A": 2.345219850540161
+            }
+          ],
+          "Mg_Asp_OD_min_A": 2.345219850540161,
+          "local_receptor_CA_rmsd_A": 0.0004769486328033017,
+          "metal_max_displacement_A": 0.0007281536445568727,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "CD_site_seed917_refine",
+      "stage": "refine",
+      "seed": 917,
+      "condition": "site",
+      "formal_safe_seed_job": true,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 29.2525385,
+        "sampled_process_tree_RSS_peak_bytes": 876658688,
+        "sampled_available_memory_min_bytes": 15023013888,
+        "input_context_gate_passed": true,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 4,
+      "coordinate_file_unique_count": 4,
+      "full_ligand_geometry_gate_passed": true,
+      "evaluation": {
+        "models": 4,
+        "top1": {
+          "rank": 1,
+          "file": "emref_4.pdb",
+          "score": -70.8964,
+          "native_core_backbone_rmsd_A": 3.6786272224723664,
+          "native_protein_residue_pair_contact_recall": 0.48,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 12,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                4,
+                "OD1"
+              ],
+              "distance_A": 2.749696731567383
+            }
+          ],
+          "Mg_Asp_OD_min_A": 8.540802001953125,
+          "local_receptor_CA_rmsd_A": 0.0006704347469882527,
+          "metal_max_displacement_A": 0.0012588460679563004,
+          "context_retained": true,
+          "passed": false
+        },
+        "top4_any_passed": false,
+        "coordinate_file_unique_count": 4,
+        "top4": [
+          {
+            "rank": 1,
+            "file": "emref_4.pdb",
+            "score": -70.8964,
+            "native_core_backbone_rmsd_A": 3.6786272224723664,
+            "native_protein_residue_pair_contact_recall": 0.48,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 12,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  4,
+                  "OD1"
+                ],
+                "distance_A": 2.749696731567383
+              }
+            ],
+            "Mg_Asp_OD_min_A": 8.540802001953125,
+            "local_receptor_CA_rmsd_A": 0.0006704347469882527,
+            "metal_max_displacement_A": 0.0012588460679563004,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 2,
+            "file": "emref_1.pdb",
+            "score": -56.9281,
+            "native_core_backbone_rmsd_A": 3.1351272980043845,
+            "native_protein_residue_pair_contact_recall": 0.56,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 14,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "O"
+                ],
+                "distance_A": 1.619284749031067
+              }
+            ],
+            "Mg_Asp_OD_min_A": 11.839855194091797,
+            "local_receptor_CA_rmsd_A": 0.0007118150551400168,
+            "metal_max_displacement_A": 0.0010154741056779726,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 3,
+            "file": "emref_2.pdb",
+            "score": -55.8537,
+            "native_core_backbone_rmsd_A": 4.438825608662086,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.7993087768554688
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.67570686340332,
+            "local_receptor_CA_rmsd_A": 0.0006408704010788752,
+            "metal_max_displacement_A": 0.0009956664901263834,
+            "context_retained": true,
+            "passed": false
+          },
+          {
+            "rank": 4,
+            "file": "emref_3.pdb",
+            "score": -54.0243,
+            "native_core_backbone_rmsd_A": 4.445919464891096,
+            "native_protein_residue_pair_contact_recall": 0.4,
+            "native_contact_pairs": 25,
+            "recovered_contact_pairs": 10,
+            "severe_overlap_count": 0,
+            "severe_overlaps": [],
+            "metal_oxygen_contacts": [
+              {
+                "metal": [
+                  "A",
+                  3010,
+                  "MG+2"
+                ],
+                "ligand": [
+                  "B",
+                  5,
+                  "OXT"
+                ],
+                "distance_A": 1.8052393198013306
+              }
+            ],
+            "Mg_Asp_OD_min_A": 10.64053726196289,
+            "local_receptor_CA_rmsd_A": 0.000705877262987375,
+            "metal_max_displacement_A": 0.0009237667693438742,
+            "context_retained": true,
+            "passed": false
+          }
+        ],
+        "passed_models_all": 0,
+        "oracle_best_RMSD_sampling_diagnostic_only": {
+          "rank": 2,
+          "file": "emref_1.pdb",
+          "score": -56.9281,
+          "native_core_backbone_rmsd_A": 3.1351272980043845,
+          "native_protein_residue_pair_contact_recall": 0.56,
+          "native_contact_pairs": 25,
+          "recovered_contact_pairs": 14,
+          "severe_overlap_count": 0,
+          "severe_overlaps": [],
+          "metal_oxygen_contacts": [
+            {
+              "metal": [
+                "A",
+                3010,
+                "MG+2"
+              ],
+              "ligand": [
+                "B",
+                5,
+                "O"
+              ],
+              "distance_A": 1.619284749031067
+            }
+          ],
+          "Mg_Asp_OD_min_A": 11.839855194091797,
+          "local_receptor_CA_rmsd_A": 0.0007118150551400168,
+          "metal_max_displacement_A": 0.0010154741056779726,
+          "context_retained": true,
+          "passed": false
+        },
+        "thresholds": "Prespecified exploratory structural gate in protocol.json; not activity or affinity."
+      }
+    },
+    {
+      "name": "topology_CD_pilot",
+      "stage": "topology",
+      "seed": 20261114,
+      "condition": "site",
+      "formal_safe_seed_job": false,
+      "supervision": {
+        "exit_code": 0,
+        "timed_out": false,
+        "elapsed_seconds": 55.33912373999999,
+        "sampled_process_tree_RSS_peak_bytes": 315875328,
+        "sampled_available_memory_min_bytes": 15337107456,
+        "artifact_integrity_or_pose_gate_passed": false
+      },
+      "pose_files": 0,
+      "coordinate_file_unique_count": 0,
+      "full_ligand_geometry_gate_passed": null,
+      "evaluation": null
+    }
+  ],
+  "candidate_jobs_this_round": 0,
+  "binding_or_activation_validated": false,
+  "counting_rule": "Count each job only at its declared stage. Copied run/1_rigidbody folders inside refinement archives are not new docking runs."
+}

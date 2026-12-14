@@ -1,0 +1,506 @@
+[
+  {
+    "id": "1",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HA",
+    "residue_name": "ARG",
+    "charge": "0.00000",
+    "chemical_type": "HA"
+  },
+  {
+    "id": "2",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "CB",
+    "residue_name": "ARG",
+    "charge": "0.00000",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "3",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "CG",
+    "residue_name": "ARG",
+    "charge": "0.700000E-01",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "4",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "CD",
+    "residue_name": "ARG",
+    "charge": "0.310000",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "5",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "NE",
+    "residue_name": "ARG",
+    "charge": "-0.700000",
+    "chemical_type": "NH1"
+  },
+  {
+    "id": "6",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HE",
+    "residue_name": "ARG",
+    "charge": "0.440000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "7",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "CZ",
+    "residue_name": "ARG",
+    "charge": "0.640000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "8",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "NH1",
+    "residue_name": "ARG",
+    "charge": "-0.800000",
+    "chemical_type": "NC2"
+  },
+  {
+    "id": "9",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HH11",
+    "residue_name": "ARG",
+    "charge": "0.460000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "10",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HH12",
+    "residue_name": "ARG",
+    "charge": "0.460000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "11",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "NH2",
+    "residue_name": "ARG",
+    "charge": "-0.800000",
+    "chemical_type": "NC2"
+  },
+  {
+    "id": "12",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HH21",
+    "residue_name": "ARG",
+    "charge": "0.460000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "13",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HH22",
+    "residue_name": "ARG",
+    "charge": "0.460000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "14",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "C",
+    "residue_name": "ARG",
+    "charge": "0.500000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "15",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "O",
+    "residue_name": "ARG",
+    "charge": "-0.500000",
+    "chemical_type": "O"
+  },
+  {
+    "id": "16",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "N",
+    "residue_name": "ARG",
+    "charge": "-0.300000",
+    "chemical_type": "NH3"
+  },
+  {
+    "id": "17",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HT1",
+    "residue_name": "ARG",
+    "charge": "0.330000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "18",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HT2",
+    "residue_name": "ARG",
+    "charge": "0.330000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "19",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "HT3",
+    "residue_name": "ARG",
+    "charge": "0.330000",
+    "chemical_type": "HC"
+  },
+  {
+    "id": "20",
+    "segment_id": "B",
+    "residue_id": "1",
+    "atom_name": "CA",
+    "residue_name": "ARG",
+    "charge": "0.310000",
+    "chemical_type": "CH1E"
+  },
+  {
+    "id": "21",
+    "segment_id": "B",
+    "residue_id": "2",
+    "atom_name": "N",
+    "residue_name": "GLY",
+    "charge": "-0.570000",
+    "chemical_type": "NH1"
+  },
+  {
+    "id": "22",
+    "segment_id": "B",
+    "residue_id": "2",
+    "atom_name": "HN",
+    "residue_name": "GLY",
+    "charge": "0.370000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "23",
+    "segment_id": "B",
+    "residue_id": "2",
+    "atom_name": "CA",
+    "residue_name": "GLY",
+    "charge": "0.200000",
+    "chemical_type": "CH2G"
+  },
+  {
+    "id": "24",
+    "segment_id": "B",
+    "residue_id": "2",
+    "atom_name": "C",
+    "residue_name": "GLY",
+    "charge": "0.500000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "25",
+    "segment_id": "B",
+    "residue_id": "2",
+    "atom_name": "O",
+    "residue_name": "GLY",
+    "charge": "-0.500000",
+    "chemical_type": "O"
+  },
+  {
+    "id": "26",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "N",
+    "residue_name": "ASP",
+    "charge": "-0.570000",
+    "chemical_type": "NH1"
+  },
+  {
+    "id": "27",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "HN",
+    "residue_name": "ASP",
+    "charge": "0.370000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "28",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "CA",
+    "residue_name": "ASP",
+    "charge": "0.200000",
+    "chemical_type": "CH1E"
+  },
+  {
+    "id": "29",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "HA",
+    "residue_name": "ASP",
+    "charge": "0.00000",
+    "chemical_type": "HA"
+  },
+  {
+    "id": "30",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "CB",
+    "residue_name": "ASP",
+    "charge": "-0.100000",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "31",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "CG",
+    "residue_name": "ASP",
+    "charge": "0.700000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "32",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "OD1",
+    "residue_name": "ASP",
+    "charge": "-0.800000",
+    "chemical_type": "OC"
+  },
+  {
+    "id": "33",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "OD2",
+    "residue_name": "ASP",
+    "charge": "-0.800000",
+    "chemical_type": "OC"
+  },
+  {
+    "id": "34",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "C",
+    "residue_name": "ASP",
+    "charge": "0.500000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "35",
+    "segment_id": "B",
+    "residue_id": "3",
+    "atom_name": "O",
+    "residue_name": "ASP",
+    "charge": "-0.500000",
+    "chemical_type": "O"
+  },
+  {
+    "id": "36",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "N",
+    "residue_name": "ASN",
+    "charge": "-0.570000",
+    "chemical_type": "NH1"
+  },
+  {
+    "id": "37",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "HN",
+    "residue_name": "ASN",
+    "charge": "0.370000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "38",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "CA",
+    "residue_name": "ASN",
+    "charge": "0.200000",
+    "chemical_type": "CH1E"
+  },
+  {
+    "id": "39",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "HA",
+    "residue_name": "ASN",
+    "charge": "0.00000",
+    "chemical_type": "HA"
+  },
+  {
+    "id": "40",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "CB",
+    "residue_name": "ASN",
+    "charge": "-0.00000",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "41",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "CG",
+    "residue_name": "ASN",
+    "charge": "0.500000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "42",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "OD1",
+    "residue_name": "ASN",
+    "charge": "-0.500000",
+    "chemical_type": "O"
+  },
+  {
+    "id": "43",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "ND2",
+    "residue_name": "ASN",
+    "charge": "-0.850000",
+    "chemical_type": "NH2"
+  },
+  {
+    "id": "44",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "HD21",
+    "residue_name": "ASN",
+    "charge": "0.425000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "45",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "HD22",
+    "residue_name": "ASN",
+    "charge": "0.425000",
+    "chemical_type": "H"
+  },
+  {
+    "id": "46",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "C",
+    "residue_name": "ASN",
+    "charge": "0.500000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "47",
+    "segment_id": "B",
+    "residue_id": "4",
+    "atom_name": "O",
+    "residue_name": "ASN",
+    "charge": "-0.500000",
+    "chemical_type": "O"
+  },
+  {
+    "id": "48",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "N",
+    "residue_name": "PRO",
+    "charge": "-0.570000",
+    "chemical_type": "N"
+  },
+  {
+    "id": "49",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "HA",
+    "residue_name": "PRO",
+    "charge": "0.00000",
+    "chemical_type": "HA"
+  },
+  {
+    "id": "50",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "CB",
+    "residue_name": "PRO",
+    "charge": "0.00000",
+    "chemical_type": "CH2E"
+  },
+  {
+    "id": "51",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "CG",
+    "residue_name": "PRO",
+    "charge": "0.00000",
+    "chemical_type": "CH2P"
+  },
+  {
+    "id": "52",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "CD",
+    "residue_name": "PRO",
+    "charge": "0.285000",
+    "chemical_type": "CH2P"
+  },
+  {
+    "id": "53",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "CA",
+    "residue_name": "PRO",
+    "charge": "0.100000",
+    "chemical_type": "CH1E"
+  },
+  {
+    "id": "54",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "C",
+    "residue_name": "PRO",
+    "charge": "0.700000",
+    "chemical_type": "C"
+  },
+  {
+    "id": "55",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "O",
+    "residue_name": "PRO",
+    "charge": "-0.800000",
+    "chemical_type": "OC"
+  },
+  {
+    "id": "56",
+    "segment_id": "B",
+    "residue_id": "5",
+    "atom_name": "OXT",
+    "residue_name": "PRO",
+    "charge": "-0.800000",
+    "chemical_type": "OC"
+  }
+]

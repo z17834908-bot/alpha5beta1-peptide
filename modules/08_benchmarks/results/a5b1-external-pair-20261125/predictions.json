@@ -1,0 +1,166 @@
+{
+  "7NXD": {
+    "endpoints": 72,
+    "qualified": 64,
+    "measured_sha256": "0f755541e211711e4572bd42ab059ea1da0ef5b220329fb1cb9946fa81031c0b",
+    "seeds": {
+      "3719": {
+        "scores": {
+          "pair_A": {
+            "qualified": 11,
+            "best_by_shape": [
+              -34.7659,
+              -23.4906,
+              -29.3734,
+              -47.0978
+            ],
+            "median": -32.06965
+          },
+          "pair_B": {
+            "qualified": 10,
+            "best_by_shape": [
+              -22.436,
+              -26.2498,
+              -24.853,
+              -29.4178
+            ],
+            "median": -25.5514
+          }
+        },
+        "predicted_stronger": "pair_A"
+      },
+      "7021": {
+        "scores": {
+          "pair_A": {
+            "qualified": 10,
+            "best_by_shape": [
+              -34.3112,
+              -31.6781,
+              -23.1011,
+              -12.053
+            ],
+            "median": -27.3896
+          },
+          "pair_B": {
+            "qualified": 12,
+            "best_by_shape": [
+              -30.9201,
+              -35.0717,
+              -22.8851,
+              -28.1202
+            ],
+            "median": -29.52015
+          }
+        },
+        "predicted_stronger": "pair_B"
+      },
+      "9817": {
+        "scores": {
+          "pair_A": {
+            "qualified": 11,
+            "best_by_shape": [
+              -21.1915,
+              -30.9679,
+              -28.3334,
+              -19.1344
+            ],
+            "median": -24.76245
+          },
+          "pair_B": {
+            "qualified": 10,
+            "best_by_shape": [
+              -23.8499,
+              -43.8774,
+              -18.7306,
+              -20.97
+            ],
+            "median": -22.409950000000002
+          }
+        },
+        "predicted_stronger": "pair_A"
+      }
+    }
+  },
+  "4WK2": {
+    "endpoints": 72,
+    "qualified": 72,
+    "measured_sha256": "3196256259f5e249e670ebd69278160b82fc69f2fdac3349d2868f77ba5c4692",
+    "seeds": {
+      "3719": {
+        "scores": {
+          "pair_A": {
+            "qualified": 12,
+            "best_by_shape": [
+              -16.9161,
+              -16.916,
+              -22.633,
+              -29.7923
+            ],
+            "median": -19.774549999999998
+          },
+          "pair_B": {
+            "qualified": 12,
+            "best_by_shape": [
+              -22.6237,
+              -26.5937,
+              -25.9917,
+              -25.1407
+            ],
+            "median": -25.566200000000002
+          }
+        },
+        "predicted_stronger": "pair_B"
+      },
+      "7021": {
+        "scores": {
+          "pair_A": {
+            "qualified": 12,
+            "best_by_shape": [
+              -20.6487,
+              -25.3475,
+              -24.162,
+              -30.5636
+            ],
+            "median": -24.75475
+          },
+          "pair_B": {
+            "qualified": 12,
+            "best_by_shape": [
+              -20.1598,
+              -24.8598,
+              -16.1043,
+              -25.0519
+            ],
+            "median": -22.5098
+          }
+        },
+        "predicted_stronger": "pair_A"
+      },
+      "9817": {
+        "scores": {
+          "pair_A": {
+            "qualified": 12,
+            "best_by_shape": [
+              -25.4375,
+              -40.5333,
+              -22.8964,
+              -22.8052
+            ],
+            "median": -24.16695
+          },
+          "pair_B": {
+            "qualified": 12,
+            "best_by_shape": [
+              -39.917,
+              -33.693,
+              -21.2412,
+              -28.623
+            ],
+            "median": -31.158
+          }
+        },
+        "predicted_stronger": "pair_B"
+      }
+    }
+  }
+}

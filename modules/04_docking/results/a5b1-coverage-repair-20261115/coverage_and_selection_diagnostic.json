@@ -1,0 +1,160 @@
+{
+  "native_metrics_used_only_after_final_selection": true,
+  "arm_summary": [
+    {
+      "arm": "sidechain_only",
+      "exported_starts": 98,
+      "initial_joint_pass_count": 1,
+      "best_initial_core_RMSD_A": 2.467567594866748,
+      "selected_starts": 8,
+      "selected_final_joint_pass_count": 0
+    },
+    {
+      "arm": "backbone_and_sidechain",
+      "exported_starts": 101,
+      "initial_joint_pass_count": 13,
+      "best_initial_core_RMSD_A": 1.2712702725913083,
+      "selected_starts": 4,
+      "selected_final_joint_pass_count": 0
+    }
+  ],
+  "passing_initials_preselection_score_ranks": [
+    {
+      "file": "repair_033_1.pdb",
+      "rank": 61,
+      "core_RMSD_A": 2.467567594866748,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_071_1.pdb",
+      "rank": 54,
+      "core_RMSD_A": 2.248902382516439,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_079_2.pdb",
+      "rank": 114,
+      "core_RMSD_A": 2.3319267425783994,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_082_1.pdb",
+      "rank": 14,
+      "core_RMSD_A": 2.3380698168853233,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_086_2.pdb",
+      "rank": 145,
+      "core_RMSD_A": 2.1717492223303267,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_090_2.pdb",
+      "rank": 112,
+      "core_RMSD_A": 2.2499043599971316,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_096_2.pdb",
+      "rank": 120,
+      "core_RMSD_A": 1.596844085165146,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_113_2.pdb",
+      "rank": 95,
+      "core_RMSD_A": 2.035707771577808,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_117_1.pdb",
+      "rank": 128,
+      "core_RMSD_A": 2.252710850199652,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_120_1.pdb",
+      "rank": 17,
+      "core_RMSD_A": 2.395676164274399,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_125_1.pdb",
+      "rank": 181,
+      "core_RMSD_A": 2.3648247682048913,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_126_1.pdb",
+      "rank": 146,
+      "core_RMSD_A": 1.2712702725913083,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_127_1.pdb",
+      "rank": 144,
+      "core_RMSD_A": 2.237820316882114,
+      "chosen_for_refinement": false
+    },
+    {
+      "file": "repair_127_2.pdb",
+      "rank": 193,
+      "core_RMSD_A": 2.0814267647796596,
+      "chosen_for_refinement": false
+    }
+  ],
+  "passing_final_score_ranks": [],
+  "first_before_and_after": {
+    "before": {
+      "file": "repair_068_2.pdb",
+      "core_RMSD_A": 3.2483964661425446,
+      "contacts_recovered": 12,
+      "contacts_total": 22,
+      "contact_recall": 0.5454545454545454,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 2.0998454093933105,
+      "local_receptor_CA_RMSD_A": 1.5342672130700702e-06,
+      "metal_max_shift_A": 1.5533121196887191e-06,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    },
+    "after": {
+      "file": "repair_068_2.pdb",
+      "branch": "OD2",
+      "score": -80.5503,
+      "soft_geometry_violations": [
+        {
+          "left": [
+            "A",
+            3006,
+            "MG+2"
+          ],
+          "right": [
+            "B",
+            4,
+            "OD2"
+          ],
+          "distance_A": 1.7343714237213135,
+          "lower_A": 1.8,
+          "upper_A": 2.4,
+          "violation_A": 0.06562857627868657
+        }
+      ],
+      "core_RMSD_A": 3.130886368892961,
+      "contacts_recovered": 13,
+      "contacts_total": 22,
+      "contact_recall": 0.5909090909090909,
+      "severe_overlap_count": 0,
+      "Asp_Mg_A": 1.7343714237213135,
+      "local_receptor_CA_RMSD_A": 0.00048403841380645655,
+      "metal_max_shift_A": 0.0008171768860743606,
+      "context_passed": true,
+      "chemistry_passed": true,
+      "structural_passed": false,
+      "joint_passed": false
+    }
+  }
+}

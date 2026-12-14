@@ -1,0 +1,57 @@
+{
+  "protocol_id": "a5b1-stage2-exploratory-20261112-v1",
+  "purpose": "Exploratory sequence-property triage after the completed first-round basic filter",
+  "decision_owner": "Analyst-selected reversible review rules under the user's request; not supervisor-approved biological cutoffs",
+  "expected_peptide_length": 15,
+  "rules": {
+    "entropy_min": 2.5,
+    "max_residue_fraction": 0.4,
+    "homopolymer_min": 4,
+    "hydrophobic_fraction_max": 0.6,
+    "gravy_max": 1.0,
+    "absolute_charge_max": 5.0
+  },
+  "sensitivity_rules": {
+    "more_permissive": {
+      "entropy_min": 2.2,
+      "max_residue_fraction": 0.5,
+      "homopolymer_min": 5,
+      "hydrophobic_fraction_max": 0.7,
+      "gravy_max": 1.5,
+      "absolute_charge_max": 6.0
+    },
+    "more_conservative": {
+      "entropy_min": 2.8,
+      "max_residue_fraction": 0.35,
+      "homopolymer_min": 3,
+      "hydrophobic_fraction_max": 0.5,
+      "gravy_max": 0.5,
+      "absolute_charge_max": 4.0
+    }
+  },
+  "max_representatives_per_arm": 2,
+  "position_identity_threshold": 0.8,
+  "arm_scopes": {
+    "a5_head": "extracellular",
+    "b1_head": "extracellular",
+    "a5_ecto": "extracellular",
+    "b1_ecto": "extracellular",
+    "a5_nonhead_ecto": "extracellular",
+    "b1_nonhead_ecto": "extracellular",
+    "a5_mature": "whole_subunit_site_unresolved",
+    "b1_mature": "whole_subunit_site_unresolved",
+    "a5_cytotail": "intracellular_delivery_unresolved",
+    "b1_cytotail": "intracellular_delivery_unresolved"
+  },
+  "interpretation": [
+    "Thresholds are management heuristics, not validated biological pass/fail cutoffs. Retain every input and every triggered reason.",
+    "Cysteines trigger chemistry notes, not automatic rejection or automatic disulfide cyclization.",
+    "PPL is used only within the same arm after review flags, without global score aggregation.",
+    "Whole-subunit candidates are a conditional reserve until binding-site accessibility is established; cytotail candidates require a separate delivery/assay strategy.",
+    "Physicochemical descriptors cannot establish solubility, aggregation, toxicity, hemolysis, affinity, specificity, or agonism. Unperformed predictions remain null."
+  ],
+  "method_sources": [
+    "https://biopython.org/docs/1.85/api/Bio.SeqUtils.ProtParam.html",
+    "https://biopython.org/docs/1.85/api/Bio.SeqUtils.IsoelectricPoint.html"
+  ]
+}

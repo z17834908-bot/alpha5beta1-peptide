@@ -1,0 +1,1941 @@
+{
+  "summaries": {
+    "before": {
+      "rotamers": {
+        "": {
+          "num_favored": 1236,
+          "num_allowed": 111,
+          "num_outliers": 15,
+          "num_residues": 1362,
+          "outlier_percentage": 1.1013215859030838,
+          "outlier_goal": "< 0.3%",
+          "favored_percentage": 90.7488986784141,
+          "favored_goal": "> 98%"
+        }
+      },
+      "ramachandran": {
+        "": {
+          "num_favored": 1519,
+          "num_allowed": 63,
+          "num_outliers": 1,
+          "num_residues": 1583,
+          "outlier_percentage": 0.06317119393556538,
+          "outlier_goal": "< 0.2%",
+          "favored_percentage": 95.95704358812381,
+          "favored_goal": "> 98%"
+        }
+      }
+    },
+    "after": {
+      "rotamers": {
+        "": {
+          "num_favored": 1218,
+          "num_allowed": 109,
+          "num_outliers": 35,
+          "num_residues": 1362,
+          "outlier_percentage": 2.5697503671071953,
+          "outlier_goal": "< 0.3%",
+          "favored_percentage": 89.42731277533039,
+          "favored_goal": "> 98%"
+        }
+      },
+      "ramachandran": {
+        "": {
+          "num_favored": 1519,
+          "num_allowed": 63,
+          "num_outliers": 1,
+          "num_residues": 1583,
+          "outlier_percentage": 0.06317119393556538,
+          "outlier_goal": "< 0.2%",
+          "favored_percentage": 95.95704358812381,
+          "favored_goal": "> 98%"
+        }
+      }
+    }
+  },
+  "newly_outlying": [
+    {
+      "key": [
+        "A",
+        312,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:271::ARG",
+        "output_chain": "A",
+        "output_number": 312,
+        "name": "ARG",
+        "source_chain": "A",
+        "source_author_number": 271,
+        "canonical": 312,
+        "polymer": true,
+        "cns_number": 312,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          106.153,
+          129.242,
+          165.792
+        ],
+        "outlier": false,
+        "score": 70.1154123368963,
+        "chain_id": "A",
+        "resseq": " 312",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "ttt180",
+        "chi_angles": [
+          194.62742526692986,
+          177.28197545512464,
+          181.5595847295171,
+          178.07794433401503
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          106.153,
+          129.242,
+          165.792
+        ],
+        "outlier": true,
+        "score": 0.021063516653797756,
+        "chain_id": "A",
+        "resseq": " 312",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          173.31819651740463,
+          124.2834954774216,
+          96.95509133254983,
+          133.3263203211707
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        352,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:311::ASP",
+        "output_chain": "A",
+        "output_number": 352,
+        "name": "ASP",
+        "source_chain": "A",
+        "source_author_number": 311,
+        "canonical": 352,
+        "polymer": true,
+        "cns_number": 352,
+        "cns_name": "ASP",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          137.817,
+          129.233,
+          154.115
+        ],
+        "outlier": false,
+        "score": 0.5315420616593046,
+        "chain_id": "A",
+        "resseq": " 352",
+        "icode": " ",
+        "resname": "ASP",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "p0",
+        "chi_angles": [
+          89.87127599903454,
+          343.46060318969063,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          137.817,
+          129.233,
+          154.115
+        ],
+        "outlier": true,
+        "score": 0.04382468939494105,
+        "chain_id": "A",
+        "resseq": " 352",
+        "icode": " ",
+        "resname": "ASP",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          100.34303838032305,
+          333.58188986217044,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        420,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:379::THR",
+        "output_chain": "A",
+        "output_number": 420,
+        "name": "THR",
+        "source_chain": "A",
+        "source_author_number": 379,
+        "canonical": 420,
+        "polymer": true,
+        "cns_number": 420,
+        "cns_name": "THR",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          146.542,
+          147.741,
+          161.547
+        ],
+        "outlier": false,
+        "score": 82.59441913644646,
+        "chain_id": "A",
+        "resseq": " 420",
+        "icode": " ",
+        "resname": "THR",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "m",
+        "chi_angles": [
+          302.16230856735956,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          146.542,
+          147.741,
+          161.547
+        ],
+        "outlier": true,
+        "score": 0.10112771235851076,
+        "chain_id": "A",
+        "resseq": " 420",
+        "icode": " ",
+        "resname": "THR",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          333.2976386538956,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        511,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:470::ARG",
+        "output_chain": "A",
+        "output_number": 511,
+        "name": "ARG",
+        "source_chain": "A",
+        "source_author_number": 470,
+        "canonical": 511,
+        "polymer": true,
+        "cns_number": 511,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          139.879,
+          181.43,
+          105.301
+        ],
+        "outlier": false,
+        "score": 1.6709254659039279,
+        "chain_id": "A",
+        "resseq": " 511",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "mpt180",
+        "chi_angles": [
+          310.4432855302177,
+          69.41394675264792,
+          173.19489864867018,
+          184.10877195630778
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          139.879,
+          181.43,
+          105.301
+        ],
+        "outlier": true,
+        "score": 0.22319048557896537,
+        "chain_id": "A",
+        "resseq": " 511",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          299.15930356180513,
+          129.96455185313334,
+          278.2177147136981,
+          229.52830675375992
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        520,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:479::VAL",
+        "output_chain": "A",
+        "output_number": 520,
+        "name": "VAL",
+        "source_chain": "A",
+        "source_author_number": 479,
+        "canonical": 520,
+        "polymer": true,
+        "cns_number": 520,
+        "cns_name": "VAL",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          143.836,
+          181.317,
+          109.218
+        ],
+        "outlier": false,
+        "score": 0.4926841114073709,
+        "chain_id": "A",
+        "resseq": " 520",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "m",
+        "chi_angles": [
+          279.48399127648645,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          143.836,
+          181.317,
+          109.218
+        ],
+        "outlier": true,
+        "score": 0.21841937326044397,
+        "chain_id": "A",
+        "resseq": " 520",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          275.97798756782265,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        536,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:495::VAL",
+        "output_chain": "A",
+        "output_number": 536,
+        "name": "VAL",
+        "source_chain": "A",
+        "source_author_number": 495,
+        "canonical": 536,
+        "polymer": true,
+        "cns_number": 536,
+        "cns_name": "VAL",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          121.971,
+          171.001,
+          145.144
+        ],
+        "outlier": false,
+        "score": 0.5193630542409647,
+        "chain_id": "A",
+        "resseq": " 536",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "t",
+        "chi_angles": [
+          199.33603700399382,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          121.971,
+          171.001,
+          145.144
+        ],
+        "outlier": true,
+        "score": 0.25247345672251964,
+        "chain_id": "A",
+        "resseq": " 536",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          203.57747895699106,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        581,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:540::ARG",
+        "output_chain": "A",
+        "output_number": 581,
+        "name": "ARG",
+        "source_chain": "A",
+        "source_author_number": 540,
+        "canonical": 581,
+        "polymer": true,
+        "cns_number": 581,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          118.396,
+          174.357,
+          129.398
+        ],
+        "outlier": false,
+        "score": 17.56927099279345,
+        "chain_id": "A",
+        "resseq": " 581",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "ptp-170",
+        "chi_angles": [
+          59.65654575296447,
+          187.40487035198305,
+          62.670338706263436,
+          178.33281800485778
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          118.396,
+          174.357,
+          129.398
+        ],
+        "outlier": true,
+        "score": 0.056393202855007686,
+        "chain_id": "A",
+        "resseq": " 581",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          54.355118064553416,
+          235.93909541406396,
+          266.05941916509744,
+          154.85053707610805
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        597,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:556::PHE",
+        "output_chain": "A",
+        "output_number": 597,
+        "name": "PHE",
+        "source_chain": "A",
+        "source_author_number": 556,
+        "canonical": 597,
+        "polymer": true,
+        "cns_number": 597,
+        "cns_name": "PHE",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          154.302,
+          170.582,
+          110.104
+        ],
+        "outlier": false,
+        "score": 0.4483520170860926,
+        "chain_id": "A",
+        "resseq": " 597",
+        "icode": " ",
+        "resname": "PHE",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "p90",
+        "chi_angles": [
+          44.69935422101591,
+          291.20179701319313,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          154.302,
+          170.582,
+          110.104
+        ],
+        "outlier": true,
+        "score": 0.09403833174363471,
+        "chain_id": "A",
+        "resseq": " 597",
+        "icode": " ",
+        "resname": "PHE",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          44.287436040023934,
+          297.2759272615988,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        635,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:594::ILE",
+        "output_chain": "A",
+        "output_number": 635,
+        "name": "ILE",
+        "source_chain": "A",
+        "source_author_number": 594,
+        "canonical": 635,
+        "polymer": true,
+        "cns_number": 635,
+        "cns_name": "ILE",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          133.121,
+          164.182,
+          124.748
+        ],
+        "outlier": false,
+        "score": 13.27676380841776,
+        "chain_id": "A",
+        "resseq": " 635",
+        "icode": " ",
+        "resname": "ILE",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "tt",
+        "chi_angles": [
+          186.123118999959,
+          159.80637588111844,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          133.121,
+          164.182,
+          124.748
+        ],
+        "outlier": true,
+        "score": 0.1167789177186179,
+        "chain_id": "A",
+        "resseq": " 635",
+        "icode": " ",
+        "resname": "ILE",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          175.41335131226575,
+          130.85077196372055,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "A",
+        693,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:652::LEU",
+        "output_chain": "A",
+        "output_number": 693,
+        "name": "LEU",
+        "source_chain": "A",
+        "source_author_number": 652,
+        "canonical": 693,
+        "polymer": true,
+        "cns_number": 693,
+        "cns_name": "LEU",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          127.472,
+          149.292,
+          98.013
+        ],
+        "outlier": false,
+        "score": 0.8102187879398959,
+        "chain_id": "A",
+        "resseq": " 693",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "tp",
+        "chi_angles": [
+          184.9077461973042,
+          96.71564480299837,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          127.472,
+          149.292,
+          98.013
+        ],
+        "outlier": true,
+        "score": 0.2491206993570162,
+        "chain_id": "A",
+        "resseq": " 693",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          186.79495152586924,
+          110.63438813970133,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "B",
+        857,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:816::GLN",
+        "output_chain": "B",
+        "output_number": 857,
+        "name": "GLN",
+        "source_chain": "A",
+        "source_author_number": 816,
+        "canonical": 857,
+        "polymer": true,
+        "cns_number": 857,
+        "cns_name": "GLN",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          98.103,
+          84.363,
+          75.121
+        ],
+        "outlier": false,
+        "score": 0.6816175293781263,
+        "chain_id": "B",
+        "resseq": " 857",
+        "icode": " ",
+        "resname": "GLN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "mm110",
+        "chi_angles": [
+          313.86284591418314,
+          306.24894398059746,
+          175.3619939945873,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          98.103,
+          84.363,
+          75.121
+        ],
+        "outlier": true,
+        "score": 0.19610554490267665,
+        "chain_id": "B",
+        "resseq": " 857",
+        "icode": " ",
+        "resname": "GLN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          297.5686505649919,
+          338.2599230200954,
+          143.24186078365662,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "C",
+        919,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "A:878::LEU",
+        "output_chain": "C",
+        "output_number": 919,
+        "name": "LEU",
+        "source_chain": "A",
+        "source_author_number": 878,
+        "canonical": 919,
+        "polymer": true,
+        "cns_number": 919,
+        "cns_name": "LEU",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          98.42,
+          97.701,
+          85.801
+        ],
+        "outlier": false,
+        "score": 2.024020712785527,
+        "chain_id": "C",
+        "resseq": " 919",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "pp",
+        "chi_angles": [
+          54.263830870322565,
+          89.3695879199047,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          98.42,
+          97.701,
+          85.801
+        ],
+        "outlier": true,
+        "score": 0.04796602531973234,
+        "chain_id": "C",
+        "resseq": " 919",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          42.247312341875585,
+          104.22710627788778,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        26,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:6::ARG",
+        "output_chain": "D",
+        "output_number": 26,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 6,
+        "canonical": 26,
+        "polymer": true,
+        "cns_number": 1026,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          153.103,
+          135.793,
+          121.399
+        ],
+        "outlier": false,
+        "score": 94.72755234626149,
+        "chain_id": "D",
+        "resseq": "  26",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "mtt180",
+        "chi_angles": [
+          299.95156894640377,
+          181.58937105469846,
+          179.81054255800206,
+          181.05232332300503
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          153.103,
+          135.793,
+          121.399
+        ],
+        "outlier": true,
+        "score": 0.03925467579366465,
+        "chain_id": "D",
+        "resseq": "  26",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          324.5007597240729,
+          235.6258359456694,
+          260.70495099634775,
+          226.28845657136262
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        84,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:64::ARG",
+        "output_chain": "D",
+        "output_number": 84,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 64,
+        "canonical": 84,
+        "polymer": true,
+        "cns_number": 1084,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          167.065,
+          126.944,
+          129.794
+        ],
+        "outlier": false,
+        "score": 98.0835836606711,
+        "chain_id": "D",
+        "resseq": "  84",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "mtt180",
+        "chi_angles": [
+          293.01447139383174,
+          182.00662413345248,
+          183.01672656771004,
+          174.0270013530526
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          167.065,
+          126.944,
+          129.794
+        ],
+        "outlier": true,
+        "score": 0.056485819261082974,
+        "chain_id": "D",
+        "resseq": "  84",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          318.8384217923783,
+          230.69154842690307,
+          259.71364883310054,
+          227.8777669704227
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        124,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:104::ARG",
+        "output_chain": "D",
+        "output_number": 124,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 104,
+        "canonical": 124,
+        "polymer": true,
+        "cns_number": 1124,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          162.524,
+          129.819,
+          133.038
+        ],
+        "outlier": false,
+        "score": 65.1328563791758,
+        "chain_id": "D",
+        "resseq": " 124",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "ttt180",
+        "chi_angles": [
+          171.03663302844467,
+          186.9664339489555,
+          175.30253173526134,
+          182.84421138584065
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          162.524,
+          129.819,
+          133.038
+        ],
+        "outlier": true,
+        "score": 0.045206371579824635,
+        "chain_id": "D",
+        "resseq": " 124",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          155.91510807571976,
+          146.22395854697297,
+          100.7828860137911,
+          132.5988603811346
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        129,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:109::GLN",
+        "output_chain": "D",
+        "output_number": 129,
+        "name": "GLN",
+        "source_chain": "B",
+        "source_author_number": 109,
+        "canonical": 129,
+        "polymer": true,
+        "cns_number": 1129,
+        "cns_name": "GLN",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          160.707,
+          122.271,
+          137.107
+        ],
+        "outlier": false,
+        "score": 36.154893102848,
+        "chain_id": "D",
+        "resseq": " 129",
+        "icode": " ",
+        "resname": "GLN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "mt0",
+        "chi_angles": [
+          308.75379922280086,
+          172.8630337043893,
+          12.459174452970338,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          160.707,
+          122.271,
+          137.107
+        ],
+        "outlier": true,
+        "score": 0.16553564133905918,
+        "chain_id": "D",
+        "resseq": " 129",
+        "icode": " ",
+        "resname": "GLN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          338.07360619367046,
+          211.22968820177164,
+          322.2904419586031,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        165,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:145::LEU",
+        "output_chain": "D",
+        "output_number": 165,
+        "name": "LEU",
+        "source_chain": "B",
+        "source_author_number": 145,
+        "canonical": 165,
+        "polymer": true,
+        "cns_number": 1165,
+        "cns_name": "LEU",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          147.408,
+          103.749,
+          184.263
+        ],
+        "outlier": false,
+        "score": 1.3296283414972958,
+        "chain_id": "D",
+        "resseq": " 165",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "tt",
+        "chi_angles": [
+          184.63753535084285,
+          171.2040880052875,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          147.408,
+          103.749,
+          184.263
+        ],
+        "outlier": true,
+        "score": 0.29768714058163914,
+        "chain_id": "D",
+        "resseq": " 165",
+        "icode": " ",
+        "resname": "LEU",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          184.98516084153906,
+          180.88552367182461,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        192,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:172::VAL",
+        "output_chain": "D",
+        "output_number": 192,
+        "name": "VAL",
+        "source_chain": "B",
+        "source_author_number": 172,
+        "canonical": 192,
+        "polymer": true,
+        "cns_number": 1192,
+        "cns_name": "VAL",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          132.967,
+          133.006,
+          185.008
+        ],
+        "outlier": false,
+        "score": 27.523687657870965,
+        "chain_id": "D",
+        "resseq": " 192",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "m",
+        "chi_angles": [
+          295.9960610094708,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          132.967,
+          133.006,
+          185.008
+        ],
+        "outlier": true,
+        "score": 0.10826219750152002,
+        "chain_id": "D",
+        "resseq": " 192",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          273.34818259967784,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        198,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:178::THR",
+        "output_chain": "D",
+        "output_number": 198,
+        "name": "THR",
+        "source_chain": "B",
+        "source_author_number": 178,
+        "canonical": 198,
+        "polymer": true,
+        "cns_number": 1198,
+        "cns_name": "THR",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          128.974,
+          132.352,
+          191.348
+        ],
+        "outlier": false,
+        "score": 5.5497826801899715,
+        "chain_id": "D",
+        "resseq": " 198",
+        "icode": " ",
+        "resname": "THR",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "t",
+        "chi_angles": [
+          180.92113294678322,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          128.974,
+          132.352,
+          191.348
+        ],
+        "outlier": true,
+        "score": 0.052410834968862695,
+        "chain_id": "D",
+        "resseq": " 198",
+        "icode": " ",
+        "resname": "THR",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          153.33707896368358,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        268,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:248::ARG",
+        "output_chain": "D",
+        "output_number": 268,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 248,
+        "canonical": 268,
+        "polymer": true,
+        "cns_number": 1268,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          161.179,
+          117.46,
+          172.889
+        ],
+        "outlier": false,
+        "score": 45.592881357145885,
+        "chain_id": "D",
+        "resseq": " 268",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "ttt180",
+        "chi_angles": [
+          202.34892035757642,
+          172.8120228494916,
+          183.94545084509917,
+          177.8434654424588
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          161.179,
+          117.46,
+          172.889
+        ],
+        "outlier": true,
+        "score": 0.027802227900063932,
+        "chain_id": "D",
+        "resseq": " 268",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          183.3348500899738,
+          120.11050810630194,
+          96.83669658383263,
+          133.59999201132067
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        517,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:497::ARG",
+        "output_chain": "D",
+        "output_number": 517,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 497,
+        "canonical": 517,
+        "polymer": true,
+        "cns_number": 1517,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          157.903,
+          156.208,
+          100.357
+        ],
+        "outlier": false,
+        "score": 0.6339454019333565,
+        "chain_id": "D",
+        "resseq": " 517",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Allowed",
+        "rotamer_name": "mpp80",
+        "chi_angles": [
+          318.7341183226298,
+          76.93857916197545,
+          60.19280213738763,
+          88.43171945013556
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          157.903,
+          156.208,
+          100.357
+        ],
+        "outlier": true,
+        "score": 0.0,
+        "chain_id": "D",
+        "resseq": " 517",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          335.27497361302034,
+          81.42364374966073,
+          147.72116707379112,
+          247.52080944803447
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        541,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:521::ARG",
+        "output_chain": "D",
+        "output_number": 541,
+        "name": "ARG",
+        "source_chain": "B",
+        "source_author_number": 521,
+        "canonical": 541,
+        "polymer": true,
+        "cns_number": 1541,
+        "cns_name": "ARG",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          143.245,
+          150.171,
+          113.597
+        ],
+        "outlier": false,
+        "score": 4.376800241625063,
+        "chain_id": "D",
+        "resseq": " 541",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "Favored",
+        "rotamer_name": "tpp80",
+        "chi_angles": [
+          200.47344454079214,
+          43.33512229023443,
+          52.94974211509734,
+          101.64959911743715
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          143.245,
+          150.171,
+          113.597
+        ],
+        "outlier": true,
+        "score": 0.15098212626756446,
+        "chain_id": "D",
+        "resseq": " 541",
+        "icode": " ",
+        "resname": "ARG",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 1.0,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          197.9380695263748,
+          113.30463862065372,
+          253.18084324101042,
+          144.91486392232673
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "D",
+        653,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:633::ASN",
+        "output_chain": "D",
+        "output_number": 653,
+        "name": "ASN",
+        "source_chain": "B",
+        "source_author_number": 633,
+        "canonical": 653,
+        "polymer": true,
+        "cns_number": 1653,
+        "cns_name": "ASN",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          148.37,
+          88.629,
+          85.063
+        ],
+        "outlier": false,
+        "score": 0.6794752273055544,
+        "chain_id": "D",
+        "resseq": " 653",
+        "icode": " ",
+        "resname": "ASN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 0.75,
+        "evaluation": "Allowed",
+        "rotamer_name": "m110",
+        "chi_angles": [
+          304.60734722519,
+          179.15446452235375,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          148.37,
+          88.629,
+          85.063
+        ],
+        "outlier": true,
+        "score": 0.1741977295332675,
+        "chain_id": "D",
+        "resseq": " 653",
+        "icode": " ",
+        "resname": "ASN",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 0.75,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          299.6013834914466,
+          196.7761770388123,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    },
+    {
+      "key": [
+        "F",
+        717,
+        "",
+        ""
+      ],
+      "residue": {
+        "source": "B:697::VAL",
+        "output_chain": "F",
+        "output_number": 717,
+        "name": "VAL",
+        "source_chain": "B",
+        "source_author_number": 697,
+        "canonical": 717,
+        "polymer": true,
+        "cns_number": 1717,
+        "cns_name": "VAL",
+        "atom_renames": {}
+      },
+      "before": {
+        "atom_selection": null,
+        "xyz": [
+          134.227,
+          82.693,
+          89.9
+        ],
+        "outlier": false,
+        "score": 91.70133909724322,
+        "chain_id": "F",
+        "resseq": " 717",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 0.75,
+        "evaluation": "Favored",
+        "rotamer_name": "t",
+        "chi_angles": [
+          174.3881630701697,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      },
+      "after": {
+        "atom_selection": null,
+        "xyz": [
+          134.227,
+          82.693,
+          89.9
+        ],
+        "outlier": true,
+        "score": 0.15922785166803777,
+        "chain_id": "F",
+        "resseq": " 717",
+        "icode": " ",
+        "resname": "VAL",
+        "altloc": "",
+        "segid": null,
+        "occupancy": 0.75,
+        "evaluation": "OUTLIER",
+        "rotamer_name": "OUTLIER",
+        "chi_angles": [
+          148.0236377644116,
+          null,
+          null,
+          null
+        ],
+        "incomplete": null,
+        "model_id": ""
+      }
+    }
+  ],
+  "resolved_outliers": [
+    [
+      "A",
+      271,
+      "",
+      ""
+    ],
+    [
+      "A",
+      307,
+      "",
+      ""
+    ],
+    [
+      "A",
+      362,
+      "",
+      ""
+    ],
+    [
+      "D",
+      538,
+      "",
+      ""
+    ]
+  ],
+  "coverage": 1362,
+  "ARG541": {
+    "before": {
+      "atom_selection": null,
+      "xyz": [
+        143.245,
+        150.171,
+        113.597
+      ],
+      "outlier": false,
+      "score": 4.376800241625063,
+      "chain_id": "D",
+      "resseq": " 541",
+      "icode": " ",
+      "resname": "ARG",
+      "altloc": "",
+      "segid": null,
+      "occupancy": 1.0,
+      "evaluation": "Favored",
+      "rotamer_name": "tpp80",
+      "chi_angles": [
+        200.47344454079214,
+        43.33512229023443,
+        52.94974211509734,
+        101.64959911743715
+      ],
+      "incomplete": null,
+      "model_id": ""
+    },
+    "after": {
+      "atom_selection": null,
+      "xyz": [
+        143.245,
+        150.171,
+        113.597
+      ],
+      "outlier": true,
+      "score": 0.15098212626756446,
+      "chain_id": "D",
+      "resseq": " 541",
+      "icode": " ",
+      "resname": "ARG",
+      "altloc": "",
+      "segid": null,
+      "occupancy": 1.0,
+      "evaluation": "OUTLIER",
+      "rotamer_name": "OUTLIER",
+      "chi_angles": [
+        197.9380695263748,
+        113.30463862065372,
+        253.18084324101042,
+        144.91486392232673
+      ],
+      "incomplete": null,
+      "model_id": ""
+    }
+  }
+}

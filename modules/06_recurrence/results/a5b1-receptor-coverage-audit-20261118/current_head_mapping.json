@@ -1,0 +1,5280 @@
+{
+  "mapping": [
+    {
+      "role": "a5",
+      "canonical": 42,
+      "author_number": 1,
+      "cns_number": 1
+    },
+    {
+      "role": "a5",
+      "canonical": 43,
+      "author_number": 2,
+      "cns_number": 2
+    },
+    {
+      "role": "a5",
+      "canonical": 44,
+      "author_number": 3,
+      "cns_number": 3
+    },
+    {
+      "role": "a5",
+      "canonical": 45,
+      "author_number": 4,
+      "cns_number": 4
+    },
+    {
+      "role": "a5",
+      "canonical": 46,
+      "author_number": 5,
+      "cns_number": 5
+    },
+    {
+      "role": "a5",
+      "canonical": 47,
+      "author_number": 6,
+      "cns_number": 6
+    },
+    {
+      "role": "a5",
+      "canonical": 48,
+      "author_number": 7,
+      "cns_number": 7
+    },
+    {
+      "role": "a5",
+      "canonical": 49,
+      "author_number": 8,
+      "cns_number": 8
+    },
+    {
+      "role": "a5",
+      "canonical": 50,
+      "author_number": 9,
+      "cns_number": 9
+    },
+    {
+      "role": "a5",
+      "canonical": 51,
+      "author_number": 10,
+      "cns_number": 10
+    },
+    {
+      "role": "a5",
+      "canonical": 52,
+      "author_number": 11,
+      "cns_number": 11
+    },
+    {
+      "role": "a5",
+      "canonical": 53,
+      "author_number": 12,
+      "cns_number": 12
+    },
+    {
+      "role": "a5",
+      "canonical": 54,
+      "author_number": 13,
+      "cns_number": 13
+    },
+    {
+      "role": "a5",
+      "canonical": 55,
+      "author_number": 14,
+      "cns_number": 14
+    },
+    {
+      "role": "a5",
+      "canonical": 56,
+      "author_number": 15,
+      "cns_number": 15
+    },
+    {
+      "role": "a5",
+      "canonical": 57,
+      "author_number": 16,
+      "cns_number": 16
+    },
+    {
+      "role": "a5",
+      "canonical": 58,
+      "author_number": 17,
+      "cns_number": 17
+    },
+    {
+      "role": "a5",
+      "canonical": 59,
+      "author_number": 18,
+      "cns_number": 18
+    },
+    {
+      "role": "a5",
+      "canonical": 60,
+      "author_number": 19,
+      "cns_number": 19
+    },
+    {
+      "role": "a5",
+      "canonical": 61,
+      "author_number": 20,
+      "cns_number": 20
+    },
+    {
+      "role": "a5",
+      "canonical": 62,
+      "author_number": 21,
+      "cns_number": 21
+    },
+    {
+      "role": "a5",
+      "canonical": 63,
+      "author_number": 22,
+      "cns_number": 22
+    },
+    {
+      "role": "a5",
+      "canonical": 64,
+      "author_number": 23,
+      "cns_number": 23
+    },
+    {
+      "role": "a5",
+      "canonical": 65,
+      "author_number": 24,
+      "cns_number": 24
+    },
+    {
+      "role": "a5",
+      "canonical": 66,
+      "author_number": 25,
+      "cns_number": 25
+    },
+    {
+      "role": "a5",
+      "canonical": 67,
+      "author_number": 26,
+      "cns_number": 26
+    },
+    {
+      "role": "a5",
+      "canonical": 68,
+      "author_number": 27,
+      "cns_number": 27
+    },
+    {
+      "role": "a5",
+      "canonical": 69,
+      "author_number": 28,
+      "cns_number": 28
+    },
+    {
+      "role": "a5",
+      "canonical": 70,
+      "author_number": 29,
+      "cns_number": 29
+    },
+    {
+      "role": "a5",
+      "canonical": 71,
+      "author_number": 30,
+      "cns_number": 30
+    },
+    {
+      "role": "a5",
+      "canonical": 72,
+      "author_number": 31,
+      "cns_number": 31
+    },
+    {
+      "role": "a5",
+      "canonical": 73,
+      "author_number": 32,
+      "cns_number": 32
+    },
+    {
+      "role": "a5",
+      "canonical": 74,
+      "author_number": 33,
+      "cns_number": 33
+    },
+    {
+      "role": "a5",
+      "canonical": 75,
+      "author_number": 34,
+      "cns_number": 34
+    },
+    {
+      "role": "a5",
+      "canonical": 76,
+      "author_number": 35,
+      "cns_number": 35
+    },
+    {
+      "role": "a5",
+      "canonical": 77,
+      "author_number": 36,
+      "cns_number": 36
+    },
+    {
+      "role": "a5",
+      "canonical": 78,
+      "author_number": 37,
+      "cns_number": 37
+    },
+    {
+      "role": "a5",
+      "canonical": 79,
+      "author_number": 38,
+      "cns_number": 38
+    },
+    {
+      "role": "a5",
+      "canonical": 80,
+      "author_number": 39,
+      "cns_number": 39
+    },
+    {
+      "role": "a5",
+      "canonical": 81,
+      "author_number": 40,
+      "cns_number": 40
+    },
+    {
+      "role": "a5",
+      "canonical": 82,
+      "author_number": 41,
+      "cns_number": 41
+    },
+    {
+      "role": "a5",
+      "canonical": 83,
+      "author_number": 42,
+      "cns_number": 42
+    },
+    {
+      "role": "a5",
+      "canonical": 84,
+      "author_number": 43,
+      "cns_number": 43
+    },
+    {
+      "role": "a5",
+      "canonical": 85,
+      "author_number": 44,
+      "cns_number": 44
+    },
+    {
+      "role": "a5",
+      "canonical": 86,
+      "author_number": 45,
+      "cns_number": 45
+    },
+    {
+      "role": "a5",
+      "canonical": 87,
+      "author_number": 46,
+      "cns_number": 46
+    },
+    {
+      "role": "a5",
+      "canonical": 88,
+      "author_number": 47,
+      "cns_number": 47
+    },
+    {
+      "role": "a5",
+      "canonical": 89,
+      "author_number": 48,
+      "cns_number": 48
+    },
+    {
+      "role": "a5",
+      "canonical": 90,
+      "author_number": 49,
+      "cns_number": 49
+    },
+    {
+      "role": "a5",
+      "canonical": 91,
+      "author_number": 50,
+      "cns_number": 50
+    },
+    {
+      "role": "a5",
+      "canonical": 92,
+      "author_number": 51,
+      "cns_number": 51
+    },
+    {
+      "role": "a5",
+      "canonical": 93,
+      "author_number": 52,
+      "cns_number": 52
+    },
+    {
+      "role": "a5",
+      "canonical": 94,
+      "author_number": 53,
+      "cns_number": 53
+    },
+    {
+      "role": "a5",
+      "canonical": 95,
+      "author_number": 54,
+      "cns_number": 54
+    },
+    {
+      "role": "a5",
+      "canonical": 96,
+      "author_number": 55,
+      "cns_number": 55
+    },
+    {
+      "role": "a5",
+      "canonical": 97,
+      "author_number": 56,
+      "cns_number": 56
+    },
+    {
+      "role": "a5",
+      "canonical": 98,
+      "author_number": 57,
+      "cns_number": 57
+    },
+    {
+      "role": "a5",
+      "canonical": 99,
+      "author_number": 58,
+      "cns_number": 58
+    },
+    {
+      "role": "a5",
+      "canonical": 100,
+      "author_number": 59,
+      "cns_number": 59
+    },
+    {
+      "role": "a5",
+      "canonical": 101,
+      "author_number": 60,
+      "cns_number": 60
+    },
+    {
+      "role": "a5",
+      "canonical": 102,
+      "author_number": 61,
+      "cns_number": 61
+    },
+    {
+      "role": "a5",
+      "canonical": 103,
+      "author_number": 62,
+      "cns_number": 62
+    },
+    {
+      "role": "a5",
+      "canonical": 107,
+      "author_number": 66,
+      "cns_number": 66
+    },
+    {
+      "role": "a5",
+      "canonical": 108,
+      "author_number": 67,
+      "cns_number": 67
+    },
+    {
+      "role": "a5",
+      "canonical": 109,
+      "author_number": 68,
+      "cns_number": 68
+    },
+    {
+      "role": "a5",
+      "canonical": 110,
+      "author_number": 69,
+      "cns_number": 69
+    },
+    {
+      "role": "a5",
+      "canonical": 111,
+      "author_number": 70,
+      "cns_number": 70
+    },
+    {
+      "role": "a5",
+      "canonical": 112,
+      "author_number": 71,
+      "cns_number": 71
+    },
+    {
+      "role": "a5",
+      "canonical": 113,
+      "author_number": 72,
+      "cns_number": 72
+    },
+    {
+      "role": "a5",
+      "canonical": 114,
+      "author_number": 73,
+      "cns_number": 73
+    },
+    {
+      "role": "a5",
+      "canonical": 115,
+      "author_number": 74,
+      "cns_number": 74
+    },
+    {
+      "role": "a5",
+      "canonical": 116,
+      "author_number": 75,
+      "cns_number": 75
+    },
+    {
+      "role": "a5",
+      "canonical": 117,
+      "author_number": 76,
+      "cns_number": 76
+    },
+    {
+      "role": "a5",
+      "canonical": 118,
+      "author_number": 77,
+      "cns_number": 77
+    },
+    {
+      "role": "a5",
+      "canonical": 119,
+      "author_number": 78,
+      "cns_number": 78
+    },
+    {
+      "role": "a5",
+      "canonical": 120,
+      "author_number": 79,
+      "cns_number": 79
+    },
+    {
+      "role": "a5",
+      "canonical": 121,
+      "author_number": 80,
+      "cns_number": 80
+    },
+    {
+      "role": "a5",
+      "canonical": 122,
+      "author_number": 81,
+      "cns_number": 81
+    },
+    {
+      "role": "a5",
+      "canonical": 123,
+      "author_number": 82,
+      "cns_number": 82
+    },
+    {
+      "role": "a5",
+      "canonical": 124,
+      "author_number": 83,
+      "cns_number": 83
+    },
+    {
+      "role": "a5",
+      "canonical": 125,
+      "author_number": 84,
+      "cns_number": 84
+    },
+    {
+      "role": "a5",
+      "canonical": 127,
+      "author_number": 86,
+      "cns_number": 86
+    },
+    {
+      "role": "a5",
+      "canonical": 128,
+      "author_number": 87,
+      "cns_number": 87
+    },
+    {
+      "role": "a5",
+      "canonical": 129,
+      "author_number": 88,
+      "cns_number": 88
+    },
+    {
+      "role": "a5",
+      "canonical": 130,
+      "author_number": 89,
+      "cns_number": 89
+    },
+    {
+      "role": "a5",
+      "canonical": 131,
+      "author_number": 90,
+      "cns_number": 90
+    },
+    {
+      "role": "a5",
+      "canonical": 132,
+      "author_number": 91,
+      "cns_number": 91
+    },
+    {
+      "role": "a5",
+      "canonical": 133,
+      "author_number": 92,
+      "cns_number": 92
+    },
+    {
+      "role": "a5",
+      "canonical": 134,
+      "author_number": 93,
+      "cns_number": 93
+    },
+    {
+      "role": "a5",
+      "canonical": 135,
+      "author_number": 94,
+      "cns_number": 94
+    },
+    {
+      "role": "a5",
+      "canonical": 136,
+      "author_number": 95,
+      "cns_number": 95
+    },
+    {
+      "role": "a5",
+      "canonical": 137,
+      "author_number": 96,
+      "cns_number": 96
+    },
+    {
+      "role": "a5",
+      "canonical": 138,
+      "author_number": 97,
+      "cns_number": 97
+    },
+    {
+      "role": "a5",
+      "canonical": 139,
+      "author_number": 98,
+      "cns_number": 98
+    },
+    {
+      "role": "a5",
+      "canonical": 140,
+      "author_number": 99,
+      "cns_number": 99
+    },
+    {
+      "role": "a5",
+      "canonical": 141,
+      "author_number": 100,
+      "cns_number": 100
+    },
+    {
+      "role": "a5",
+      "canonical": 142,
+      "author_number": 101,
+      "cns_number": 101
+    },
+    {
+      "role": "a5",
+      "canonical": 143,
+      "author_number": 102,
+      "cns_number": 102
+    },
+    {
+      "role": "a5",
+      "canonical": 144,
+      "author_number": 103,
+      "cns_number": 103
+    },
+    {
+      "role": "a5",
+      "canonical": 145,
+      "author_number": 104,
+      "cns_number": 104
+    },
+    {
+      "role": "a5",
+      "canonical": 146,
+      "author_number": 105,
+      "cns_number": 105
+    },
+    {
+      "role": "a5",
+      "canonical": 147,
+      "author_number": 106,
+      "cns_number": 106
+    },
+    {
+      "role": "a5",
+      "canonical": 148,
+      "author_number": 107,
+      "cns_number": 107
+    },
+    {
+      "role": "a5",
+      "canonical": 149,
+      "author_number": 108,
+      "cns_number": 108
+    },
+    {
+      "role": "a5",
+      "canonical": 150,
+      "author_number": 109,
+      "cns_number": 109
+    },
+    {
+      "role": "a5",
+      "canonical": 151,
+      "author_number": 110,
+      "cns_number": 110
+    },
+    {
+      "role": "a5",
+      "canonical": 152,
+      "author_number": 111,
+      "cns_number": 111
+    },
+    {
+      "role": "a5",
+      "canonical": 153,
+      "author_number": 112,
+      "cns_number": 112
+    },
+    {
+      "role": "a5",
+      "canonical": 154,
+      "author_number": 113,
+      "cns_number": 113
+    },
+    {
+      "role": "a5",
+      "canonical": 155,
+      "author_number": 114,
+      "cns_number": 114
+    },
+    {
+      "role": "a5",
+      "canonical": 156,
+      "author_number": 115,
+      "cns_number": 115
+    },
+    {
+      "role": "a5",
+      "canonical": 157,
+      "author_number": 116,
+      "cns_number": 116
+    },
+    {
+      "role": "a5",
+      "canonical": 158,
+      "author_number": 117,
+      "cns_number": 117
+    },
+    {
+      "role": "a5",
+      "canonical": 159,
+      "author_number": 118,
+      "cns_number": 118
+    },
+    {
+      "role": "a5",
+      "canonical": 160,
+      "author_number": 119,
+      "cns_number": 119
+    },
+    {
+      "role": "a5",
+      "canonical": 161,
+      "author_number": 120,
+      "cns_number": 120
+    },
+    {
+      "role": "a5",
+      "canonical": 162,
+      "author_number": 121,
+      "cns_number": 121
+    },
+    {
+      "role": "a5",
+      "canonical": 163,
+      "author_number": 122,
+      "cns_number": 122
+    },
+    {
+      "role": "a5",
+      "canonical": 164,
+      "author_number": 123,
+      "cns_number": 123
+    },
+    {
+      "role": "a5",
+      "canonical": 165,
+      "author_number": 124,
+      "cns_number": 124
+    },
+    {
+      "role": "a5",
+      "canonical": 166,
+      "author_number": 125,
+      "cns_number": 125
+    },
+    {
+      "role": "a5",
+      "canonical": 167,
+      "author_number": 126,
+      "cns_number": 126
+    },
+    {
+      "role": "a5",
+      "canonical": 168,
+      "author_number": 127,
+      "cns_number": 127
+    },
+    {
+      "role": "a5",
+      "canonical": 169,
+      "author_number": 128,
+      "cns_number": 128
+    },
+    {
+      "role": "a5",
+      "canonical": 170,
+      "author_number": 129,
+      "cns_number": 129
+    },
+    {
+      "role": "a5",
+      "canonical": 171,
+      "author_number": 130,
+      "cns_number": 130
+    },
+    {
+      "role": "a5",
+      "canonical": 172,
+      "author_number": 131,
+      "cns_number": 131
+    },
+    {
+      "role": "a5",
+      "canonical": 173,
+      "author_number": 132,
+      "cns_number": 132
+    },
+    {
+      "role": "a5",
+      "canonical": 174,
+      "author_number": 133,
+      "cns_number": 133
+    },
+    {
+      "role": "a5",
+      "canonical": 175,
+      "author_number": 134,
+      "cns_number": 134
+    },
+    {
+      "role": "a5",
+      "canonical": 176,
+      "author_number": 135,
+      "cns_number": 135
+    },
+    {
+      "role": "a5",
+      "canonical": 177,
+      "author_number": 136,
+      "cns_number": 136
+    },
+    {
+      "role": "a5",
+      "canonical": 178,
+      "author_number": 137,
+      "cns_number": 137
+    },
+    {
+      "role": "a5",
+      "canonical": 179,
+      "author_number": 138,
+      "cns_number": 138
+    },
+    {
+      "role": "a5",
+      "canonical": 180,
+      "author_number": 139,
+      "cns_number": 139
+    },
+    {
+      "role": "a5",
+      "canonical": 181,
+      "author_number": 140,
+      "cns_number": 140
+    },
+    {
+      "role": "a5",
+      "canonical": 182,
+      "author_number": 141,
+      "cns_number": 141
+    },
+    {
+      "role": "a5",
+      "canonical": 183,
+      "author_number": 142,
+      "cns_number": 142
+    },
+    {
+      "role": "a5",
+      "canonical": 184,
+      "author_number": 143,
+      "cns_number": 143
+    },
+    {
+      "role": "a5",
+      "canonical": 185,
+      "author_number": 144,
+      "cns_number": 144
+    },
+    {
+      "role": "a5",
+      "canonical": 186,
+      "author_number": 145,
+      "cns_number": 145
+    },
+    {
+      "role": "a5",
+      "canonical": 187,
+      "author_number": 146,
+      "cns_number": 146
+    },
+    {
+      "role": "a5",
+      "canonical": 188,
+      "author_number": 147,
+      "cns_number": 147
+    },
+    {
+      "role": "a5",
+      "canonical": 189,
+      "author_number": 148,
+      "cns_number": 148
+    },
+    {
+      "role": "a5",
+      "canonical": 190,
+      "author_number": 149,
+      "cns_number": 149
+    },
+    {
+      "role": "a5",
+      "canonical": 191,
+      "author_number": 150,
+      "cns_number": 150
+    },
+    {
+      "role": "a5",
+      "canonical": 192,
+      "author_number": 151,
+      "cns_number": 151
+    },
+    {
+      "role": "a5",
+      "canonical": 193,
+      "author_number": 152,
+      "cns_number": 152
+    },
+    {
+      "role": "a5",
+      "canonical": 194,
+      "author_number": 153,
+      "cns_number": 153
+    },
+    {
+      "role": "a5",
+      "canonical": 195,
+      "author_number": 154,
+      "cns_number": 154
+    },
+    {
+      "role": "a5",
+      "canonical": 196,
+      "author_number": 155,
+      "cns_number": 155
+    },
+    {
+      "role": "a5",
+      "canonical": 197,
+      "author_number": 156,
+      "cns_number": 156
+    },
+    {
+      "role": "a5",
+      "canonical": 198,
+      "author_number": 157,
+      "cns_number": 157
+    },
+    {
+      "role": "a5",
+      "canonical": 199,
+      "author_number": 158,
+      "cns_number": 158
+    },
+    {
+      "role": "a5",
+      "canonical": 200,
+      "author_number": 159,
+      "cns_number": 159
+    },
+    {
+      "role": "a5",
+      "canonical": 201,
+      "author_number": 160,
+      "cns_number": 160
+    },
+    {
+      "role": "a5",
+      "canonical": 202,
+      "author_number": 161,
+      "cns_number": 161
+    },
+    {
+      "role": "a5",
+      "canonical": 203,
+      "author_number": 162,
+      "cns_number": 162
+    },
+    {
+      "role": "a5",
+      "canonical": 204,
+      "author_number": 163,
+      "cns_number": 163
+    },
+    {
+      "role": "a5",
+      "canonical": 205,
+      "author_number": 164,
+      "cns_number": 164
+    },
+    {
+      "role": "a5",
+      "canonical": 206,
+      "author_number": 165,
+      "cns_number": 165
+    },
+    {
+      "role": "a5",
+      "canonical": 207,
+      "author_number": 166,
+      "cns_number": 166
+    },
+    {
+      "role": "a5",
+      "canonical": 208,
+      "author_number": 167,
+      "cns_number": 167
+    },
+    {
+      "role": "a5",
+      "canonical": 209,
+      "author_number": 168,
+      "cns_number": 168
+    },
+    {
+      "role": "a5",
+      "canonical": 210,
+      "author_number": 169,
+      "cns_number": 169
+    },
+    {
+      "role": "a5",
+      "canonical": 211,
+      "author_number": 170,
+      "cns_number": 170
+    },
+    {
+      "role": "a5",
+      "canonical": 212,
+      "author_number": 171,
+      "cns_number": 171
+    },
+    {
+      "role": "a5",
+      "canonical": 213,
+      "author_number": 172,
+      "cns_number": 172
+    },
+    {
+      "role": "a5",
+      "canonical": 214,
+      "author_number": 173,
+      "cns_number": 173
+    },
+    {
+      "role": "a5",
+      "canonical": 215,
+      "author_number": 174,
+      "cns_number": 174
+    },
+    {
+      "role": "a5",
+      "canonical": 216,
+      "author_number": 175,
+      "cns_number": 175
+    },
+    {
+      "role": "a5",
+      "canonical": 217,
+      "author_number": 176,
+      "cns_number": 176
+    },
+    {
+      "role": "a5",
+      "canonical": 218,
+      "author_number": 177,
+      "cns_number": 177
+    },
+    {
+      "role": "a5",
+      "canonical": 219,
+      "author_number": 178,
+      "cns_number": 178
+    },
+    {
+      "role": "a5",
+      "canonical": 220,
+      "author_number": 179,
+      "cns_number": 179
+    },
+    {
+      "role": "a5",
+      "canonical": 221,
+      "author_number": 180,
+      "cns_number": 180
+    },
+    {
+      "role": "a5",
+      "canonical": 222,
+      "author_number": 181,
+      "cns_number": 181
+    },
+    {
+      "role": "a5",
+      "canonical": 223,
+      "author_number": 182,
+      "cns_number": 182
+    },
+    {
+      "role": "a5",
+      "canonical": 224,
+      "author_number": 183,
+      "cns_number": 183
+    },
+    {
+      "role": "a5",
+      "canonical": 225,
+      "author_number": 184,
+      "cns_number": 184
+    },
+    {
+      "role": "a5",
+      "canonical": 226,
+      "author_number": 185,
+      "cns_number": 185
+    },
+    {
+      "role": "a5",
+      "canonical": 227,
+      "author_number": 186,
+      "cns_number": 186
+    },
+    {
+      "role": "a5",
+      "canonical": 228,
+      "author_number": 187,
+      "cns_number": 187
+    },
+    {
+      "role": "a5",
+      "canonical": 229,
+      "author_number": 188,
+      "cns_number": 188
+    },
+    {
+      "role": "a5",
+      "canonical": 230,
+      "author_number": 189,
+      "cns_number": 189
+    },
+    {
+      "role": "a5",
+      "canonical": 231,
+      "author_number": 190,
+      "cns_number": 190
+    },
+    {
+      "role": "a5",
+      "canonical": 232,
+      "author_number": 191,
+      "cns_number": 191
+    },
+    {
+      "role": "a5",
+      "canonical": 233,
+      "author_number": 192,
+      "cns_number": 192
+    },
+    {
+      "role": "a5",
+      "canonical": 234,
+      "author_number": 193,
+      "cns_number": 193
+    },
+    {
+      "role": "a5",
+      "canonical": 235,
+      "author_number": 194,
+      "cns_number": 194
+    },
+    {
+      "role": "a5",
+      "canonical": 236,
+      "author_number": 195,
+      "cns_number": 195
+    },
+    {
+      "role": "a5",
+      "canonical": 237,
+      "author_number": 196,
+      "cns_number": 196
+    },
+    {
+      "role": "a5",
+      "canonical": 238,
+      "author_number": 197,
+      "cns_number": 197
+    },
+    {
+      "role": "a5",
+      "canonical": 239,
+      "author_number": 198,
+      "cns_number": 198
+    },
+    {
+      "role": "a5",
+      "canonical": 240,
+      "author_number": 199,
+      "cns_number": 199
+    },
+    {
+      "role": "a5",
+      "canonical": 241,
+      "author_number": 200,
+      "cns_number": 200
+    },
+    {
+      "role": "a5",
+      "canonical": 242,
+      "author_number": 201,
+      "cns_number": 201
+    },
+    {
+      "role": "a5",
+      "canonical": 243,
+      "author_number": 202,
+      "cns_number": 202
+    },
+    {
+      "role": "a5",
+      "canonical": 244,
+      "author_number": 203,
+      "cns_number": 203
+    },
+    {
+      "role": "a5",
+      "canonical": 245,
+      "author_number": 204,
+      "cns_number": 204
+    },
+    {
+      "role": "a5",
+      "canonical": 246,
+      "author_number": 205,
+      "cns_number": 205
+    },
+    {
+      "role": "a5",
+      "canonical": 247,
+      "author_number": 206,
+      "cns_number": 206
+    },
+    {
+      "role": "a5",
+      "canonical": 248,
+      "author_number": 207,
+      "cns_number": 207
+    },
+    {
+      "role": "a5",
+      "canonical": 249,
+      "author_number": 208,
+      "cns_number": 208
+    },
+    {
+      "role": "a5",
+      "canonical": 250,
+      "author_number": 209,
+      "cns_number": 209
+    },
+    {
+      "role": "a5",
+      "canonical": 251,
+      "author_number": 210,
+      "cns_number": 210
+    },
+    {
+      "role": "a5",
+      "canonical": 252,
+      "author_number": 211,
+      "cns_number": 211
+    },
+    {
+      "role": "a5",
+      "canonical": 253,
+      "author_number": 212,
+      "cns_number": 212
+    },
+    {
+      "role": "a5",
+      "canonical": 254,
+      "author_number": 213,
+      "cns_number": 213
+    },
+    {
+      "role": "a5",
+      "canonical": 255,
+      "author_number": 214,
+      "cns_number": 214
+    },
+    {
+      "role": "a5",
+      "canonical": 256,
+      "author_number": 215,
+      "cns_number": 215
+    },
+    {
+      "role": "a5",
+      "canonical": 257,
+      "author_number": 216,
+      "cns_number": 216
+    },
+    {
+      "role": "a5",
+      "canonical": 258,
+      "author_number": 217,
+      "cns_number": 217
+    },
+    {
+      "role": "a5",
+      "canonical": 259,
+      "author_number": 218,
+      "cns_number": 218
+    },
+    {
+      "role": "a5",
+      "canonical": 260,
+      "author_number": 219,
+      "cns_number": 219
+    },
+    {
+      "role": "a5",
+      "canonical": 261,
+      "author_number": 220,
+      "cns_number": 220
+    },
+    {
+      "role": "a5",
+      "canonical": 262,
+      "author_number": 221,
+      "cns_number": 221
+    },
+    {
+      "role": "a5",
+      "canonical": 263,
+      "author_number": 222,
+      "cns_number": 222
+    },
+    {
+      "role": "a5",
+      "canonical": 264,
+      "author_number": 223,
+      "cns_number": 223
+    },
+    {
+      "role": "a5",
+      "canonical": 265,
+      "author_number": 224,
+      "cns_number": 224
+    },
+    {
+      "role": "a5",
+      "canonical": 266,
+      "author_number": 225,
+      "cns_number": 225
+    },
+    {
+      "role": "a5",
+      "canonical": 267,
+      "author_number": 226,
+      "cns_number": 226
+    },
+    {
+      "role": "a5",
+      "canonical": 268,
+      "author_number": 227,
+      "cns_number": 227
+    },
+    {
+      "role": "a5",
+      "canonical": 269,
+      "author_number": 228,
+      "cns_number": 228
+    },
+    {
+      "role": "a5",
+      "canonical": 270,
+      "author_number": 229,
+      "cns_number": 229
+    },
+    {
+      "role": "a5",
+      "canonical": 271,
+      "author_number": 230,
+      "cns_number": 230
+    },
+    {
+      "role": "a5",
+      "canonical": 272,
+      "author_number": 231,
+      "cns_number": 231
+    },
+    {
+      "role": "a5",
+      "canonical": 273,
+      "author_number": 232,
+      "cns_number": 232
+    },
+    {
+      "role": "a5",
+      "canonical": 274,
+      "author_number": 233,
+      "cns_number": 233
+    },
+    {
+      "role": "a5",
+      "canonical": 275,
+      "author_number": 234,
+      "cns_number": 234
+    },
+    {
+      "role": "a5",
+      "canonical": 276,
+      "author_number": 235,
+      "cns_number": 235
+    },
+    {
+      "role": "a5",
+      "canonical": 277,
+      "author_number": 236,
+      "cns_number": 236
+    },
+    {
+      "role": "a5",
+      "canonical": 278,
+      "author_number": 237,
+      "cns_number": 237
+    },
+    {
+      "role": "a5",
+      "canonical": 279,
+      "author_number": 238,
+      "cns_number": 238
+    },
+    {
+      "role": "a5",
+      "canonical": 280,
+      "author_number": 239,
+      "cns_number": 239
+    },
+    {
+      "role": "a5",
+      "canonical": 281,
+      "author_number": 240,
+      "cns_number": 240
+    },
+    {
+      "role": "a5",
+      "canonical": 282,
+      "author_number": 241,
+      "cns_number": 241
+    },
+    {
+      "role": "a5",
+      "canonical": 283,
+      "author_number": 242,
+      "cns_number": 242
+    },
+    {
+      "role": "a5",
+      "canonical": 284,
+      "author_number": 243,
+      "cns_number": 243
+    },
+    {
+      "role": "a5",
+      "canonical": 285,
+      "author_number": 244,
+      "cns_number": 244
+    },
+    {
+      "role": "a5",
+      "canonical": 286,
+      "author_number": 245,
+      "cns_number": 245
+    },
+    {
+      "role": "a5",
+      "canonical": 287,
+      "author_number": 246,
+      "cns_number": 246
+    },
+    {
+      "role": "a5",
+      "canonical": 288,
+      "author_number": 247,
+      "cns_number": 247
+    },
+    {
+      "role": "a5",
+      "canonical": 289,
+      "author_number": 248,
+      "cns_number": 248
+    },
+    {
+      "role": "a5",
+      "canonical": 290,
+      "author_number": 249,
+      "cns_number": 249
+    },
+    {
+      "role": "a5",
+      "canonical": 291,
+      "author_number": 250,
+      "cns_number": 250
+    },
+    {
+      "role": "a5",
+      "canonical": 292,
+      "author_number": 251,
+      "cns_number": 251
+    },
+    {
+      "role": "a5",
+      "canonical": 293,
+      "author_number": 252,
+      "cns_number": 252
+    },
+    {
+      "role": "a5",
+      "canonical": 294,
+      "author_number": 253,
+      "cns_number": 253
+    },
+    {
+      "role": "a5",
+      "canonical": 295,
+      "author_number": 254,
+      "cns_number": 254
+    },
+    {
+      "role": "a5",
+      "canonical": 296,
+      "author_number": 255,
+      "cns_number": 255
+    },
+    {
+      "role": "a5",
+      "canonical": 297,
+      "author_number": 256,
+      "cns_number": 256
+    },
+    {
+      "role": "a5",
+      "canonical": 298,
+      "author_number": 257,
+      "cns_number": 257
+    },
+    {
+      "role": "a5",
+      "canonical": 299,
+      "author_number": 258,
+      "cns_number": 258
+    },
+    {
+      "role": "a5",
+      "canonical": 300,
+      "author_number": 259,
+      "cns_number": 259
+    },
+    {
+      "role": "a5",
+      "canonical": 301,
+      "author_number": 260,
+      "cns_number": 260
+    },
+    {
+      "role": "a5",
+      "canonical": 302,
+      "author_number": 261,
+      "cns_number": 261
+    },
+    {
+      "role": "a5",
+      "canonical": 303,
+      "author_number": 262,
+      "cns_number": 262
+    },
+    {
+      "role": "a5",
+      "canonical": 304,
+      "author_number": 263,
+      "cns_number": 263
+    },
+    {
+      "role": "a5",
+      "canonical": 305,
+      "author_number": 264,
+      "cns_number": 264
+    },
+    {
+      "role": "a5",
+      "canonical": 306,
+      "author_number": 265,
+      "cns_number": 265
+    },
+    {
+      "role": "a5",
+      "canonical": 307,
+      "author_number": 266,
+      "cns_number": 266
+    },
+    {
+      "role": "a5",
+      "canonical": 308,
+      "author_number": 267,
+      "cns_number": 267
+    },
+    {
+      "role": "a5",
+      "canonical": 309,
+      "author_number": 268,
+      "cns_number": 268
+    },
+    {
+      "role": "a5",
+      "canonical": 310,
+      "author_number": 269,
+      "cns_number": 269
+    },
+    {
+      "role": "a5",
+      "canonical": 311,
+      "author_number": 270,
+      "cns_number": 270
+    },
+    {
+      "role": "a5",
+      "canonical": 312,
+      "author_number": 271,
+      "cns_number": 271
+    },
+    {
+      "role": "a5",
+      "canonical": 313,
+      "author_number": 272,
+      "cns_number": 272
+    },
+    {
+      "role": "a5",
+      "canonical": 314,
+      "author_number": 273,
+      "cns_number": 273
+    },
+    {
+      "role": "a5",
+      "canonical": 315,
+      "author_number": 274,
+      "cns_number": 274
+    },
+    {
+      "role": "a5",
+      "canonical": 316,
+      "author_number": 275,
+      "cns_number": 275
+    },
+    {
+      "role": "a5",
+      "canonical": 317,
+      "author_number": 276,
+      "cns_number": 276
+    },
+    {
+      "role": "a5",
+      "canonical": 318,
+      "author_number": 277,
+      "cns_number": 277
+    },
+    {
+      "role": "a5",
+      "canonical": 319,
+      "author_number": 278,
+      "cns_number": 278
+    },
+    {
+      "role": "a5",
+      "canonical": 320,
+      "author_number": 279,
+      "cns_number": 279
+    },
+    {
+      "role": "a5",
+      "canonical": 321,
+      "author_number": 280,
+      "cns_number": 280
+    },
+    {
+      "role": "a5",
+      "canonical": 322,
+      "author_number": 281,
+      "cns_number": 281
+    },
+    {
+      "role": "a5",
+      "canonical": 323,
+      "author_number": 282,
+      "cns_number": 282
+    },
+    {
+      "role": "a5",
+      "canonical": 324,
+      "author_number": 283,
+      "cns_number": 283
+    },
+    {
+      "role": "a5",
+      "canonical": 325,
+      "author_number": 284,
+      "cns_number": 284
+    },
+    {
+      "role": "a5",
+      "canonical": 326,
+      "author_number": 285,
+      "cns_number": 285
+    },
+    {
+      "role": "a5",
+      "canonical": 327,
+      "author_number": 286,
+      "cns_number": 286
+    },
+    {
+      "role": "a5",
+      "canonical": 328,
+      "author_number": 287,
+      "cns_number": 287
+    },
+    {
+      "role": "a5",
+      "canonical": 329,
+      "author_number": 288,
+      "cns_number": 288
+    },
+    {
+      "role": "a5",
+      "canonical": 330,
+      "author_number": 289,
+      "cns_number": 289
+    },
+    {
+      "role": "a5",
+      "canonical": 331,
+      "author_number": 290,
+      "cns_number": 290
+    },
+    {
+      "role": "a5",
+      "canonical": 332,
+      "author_number": 291,
+      "cns_number": 291
+    },
+    {
+      "role": "a5",
+      "canonical": 333,
+      "author_number": 292,
+      "cns_number": 292
+    },
+    {
+      "role": "a5",
+      "canonical": 334,
+      "author_number": 293,
+      "cns_number": 293
+    },
+    {
+      "role": "a5",
+      "canonical": 335,
+      "author_number": 294,
+      "cns_number": 294
+    },
+    {
+      "role": "a5",
+      "canonical": 336,
+      "author_number": 295,
+      "cns_number": 295
+    },
+    {
+      "role": "a5",
+      "canonical": 337,
+      "author_number": 296,
+      "cns_number": 296
+    },
+    {
+      "role": "a5",
+      "canonical": 338,
+      "author_number": 297,
+      "cns_number": 297
+    },
+    {
+      "role": "a5",
+      "canonical": 339,
+      "author_number": 298,
+      "cns_number": 298
+    },
+    {
+      "role": "a5",
+      "canonical": 340,
+      "author_number": 299,
+      "cns_number": 299
+    },
+    {
+      "role": "a5",
+      "canonical": 341,
+      "author_number": 300,
+      "cns_number": 300
+    },
+    {
+      "role": "a5",
+      "canonical": 342,
+      "author_number": 301,
+      "cns_number": 301
+    },
+    {
+      "role": "a5",
+      "canonical": 343,
+      "author_number": 302,
+      "cns_number": 302
+    },
+    {
+      "role": "a5",
+      "canonical": 344,
+      "author_number": 303,
+      "cns_number": 303
+    },
+    {
+      "role": "a5",
+      "canonical": 345,
+      "author_number": 304,
+      "cns_number": 304
+    },
+    {
+      "role": "a5",
+      "canonical": 346,
+      "author_number": 305,
+      "cns_number": 305
+    },
+    {
+      "role": "a5",
+      "canonical": 347,
+      "author_number": 306,
+      "cns_number": 306
+    },
+    {
+      "role": "a5",
+      "canonical": 348,
+      "author_number": 307,
+      "cns_number": 307
+    },
+    {
+      "role": "a5",
+      "canonical": 349,
+      "author_number": 308,
+      "cns_number": 308
+    },
+    {
+      "role": "a5",
+      "canonical": 350,
+      "author_number": 309,
+      "cns_number": 309
+    },
+    {
+      "role": "a5",
+      "canonical": 351,
+      "author_number": 310,
+      "cns_number": 310
+    },
+    {
+      "role": "a5",
+      "canonical": 352,
+      "author_number": 311,
+      "cns_number": 311
+    },
+    {
+      "role": "a5",
+      "canonical": 353,
+      "author_number": 312,
+      "cns_number": 312
+    },
+    {
+      "role": "a5",
+      "canonical": 354,
+      "author_number": 313,
+      "cns_number": 313
+    },
+    {
+      "role": "a5",
+      "canonical": 355,
+      "author_number": 314,
+      "cns_number": 314
+    },
+    {
+      "role": "a5",
+      "canonical": 356,
+      "author_number": 315,
+      "cns_number": 315
+    },
+    {
+      "role": "a5",
+      "canonical": 357,
+      "author_number": 316,
+      "cns_number": 316
+    },
+    {
+      "role": "a5",
+      "canonical": 358,
+      "author_number": 317,
+      "cns_number": 317
+    },
+    {
+      "role": "a5",
+      "canonical": 359,
+      "author_number": 318,
+      "cns_number": 318
+    },
+    {
+      "role": "a5",
+      "canonical": 360,
+      "author_number": 319,
+      "cns_number": 319
+    },
+    {
+      "role": "a5",
+      "canonical": 361,
+      "author_number": 320,
+      "cns_number": 320
+    },
+    {
+      "role": "a5",
+      "canonical": 362,
+      "author_number": 321,
+      "cns_number": 321
+    },
+    {
+      "role": "a5",
+      "canonical": 363,
+      "author_number": 322,
+      "cns_number": 322
+    },
+    {
+      "role": "a5",
+      "canonical": 364,
+      "author_number": 323,
+      "cns_number": 323
+    },
+    {
+      "role": "a5",
+      "canonical": 365,
+      "author_number": 324,
+      "cns_number": 324
+    },
+    {
+      "role": "a5",
+      "canonical": 366,
+      "author_number": 325,
+      "cns_number": 325
+    },
+    {
+      "role": "a5",
+      "canonical": 367,
+      "author_number": 326,
+      "cns_number": 326
+    },
+    {
+      "role": "a5",
+      "canonical": 368,
+      "author_number": 327,
+      "cns_number": 327
+    },
+    {
+      "role": "a5",
+      "canonical": 369,
+      "author_number": 328,
+      "cns_number": 328
+    },
+    {
+      "role": "a5",
+      "canonical": 370,
+      "author_number": 329,
+      "cns_number": 329
+    },
+    {
+      "role": "a5",
+      "canonical": 371,
+      "author_number": 330,
+      "cns_number": 330
+    },
+    {
+      "role": "a5",
+      "canonical": 372,
+      "author_number": 331,
+      "cns_number": 331
+    },
+    {
+      "role": "a5",
+      "canonical": 373,
+      "author_number": 332,
+      "cns_number": 332
+    },
+    {
+      "role": "a5",
+      "canonical": 374,
+      "author_number": 333,
+      "cns_number": 333
+    },
+    {
+      "role": "a5",
+      "canonical": 375,
+      "author_number": 334,
+      "cns_number": 334
+    },
+    {
+      "role": "a5",
+      "canonical": 376,
+      "author_number": 335,
+      "cns_number": 335
+    },
+    {
+      "role": "a5",
+      "canonical": 377,
+      "author_number": 336,
+      "cns_number": 336
+    },
+    {
+      "role": "a5",
+      "canonical": 378,
+      "author_number": 337,
+      "cns_number": 337
+    },
+    {
+      "role": "a5",
+      "canonical": 379,
+      "author_number": 338,
+      "cns_number": 338
+    },
+    {
+      "role": "a5",
+      "canonical": 380,
+      "author_number": 339,
+      "cns_number": 339
+    },
+    {
+      "role": "a5",
+      "canonical": 381,
+      "author_number": 340,
+      "cns_number": 340
+    },
+    {
+      "role": "a5",
+      "canonical": 382,
+      "author_number": 341,
+      "cns_number": 341
+    },
+    {
+      "role": "a5",
+      "canonical": 383,
+      "author_number": 342,
+      "cns_number": 342
+    },
+    {
+      "role": "a5",
+      "canonical": 384,
+      "author_number": 343,
+      "cns_number": 343
+    },
+    {
+      "role": "a5",
+      "canonical": 385,
+      "author_number": 344,
+      "cns_number": 344
+    },
+    {
+      "role": "a5",
+      "canonical": 386,
+      "author_number": 345,
+      "cns_number": 345
+    },
+    {
+      "role": "a5",
+      "canonical": 387,
+      "author_number": 346,
+      "cns_number": 346
+    },
+    {
+      "role": "a5",
+      "canonical": 388,
+      "author_number": 347,
+      "cns_number": 347
+    },
+    {
+      "role": "a5",
+      "canonical": 389,
+      "author_number": 348,
+      "cns_number": 348
+    },
+    {
+      "role": "a5",
+      "canonical": 390,
+      "author_number": 349,
+      "cns_number": 349
+    },
+    {
+      "role": "a5",
+      "canonical": 391,
+      "author_number": 350,
+      "cns_number": 350
+    },
+    {
+      "role": "a5",
+      "canonical": 392,
+      "author_number": 351,
+      "cns_number": 351
+    },
+    {
+      "role": "a5",
+      "canonical": 393,
+      "author_number": 352,
+      "cns_number": 352
+    },
+    {
+      "role": "a5",
+      "canonical": 394,
+      "author_number": 353,
+      "cns_number": 353
+    },
+    {
+      "role": "a5",
+      "canonical": 395,
+      "author_number": 354,
+      "cns_number": 354
+    },
+    {
+      "role": "a5",
+      "canonical": 396,
+      "author_number": 355,
+      "cns_number": 355
+    },
+    {
+      "role": "a5",
+      "canonical": 397,
+      "author_number": 356,
+      "cns_number": 356
+    },
+    {
+      "role": "a5",
+      "canonical": 398,
+      "author_number": 357,
+      "cns_number": 357
+    },
+    {
+      "role": "a5",
+      "canonical": 399,
+      "author_number": 358,
+      "cns_number": 358
+    },
+    {
+      "role": "a5",
+      "canonical": 400,
+      "author_number": 359,
+      "cns_number": 359
+    },
+    {
+      "role": "a5",
+      "canonical": 401,
+      "author_number": 360,
+      "cns_number": 360
+    },
+    {
+      "role": "a5",
+      "canonical": 402,
+      "author_number": 361,
+      "cns_number": 361
+    },
+    {
+      "role": "a5",
+      "canonical": 403,
+      "author_number": 362,
+      "cns_number": 362
+    },
+    {
+      "role": "a5",
+      "canonical": 404,
+      "author_number": 363,
+      "cns_number": 363
+    },
+    {
+      "role": "a5",
+      "canonical": 405,
+      "author_number": 364,
+      "cns_number": 364
+    },
+    {
+      "role": "a5",
+      "canonical": 406,
+      "author_number": 365,
+      "cns_number": 365
+    },
+    {
+      "role": "a5",
+      "canonical": 407,
+      "author_number": 366,
+      "cns_number": 366
+    },
+    {
+      "role": "a5",
+      "canonical": 408,
+      "author_number": 367,
+      "cns_number": 367
+    },
+    {
+      "role": "a5",
+      "canonical": 409,
+      "author_number": 368,
+      "cns_number": 368
+    },
+    {
+      "role": "a5",
+      "canonical": 410,
+      "author_number": 369,
+      "cns_number": 369
+    },
+    {
+      "role": "a5",
+      "canonical": 411,
+      "author_number": 370,
+      "cns_number": 370
+    },
+    {
+      "role": "a5",
+      "canonical": 412,
+      "author_number": 371,
+      "cns_number": 371
+    },
+    {
+      "role": "a5",
+      "canonical": 413,
+      "author_number": 372,
+      "cns_number": 372
+    },
+    {
+      "role": "a5",
+      "canonical": 414,
+      "author_number": 373,
+      "cns_number": 373
+    },
+    {
+      "role": "a5",
+      "canonical": 415,
+      "author_number": 374,
+      "cns_number": 374
+    },
+    {
+      "role": "a5",
+      "canonical": 416,
+      "author_number": 375,
+      "cns_number": 375
+    },
+    {
+      "role": "a5",
+      "canonical": 417,
+      "author_number": 376,
+      "cns_number": 376
+    },
+    {
+      "role": "a5",
+      "canonical": 418,
+      "author_number": 377,
+      "cns_number": 377
+    },
+    {
+      "role": "a5",
+      "canonical": 419,
+      "author_number": 378,
+      "cns_number": 378
+    },
+    {
+      "role": "a5",
+      "canonical": 420,
+      "author_number": 379,
+      "cns_number": 379
+    },
+    {
+      "role": "a5",
+      "canonical": 421,
+      "author_number": 380,
+      "cns_number": 380
+    },
+    {
+      "role": "a5",
+      "canonical": 422,
+      "author_number": 381,
+      "cns_number": 381
+    },
+    {
+      "role": "a5",
+      "canonical": 423,
+      "author_number": 382,
+      "cns_number": 382
+    },
+    {
+      "role": "a5",
+      "canonical": 424,
+      "author_number": 383,
+      "cns_number": 383
+    },
+    {
+      "role": "a5",
+      "canonical": 425,
+      "author_number": 384,
+      "cns_number": 384
+    },
+    {
+      "role": "a5",
+      "canonical": 426,
+      "author_number": 385,
+      "cns_number": 385
+    },
+    {
+      "role": "a5",
+      "canonical": 427,
+      "author_number": 386,
+      "cns_number": 386
+    },
+    {
+      "role": "a5",
+      "canonical": 428,
+      "author_number": 387,
+      "cns_number": 387
+    },
+    {
+      "role": "a5",
+      "canonical": 429,
+      "author_number": 388,
+      "cns_number": 388
+    },
+    {
+      "role": "a5",
+      "canonical": 430,
+      "author_number": 389,
+      "cns_number": 389
+    },
+    {
+      "role": "a5",
+      "canonical": 431,
+      "author_number": 390,
+      "cns_number": 390
+    },
+    {
+      "role": "a5",
+      "canonical": 432,
+      "author_number": 391,
+      "cns_number": 391
+    },
+    {
+      "role": "a5",
+      "canonical": 433,
+      "author_number": 392,
+      "cns_number": 392
+    },
+    {
+      "role": "a5",
+      "canonical": 434,
+      "author_number": 393,
+      "cns_number": 393
+    },
+    {
+      "role": "a5",
+      "canonical": 435,
+      "author_number": 394,
+      "cns_number": 394
+    },
+    {
+      "role": "a5",
+      "canonical": 436,
+      "author_number": 395,
+      "cns_number": 395
+    },
+    {
+      "role": "a5",
+      "canonical": 437,
+      "author_number": 396,
+      "cns_number": 396
+    },
+    {
+      "role": "a5",
+      "canonical": 438,
+      "author_number": 397,
+      "cns_number": 397
+    },
+    {
+      "role": "a5",
+      "canonical": 439,
+      "author_number": 398,
+      "cns_number": 398
+    },
+    {
+      "role": "a5",
+      "canonical": 440,
+      "author_number": 399,
+      "cns_number": 399
+    },
+    {
+      "role": "a5",
+      "canonical": 441,
+      "author_number": 400,
+      "cns_number": 400
+    },
+    {
+      "role": "a5",
+      "canonical": 442,
+      "author_number": 401,
+      "cns_number": 401
+    },
+    {
+      "role": "a5",
+      "canonical": 443,
+      "author_number": 402,
+      "cns_number": 402
+    },
+    {
+      "role": "a5",
+      "canonical": 444,
+      "author_number": 403,
+      "cns_number": 403
+    },
+    {
+      "role": "a5",
+      "canonical": 445,
+      "author_number": 404,
+      "cns_number": 404
+    },
+    {
+      "role": "a5",
+      "canonical": 446,
+      "author_number": 405,
+      "cns_number": 405
+    },
+    {
+      "role": "a5",
+      "canonical": 447,
+      "author_number": 406,
+      "cns_number": 406
+    },
+    {
+      "role": "a5",
+      "canonical": 448,
+      "author_number": 407,
+      "cns_number": 407
+    },
+    {
+      "role": "a5",
+      "canonical": 449,
+      "author_number": 408,
+      "cns_number": 408
+    },
+    {
+      "role": "a5",
+      "canonical": 450,
+      "author_number": 409,
+      "cns_number": 409
+    },
+    {
+      "role": "a5",
+      "canonical": 451,
+      "author_number": 410,
+      "cns_number": 410
+    },
+    {
+      "role": "a5",
+      "canonical": 452,
+      "author_number": 411,
+      "cns_number": 411
+    },
+    {
+      "role": "a5",
+      "canonical": 453,
+      "author_number": 412,
+      "cns_number": 412
+    },
+    {
+      "role": "a5",
+      "canonical": 454,
+      "author_number": 413,
+      "cns_number": 413
+    },
+    {
+      "role": "a5",
+      "canonical": 455,
+      "author_number": 414,
+      "cns_number": 414
+    },
+    {
+      "role": "a5",
+      "canonical": 456,
+      "author_number": 415,
+      "cns_number": 415
+    },
+    {
+      "role": "a5",
+      "canonical": 457,
+      "author_number": 416,
+      "cns_number": 416
+    },
+    {
+      "role": "a5",
+      "canonical": 458,
+      "author_number": 417,
+      "cns_number": 417
+    },
+    {
+      "role": "a5",
+      "canonical": 459,
+      "author_number": 418,
+      "cns_number": 418
+    },
+    {
+      "role": "a5",
+      "canonical": 460,
+      "author_number": 419,
+      "cns_number": 419
+    },
+    {
+      "role": "a5",
+      "canonical": 461,
+      "author_number": 420,
+      "cns_number": 420
+    },
+    {
+      "role": "a5",
+      "canonical": 462,
+      "author_number": 421,
+      "cns_number": 421
+    },
+    {
+      "role": "a5",
+      "canonical": 463,
+      "author_number": 422,
+      "cns_number": 422
+    },
+    {
+      "role": "a5",
+      "canonical": 464,
+      "author_number": 423,
+      "cns_number": 423
+    },
+    {
+      "role": "a5",
+      "canonical": 465,
+      "author_number": 424,
+      "cns_number": 424
+    },
+    {
+      "role": "a5",
+      "canonical": 466,
+      "author_number": 425,
+      "cns_number": 425
+    },
+    {
+      "role": "a5",
+      "canonical": 467,
+      "author_number": 426,
+      "cns_number": 426
+    },
+    {
+      "role": "a5",
+      "canonical": 468,
+      "author_number": 427,
+      "cns_number": 427
+    },
+    {
+      "role": "a5",
+      "canonical": 469,
+      "author_number": 428,
+      "cns_number": 428
+    },
+    {
+      "role": "a5",
+      "canonical": 470,
+      "author_number": 429,
+      "cns_number": 429
+    },
+    {
+      "role": "a5",
+      "canonical": 471,
+      "author_number": 430,
+      "cns_number": 430
+    },
+    {
+      "role": "a5",
+      "canonical": 472,
+      "author_number": 431,
+      "cns_number": 431
+    },
+    {
+      "role": "a5",
+      "canonical": 473,
+      "author_number": 432,
+      "cns_number": 432
+    },
+    {
+      "role": "a5",
+      "canonical": 474,
+      "author_number": 433,
+      "cns_number": 433
+    },
+    {
+      "role": "a5",
+      "canonical": 475,
+      "author_number": 434,
+      "cns_number": 434
+    },
+    {
+      "role": "a5",
+      "canonical": 476,
+      "author_number": 435,
+      "cns_number": 435
+    },
+    {
+      "role": "a5",
+      "canonical": 477,
+      "author_number": 436,
+      "cns_number": 436
+    },
+    {
+      "role": "a5",
+      "canonical": 478,
+      "author_number": 437,
+      "cns_number": 437
+    },
+    {
+      "role": "a5",
+      "canonical": 479,
+      "author_number": 438,
+      "cns_number": 438
+    },
+    {
+      "role": "a5",
+      "canonical": 480,
+      "author_number": 439,
+      "cns_number": 439
+    },
+    {
+      "role": "a5",
+      "canonical": 481,
+      "author_number": 440,
+      "cns_number": 440
+    },
+    {
+      "role": "a5",
+      "canonical": 482,
+      "author_number": 441,
+      "cns_number": 441
+    },
+    {
+      "role": "a5",
+      "canonical": 483,
+      "author_number": 442,
+      "cns_number": 442
+    },
+    {
+      "role": "a5",
+      "canonical": 484,
+      "author_number": 443,
+      "cns_number": 443
+    },
+    {
+      "role": "a5",
+      "canonical": 485,
+      "author_number": 444,
+      "cns_number": 444
+    },
+    {
+      "role": "a5",
+      "canonical": 486,
+      "author_number": 445,
+      "cns_number": 445
+    },
+    {
+      "role": "a5",
+      "canonical": 487,
+      "author_number": 446,
+      "cns_number": 446
+    },
+    {
+      "role": "a5",
+      "canonical": 488,
+      "author_number": 447,
+      "cns_number": 447
+    },
+    {
+      "role": "a5",
+      "canonical": 489,
+      "author_number": 448,
+      "cns_number": 448
+    },
+    {
+      "role": "a5",
+      "canonical": 490,
+      "author_number": 449,
+      "cns_number": 449
+    },
+    {
+      "role": "a5",
+      "canonical": 491,
+      "author_number": 450,
+      "cns_number": 450
+    },
+    {
+      "role": "a5",
+      "canonical": 492,
+      "author_number": 451,
+      "cns_number": 451
+    },
+    {
+      "role": "a5",
+      "canonical": 493,
+      "author_number": 452,
+      "cns_number": 452
+    },
+    {
+      "role": "b1",
+      "canonical": 25,
+      "author_number": 5,
+      "cns_number": 1005
+    },
+    {
+      "role": "b1",
+      "canonical": 26,
+      "author_number": 6,
+      "cns_number": 1006
+    },
+    {
+      "role": "b1",
+      "canonical": 27,
+      "author_number": 7,
+      "cns_number": 1007
+    },
+    {
+      "role": "b1",
+      "canonical": 28,
+      "author_number": 8,
+      "cns_number": 1008
+    },
+    {
+      "role": "b1",
+      "canonical": 29,
+      "author_number": 9,
+      "cns_number": 1009
+    },
+    {
+      "role": "b1",
+      "canonical": 30,
+      "author_number": 10,
+      "cns_number": 1010
+    },
+    {
+      "role": "b1",
+      "canonical": 31,
+      "author_number": 11,
+      "cns_number": 1011
+    },
+    {
+      "role": "b1",
+      "canonical": 32,
+      "author_number": 12,
+      "cns_number": 1012
+    },
+    {
+      "role": "b1",
+      "canonical": 33,
+      "author_number": 13,
+      "cns_number": 1013
+    },
+    {
+      "role": "b1",
+      "canonical": 34,
+      "author_number": 14,
+      "cns_number": 1014
+    },
+    {
+      "role": "b1",
+      "canonical": 35,
+      "author_number": 15,
+      "cns_number": 1015
+    },
+    {
+      "role": "b1",
+      "canonical": 36,
+      "author_number": 16,
+      "cns_number": 1016
+    },
+    {
+      "role": "b1",
+      "canonical": 37,
+      "author_number": 17,
+      "cns_number": 1017
+    },
+    {
+      "role": "b1",
+      "canonical": 38,
+      "author_number": 18,
+      "cns_number": 1018
+    },
+    {
+      "role": "b1",
+      "canonical": 39,
+      "author_number": 19,
+      "cns_number": 1019
+    },
+    {
+      "role": "b1",
+      "canonical": 40,
+      "author_number": 20,
+      "cns_number": 1020
+    },
+    {
+      "role": "b1",
+      "canonical": 41,
+      "author_number": 21,
+      "cns_number": 1021
+    },
+    {
+      "role": "b1",
+      "canonical": 42,
+      "author_number": 22,
+      "cns_number": 1022
+    },
+    {
+      "role": "b1",
+      "canonical": 43,
+      "author_number": 23,
+      "cns_number": 1023
+    },
+    {
+      "role": "b1",
+      "canonical": 44,
+      "author_number": 24,
+      "cns_number": 1024
+    },
+    {
+      "role": "b1",
+      "canonical": 45,
+      "author_number": 25,
+      "cns_number": 1025
+    },
+    {
+      "role": "b1",
+      "canonical": 46,
+      "author_number": 26,
+      "cns_number": 1026
+    },
+    {
+      "role": "b1",
+      "canonical": 47,
+      "author_number": 27,
+      "cns_number": 1027
+    },
+    {
+      "role": "b1",
+      "canonical": 48,
+      "author_number": 28,
+      "cns_number": 1028
+    },
+    {
+      "role": "b1",
+      "canonical": 49,
+      "author_number": 29,
+      "cns_number": 1029
+    },
+    {
+      "role": "b1",
+      "canonical": 50,
+      "author_number": 30,
+      "cns_number": 1030
+    },
+    {
+      "role": "b1",
+      "canonical": 51,
+      "author_number": 31,
+      "cns_number": 1031
+    },
+    {
+      "role": "b1",
+      "canonical": 52,
+      "author_number": 32,
+      "cns_number": 1032
+    },
+    {
+      "role": "b1",
+      "canonical": 53,
+      "author_number": 33,
+      "cns_number": 1033
+    },
+    {
+      "role": "b1",
+      "canonical": 54,
+      "author_number": 34,
+      "cns_number": 1034
+    },
+    {
+      "role": "b1",
+      "canonical": 61,
+      "author_number": 41,
+      "cns_number": 1041
+    },
+    {
+      "role": "b1",
+      "canonical": 62,
+      "author_number": 42,
+      "cns_number": 1042
+    },
+    {
+      "role": "b1",
+      "canonical": 63,
+      "author_number": 43,
+      "cns_number": 1043
+    },
+    {
+      "role": "b1",
+      "canonical": 64,
+      "author_number": 44,
+      "cns_number": 1044
+    },
+    {
+      "role": "b1",
+      "canonical": 65,
+      "author_number": 45,
+      "cns_number": 1045
+    },
+    {
+      "role": "b1",
+      "canonical": 66,
+      "author_number": 46,
+      "cns_number": 1046
+    },
+    {
+      "role": "b1",
+      "canonical": 67,
+      "author_number": 47,
+      "cns_number": 1047
+    },
+    {
+      "role": "b1",
+      "canonical": 68,
+      "author_number": 48,
+      "cns_number": 1048
+    },
+    {
+      "role": "b1",
+      "canonical": 69,
+      "author_number": 49,
+      "cns_number": 1049
+    },
+    {
+      "role": "b1",
+      "canonical": 70,
+      "author_number": 50,
+      "cns_number": 1050
+    },
+    {
+      "role": "b1",
+      "canonical": 71,
+      "author_number": 51,
+      "cns_number": 1051
+    },
+    {
+      "role": "b1",
+      "canonical": 72,
+      "author_number": 52,
+      "cns_number": 1052
+    },
+    {
+      "role": "b1",
+      "canonical": 73,
+      "author_number": 53,
+      "cns_number": 1053
+    },
+    {
+      "role": "b1",
+      "canonical": 74,
+      "author_number": 54,
+      "cns_number": 1054
+    },
+    {
+      "role": "b1",
+      "canonical": 75,
+      "author_number": 55,
+      "cns_number": 1055
+    },
+    {
+      "role": "b1",
+      "canonical": 76,
+      "author_number": 56,
+      "cns_number": 1056
+    },
+    {
+      "role": "b1",
+      "canonical": 77,
+      "author_number": 57,
+      "cns_number": 1057
+    },
+    {
+      "role": "b1",
+      "canonical": 78,
+      "author_number": 58,
+      "cns_number": 1058
+    },
+    {
+      "role": "b1",
+      "canonical": 79,
+      "author_number": 59,
+      "cns_number": 1059
+    },
+    {
+      "role": "b1",
+      "canonical": 80,
+      "author_number": 60,
+      "cns_number": 1060
+    },
+    {
+      "role": "b1",
+      "canonical": 81,
+      "author_number": 61,
+      "cns_number": 1061
+    },
+    {
+      "role": "b1",
+      "canonical": 82,
+      "author_number": 62,
+      "cns_number": 1062
+    },
+    {
+      "role": "b1",
+      "canonical": 83,
+      "author_number": 63,
+      "cns_number": 1063
+    },
+    {
+      "role": "b1",
+      "canonical": 84,
+      "author_number": 64,
+      "cns_number": 1064
+    },
+    {
+      "role": "b1",
+      "canonical": 85,
+      "author_number": 65,
+      "cns_number": 1065
+    },
+    {
+      "role": "b1",
+      "canonical": 86,
+      "author_number": 66,
+      "cns_number": 1066
+    },
+    {
+      "role": "b1",
+      "canonical": 87,
+      "author_number": 67,
+      "cns_number": 1067
+    },
+    {
+      "role": "b1",
+      "canonical": 88,
+      "author_number": 68,
+      "cns_number": 1068
+    },
+    {
+      "role": "b1",
+      "canonical": 89,
+      "author_number": 69,
+      "cns_number": 1069
+    },
+    {
+      "role": "b1",
+      "canonical": 90,
+      "author_number": 70,
+      "cns_number": 1070
+    },
+    {
+      "role": "b1",
+      "canonical": 91,
+      "author_number": 71,
+      "cns_number": 1071
+    },
+    {
+      "role": "b1",
+      "canonical": 92,
+      "author_number": 72,
+      "cns_number": 1072
+    },
+    {
+      "role": "b1",
+      "canonical": 93,
+      "author_number": 73,
+      "cns_number": 1073
+    },
+    {
+      "role": "b1",
+      "canonical": 94,
+      "author_number": 74,
+      "cns_number": 1074
+    },
+    {
+      "role": "b1",
+      "canonical": 95,
+      "author_number": 75,
+      "cns_number": 1075
+    },
+    {
+      "role": "b1",
+      "canonical": 96,
+      "author_number": 76,
+      "cns_number": 1076
+    },
+    {
+      "role": "b1",
+      "canonical": 97,
+      "author_number": 77,
+      "cns_number": 1077
+    },
+    {
+      "role": "b1",
+      "canonical": 105,
+      "author_number": 85,
+      "cns_number": 1085
+    },
+    {
+      "role": "b1",
+      "canonical": 106,
+      "author_number": 86,
+      "cns_number": 1086
+    },
+    {
+      "role": "b1",
+      "canonical": 107,
+      "author_number": 87,
+      "cns_number": 1087
+    },
+    {
+      "role": "b1",
+      "canonical": 108,
+      "author_number": 88,
+      "cns_number": 1088
+    },
+    {
+      "role": "b1",
+      "canonical": 109,
+      "author_number": 89,
+      "cns_number": 1089
+    },
+    {
+      "role": "b1",
+      "canonical": 110,
+      "author_number": 90,
+      "cns_number": 1090
+    },
+    {
+      "role": "b1",
+      "canonical": 111,
+      "author_number": 91,
+      "cns_number": 1091
+    },
+    {
+      "role": "b1",
+      "canonical": 112,
+      "author_number": 92,
+      "cns_number": 1092
+    },
+    {
+      "role": "b1",
+      "canonical": 113,
+      "author_number": 93,
+      "cns_number": 1093
+    },
+    {
+      "role": "b1",
+      "canonical": 114,
+      "author_number": 94,
+      "cns_number": 1094
+    },
+    {
+      "role": "b1",
+      "canonical": 115,
+      "author_number": 95,
+      "cns_number": 1095
+    },
+    {
+      "role": "b1",
+      "canonical": 116,
+      "author_number": 96,
+      "cns_number": 1096
+    },
+    {
+      "role": "b1",
+      "canonical": 117,
+      "author_number": 97,
+      "cns_number": 1097
+    },
+    {
+      "role": "b1",
+      "canonical": 118,
+      "author_number": 98,
+      "cns_number": 1098
+    },
+    {
+      "role": "b1",
+      "canonical": 119,
+      "author_number": 99,
+      "cns_number": 1099
+    },
+    {
+      "role": "b1",
+      "canonical": 120,
+      "author_number": 100,
+      "cns_number": 1100
+    },
+    {
+      "role": "b1",
+      "canonical": 121,
+      "author_number": 101,
+      "cns_number": 1101
+    },
+    {
+      "role": "b1",
+      "canonical": 122,
+      "author_number": 102,
+      "cns_number": 1102
+    },
+    {
+      "role": "b1",
+      "canonical": 123,
+      "author_number": 103,
+      "cns_number": 1103
+    },
+    {
+      "role": "b1",
+      "canonical": 124,
+      "author_number": 104,
+      "cns_number": 1104
+    },
+    {
+      "role": "b1",
+      "canonical": 125,
+      "author_number": 105,
+      "cns_number": 1105
+    },
+    {
+      "role": "b1",
+      "canonical": 126,
+      "author_number": 106,
+      "cns_number": 1106
+    },
+    {
+      "role": "b1",
+      "canonical": 127,
+      "author_number": 107,
+      "cns_number": 1107
+    },
+    {
+      "role": "b1",
+      "canonical": 128,
+      "author_number": 108,
+      "cns_number": 1108
+    },
+    {
+      "role": "b1",
+      "canonical": 129,
+      "author_number": 109,
+      "cns_number": 1109
+    },
+    {
+      "role": "b1",
+      "canonical": 130,
+      "author_number": 110,
+      "cns_number": 1110
+    },
+    {
+      "role": "b1",
+      "canonical": 131,
+      "author_number": 111,
+      "cns_number": 1111
+    },
+    {
+      "role": "b1",
+      "canonical": 132,
+      "author_number": 112,
+      "cns_number": 1112
+    },
+    {
+      "role": "b1",
+      "canonical": 133,
+      "author_number": 113,
+      "cns_number": 1113
+    },
+    {
+      "role": "b1",
+      "canonical": 134,
+      "author_number": 114,
+      "cns_number": 1114
+    },
+    {
+      "role": "b1",
+      "canonical": 135,
+      "author_number": 115,
+      "cns_number": 1115
+    },
+    {
+      "role": "b1",
+      "canonical": 136,
+      "author_number": 116,
+      "cns_number": 1116
+    },
+    {
+      "role": "b1",
+      "canonical": 137,
+      "author_number": 117,
+      "cns_number": 1117
+    },
+    {
+      "role": "b1",
+      "canonical": 138,
+      "author_number": 118,
+      "cns_number": 1118
+    },
+    {
+      "role": "b1",
+      "canonical": 139,
+      "author_number": 119,
+      "cns_number": 1119
+    },
+    {
+      "role": "b1",
+      "canonical": 140,
+      "author_number": 120,
+      "cns_number": 1120
+    },
+    {
+      "role": "b1",
+      "canonical": 141,
+      "author_number": 121,
+      "cns_number": 1121
+    },
+    {
+      "role": "b1",
+      "canonical": 142,
+      "author_number": 122,
+      "cns_number": 1122
+    },
+    {
+      "role": "b1",
+      "canonical": 143,
+      "author_number": 123,
+      "cns_number": 1123
+    },
+    {
+      "role": "b1",
+      "canonical": 144,
+      "author_number": 124,
+      "cns_number": 1124
+    },
+    {
+      "role": "b1",
+      "canonical": 145,
+      "author_number": 125,
+      "cns_number": 1125
+    },
+    {
+      "role": "b1",
+      "canonical": 146,
+      "author_number": 126,
+      "cns_number": 1126
+    },
+    {
+      "role": "b1",
+      "canonical": 147,
+      "author_number": 127,
+      "cns_number": 1127
+    },
+    {
+      "role": "b1",
+      "canonical": 148,
+      "author_number": 128,
+      "cns_number": 1128
+    },
+    {
+      "role": "b1",
+      "canonical": 149,
+      "author_number": 129,
+      "cns_number": 1129
+    },
+    {
+      "role": "b1",
+      "canonical": 150,
+      "author_number": 130,
+      "cns_number": 1130
+    },
+    {
+      "role": "b1",
+      "canonical": 151,
+      "author_number": 131,
+      "cns_number": 1131
+    },
+    {
+      "role": "b1",
+      "canonical": 152,
+      "author_number": 132,
+      "cns_number": 1132
+    },
+    {
+      "role": "b1",
+      "canonical": 153,
+      "author_number": 133,
+      "cns_number": 1133
+    },
+    {
+      "role": "b1",
+      "canonical": 154,
+      "author_number": 134,
+      "cns_number": 1134
+    },
+    {
+      "role": "b1",
+      "canonical": 155,
+      "author_number": 135,
+      "cns_number": 1135
+    },
+    {
+      "role": "b1",
+      "canonical": 156,
+      "author_number": 136,
+      "cns_number": 1136
+    },
+    {
+      "role": "b1",
+      "canonical": 157,
+      "author_number": 137,
+      "cns_number": 1137
+    },
+    {
+      "role": "b1",
+      "canonical": 158,
+      "author_number": 138,
+      "cns_number": 1138
+    },
+    {
+      "role": "b1",
+      "canonical": 159,
+      "author_number": 139,
+      "cns_number": 1139
+    },
+    {
+      "role": "b1",
+      "canonical": 160,
+      "author_number": 140,
+      "cns_number": 1140
+    },
+    {
+      "role": "b1",
+      "canonical": 161,
+      "author_number": 141,
+      "cns_number": 1141
+    },
+    {
+      "role": "b1",
+      "canonical": 162,
+      "author_number": 142,
+      "cns_number": 1142
+    },
+    {
+      "role": "b1",
+      "canonical": 163,
+      "author_number": 143,
+      "cns_number": 1143
+    },
+    {
+      "role": "b1",
+      "canonical": 164,
+      "author_number": 144,
+      "cns_number": 1144
+    },
+    {
+      "role": "b1",
+      "canonical": 165,
+      "author_number": 145,
+      "cns_number": 1145
+    },
+    {
+      "role": "b1",
+      "canonical": 166,
+      "author_number": 146,
+      "cns_number": 1146
+    },
+    {
+      "role": "b1",
+      "canonical": 167,
+      "author_number": 147,
+      "cns_number": 1147
+    },
+    {
+      "role": "b1",
+      "canonical": 168,
+      "author_number": 148,
+      "cns_number": 1148
+    },
+    {
+      "role": "b1",
+      "canonical": 169,
+      "author_number": 149,
+      "cns_number": 1149
+    },
+    {
+      "role": "b1",
+      "canonical": 170,
+      "author_number": 150,
+      "cns_number": 1150
+    },
+    {
+      "role": "b1",
+      "canonical": 171,
+      "author_number": 151,
+      "cns_number": 1151
+    },
+    {
+      "role": "b1",
+      "canonical": 172,
+      "author_number": 152,
+      "cns_number": 1152
+    },
+    {
+      "role": "b1",
+      "canonical": 173,
+      "author_number": 153,
+      "cns_number": 1153
+    },
+    {
+      "role": "b1",
+      "canonical": 174,
+      "author_number": 154,
+      "cns_number": 1154
+    },
+    {
+      "role": "b1",
+      "canonical": 175,
+      "author_number": 155,
+      "cns_number": 1155
+    },
+    {
+      "role": "b1",
+      "canonical": 176,
+      "author_number": 156,
+      "cns_number": 1156
+    },
+    {
+      "role": "b1",
+      "canonical": 177,
+      "author_number": 157,
+      "cns_number": 1157
+    },
+    {
+      "role": "b1",
+      "canonical": 178,
+      "author_number": 158,
+      "cns_number": 1158
+    },
+    {
+      "role": "b1",
+      "canonical": 179,
+      "author_number": 159,
+      "cns_number": 1159
+    },
+    {
+      "role": "b1",
+      "canonical": 180,
+      "author_number": 160,
+      "cns_number": 1160
+    },
+    {
+      "role": "b1",
+      "canonical": 181,
+      "author_number": 161,
+      "cns_number": 1161
+    },
+    {
+      "role": "b1",
+      "canonical": 182,
+      "author_number": 162,
+      "cns_number": 1162
+    },
+    {
+      "role": "b1",
+      "canonical": 183,
+      "author_number": 163,
+      "cns_number": 1163
+    },
+    {
+      "role": "b1",
+      "canonical": 184,
+      "author_number": 164,
+      "cns_number": 1164
+    },
+    {
+      "role": "b1",
+      "canonical": 185,
+      "author_number": 165,
+      "cns_number": 1165
+    },
+    {
+      "role": "b1",
+      "canonical": 186,
+      "author_number": 166,
+      "cns_number": 1166
+    },
+    {
+      "role": "b1",
+      "canonical": 187,
+      "author_number": 167,
+      "cns_number": 1167
+    },
+    {
+      "role": "b1",
+      "canonical": 188,
+      "author_number": 168,
+      "cns_number": 1168
+    },
+    {
+      "role": "b1",
+      "canonical": 189,
+      "author_number": 169,
+      "cns_number": 1169
+    },
+    {
+      "role": "b1",
+      "canonical": 190,
+      "author_number": 170,
+      "cns_number": 1170
+    },
+    {
+      "role": "b1",
+      "canonical": 191,
+      "author_number": 171,
+      "cns_number": 1171
+    },
+    {
+      "role": "b1",
+      "canonical": 192,
+      "author_number": 172,
+      "cns_number": 1172
+    },
+    {
+      "role": "b1",
+      "canonical": 193,
+      "author_number": 173,
+      "cns_number": 1173
+    },
+    {
+      "role": "b1",
+      "canonical": 194,
+      "author_number": 174,
+      "cns_number": 1174
+    },
+    {
+      "role": "b1",
+      "canonical": 195,
+      "author_number": 175,
+      "cns_number": 1175
+    },
+    {
+      "role": "b1",
+      "canonical": 196,
+      "author_number": 176,
+      "cns_number": 1176
+    },
+    {
+      "role": "b1",
+      "canonical": 197,
+      "author_number": 177,
+      "cns_number": 1177
+    },
+    {
+      "role": "b1",
+      "canonical": 198,
+      "author_number": 178,
+      "cns_number": 1178
+    },
+    {
+      "role": "b1",
+      "canonical": 199,
+      "author_number": 179,
+      "cns_number": 1179
+    },
+    {
+      "role": "b1",
+      "canonical": 200,
+      "author_number": 180,
+      "cns_number": 1180
+    },
+    {
+      "role": "b1",
+      "canonical": 201,
+      "author_number": 181,
+      "cns_number": 1181
+    },
+    {
+      "role": "b1",
+      "canonical": 202,
+      "author_number": 182,
+      "cns_number": 1182
+    },
+    {
+      "role": "b1",
+      "canonical": 203,
+      "author_number": 183,
+      "cns_number": 1183
+    },
+    {
+      "role": "b1",
+      "canonical": 204,
+      "author_number": 184,
+      "cns_number": 1184
+    },
+    {
+      "role": "b1",
+      "canonical": 205,
+      "author_number": 185,
+      "cns_number": 1185
+    },
+    {
+      "role": "b1",
+      "canonical": 206,
+      "author_number": 186,
+      "cns_number": 1186
+    },
+    {
+      "role": "b1",
+      "canonical": 207,
+      "author_number": 187,
+      "cns_number": 1187
+    },
+    {
+      "role": "b1",
+      "canonical": 208,
+      "author_number": 188,
+      "cns_number": 1188
+    },
+    {
+      "role": "b1",
+      "canonical": 209,
+      "author_number": 189,
+      "cns_number": 1189
+    },
+    {
+      "role": "b1",
+      "canonical": 210,
+      "author_number": 190,
+      "cns_number": 1190
+    },
+    {
+      "role": "b1",
+      "canonical": 211,
+      "author_number": 191,
+      "cns_number": 1191
+    },
+    {
+      "role": "b1",
+      "canonical": 212,
+      "author_number": 192,
+      "cns_number": 1192
+    },
+    {
+      "role": "b1",
+      "canonical": 213,
+      "author_number": 193,
+      "cns_number": 1193
+    },
+    {
+      "role": "b1",
+      "canonical": 214,
+      "author_number": 194,
+      "cns_number": 1194
+    },
+    {
+      "role": "b1",
+      "canonical": 215,
+      "author_number": 195,
+      "cns_number": 1195
+    },
+    {
+      "role": "b1",
+      "canonical": 216,
+      "author_number": 196,
+      "cns_number": 1196
+    },
+    {
+      "role": "b1",
+      "canonical": 217,
+      "author_number": 197,
+      "cns_number": 1197
+    },
+    {
+      "role": "b1",
+      "canonical": 218,
+      "author_number": 198,
+      "cns_number": 1198
+    },
+    {
+      "role": "b1",
+      "canonical": 219,
+      "author_number": 199,
+      "cns_number": 1199
+    },
+    {
+      "role": "b1",
+      "canonical": 220,
+      "author_number": 200,
+      "cns_number": 1200
+    },
+    {
+      "role": "b1",
+      "canonical": 221,
+      "author_number": 201,
+      "cns_number": 1201
+    },
+    {
+      "role": "b1",
+      "canonical": 222,
+      "author_number": 202,
+      "cns_number": 1202
+    },
+    {
+      "role": "b1",
+      "canonical": 223,
+      "author_number": 203,
+      "cns_number": 1203
+    },
+    {
+      "role": "b1",
+      "canonical": 224,
+      "author_number": 204,
+      "cns_number": 1204
+    },
+    {
+      "role": "b1",
+      "canonical": 225,
+      "author_number": 205,
+      "cns_number": 1205
+    },
+    {
+      "role": "b1",
+      "canonical": 226,
+      "author_number": 206,
+      "cns_number": 1206
+    },
+    {
+      "role": "b1",
+      "canonical": 227,
+      "author_number": 207,
+      "cns_number": 1207
+    },
+    {
+      "role": "b1",
+      "canonical": 228,
+      "author_number": 208,
+      "cns_number": 1208
+    },
+    {
+      "role": "b1",
+      "canonical": 229,
+      "author_number": 209,
+      "cns_number": 1209
+    },
+    {
+      "role": "b1",
+      "canonical": 230,
+      "author_number": 210,
+      "cns_number": 1210
+    },
+    {
+      "role": "b1",
+      "canonical": 231,
+      "author_number": 211,
+      "cns_number": 1211
+    },
+    {
+      "role": "b1",
+      "canonical": 232,
+      "author_number": 212,
+      "cns_number": 1212
+    },
+    {
+      "role": "b1",
+      "canonical": 233,
+      "author_number": 213,
+      "cns_number": 1213
+    },
+    {
+      "role": "b1",
+      "canonical": 234,
+      "author_number": 214,
+      "cns_number": 1214
+    },
+    {
+      "role": "b1",
+      "canonical": 235,
+      "author_number": 215,
+      "cns_number": 1215
+    },
+    {
+      "role": "b1",
+      "canonical": 236,
+      "author_number": 216,
+      "cns_number": 1216
+    },
+    {
+      "role": "b1",
+      "canonical": 237,
+      "author_number": 217,
+      "cns_number": 1217
+    },
+    {
+      "role": "b1",
+      "canonical": 238,
+      "author_number": 218,
+      "cns_number": 1218
+    },
+    {
+      "role": "b1",
+      "canonical": 239,
+      "author_number": 219,
+      "cns_number": 1219
+    },
+    {
+      "role": "b1",
+      "canonical": 240,
+      "author_number": 220,
+      "cns_number": 1220
+    },
+    {
+      "role": "b1",
+      "canonical": 241,
+      "author_number": 221,
+      "cns_number": 1221
+    },
+    {
+      "role": "b1",
+      "canonical": 242,
+      "author_number": 222,
+      "cns_number": 1222
+    },
+    {
+      "role": "b1",
+      "canonical": 243,
+      "author_number": 223,
+      "cns_number": 1223
+    },
+    {
+      "role": "b1",
+      "canonical": 244,
+      "author_number": 224,
+      "cns_number": 1224
+    },
+    {
+      "role": "b1",
+      "canonical": 245,
+      "author_number": 225,
+      "cns_number": 1225
+    },
+    {
+      "role": "b1",
+      "canonical": 246,
+      "author_number": 226,
+      "cns_number": 1226
+    },
+    {
+      "role": "b1",
+      "canonical": 247,
+      "author_number": 227,
+      "cns_number": 1227
+    },
+    {
+      "role": "b1",
+      "canonical": 248,
+      "author_number": 228,
+      "cns_number": 1228
+    },
+    {
+      "role": "b1",
+      "canonical": 249,
+      "author_number": 229,
+      "cns_number": 1229
+    },
+    {
+      "role": "b1",
+      "canonical": 250,
+      "author_number": 230,
+      "cns_number": 1230
+    },
+    {
+      "role": "b1",
+      "canonical": 251,
+      "author_number": 231,
+      "cns_number": 1231
+    },
+    {
+      "role": "b1",
+      "canonical": 252,
+      "author_number": 232,
+      "cns_number": 1232
+    },
+    {
+      "role": "b1",
+      "canonical": 253,
+      "author_number": 233,
+      "cns_number": 1233
+    },
+    {
+      "role": "b1",
+      "canonical": 254,
+      "author_number": 234,
+      "cns_number": 1234
+    },
+    {
+      "role": "b1",
+      "canonical": 255,
+      "author_number": 235,
+      "cns_number": 1235
+    },
+    {
+      "role": "b1",
+      "canonical": 256,
+      "author_number": 236,
+      "cns_number": 1236
+    },
+    {
+      "role": "b1",
+      "canonical": 257,
+      "author_number": 237,
+      "cns_number": 1237
+    },
+    {
+      "role": "b1",
+      "canonical": 258,
+      "author_number": 238,
+      "cns_number": 1238
+    },
+    {
+      "role": "b1",
+      "canonical": 259,
+      "author_number": 239,
+      "cns_number": 1239
+    },
+    {
+      "role": "b1",
+      "canonical": 260,
+      "author_number": 240,
+      "cns_number": 1240
+    },
+    {
+      "role": "b1",
+      "canonical": 261,
+      "author_number": 241,
+      "cns_number": 1241
+    },
+    {
+      "role": "b1",
+      "canonical": 262,
+      "author_number": 242,
+      "cns_number": 1242
+    },
+    {
+      "role": "b1",
+      "canonical": 263,
+      "author_number": 243,
+      "cns_number": 1243
+    },
+    {
+      "role": "b1",
+      "canonical": 264,
+      "author_number": 244,
+      "cns_number": 1244
+    },
+    {
+      "role": "b1",
+      "canonical": 265,
+      "author_number": 245,
+      "cns_number": 1245
+    },
+    {
+      "role": "b1",
+      "canonical": 266,
+      "author_number": 246,
+      "cns_number": 1246
+    },
+    {
+      "role": "b1",
+      "canonical": 267,
+      "author_number": 247,
+      "cns_number": 1247
+    },
+    {
+      "role": "b1",
+      "canonical": 268,
+      "author_number": 248,
+      "cns_number": 1248
+    },
+    {
+      "role": "b1",
+      "canonical": 269,
+      "author_number": 249,
+      "cns_number": 1249
+    },
+    {
+      "role": "b1",
+      "canonical": 270,
+      "author_number": 250,
+      "cns_number": 1250
+    },
+    {
+      "role": "b1",
+      "canonical": 271,
+      "author_number": 251,
+      "cns_number": 1251
+    },
+    {
+      "role": "b1",
+      "canonical": 272,
+      "author_number": 252,
+      "cns_number": 1252
+    },
+    {
+      "role": "b1",
+      "canonical": 273,
+      "author_number": 253,
+      "cns_number": 1253
+    },
+    {
+      "role": "b1",
+      "canonical": 274,
+      "author_number": 254,
+      "cns_number": 1254
+    },
+    {
+      "role": "b1",
+      "canonical": 275,
+      "author_number": 255,
+      "cns_number": 1255
+    },
+    {
+      "role": "b1",
+      "canonical": 276,
+      "author_number": 256,
+      "cns_number": 1256
+    },
+    {
+      "role": "b1",
+      "canonical": 277,
+      "author_number": 257,
+      "cns_number": 1257
+    },
+    {
+      "role": "b1",
+      "canonical": 278,
+      "author_number": 258,
+      "cns_number": 1258
+    },
+    {
+      "role": "b1",
+      "canonical": 279,
+      "author_number": 259,
+      "cns_number": 1259
+    },
+    {
+      "role": "b1",
+      "canonical": 280,
+      "author_number": 260,
+      "cns_number": 1260
+    },
+    {
+      "role": "b1",
+      "canonical": 281,
+      "author_number": 261,
+      "cns_number": 1261
+    },
+    {
+      "role": "b1",
+      "canonical": 282,
+      "author_number": 262,
+      "cns_number": 1262
+    },
+    {
+      "role": "b1",
+      "canonical": 283,
+      "author_number": 263,
+      "cns_number": 1263
+    },
+    {
+      "role": "b1",
+      "canonical": 284,
+      "author_number": 264,
+      "cns_number": 1264
+    },
+    {
+      "role": "b1",
+      "canonical": 285,
+      "author_number": 265,
+      "cns_number": 1265
+    },
+    {
+      "role": "b1",
+      "canonical": 286,
+      "author_number": 266,
+      "cns_number": 1266
+    },
+    {
+      "role": "b1",
+      "canonical": 287,
+      "author_number": 267,
+      "cns_number": 1267
+    },
+    {
+      "role": "b1",
+      "canonical": 288,
+      "author_number": 268,
+      "cns_number": 1268
+    },
+    {
+      "role": "b1",
+      "canonical": 289,
+      "author_number": 269,
+      "cns_number": 1269
+    },
+    {
+      "role": "b1",
+      "canonical": 290,
+      "author_number": 270,
+      "cns_number": 1270
+    },
+    {
+      "role": "b1",
+      "canonical": 291,
+      "author_number": 271,
+      "cns_number": 1271
+    },
+    {
+      "role": "b1",
+      "canonical": 292,
+      "author_number": 272,
+      "cns_number": 1272
+    },
+    {
+      "role": "b1",
+      "canonical": 293,
+      "author_number": 273,
+      "cns_number": 1273
+    },
+    {
+      "role": "b1",
+      "canonical": 294,
+      "author_number": 274,
+      "cns_number": 1274
+    },
+    {
+      "role": "b1",
+      "canonical": 295,
+      "author_number": 275,
+      "cns_number": 1275
+    },
+    {
+      "role": "b1",
+      "canonical": 296,
+      "author_number": 276,
+      "cns_number": 1276
+    },
+    {
+      "role": "b1",
+      "canonical": 297,
+      "author_number": 277,
+      "cns_number": 1277
+    },
+    {
+      "role": "b1",
+      "canonical": 298,
+      "author_number": 278,
+      "cns_number": 1278
+    },
+    {
+      "role": "b1",
+      "canonical": 299,
+      "author_number": 279,
+      "cns_number": 1279
+    },
+    {
+      "role": "b1",
+      "canonical": 300,
+      "author_number": 280,
+      "cns_number": 1280
+    },
+    {
+      "role": "b1",
+      "canonical": 301,
+      "author_number": 281,
+      "cns_number": 1281
+    },
+    {
+      "role": "b1",
+      "canonical": 302,
+      "author_number": 282,
+      "cns_number": 1282
+    },
+    {
+      "role": "b1",
+      "canonical": 303,
+      "author_number": 283,
+      "cns_number": 1283
+    },
+    {
+      "role": "b1",
+      "canonical": 304,
+      "author_number": 284,
+      "cns_number": 1284
+    },
+    {
+      "role": "b1",
+      "canonical": 305,
+      "author_number": 285,
+      "cns_number": 1285
+    },
+    {
+      "role": "b1",
+      "canonical": 306,
+      "author_number": 286,
+      "cns_number": 1286
+    },
+    {
+      "role": "b1",
+      "canonical": 307,
+      "author_number": 287,
+      "cns_number": 1287
+    },
+    {
+      "role": "b1",
+      "canonical": 308,
+      "author_number": 288,
+      "cns_number": 1288
+    },
+    {
+      "role": "b1",
+      "canonical": 309,
+      "author_number": 289,
+      "cns_number": 1289
+    },
+    {
+      "role": "b1",
+      "canonical": 310,
+      "author_number": 290,
+      "cns_number": 1290
+    },
+    {
+      "role": "b1",
+      "canonical": 311,
+      "author_number": 291,
+      "cns_number": 1291
+    },
+    {
+      "role": "b1",
+      "canonical": 312,
+      "author_number": 292,
+      "cns_number": 1292
+    },
+    {
+      "role": "b1",
+      "canonical": 313,
+      "author_number": 293,
+      "cns_number": 1293
+    },
+    {
+      "role": "b1",
+      "canonical": 314,
+      "author_number": 294,
+      "cns_number": 1294
+    },
+    {
+      "role": "b1",
+      "canonical": 315,
+      "author_number": 295,
+      "cns_number": 1295
+    },
+    {
+      "role": "b1",
+      "canonical": 316,
+      "author_number": 296,
+      "cns_number": 1296
+    },
+    {
+      "role": "b1",
+      "canonical": 317,
+      "author_number": 297,
+      "cns_number": 1297
+    },
+    {
+      "role": "b1",
+      "canonical": 318,
+      "author_number": 298,
+      "cns_number": 1298
+    },
+    {
+      "role": "b1",
+      "canonical": 319,
+      "author_number": 299,
+      "cns_number": 1299
+    },
+    {
+      "role": "b1",
+      "canonical": 320,
+      "author_number": 300,
+      "cns_number": 1300
+    },
+    {
+      "role": "b1",
+      "canonical": 321,
+      "author_number": 301,
+      "cns_number": 1301
+    },
+    {
+      "role": "b1",
+      "canonical": 322,
+      "author_number": 302,
+      "cns_number": 1302
+    },
+    {
+      "role": "b1",
+      "canonical": 323,
+      "author_number": 303,
+      "cns_number": 1303
+    },
+    {
+      "role": "b1",
+      "canonical": 324,
+      "author_number": 304,
+      "cns_number": 1304
+    },
+    {
+      "role": "b1",
+      "canonical": 325,
+      "author_number": 305,
+      "cns_number": 1305
+    },
+    {
+      "role": "b1",
+      "canonical": 326,
+      "author_number": 306,
+      "cns_number": 1306
+    },
+    {
+      "role": "b1",
+      "canonical": 327,
+      "author_number": 307,
+      "cns_number": 1307
+    },
+    {
+      "role": "b1",
+      "canonical": 328,
+      "author_number": 308,
+      "cns_number": 1308
+    },
+    {
+      "role": "b1",
+      "canonical": 329,
+      "author_number": 309,
+      "cns_number": 1309
+    },
+    {
+      "role": "b1",
+      "canonical": 330,
+      "author_number": 310,
+      "cns_number": 1310
+    },
+    {
+      "role": "b1",
+      "canonical": 331,
+      "author_number": 311,
+      "cns_number": 1311
+    },
+    {
+      "role": "b1",
+      "canonical": 332,
+      "author_number": 312,
+      "cns_number": 1312
+    },
+    {
+      "role": "b1",
+      "canonical": 333,
+      "author_number": 313,
+      "cns_number": 1313
+    },
+    {
+      "role": "b1",
+      "canonical": 334,
+      "author_number": 314,
+      "cns_number": 1314
+    },
+    {
+      "role": "b1",
+      "canonical": 335,
+      "author_number": 315,
+      "cns_number": 1315
+    },
+    {
+      "role": "b1",
+      "canonical": 336,
+      "author_number": 316,
+      "cns_number": 1316
+    },
+    {
+      "role": "b1",
+      "canonical": 337,
+      "author_number": 317,
+      "cns_number": 1317
+    },
+    {
+      "role": "b1",
+      "canonical": 338,
+      "author_number": 318,
+      "cns_number": 1318
+    },
+    {
+      "role": "b1",
+      "canonical": 339,
+      "author_number": 319,
+      "cns_number": 1319
+    },
+    {
+      "role": "b1",
+      "canonical": 340,
+      "author_number": 320,
+      "cns_number": 1320
+    },
+    {
+      "role": "b1",
+      "canonical": 341,
+      "author_number": 321,
+      "cns_number": 1321
+    },
+    {
+      "role": "b1",
+      "canonical": 342,
+      "author_number": 322,
+      "cns_number": 1322
+    },
+    {
+      "role": "b1",
+      "canonical": 343,
+      "author_number": 323,
+      "cns_number": 1323
+    },
+    {
+      "role": "b1",
+      "canonical": 344,
+      "author_number": 324,
+      "cns_number": 1324
+    },
+    {
+      "role": "b1",
+      "canonical": 345,
+      "author_number": 325,
+      "cns_number": 1325
+    },
+    {
+      "role": "b1",
+      "canonical": 346,
+      "author_number": 326,
+      "cns_number": 1326
+    },
+    {
+      "role": "b1",
+      "canonical": 347,
+      "author_number": 327,
+      "cns_number": 1327
+    },
+    {
+      "role": "b1",
+      "canonical": 348,
+      "author_number": 328,
+      "cns_number": 1328
+    },
+    {
+      "role": "b1",
+      "canonical": 349,
+      "author_number": 329,
+      "cns_number": 1329
+    },
+    {
+      "role": "b1",
+      "canonical": 350,
+      "author_number": 330,
+      "cns_number": 1330
+    },
+    {
+      "role": "b1",
+      "canonical": 351,
+      "author_number": 331,
+      "cns_number": 1331
+    },
+    {
+      "role": "b1",
+      "canonical": 352,
+      "author_number": 332,
+      "cns_number": 1332
+    },
+    {
+      "role": "b1",
+      "canonical": 353,
+      "author_number": 333,
+      "cns_number": 1333
+    },
+    {
+      "role": "b1",
+      "canonical": 354,
+      "author_number": 334,
+      "cns_number": 1334
+    },
+    {
+      "role": "b1",
+      "canonical": 355,
+      "author_number": 335,
+      "cns_number": 1335
+    },
+    {
+      "role": "b1",
+      "canonical": 356,
+      "author_number": 336,
+      "cns_number": 1336
+    },
+    {
+      "role": "b1",
+      "canonical": 357,
+      "author_number": 337,
+      "cns_number": 1337
+    },
+    {
+      "role": "b1",
+      "canonical": 358,
+      "author_number": 338,
+      "cns_number": 1338
+    },
+    {
+      "role": "b1",
+      "canonical": 359,
+      "author_number": 339,
+      "cns_number": 1339
+    },
+    {
+      "role": "b1",
+      "canonical": 360,
+      "author_number": 340,
+      "cns_number": 1340
+    },
+    {
+      "role": "b1",
+      "canonical": 361,
+      "author_number": 341,
+      "cns_number": 1341
+    },
+    {
+      "role": "b1",
+      "canonical": 362,
+      "author_number": 342,
+      "cns_number": 1342
+    },
+    {
+      "role": "b1",
+      "canonical": 363,
+      "author_number": 343,
+      "cns_number": 1343
+    },
+    {
+      "role": "b1",
+      "canonical": 364,
+      "author_number": 344,
+      "cns_number": 1344
+    },
+    {
+      "role": "b1",
+      "canonical": 365,
+      "author_number": 345,
+      "cns_number": 1345
+    },
+    {
+      "role": "b1",
+      "canonical": 366,
+      "author_number": 346,
+      "cns_number": 1346
+    },
+    {
+      "role": "b1",
+      "canonical": 367,
+      "author_number": 347,
+      "cns_number": 1347
+    },
+    {
+      "role": "b1",
+      "canonical": 368,
+      "author_number": 348,
+      "cns_number": 1348
+    },
+    {
+      "role": "b1",
+      "canonical": 369,
+      "author_number": 349,
+      "cns_number": 1349
+    },
+    {
+      "role": "b1",
+      "canonical": 370,
+      "author_number": 350,
+      "cns_number": 1350
+    },
+    {
+      "role": "b1",
+      "canonical": 371,
+      "author_number": 351,
+      "cns_number": 1351
+    },
+    {
+      "role": "b1",
+      "canonical": 372,
+      "author_number": 352,
+      "cns_number": 1352
+    },
+    {
+      "role": "b1",
+      "canonical": 373,
+      "author_number": 353,
+      "cns_number": 1353
+    },
+    {
+      "role": "b1",
+      "canonical": 374,
+      "author_number": 354,
+      "cns_number": 1354
+    },
+    {
+      "role": "b1",
+      "canonical": 375,
+      "author_number": 355,
+      "cns_number": 1355
+    },
+    {
+      "role": "b1",
+      "canonical": 376,
+      "author_number": 356,
+      "cns_number": 1356
+    },
+    {
+      "role": "b1",
+      "canonical": 377,
+      "author_number": 357,
+      "cns_number": 1357
+    },
+    {
+      "role": "b1",
+      "canonical": 378,
+      "author_number": 358,
+      "cns_number": 1358
+    },
+    {
+      "role": "b1",
+      "canonical": 379,
+      "author_number": 359,
+      "cns_number": 1359
+    },
+    {
+      "role": "b1",
+      "canonical": 380,
+      "author_number": 360,
+      "cns_number": 1360
+    },
+    {
+      "role": "b1",
+      "canonical": 381,
+      "author_number": 361,
+      "cns_number": 1361
+    },
+    {
+      "role": "b1",
+      "canonical": 382,
+      "author_number": 362,
+      "cns_number": 1362
+    },
+    {
+      "role": "b1",
+      "canonical": 383,
+      "author_number": 363,
+      "cns_number": 1363
+    },
+    {
+      "role": "b1",
+      "canonical": 384,
+      "author_number": 364,
+      "cns_number": 1364
+    },
+    {
+      "role": "b1",
+      "canonical": 385,
+      "author_number": 365,
+      "cns_number": 1365
+    },
+    {
+      "role": "b1",
+      "canonical": 386,
+      "author_number": 366,
+      "cns_number": 1366
+    },
+    {
+      "role": "b1",
+      "canonical": 387,
+      "author_number": 367,
+      "cns_number": 1367
+    },
+    {
+      "role": "b1",
+      "canonical": 388,
+      "author_number": 368,
+      "cns_number": 1368
+    },
+    {
+      "role": "b1",
+      "canonical": 389,
+      "author_number": 369,
+      "cns_number": 1369
+    },
+    {
+      "role": "b1",
+      "canonical": 390,
+      "author_number": 370,
+      "cns_number": 1370
+    },
+    {
+      "role": "b1",
+      "canonical": 391,
+      "author_number": 371,
+      "cns_number": 1371
+    },
+    {
+      "role": "b1",
+      "canonical": 392,
+      "author_number": 372,
+      "cns_number": 1372
+    },
+    {
+      "role": "b1",
+      "canonical": 393,
+      "author_number": 373,
+      "cns_number": 1373
+    },
+    {
+      "role": "b1",
+      "canonical": 394,
+      "author_number": 374,
+      "cns_number": 1374
+    },
+    {
+      "role": "b1",
+      "canonical": 395,
+      "author_number": 375,
+      "cns_number": 1375
+    },
+    {
+      "role": "b1",
+      "canonical": 396,
+      "author_number": 376,
+      "cns_number": 1376
+    },
+    {
+      "role": "b1",
+      "canonical": 397,
+      "author_number": 377,
+      "cns_number": 1377
+    },
+    {
+      "role": "b1",
+      "canonical": 398,
+      "author_number": 378,
+      "cns_number": 1378
+    },
+    {
+      "role": "b1",
+      "canonical": 399,
+      "author_number": 379,
+      "cns_number": 1379
+    },
+    {
+      "role": "b1",
+      "canonical": 400,
+      "author_number": 380,
+      "cns_number": 1380
+    },
+    {
+      "role": "b1",
+      "canonical": 401,
+      "author_number": 381,
+      "cns_number": 1381
+    },
+    {
+      "role": "b1",
+      "canonical": 402,
+      "author_number": 382,
+      "cns_number": 1382
+    },
+    {
+      "role": "b1",
+      "canonical": 403,
+      "author_number": 383,
+      "cns_number": 1383
+    },
+    {
+      "role": "b1",
+      "canonical": 404,
+      "author_number": 384,
+      "cns_number": 1384
+    },
+    {
+      "role": "b1",
+      "canonical": 405,
+      "author_number": 385,
+      "cns_number": 1385
+    },
+    {
+      "role": "b1",
+      "canonical": 406,
+      "author_number": 386,
+      "cns_number": 1386
+    },
+    {
+      "role": "b1",
+      "canonical": 407,
+      "author_number": 387,
+      "cns_number": 1387
+    },
+    {
+      "role": "b1",
+      "canonical": 408,
+      "author_number": 388,
+      "cns_number": 1388
+    },
+    {
+      "role": "b1",
+      "canonical": 409,
+      "author_number": 389,
+      "cns_number": 1389
+    },
+    {
+      "role": "b1",
+      "canonical": 410,
+      "author_number": 390,
+      "cns_number": 1390
+    },
+    {
+      "role": "b1",
+      "canonical": 411,
+      "author_number": 391,
+      "cns_number": 1391
+    },
+    {
+      "role": "b1",
+      "canonical": 412,
+      "author_number": 392,
+      "cns_number": 1392
+    },
+    {
+      "role": "b1",
+      "canonical": 413,
+      "author_number": 393,
+      "cns_number": 1393
+    },
+    {
+      "role": "b1",
+      "canonical": 414,
+      "author_number": 394,
+      "cns_number": 1394
+    },
+    {
+      "role": "b1",
+      "canonical": 415,
+      "author_number": 395,
+      "cns_number": 1395
+    },
+    {
+      "role": "b1",
+      "canonical": 416,
+      "author_number": 396,
+      "cns_number": 1396
+    },
+    {
+      "role": "b1",
+      "canonical": 417,
+      "author_number": 397,
+      "cns_number": 1397
+    },
+    {
+      "role": "b1",
+      "canonical": 418,
+      "author_number": 398,
+      "cns_number": 1398
+    },
+    {
+      "role": "b1",
+      "canonical": 419,
+      "author_number": 399,
+      "cns_number": 1399
+    },
+    {
+      "role": "b1",
+      "canonical": 420,
+      "author_number": 400,
+      "cns_number": 1400
+    },
+    {
+      "role": "b1",
+      "canonical": 421,
+      "author_number": 401,
+      "cns_number": 1401
+    },
+    {
+      "role": "b1",
+      "canonical": 422,
+      "author_number": 402,
+      "cns_number": 1402
+    },
+    {
+      "role": "b1",
+      "canonical": 423,
+      "author_number": 403,
+      "cns_number": 1403
+    },
+    {
+      "role": "b1",
+      "canonical": 424,
+      "author_number": 404,
+      "cns_number": 1404
+    },
+    {
+      "role": "b1",
+      "canonical": 425,
+      "author_number": 405,
+      "cns_number": 1405
+    },
+    {
+      "role": "b1",
+      "canonical": 426,
+      "author_number": 406,
+      "cns_number": 1406
+    },
+    {
+      "role": "b1",
+      "canonical": 427,
+      "author_number": 407,
+      "cns_number": 1407
+    },
+    {
+      "role": "b1",
+      "canonical": 428,
+      "author_number": 408,
+      "cns_number": 1408
+    },
+    {
+      "role": "b1",
+      "canonical": 429,
+      "author_number": 409,
+      "cns_number": 1409
+    },
+    {
+      "role": "b1",
+      "canonical": 430,
+      "author_number": 410,
+      "cns_number": 1410
+    },
+    {
+      "role": "b1",
+      "canonical": 431,
+      "author_number": 411,
+      "cns_number": 1411
+    },
+    {
+      "role": "b1",
+      "canonical": 432,
+      "author_number": 412,
+      "cns_number": 1412
+    },
+    {
+      "role": "b1",
+      "canonical": 433,
+      "author_number": 413,
+      "cns_number": 1413
+    },
+    {
+      "role": "b1",
+      "canonical": 434,
+      "author_number": 414,
+      "cns_number": 1414
+    },
+    {
+      "role": "b1",
+      "canonical": 435,
+      "author_number": 415,
+      "cns_number": 1415
+    },
+    {
+      "role": "b1",
+      "canonical": 436,
+      "author_number": 416,
+      "cns_number": 1416
+    },
+    {
+      "role": "b1",
+      "canonical": 437,
+      "author_number": 417,
+      "cns_number": 1417
+    },
+    {
+      "role": "b1",
+      "canonical": 438,
+      "author_number": 418,
+      "cns_number": 1418
+    },
+    {
+      "role": "b1",
+      "canonical": 439,
+      "author_number": 419,
+      "cns_number": 1419
+    },
+    {
+      "role": "b1",
+      "canonical": 440,
+      "author_number": 420,
+      "cns_number": 1420
+    },
+    {
+      "role": "b1",
+      "canonical": 441,
+      "author_number": 421,
+      "cns_number": 1421
+    },
+    {
+      "role": "b1",
+      "canonical": 442,
+      "author_number": 422,
+      "cns_number": 1422
+    },
+    {
+      "role": "b1",
+      "canonical": 443,
+      "author_number": 423,
+      "cns_number": 1423
+    },
+    {
+      "role": "b1",
+      "canonical": 444,
+      "author_number": 424,
+      "cns_number": 1424
+    },
+    {
+      "role": "b1",
+      "canonical": 445,
+      "author_number": 425,
+      "cns_number": 1425
+    },
+    {
+      "role": "b1",
+      "canonical": 446,
+      "author_number": 426,
+      "cns_number": 1426
+    },
+    {
+      "role": "b1",
+      "canonical": 447,
+      "author_number": 427,
+      "cns_number": 1427
+    },
+    {
+      "role": "b1",
+      "canonical": 448,
+      "author_number": 428,
+      "cns_number": 1428
+    },
+    {
+      "role": "b1",
+      "canonical": 449,
+      "author_number": 429,
+      "cns_number": 1429
+    },
+    {
+      "role": "b1",
+      "canonical": 450,
+      "author_number": 430,
+      "cns_number": 1430
+    },
+    {
+      "role": "b1",
+      "canonical": 451,
+      "author_number": 431,
+      "cns_number": 1431
+    },
+    {
+      "role": "b1",
+      "canonical": 452,
+      "author_number": 432,
+      "cns_number": 1432
+    },
+    {
+      "role": "b1",
+      "canonical": 453,
+      "author_number": 433,
+      "cns_number": 1433
+    },
+    {
+      "role": "b1",
+      "canonical": 454,
+      "author_number": 434,
+      "cns_number": 1434
+    },
+    {
+      "role": "b1",
+      "canonical": 455,
+      "author_number": 435,
+      "cns_number": 1435
+    },
+    {
+      "role": "b1",
+      "canonical": 456,
+      "author_number": 436,
+      "cns_number": 1436
+    },
+    {
+      "role": "b1",
+      "canonical": 457,
+      "author_number": 437,
+      "cns_number": 1437
+    },
+    {
+      "role": "b1",
+      "canonical": 458,
+      "author_number": 438,
+      "cns_number": 1438
+    },
+    {
+      "role": "b1",
+      "canonical": 459,
+      "author_number": 439,
+      "cns_number": 1439
+    },
+    {
+      "role": "b1",
+      "canonical": 460,
+      "author_number": 440,
+      "cns_number": 1440
+    },
+    {
+      "role": "b1",
+      "canonical": 461,
+      "author_number": 441,
+      "cns_number": 1441
+    },
+    {
+      "role": "b1",
+      "canonical": 462,
+      "author_number": 442,
+      "cns_number": 1442
+    },
+    {
+      "role": "b1",
+      "canonical": 463,
+      "author_number": 443,
+      "cns_number": 1443
+    },
+    {
+      "role": "b1",
+      "canonical": 464,
+      "author_number": 444,
+      "cns_number": 1444
+    }
+  ],
+  "counts": {
+    "a5": 448,
+    "b1": 427
+  },
+  "ranges": {
+    "a5": "42-103,107-125,127-493",
+    "b1": "25-54,61-97,105-464"
+  },
+  "sequence_differences": [
+    {
+      "role": "a5",
+      "canonical": 492,
+      "expected": "I",
+      "actual": "V",
+      "native_name": "VAL",
+      "prepared_name": "VAL"
+    },
+    {
+      "role": "b1",
+      "canonical": 215,
+      "expected": "S",
+      "actual": "T",
+      "native_name": "THR",
+      "prepared_name": "THR"
+    }
+  ]
+}

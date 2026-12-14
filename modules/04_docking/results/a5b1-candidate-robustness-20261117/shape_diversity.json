@@ -1,0 +1,326 @@
+[
+  {
+    "index": 1,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 3.895517482340814
+  },
+  {
+    "index": 1,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 6.429741359992588
+  },
+  {
+    "index": 1,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 11.777939389483226
+  },
+  {
+    "index": 1,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 6.341785093213468
+  },
+  {
+    "index": 1,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 10.68054123878973
+  },
+  {
+    "index": 1,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.567343957280882
+  },
+  {
+    "index": 2,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 3.269714839846081
+  },
+  {
+    "index": 2,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 6.840888860286967
+  },
+  {
+    "index": 2,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 12.252770419308234
+  },
+  {
+    "index": 2,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.505066342299948
+  },
+  {
+    "index": 2,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 12.347942632852472
+  },
+  {
+    "index": 2,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.685103036755478
+  },
+  {
+    "index": 3,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 3.567282962112189
+  },
+  {
+    "index": 3,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 5.486164673377447
+  },
+  {
+    "index": 3,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 10.012459381208531
+  },
+  {
+    "index": 3,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 5.476830227241836
+  },
+  {
+    "index": 3,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 8.693294870163184
+  },
+  {
+    "index": 3,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.239029915638358
+  },
+  {
+    "index": 4,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 3.8816689422588198
+  },
+  {
+    "index": 4,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 3.4059069812732194
+  },
+  {
+    "index": 4,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.726593584695061
+  },
+  {
+    "index": 4,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 5.605400668025352
+  },
+  {
+    "index": 4,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 9.011255054236058
+  },
+  {
+    "index": 4,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.11988814891754
+  },
+  {
+    "index": 5,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 4.766528434351324
+  },
+  {
+    "index": 5,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 5.4485473978615016
+  },
+  {
+    "index": 5,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 11.113861126538634
+  },
+  {
+    "index": 5,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.935822958997996
+  },
+  {
+    "index": 5,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 13.323120356365541
+  },
+  {
+    "index": 5,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.641772053541851
+  },
+  {
+    "index": 6,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 2.7544338744380132
+  },
+  {
+    "index": 6,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 4.883147949318377
+  },
+  {
+    "index": 6,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 8.742494110167154
+  },
+  {
+    "index": 6,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 5.002323878088541
+  },
+  {
+    "index": 6,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 8.662817695689196
+  },
+  {
+    "index": 6,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.461106907606052
+  },
+  {
+    "index": 7,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 1.6351899906297298
+  },
+  {
+    "index": 7,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.265386887772364
+  },
+  {
+    "index": 7,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 11.181369634751334
+  },
+  {
+    "index": 7,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.640506494274803
+  },
+  {
+    "index": 7,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 11.606654387686088
+  },
+  {
+    "index": 7,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 6.765774842953612
+  },
+  {
+    "index": 8,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 2.9522775696108745
+  },
+  {
+    "index": 8,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.352645688921005
+  },
+  {
+    "index": 8,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 13.098477715314669
+  },
+  {
+    "index": 8,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 8.011511689185596
+  },
+  {
+    "index": 8,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 13.354724949832796
+  },
+  {
+    "index": 8,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.769653094325779
+  },
+  {
+    "index": 9,
+    "shape_a": 1,
+    "shape_b": 2,
+    "CA_fit_RMSD_A": 5.051746659646238
+  },
+  {
+    "index": 9,
+    "shape_a": 1,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 3.5528584244491914
+  },
+  {
+    "index": 9,
+    "shape_a": 1,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 8.765375478533942
+  },
+  {
+    "index": 9,
+    "shape_a": 2,
+    "shape_b": 3,
+    "CA_fit_RMSD_A": 7.1158021824045194
+  },
+  {
+    "index": 9,
+    "shape_a": 2,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 12.58833250565245
+  },
+  {
+    "index": 9,
+    "shape_a": 3,
+    "shape_b": 4,
+    "CA_fit_RMSD_A": 7.318665052090099
+  }
+]

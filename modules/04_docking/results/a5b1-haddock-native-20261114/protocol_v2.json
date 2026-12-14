@@ -1,0 +1,9 @@
+{
+  "protocol_id": "a5b1-haddock-bound-reference-20261114-v2",
+  "parent": "protocol.json",
+  "frozen_before_docking": true,
+  "reason": "Initial topology pilot preserved chemistry but moved native Mg by 0.725 A after local receptor fitting, failing the prespecified 0.5 A gate.",
+  "change": "Split topology and docking using the supported HADDOCK restart at step 1. Restore all experimentally observed RECEPTOR atom coordinates exactly after topology. Transform newly modeled atoms by each residue's least-squares transform. Preserve original topology output, PSF, charges and all parameters. Native peptide coordinates are never read by the restoration function or supplied to docking.",
+  "unchanged": "Input thresholds, evaluation pose gates, independent full RGDNP conformers, score ranking, two copies and two seeds.",
+  "limitation": "Restored crystal geometry and modeled hydrogen/unknown atoms form a rigid bound receptor benchmark. This does not establish unbound receptor relaxation or native ion hydration."
+}

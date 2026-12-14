@@ -1,0 +1,23 @@
+{
+  "/mnt/e/生物信息学/Script/scripts/challenge_a5b1_vi_caps.py": "02a62acc14e277916c791897410faf32f49eb479719eccfe8da32cffddbf2406",
+  "/mnt/e/生物信息学/Script/scripts/challenge_a5b1_vi_controls.py": "c31a80362b6c0acd4992fbae6d1ecd2b061efe29de60bfd8f1c65fd098821dcc",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-capped-20261120-v2/protocol.json": "233e2cbe519168c16e54e70a290fff4c451daccda4099a1e18c755ac8ed001d6",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-capped-20261120-v2/common/candidate.inp": "803d295b2986afc66f80f3d6d5613047a60565ec2d695374089eebcabcf8de86",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-capped-20261120-v2/common/receptor_haddock.pdb": "f87c6f5d93511afcfa3670ba8a6dce67c340ae1c355021d3937245562dec5558",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-capped-20261120-v2/common/receptor_haddock.psf": "6c11ff6c0bdfbead069712b20a196c4754f2c619562e17a61bb86e6ebf4caeed",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/WT/1/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/WT/2/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/WT/3/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/WT/4/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/H46A/1/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/H46A/2/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/H46A/3/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/H46A/4/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/R48A/1/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/R48A/2/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/R48A/3/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/R48A/4/staged_relax.inp": "21355d0c47828fa84b6cb9d9cff31f6c0b9058a01d014b6db57e9f4589404b31",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/WT/workflow.cfg": "be8347f74c4ffd3d626b695d1ffc05353ddb7dbcde0b0444856500dce20df5f0",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/H46A/workflow.cfg": "67e1a3b7bd67c60148c0ee11e2f22bcac3c8e6c38fe82a8ba01e0f72e05671b6",
+  "/mnt/e/生物信息学/peptide_runs/a5b1-vi-controls-20261120/shapes/R48A/workflow.cfg": "be8347f74c4ffd3d626b695d1ffc05353ddb7dbcde0b0444856500dce20df5f0"
+}

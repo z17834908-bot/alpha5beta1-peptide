@@ -1,0 +1,10 @@
+{
+  "source": "Frozen receptor-guided GRGDSP pools from a5b1_recovery_repair_20261122.json. Same independent ligand proposals, no known 4WK2 pose added.",
+  "template": "Align the heterologous 7NWL fibronectin RGD motif independently to each receptor using homologous C-alpha atoms within 12 A of 7NWL RGD. Template is used for preselection only.",
+  "prescreen": "Use the previously implemented maximum of three receptor-frame RMSDs to the 7NWL motif: RGD backbone, Arg side chain, and Asp CB plus the carboxylate oxygens. Allow symmetric terminal atom exchange. Tie-break by the original coarse geometry score then pool index.",
+  "shortlist_per_seed": 12,
+  "minimum_core_diversity_A": 0.75,
+  "refinement": "Reuse corrected 100-step unconstrained fixed-receptor minimization.",
+  "primary": "Rank eligible endpoints by the original HADDOCK score; freeze seed winners and then apply the original RMSD, contact-recall and Mg joint gate, requiring at least 2/3 on both receptors.",
+  "interpretation": "Separate mechanistic template-transfer check on the same pools, motivated by a documented shortlist failure. The ligand reference for final scoring is 4WK2. The method uses a bound motif from another ligand and is applicable to this RGD control only."
+}

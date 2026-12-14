@@ -1,0 +1,1639 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:liverbio:peptide:records:v1",
+  "title": "Liverbio peptide records, schema version 1",
+  "$defs": {
+    "Identifier": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z][A-Za-z0-9._:-]{0,127}$"
+    },
+    "Sha256": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "DateTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "RelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)(?:\\.|\\.\\.)(?:/|$))(?!.*//)(?!.*\\/$)[^\\\\]+$"
+    },
+    "EvidenceType": {
+      "type": "string",
+      "enum": [
+        "predicted",
+        "computed",
+        "measured"
+      ]
+    },
+    "ResultStatus": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "missing",
+        "not_evaluated",
+        "invalid",
+        "out_of_range"
+      ]
+    },
+    "WorkStatus": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "running",
+        "completed",
+        "failed",
+        "skipped",
+        "waiting_input",
+        "waiting_external",
+        "waiting_experiment",
+        "cancelled",
+        "stale"
+      ]
+    },
+    "Unit": {
+      "type": "string",
+      "enum": [
+        "M",
+        "mM",
+        "uM",
+        "nM",
+        "pM",
+        "aa",
+        "Da",
+        "kDa",
+        "angstrom",
+        "kcal/mol",
+        "dimensionless",
+        "fraction",
+        "percent",
+        "h",
+        "min",
+        "s",
+        "a.u.",
+        "mm",
+        "count",
+        "ng/mL",
+        "pg/mL",
+        "RU"
+      ]
+    },
+    "SourceReference": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "uniprot",
+            "pdb",
+            "mmcif",
+            "fasta",
+            "doi",
+            "url",
+            "local_file",
+            "other"
+          ]
+        },
+        "source_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "uri": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "file_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accessed_at": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DateTime"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_type",
+        "source_id",
+        "uri",
+        "file_sha256",
+        "accessed_at",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "EvidenceRecord": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "claim": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "source": {
+          "$ref": "#/$defs/SourceReference"
+        },
+        "grade": {
+          "type": "string",
+          "enum": [
+            "direct",
+            "supporting",
+            "exploratory",
+            "unknown"
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "claim",
+        "source",
+        "grade",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "Construct": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "construct_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "accession": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sequence_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sequence_length": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "species": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "construct_id",
+        "accession",
+        "sequence_sha256",
+        "sequence_length",
+        "species",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "ChainRole": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "chain_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "alpha5",
+            "beta1",
+            "peptide",
+            "reference_protein",
+            "other"
+          ]
+        },
+        "construct_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sequence_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 0,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "chain_id",
+        "role",
+        "construct_id",
+        "sequence_sha256",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "DesignRegion": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "chain_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "start_residue": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_residue": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "numbering_scheme": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "evidence_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "chain_id",
+        "start_residue",
+        "end_residue",
+        "numbering_scheme",
+        "evidence_id"
+      ],
+      "additionalProperties": false
+    },
+    "Project": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "project_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "project_mode": {
+          "type": "string",
+          "enum": [
+            "method_demo",
+            "research"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "created_at": {
+          "$ref": "#/$defs/DateTime"
+        },
+        "target_version": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "project_id",
+        "project_mode",
+        "title",
+        "created_at",
+        "target_version"
+      ],
+      "additionalProperties": false
+    },
+    "Target": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "target_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "target_version": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "species": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "accessions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "minItems": 0
+        },
+        "constructs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Construct"
+          },
+          "minItems": 0
+        },
+        "chain_roles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ChainRole"
+          },
+          "minItems": 0
+        },
+        "sequence_hashes": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/Sha256"
+          }
+        },
+        "structure_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SourceReference"
+          },
+          "minItems": 0
+        },
+        "residue_map_path": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "design_region": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DesignRegion"
+          },
+          "minItems": 0
+        },
+        "input_status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "unconfirmed",
+            "ready",
+            "invalid"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/EvidenceRecord"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "target_id",
+        "target_version",
+        "species",
+        "accessions",
+        "constructs",
+        "chain_roles",
+        "sequence_hashes",
+        "structure_sources",
+        "residue_map_path",
+        "design_region",
+        "input_status",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "Candidate": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sequence": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100,
+              "pattern": "^[ACDEFGHIKLMNPQRSTVWY]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "canonical_smiles": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "chemical_form": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "length_aa": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "identity_hash": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "created_round": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "parent_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          },
+          "minItems": 0
+        },
+        "chemical_identity": {
+          "$ref": "#/$defs/ChemicalIdentity"
+        }
+      },
+      "required": [
+        "schema_version",
+        "candidate_id",
+        "sequence",
+        "canonical_smiles",
+        "chemical_form",
+        "length_aa",
+        "identity_hash",
+        "created_round",
+        "parent_ids"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "properties": {
+            "sequence": {
+              "type": "string",
+              "pattern": "^[ACDEFGHIKLMNPQRSTVWY]+$"
+            }
+          }
+        },
+        {
+          "properties": {
+            "canonical_smiles": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "GenerationEvent": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "event_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "generator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "source_revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "weights_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_version": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "parent_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          },
+          "minItems": 0
+        },
+        "raw_output": {
+          "type": [
+            "object",
+            "array",
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        "native_score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "native_score_name": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_semantics": {
+          "const": "generator_native"
+        }
+      },
+      "required": [
+        "schema_version",
+        "event_id",
+        "candidate_id",
+        "generator",
+        "source_revision",
+        "weights_sha256",
+        "target_version",
+        "seed",
+        "parameters",
+        "parent_ids",
+        "raw_output"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "native_score"
+            ],
+            "properties": {
+              "native_score": {
+                "type": "number"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "native_score_name",
+              "score_semantics"
+            ]
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "native_score_name"
+            ],
+            "properties": {
+              "native_score_name": {
+                "type": "string"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "native_score",
+              "score_semantics"
+            ]
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "score_semantics"
+            ]
+          },
+          "then": {
+            "required": [
+              "native_score",
+              "native_score_name"
+            ]
+          }
+        }
+      ]
+    },
+    "PropertyScore": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "metric": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "$ref": "#/$defs/Unit"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "higher_better",
+            "lower_better",
+            "target_range",
+            "informational"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "method_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "evidence_type": {
+          "$ref": "#/$defs/EvidenceType"
+        },
+        "status": {
+          "$ref": "#/$defs/ResultStatus"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "candidate_id",
+        "metric",
+        "value",
+        "unit",
+        "direction",
+        "method",
+        "method_version",
+        "evidence_type",
+        "status",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "ok"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "missing",
+                  "not_evaluated",
+                  "invalid",
+                  "out_of_range"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2048
+              }
+            },
+            "required": [
+              "reason"
+            ]
+          }
+        }
+      ]
+    },
+    "StructureResult": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "target_hash": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "chain_map": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 32
+          }
+        },
+        "model_type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "model_version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "config_hash": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "structure_path": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score_path": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/WorkStatus"
+        },
+        "evidence_type": {
+          "$ref": "#/$defs/EvidenceType"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2048
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "candidate_id",
+        "target_hash",
+        "chain_map",
+        "model_type",
+        "model_version",
+        "seed",
+        "config_hash",
+        "structure_path",
+        "score_path",
+        "status",
+        "evidence_type",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "Measurement": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "record_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sample_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "synthesis_batch": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assay_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "endpoint": {
+          "type": "string",
+          "enum": [
+            "kd",
+            "spr_response",
+            "p_fak_ratio",
+            "scratch_closure",
+            "tube_formation",
+            "cell_viability",
+            "other"
+          ]
+        },
+        "raw_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "raw_unit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "normalized_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "normalized_unit": {
+          "$ref": "#/$defs/Unit"
+        },
+        "censoring": {
+          "type": "string",
+          "enum": [
+            "none",
+            "less_than",
+            "greater_than",
+            "not_detected",
+            "below_detection",
+            "above_range"
+          ]
+        },
+        "condition_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bio_rep": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tech_rep": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "raw_file": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qc_status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "passed",
+            "failed",
+            "excluded"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "record_id",
+        "candidate_id",
+        "sample_id",
+        "synthesis_batch",
+        "assay_id",
+        "endpoint",
+        "raw_value",
+        "raw_unit",
+        "normalized_value",
+        "normalized_unit",
+        "censoring",
+        "condition_id",
+        "bio_rep",
+        "tech_rep",
+        "raw_file",
+        "qc_status"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "endpoint": {
+                "const": "kd"
+              }
+            },
+            "required": [
+              "endpoint"
+            ]
+          },
+          "then": {
+            "properties": {
+              "normalized_unit": {
+                "const": "M"
+              },
+              "raw_unit": {
+                "type": "string",
+                "enum": [
+                  "M",
+                  "mM",
+                  "uM",
+                  "µM",
+                  "μM",
+                  "nM",
+                  "pM"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "IterationDecision": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "source_round": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "destination_round": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "eligible_records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          },
+          "minItems": 0
+        },
+        "strategy": {
+          "type": "string",
+          "enum": [
+            "rules",
+            "expert",
+            "bayesian",
+            "none"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "constraints_changed": {
+          "type": "object"
+        },
+        "parent_selection": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          },
+          "minItems": 0
+        },
+        "validation_status": {
+          "type": "string",
+          "enum": [
+            "not_enough_data",
+            "test_only",
+            "unvalidated",
+            "validated"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_round",
+        "destination_round",
+        "eligible_records",
+        "strategy",
+        "reason",
+        "constraints_changed",
+        "parent_selection",
+        "validation_status"
+      ],
+      "additionalProperties": false
+    },
+    "Artifact": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "artifact_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "relative_path": {
+          "$ref": "#/$defs/RelativePath"
+        },
+        "sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "producing_task": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "created_at": {
+          "$ref": "#/$defs/DateTime"
+        }
+      },
+      "required": [
+        "schema_version",
+        "artifact_id",
+        "relative_path",
+        "sha256",
+        "size_bytes",
+        "kind",
+        "producing_task",
+        "created_at"
+      ],
+      "additionalProperties": false
+    },
+    "ErrorRecord": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "error_code": {
+          "type": "string",
+          "enum": [
+            "input.invalid",
+            "schema.unsupported_version",
+            "schema.unknown_record_type",
+            "environment.missing_dependency",
+            "model.weights_missing",
+            "model.load_failed",
+            "resource.unavailable",
+            "service.unavailable",
+            "external.execution_failed",
+            "artifact.invalid",
+            "experiment.qc_failed"
+          ]
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "field_or_candidate": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "next_action": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "log_path": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/RelativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "error_code",
+        "message",
+        "field_or_candidate",
+        "retryable",
+        "next_action",
+        "log_path"
+      ],
+      "additionalProperties": false
+    },
+    "ChemicalIdentity": {
+      "type": "object",
+      "properties": {
+        "identity_version": {
+          "const": 1
+        },
+        "n_terminus": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            },
+            "support_status": {
+              "type": "string",
+              "enum": [
+                "recognized",
+                "unsupported"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "support_status"
+          ],
+          "additionalProperties": false
+        },
+        "c_terminus": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            },
+            "support_status": {
+              "type": "string",
+              "enum": [
+                "recognized",
+                "unsupported"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "support_status"
+          ],
+          "additionalProperties": false
+        },
+        "residue_modifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "position": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              },
+              "support_status": {
+                "type": "string",
+                "enum": [
+                  "recognized",
+                  "unsupported"
+                ]
+              },
+              "details": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "position",
+              "name",
+              "support_status",
+              "details"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "stereochemistry": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "position": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "configuration": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "support_status": {
+                "type": "string",
+                "enum": [
+                  "recognized",
+                  "unsupported"
+                ]
+              }
+            },
+            "required": [
+              "position",
+              "configuration",
+              "support_status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "cyclization": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "residue_positions": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "uniqueItems": true
+            },
+            "support_status": {
+              "type": "string",
+              "enum": [
+                "recognized",
+                "unsupported"
+              ]
+            },
+            "details": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "kind",
+            "residue_positions",
+            "support_status",
+            "details"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "identity_version",
+        "n_terminus",
+        "c_terminus",
+        "residue_modifications",
+        "stereochemistry",
+        "cyclization"
+      ],
+      "additionalProperties": false
+    },
+    "CandidateSource": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "source_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "candidate_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "fasta",
+            "csv",
+            "manual"
+          ]
+        },
+        "source_uri": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "source_sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "record_sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "record_locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "display_name": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 512
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "original_sequence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_id",
+        "candidate_id",
+        "source_type",
+        "source_uri",
+        "source_sha256",
+        "record_sha256",
+        "record_locator",
+        "display_name",
+        "original_sequence"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

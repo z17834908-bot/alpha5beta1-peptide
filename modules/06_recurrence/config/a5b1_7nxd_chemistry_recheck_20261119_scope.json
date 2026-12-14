@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-19",
+  "scope": "Diagnose all NAG amides, all disulfides, ARG541 and independently check protein rotamers before any local repair.",
+  "design": "Follow-up diagnosis triggered by known previous failures, not a blinded validation. Preserve previous failed displacement gates unchanged.",
+  "sources": "RCSB CCD ideal coordinates, observed 7NWL/9P6S disulfides, CCTBX rotamer distributions and original wwPDB XML.",
+  "policy": "Use chemical geometry and independent conformational evidence to distinguish repair from damage. Do not use peptide scores to select receptor changes.",
+  "new_docking": 0
+}

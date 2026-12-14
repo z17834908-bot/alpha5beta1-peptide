@@ -1,0 +1,130 @@
+{
+  "historical_reference_scores_sha256": "4ec11f4e83869aabfe372a7816fe50fe560f3f4123b472188ed80445330e9091",
+  "controls": {
+    "cuda_async": {
+      "score_bytes_identical": true,
+      "pdb_bytes_identical": true,
+      "plddt_mean_delta": 0.0,
+      "plddt_abs_delta_max": 0.0,
+      "PAE_abs_delta_mean_A": 0.0,
+      "PAE_abs_delta_max_A": 0.0,
+      "global_alignment": {
+        "CA_rmsd_A": 1.0287298407695991e-14,
+        "CA_max_displacement_A": 2.1018137570293107e-14,
+        "CA_max_displacement_residue_1based": 32
+      },
+      "per_chain_alignment": {
+        "A": {
+          "CA_rmsd_A": 8.341494301339531e-15,
+          "CA_max_displacement_A": 1.6280579355608324e-14,
+          "CA_max_displacement_residue_1based": 92
+        },
+        "B": {
+          "CA_rmsd_A": 5.512840448191659e-15,
+          "CA_max_displacement_A": 1.2809491335957507e-14,
+          "CA_max_displacement_residue_1based": 85
+        }
+      }
+    },
+    "platform": {
+      "score_bytes_identical": false,
+      "pdb_bytes_identical": false,
+      "plddt_mean_delta": 0.001888888888888888,
+      "plddt_abs_delta_max": 0.3100000000000023,
+      "PAE_abs_delta_mean_A": 0.018904938271604933,
+      "PAE_abs_delta_max_A": 0.45000000000000284,
+      "global_alignment": {
+        "CA_rmsd_A": 0.028945041684513288,
+        "CA_max_displacement_A": 0.10724896106356044,
+        "CA_max_displacement_residue_1based": 180
+      },
+      "per_chain_alignment": {
+        "A": {
+          "CA_rmsd_A": 0.028064673463416064,
+          "CA_max_displacement_A": 0.06115790713864154,
+          "CA_max_displacement_residue_1based": 34
+        },
+        "B": {
+          "CA_rmsd_A": 0.02456736871283281,
+          "CA_max_displacement_A": 0.10690215622988301,
+          "CA_max_displacement_residue_1based": 87
+        }
+      }
+    },
+    "compact-platform-v2": {
+      "score_bytes_identical": false,
+      "pdb_bytes_identical": false,
+      "plddt_mean_delta": 0.02638888888888905,
+      "plddt_abs_delta_max": 0.8700000000000045,
+      "PAE_abs_delta_mean_A": 0.027331172839506177,
+      "PAE_abs_delta_max_A": 0.41000000000000014,
+      "global_alignment": {
+        "CA_rmsd_A": 0.04905486806862477,
+        "CA_max_displacement_A": 0.3208869986585694,
+        "CA_max_displacement_residue_1based": 178
+      },
+      "per_chain_alignment": {
+        "A": {
+          "CA_rmsd_A": 0.027994075707126954,
+          "CA_max_displacement_A": 0.06715878167789685,
+          "CA_max_displacement_residue_1based": 11
+        },
+        "B": {
+          "CA_rmsd_A": 0.05553898016288094,
+          "CA_max_displacement_A": 0.2844979037338982,
+          "CA_max_displacement_residue_1based": 85
+        }
+      }
+    },
+    "compact-platform-v3": {
+      "score_bytes_identical": false,
+      "pdb_bytes_identical": false,
+      "plddt_mean_delta": 0.010777777777777884,
+      "plddt_abs_delta_max": 0.37000000000000455,
+      "PAE_abs_delta_mean_A": 0.02291604938271605,
+      "PAE_abs_delta_max_A": 0.4299999999999997,
+      "global_alignment": {
+        "CA_rmsd_A": 0.030560875885371954,
+        "CA_max_displacement_A": 0.14280641570171057,
+        "CA_max_displacement_residue_1based": 177
+      },
+      "per_chain_alignment": {
+        "A": {
+          "CA_rmsd_A": 0.02450345459859699,
+          "CA_max_displacement_A": 0.07431430797749482,
+          "CA_max_displacement_residue_1based": 32
+        },
+        "B": {
+          "CA_rmsd_A": 0.032299269160703185,
+          "CA_max_displacement_A": 0.13480104520534933,
+          "CA_max_displacement_residue_1based": 84
+        }
+      }
+    },
+    "compact-cuda_async-v3": {
+      "score_bytes_identical": false,
+      "pdb_bytes_identical": false,
+      "plddt_mean_delta": 0.004277777777777775,
+      "plddt_abs_delta_max": 0.5900000000000034,
+      "PAE_abs_delta_mean_A": 0.02837376543209877,
+      "PAE_abs_delta_max_A": 0.5500000000000007,
+      "global_alignment": {
+        "CA_rmsd_A": 0.04503559725041902,
+        "CA_max_displacement_A": 0.22554492379476684,
+        "CA_max_displacement_residue_1based": 180
+      },
+      "per_chain_alignment": {
+        "A": {
+          "CA_rmsd_A": 0.037862262759688306,
+          "CA_max_displacement_A": 0.09455554401178443,
+          "CA_max_displacement_residue_1based": 32
+        },
+        "B": {
+          "CA_rmsd_A": 0.04795473345157008,
+          "CA_max_displacement_A": 0.22436818724876673,
+          "CA_max_displacement_residue_1based": 87
+        }
+      }
+    }
+  }
+}

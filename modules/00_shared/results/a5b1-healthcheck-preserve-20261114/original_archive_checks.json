@@ -1,0 +1,79 @@
+{
+  "all_passed": true,
+  "original_flexible_logs": [
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_1.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_2.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_3.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_4.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_1.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_2.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_3.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_4.out.gz",
+      "sha256_matches": true,
+      "normal_completion": true
+    }
+  ],
+  "original_flexible_poses": [
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_1.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_2.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_3.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed48271_flexref/run/3_flexref/flexref_4.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_1.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_2.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_3.pdb",
+      "sha256_matches": true
+    },
+    {
+      "file": "/mnt/e/\u751f\u7269\u4fe1\u606f\u5b66/peptide_runs/a5b1-flexible-reference-20261114/CD_site_seed917_flexref/run/3_flexref/flexref_4.pdb",
+      "sha256_matches": true
+    }
+  ]
+}

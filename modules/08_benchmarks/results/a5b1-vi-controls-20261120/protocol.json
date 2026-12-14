@@ -1,0 +1,20 @@
+{
+  "experiment": "Zamora et al., JBC, doi:10.1016/j.jbc.2025.110978, Fig 1E. Soluble unlabelled competitors versus biotinylated tracer on recombinant human alpha5beta1.",
+  "sequences": {
+    "WT": "THGRGFI", "T45A": "AHGRGFI", "H46A": "TAGRGFI", "G47A": "THARGFI",
+    "R48A": "THGAGFI", "G49A": "THGRAFI", "F50A": "THGRGAI", "I51A": "THGRGFA"
+  },
+  "primary": "WT must score lower than both H46A and R48A. Count ties, unavailable scores and failures separately. The two comparisons share WT.",
+  "secondary": "Score every one of WT,T45A,G47A,G49A,F50A,I51A against H46A and R48A. These 12 pairs are correlated. Do not infer a within-class potency order. Compare with length and integer side-chain net charge (higher predicts stronger; His neutral; ties reported).",
+  "holdout": "Soro et al. Blood Fig 4B is a separate, substrate-bound peptide assay. Keep it unused by this analysis. L1-CAM multimer/immobilization data are outside the soluble monomer model.",
+  "exclusions": "Scr in Fig 1E has no unambiguous full sequence in that paper. Biotinylated tracer is not a competitor. No post-score inclusions, retuning or expanded sampling.",
+  "chemistry": "Test transfer of the existing candidate convention: linear L peptides, free charged ends, neutral HISE. Competitor terminal caps are not specified in the receptor study. No claim of chemistry identity.",
+  "receptor": "Same fixed 4WK2 head, glycan and ion coordinates, region definitions and CNS template as a5b1-candidate-robustness-20261117. Change only peptide end-residue selectors from 15 to 7. The Vi epitope on the receptor is unmapped. No HGR/RGD motif restraints.",
+  "shape_source": "No historical predictions available for these controls. Shapes 1 and 2 use common beta-like and central turn starting torsions. Shapes 3 and 4 match the old alpha-like and extended starts. These are sensitivity probes. Staged isolated minimization as before.",
+  "phi_psi_degrees": [[-120,130],[-75,145],[-60,-40],[-75,145]],
+  "shape2_override_by_1based_position": {"3":[-60,-30],"4":[-90,0]},
+  "rotation_yaw_roll": [[0,0],[90,0],[180,180],[270,180]],
+  "placement": "Old principal-axis alignment and 0..80 A radial scan, step .25 A, until minimum heavy distance >=2.6 A. All 3 archived regions. 48 starts per peptide.",
+  "score": "Old HADDOCK van der Waals + 0.2*electrostatics + desolvation; lower is better. No AIR. Use old geometry check, fixed-receptor shift <=.003 A, minimum interface distance >=1.6 A, >=3 protein+glycan residue pairs within 5 A. Best qualified score per shape, median across all four shape winners. Missing any shape or incomplete job grid => abstain. Report cluster support separately using archived rule.",
+  "scope": "One independent sequence family. A directional win cannot establish a general activity rank for unrelated 15-mers or their agonism. No new candidate docking or renumbering."
+}

@@ -1,0 +1,70 @@
+{
+  "diagnostic_only": true,
+  "used_for_selection": false,
+  "models": [
+    {
+      "conformer_id": 1,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.3565778930678853
+    },
+    {
+      "conformer_id": 2,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.5359769974704487
+    },
+    {
+      "conformer_id": 3,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.2135349491313456
+    },
+    {
+      "conformer_id": 4,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.9592498626053372
+    },
+    {
+      "conformer_id": 5,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.2975740693252054
+    },
+    {
+      "conformer_id": 6,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.8412117587556973
+    },
+    {
+      "conformer_id": 7,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.5790487411557352
+    },
+    {
+      "conformer_id": 8,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.4677357059975176
+    },
+    {
+      "conformer_id": 9,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.4180940974151426
+    },
+    {
+      "conformer_id": 10,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.20983223240048
+    },
+    {
+      "conformer_id": 11,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.7244683346393215
+    },
+    {
+      "conformer_id": 12,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.326552116905162
+    },
+    {
+      "conformer_id": 13,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.5335476379862027
+    },
+    {
+      "conformer_id": 14,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 1.6294796370649232
+    },
+    {
+      "conformer_id": 15,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.496241547352282
+    },
+    {
+      "conformer_id": 16,
+      "best_possible_rigid_core_RMSD_to_native_after_ligand_only_fit_A": 2.086915406077651
+    }
+  ]
+}

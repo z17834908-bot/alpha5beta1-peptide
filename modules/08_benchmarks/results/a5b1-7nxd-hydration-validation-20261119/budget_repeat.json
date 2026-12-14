@@ -1,0 +1,566 @@
+[
+  {
+    "n": 2,
+    "seed": 53917,
+    "passed": true,
+    "median_pass": false,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53917,
+      "n": 2,
+      "count": 2,
+      "winner": {
+        "job": "GRGDSP_53917_p1",
+        "seq": "GRGDSP",
+        "seed": 53917,
+        "score": -36.4305,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53917_p1/jobs/GRGDSP_53917_p1/aligned_complex.pdb",
+        "sha256": "a4092435b557057b4c280dd029b9bafdbf7e0b9dd54deae8fbdfa758de05f8f6",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.1366988557117765,
+        "salt": 2.6944769436757054,
+        "first_two_oxygens": [
+          [
+            2.1366988557117765,
+            4,
+            "OD1"
+          ],
+          [
+            4.269751397915324,
+            4,
+            "OD2"
+          ]
+        ],
+        "min_gap": 2.1366988557117765,
+        "protein_residue_pairs": 22,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -35.945
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53917,
+      "n": 2,
+      "count": 1,
+      "winner": {
+        "job": "GRGESP_53917_p2",
+        "seq": "GRGESP",
+        "seed": 53917,
+        "score": -24.2839,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53917_p2/jobs/GRGESP_53917_p2/aligned_complex.pdb",
+        "sha256": "cd428031ddbcf18fef96b806803fa77a14de5df43fd6b6a7d84378b6cf51433d",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.224321469572232,
+        "salt": 2.781975916502509,
+        "first_two_oxygens": [
+          [
+            2.224321469572232,
+            4,
+            "OE1"
+          ],
+          [
+            3.7344448047869188,
+            4,
+            "OE2"
+          ]
+        ],
+        "min_gap": 2.224321469572232,
+        "protein_residue_pairs": 24,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": null
+    }
+  },
+  {
+    "n": 2,
+    "seed": 53923,
+    "passed": false,
+    "median_pass": false,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53923,
+      "n": 2,
+      "count": 2,
+      "winner": {
+        "job": "GRGDSP_53923_p2",
+        "seq": "GRGDSP",
+        "seed": 53923,
+        "score": -31.6445,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53923_p2/jobs/GRGDSP_53923_p2/aligned_complex.pdb",
+        "sha256": "013143201934f62788c1f93f025baa5ce0f7b8ac400d182ff9eb87bacf134f3c",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.174957011069404,
+        "salt": 2.695989614223318,
+        "first_two_oxygens": [
+          [
+            2.174957011069404,
+            4,
+            "OD1"
+          ],
+          [
+            4.061479902695565,
+            4,
+            "OD2"
+          ]
+        ],
+        "min_gap": 2.174957011069404,
+        "protein_residue_pairs": 27,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -31.5733
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53923,
+      "n": 2,
+      "count": 2,
+      "winner": {
+        "job": "GRGESP_53923_p1",
+        "seq": "GRGESP",
+        "seed": 53923,
+        "score": -36.4266,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53923_p1/jobs/GRGESP_53923_p1/aligned_complex.pdb",
+        "sha256": "13423e64d8b5a6a5139a4293f89202158739af64c6f33baca7c436fecfa122cd",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.1547744661564905,
+        "salt": 2.691808685623852,
+        "first_two_oxygens": [
+          [
+            2.1547744661564905,
+            4,
+            "OE1"
+          ],
+          [
+            3.2094839148997054,
+            4,
+            "OE2"
+          ]
+        ],
+        "min_gap": 2.1547744661564905,
+        "protein_residue_pairs": 21,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -33.33155
+    }
+  },
+  {
+    "n": 2,
+    "seed": 53927,
+    "passed": false,
+    "median_pass": false,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53927,
+      "n": 2,
+      "count": 2,
+      "winner": {
+        "job": "GRGDSP_53927_p2",
+        "seq": "GRGDSP",
+        "seed": 53927,
+        "score": -31.2604,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53927_p2/jobs/GRGDSP_53927_p2/aligned_complex.pdb",
+        "sha256": "a06111febefdbf529060983d8921f65b04f4d3df2306859f584fb80d6e268531",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.1367699923014523,
+        "salt": 2.7444718981982614,
+        "first_two_oxygens": [
+          [
+            2.1367699923014523,
+            4,
+            "OD1"
+          ],
+          [
+            4.13780074435683,
+            4,
+            "O"
+          ]
+        ],
+        "min_gap": 2.1367699923014523,
+        "protein_residue_pairs": 23,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -30.24375
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53927,
+      "n": 2,
+      "count": 1,
+      "winner": {
+        "job": "GRGESP_53927_p2",
+        "seq": "GRGESP",
+        "seed": 53927,
+        "score": -34.6448,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53927_p2/jobs/GRGESP_53927_p2/aligned_complex.pdb",
+        "sha256": "2b093b8480666220c0c55ca179f18ab3469f30b67e4918c332f2881297ce004b",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.152967486981624,
+        "salt": 2.7194172169786577,
+        "first_two_oxygens": [
+          [
+            2.152967486981624,
+            4,
+            "OE1"
+          ],
+          [
+            3.3178601537738106,
+            4,
+            "OE2"
+          ]
+        ],
+        "min_gap": 2.152967486981624,
+        "protein_residue_pairs": 24,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": null
+    }
+  },
+  {
+    "n": 6,
+    "seed": 53917,
+    "passed": true,
+    "median_pass": true,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53917,
+      "n": 6,
+      "count": 6,
+      "winner": {
+        "job": "GRGDSP_53917_p6",
+        "seq": "GRGDSP",
+        "seed": 53917,
+        "score": -36.8865,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53917_p6/jobs/GRGDSP_53917_p6/aligned_complex.pdb",
+        "sha256": "2a53bfed477cbea4dd34a5b4f5847aa9b8cff857fc809d49bac0c4560660e60b",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.148153625791234,
+        "salt": 2.7077361392868444,
+        "first_two_oxygens": [
+          [
+            2.148153625791234,
+            4,
+            "OD1"
+          ],
+          [
+            2.8409000334400925,
+            4,
+            "OD2"
+          ]
+        ],
+        "min_gap": 2.148153625791234,
+        "protein_residue_pairs": 22,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -35.41095
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53917,
+      "n": 6,
+      "count": 4,
+      "winner": {
+        "job": "GRGESP_53917_p6",
+        "seq": "GRGESP",
+        "seed": 53917,
+        "score": -29.9356,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53917_p6/jobs/GRGESP_53917_p6/aligned_complex.pdb",
+        "sha256": "3c0c3035070446578972bc54e0f2ca404be6c80e93259a9dfbb3c69bbb9b6749",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.2040344824888645,
+        "salt": 2.698732294985921,
+        "first_two_oxygens": [
+          [
+            2.2040344824888645,
+            4,
+            "OE2"
+          ],
+          [
+            3.883156705568301,
+            4,
+            "OE1"
+          ]
+        ],
+        "min_gap": 2.2040344824888645,
+        "protein_residue_pairs": 23,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -26.013399999999997
+    }
+  },
+  {
+    "n": 6,
+    "seed": 53923,
+    "passed": true,
+    "median_pass": true,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53923,
+      "n": 6,
+      "count": 6,
+      "winner": {
+        "job": "GRGDSP_53923_p6",
+        "seq": "GRGDSP",
+        "seed": 53923,
+        "score": -37.0592,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53923_p6/jobs/GRGDSP_53923_p6/aligned_complex.pdb",
+        "sha256": "f632cf8942bdc41e110da7080326bb9c570f1944e6e2e67939697020cdc337fc",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.126413647435506,
+        "salt": 2.6830242265026163,
+        "first_two_oxygens": [
+          [
+            2.126413647435506,
+            4,
+            "OD1"
+          ],
+          [
+            4.257038054798196,
+            4,
+            "OD2"
+          ]
+        ],
+        "min_gap": 2.126413647435506,
+        "protein_residue_pairs": 21,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -32.1068
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53923,
+      "n": 6,
+      "count": 4,
+      "winner": {
+        "job": "GRGESP_53923_p1",
+        "seq": "GRGESP",
+        "seed": 53923,
+        "score": -36.4266,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53923_p1/jobs/GRGESP_53923_p1/aligned_complex.pdb",
+        "sha256": "13423e64d8b5a6a5139a4293f89202158739af64c6f33baca7c436fecfa122cd",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.1547744661564905,
+        "salt": 2.691808685623852,
+        "first_two_oxygens": [
+          [
+            2.1547744661564905,
+            4,
+            "OE1"
+          ],
+          [
+            3.2094839148997054,
+            4,
+            "OE2"
+          ]
+        ],
+        "min_gap": 2.1547744661564905,
+        "protein_residue_pairs": 21,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -29.37195
+    }
+  },
+  {
+    "n": 6,
+    "seed": 53927,
+    "passed": true,
+    "median_pass": true,
+    "positive": {
+      "seq": "GRGDSP",
+      "seed": 53927,
+      "n": 6,
+      "count": 6,
+      "winner": {
+        "job": "GRGDSP_53927_p6",
+        "seq": "GRGDSP",
+        "seed": 53927,
+        "score": -35.8883,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGDSP_53927_p6/jobs/GRGDSP_53927_p6/aligned_complex.pdb",
+        "sha256": "9735d90d077cc407bf653733dba9b98e02c60ceef9a8519fa258abca01fc29ec",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.127677372159585,
+        "salt": 2.69034886213665,
+        "first_two_oxygens": [
+          [
+            2.127677372159585,
+            4,
+            "OD1"
+          ],
+          [
+            4.2521257036921964,
+            4,
+            "OD2"
+          ]
+        ],
+        "min_gap": 2.127677372159585,
+        "protein_residue_pairs": 21,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -32.27145
+    },
+    "negative": {
+      "seq": "GRGESP",
+      "seed": 53927,
+      "n": 6,
+      "count": 3,
+      "winner": {
+        "job": "GRGESP_53927_p2",
+        "seq": "GRGESP",
+        "seed": 53927,
+        "score": -34.6448,
+        "pose": "/mnt/e/生物信息学/peptide_runs/a5b1-7nxd-hydration-validation-20261119/sequence_docking/refine/GRGESP_53927_p2/jobs/GRGESP_53927_p2/aligned_complex.pdb",
+        "sha256": "2b093b8480666220c0c55ca179f18ab3469f30b67e4918c332f2881297ce004b",
+        "qualified": true,
+        "strict_contacts": true,
+        "acid_Mg": 2.152967486981624,
+        "salt": 2.7194172169786577,
+        "first_two_oxygens": [
+          [
+            2.152967486981624,
+            4,
+            "OE1"
+          ],
+          [
+            3.3178601537738106,
+            4,
+            "OE2"
+          ]
+        ],
+        "min_gap": 2.152967486981624,
+        "protein_residue_pairs": 24,
+        "peptide_checks": {
+          "sequence": true,
+          "count": true,
+          "atoms": true,
+          "finite": true,
+          "L": true,
+          "peptide_bonds": true,
+          "trans": true,
+          "no_severe_internal_clash": true,
+          "pro_ring": true
+        }
+      },
+      "median": -31.4273
+    }
+  }
+]

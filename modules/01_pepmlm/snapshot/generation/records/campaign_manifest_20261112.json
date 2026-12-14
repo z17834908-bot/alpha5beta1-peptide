@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "campaign_id": "a5b1_huvec_pepmlm_20261112",
+  "package_dir": "E:/生物信息学/小肽项目_三人协作资料包_2026-11-06",
+  "output_root": "E:/生物信息学/peptide_runs/a5b1-20261112",
+  "model_dir": "E:/生物信息学/小肽设计资源包/models/PepMLM-650M",
+  "approval_record": "E:/生物信息学/peptide_runs/a5b1-20261112/decision_freeze.md",
+  "approved_by": "导师意见由项目负责人于本次对话转述；导师姓名未提供",
+  "approved_date": "2026-11-12",
+  "protocol_version": "a5b1-exploration-v1-20261112",
+  "round_id": "round_001_pilot",
+  "peptide_length_aa": 15,
+  "top_k": 3,
+  "computational_receptor_reference": "KACTUS ITG-HM451; human ITGA5 42-995 plus ITGB1 21-728; extracellular heterodimer; purchase quote pending",
+  "arms": [
+    {
+      "arm_id": "__demo__",
+      "member_id": "A",
+      "count": 5,
+      "seed": 42,
+      "wet_material_match": "method_demo_only",
+      "interpretation_scope": "Public method example; excluded from research candidates"
+    },
+    {
+      "arm_id": "a5_cytotail",
+      "member_id": "C",
+      "count": 5,
+      "seed": 35000,
+      "wet_material_match": "not_covered_by_ITG-HM451_intracellular_reference_only",
+      "interpretation_scope": "Natural cytoplasmic tail exploration; extracellular peptide accessibility is not established"
+    },
+    {
+      "arm_id": "b1_cytotail",
+      "member_id": "C",
+      "count": 5,
+      "seed": 36000,
+      "wet_material_match": "not_covered_by_ITG-HM451_intracellular_reference_only",
+      "interpretation_scope": "Natural cytoplasmic tail exploration; extracellular peptide accessibility is not established"
+    },
+    {
+      "arm_id": "b1_nonhead_ecto",
+      "member_id": "C",
+      "count": 5,
+      "seed": 34000,
+      "wet_material_match": "covered_by_ITG-HM451_receptor_body_range",
+      "interpretation_scope": "Non-head extracellular boundary exploration; fragment may not preserve the intact domain context"
+    },
+    {
+      "arm_id": "a5_nonhead_ecto",
+      "member_id": "C",
+      "count": 5,
+      "seed": 33000,
+      "wet_material_match": "covered_by_ITG-HM451_receptor_body_range",
+      "interpretation_scope": "Non-head extracellular boundary exploration; fragment may not preserve the intact domain context"
+    },
+    {
+      "arm_id": "b1_head",
+      "member_id": "B",
+      "count": 10,
+      "seed": 22000,
+      "wet_material_match": "covered_by_ITG-HM451_receptor_body_range",
+      "interpretation_scope": "Head-region exploration; ranking is valid only within this target arm"
+    },
+    {
+      "arm_id": "a5_head",
+      "member_id": "B",
+      "count": 10,
+      "seed": 21000,
+      "wet_material_match": "covered_by_ITG-HM451_receptor_body_range",
+      "interpretation_scope": "Head-region exploration; ranking is valid only within this target arm"
+    },
+    {
+      "arm_id": "b1_ecto",
+      "member_id": "C",
+      "count": 10,
+      "seed": 32000,
+      "wet_material_match": "matches_ITG-HM451_ITGB1_receptor_body_range",
+      "interpretation_scope": "Complete extracellular beta1 receptor-body sequence without engineering tail/tag"
+    },
+    {
+      "arm_id": "b1_mature",
+      "member_id": "A",
+      "count": 10,
+      "seed": 12000,
+      "wet_material_match": "partial_match_only_ITG-HM451_lacks_transmembrane_and_cytoplasmic_tail",
+      "interpretation_scope": "Signal-peptide-removed full beta1 subunit reference, including TM and cytoplasmic tail"
+    },
+    {
+      "arm_id": "a5_ecto",
+      "member_id": "C",
+      "count": 10,
+      "seed": 31000,
+      "wet_material_match": "matches_ITG-HM451_ITGA5_receptor_body_range",
+      "interpretation_scope": "Complete extracellular alpha5 receptor-body sequence without engineering tail/tag"
+    },
+    {
+      "arm_id": "a5_mature",
+      "member_id": "A",
+      "count": 10,
+      "seed": 11000,
+      "wet_material_match": "partial_match_only_ITG-HM451_lacks_transmembrane_and_cytoplasmic_tail",
+      "interpretation_scope": "Signal-peptide-removed full alpha5 subunit reference, including TM and cytoplasmic tail; alpha5 processing remains a caveat"
+    }
+  ]
+}

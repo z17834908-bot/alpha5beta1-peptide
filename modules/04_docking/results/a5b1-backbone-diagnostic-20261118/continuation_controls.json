@@ -1,0 +1,326 @@
+[
+  {
+    "index": 1,
+    "shape": 1,
+    "parent_job": "c01_s1_alpha5_glycan_r2",
+    "control_job": "c01_s1_control",
+    "score_change": -1.1152000000000015,
+    "internal_change_A": 0.2601758954559621,
+    "contact_qualified": true
+  },
+  {
+    "index": 1,
+    "shape": 2,
+    "parent_job": "c01_s2_head_interface_r3",
+    "control_job": "c01_s2_control",
+    "score_change": -2.2620000000000005,
+    "internal_change_A": 0.4231643730432295,
+    "contact_qualified": true
+  },
+  {
+    "index": 1,
+    "shape": 3,
+    "parent_job": "c01_s3_head_interface_r3",
+    "control_job": "c01_s3_control",
+    "score_change": -0.40549999999999997,
+    "internal_change_A": 0.3377356275866992,
+    "contact_qualified": true
+  },
+  {
+    "index": 1,
+    "shape": 4,
+    "parent_job": "c01_s4_alpha5_glycan_r3",
+    "control_job": "c01_s4_control",
+    "score_change": 1.6994000000000007,
+    "internal_change_A": 0.35103373689805933,
+    "contact_qualified": true
+  },
+  {
+    "index": 2,
+    "shape": 1,
+    "parent_job": "c02_s1_alpha5_glycan_r3",
+    "control_job": "c02_s1_control",
+    "score_change": -2.490599999999999,
+    "internal_change_A": 0.08978708465006946,
+    "contact_qualified": true
+  },
+  {
+    "index": 2,
+    "shape": 2,
+    "parent_job": "c02_s2_head_interface_r3",
+    "control_job": "c02_s2_control",
+    "score_change": -1.1933000000000007,
+    "internal_change_A": 0.19838780862266472,
+    "contact_qualified": true
+  },
+  {
+    "index": 2,
+    "shape": 3,
+    "parent_job": "c02_s3_head_interface_r3",
+    "control_job": "c02_s3_control",
+    "score_change": -0.6075999999999979,
+    "internal_change_A": 0.18219893843098617,
+    "contact_qualified": true
+  },
+  {
+    "index": 2,
+    "shape": 4,
+    "parent_job": "c02_s4_alpha5_glycan_r3",
+    "control_job": "c02_s4_control",
+    "score_change": -0.8043000000000013,
+    "internal_change_A": 0.5948272939802542,
+    "contact_qualified": true
+  },
+  {
+    "index": 3,
+    "shape": 1,
+    "parent_job": "c03_s1_alpha5_glycan_r3",
+    "control_job": "c03_s1_control",
+    "score_change": -1.6641999999999992,
+    "internal_change_A": 0.4885339285774822,
+    "contact_qualified": true
+  },
+  {
+    "index": 3,
+    "shape": 2,
+    "parent_job": "c03_s2_head_interface_r1",
+    "control_job": "c03_s2_control",
+    "score_change": -2.3839000000000006,
+    "internal_change_A": 0.26063515968238077,
+    "contact_qualified": true
+  },
+  {
+    "index": 3,
+    "shape": 3,
+    "parent_job": "c03_s3_head_interface_r2",
+    "control_job": "c03_s3_control",
+    "score_change": -1.05105,
+    "internal_change_A": 0.13705050431702065,
+    "contact_qualified": true
+  },
+  {
+    "index": 3,
+    "shape": 4,
+    "parent_job": "c03_s4_head_interface_r2",
+    "control_job": "c03_s4_control",
+    "score_change": 0.7623700000000007,
+    "internal_change_A": 0.21956211817242563,
+    "contact_qualified": true
+  },
+  {
+    "index": 4,
+    "shape": 1,
+    "parent_job": "c04_s1_head_interface_r1",
+    "control_job": "c04_s1_control",
+    "score_change": 0.7332000000000001,
+    "internal_change_A": 0.4061557730344662,
+    "contact_qualified": true
+  },
+  {
+    "index": 4,
+    "shape": 2,
+    "parent_job": "c04_s2_alpha5_glycan_r2",
+    "control_job": "c04_s2_control",
+    "score_change": 0.023499999999998522,
+    "internal_change_A": 0.6069871448275974,
+    "contact_qualified": true
+  },
+  {
+    "index": 4,
+    "shape": 3,
+    "parent_job": "c04_s3_alpha5_glycan_r2",
+    "control_job": "c04_s3_control",
+    "score_change": -2.217500000000001,
+    "internal_change_A": 0.4434250708580394,
+    "contact_qualified": true
+  },
+  {
+    "index": 4,
+    "shape": 4,
+    "parent_job": "c04_s4_alpha5_glycan_r1",
+    "control_job": "c04_s4_control",
+    "score_change": -0.7805999999999997,
+    "internal_change_A": 0.7214267167003781,
+    "contact_qualified": true
+  },
+  {
+    "index": 5,
+    "shape": 1,
+    "parent_job": "c05_s1_alpha5_glycan_r0",
+    "control_job": "c05_s1_control",
+    "score_change": -1.0131000000000014,
+    "internal_change_A": 0.5749361844748104,
+    "contact_qualified": true
+  },
+  {
+    "index": 5,
+    "shape": 2,
+    "parent_job": "c05_s2_alpha5_glycan_r3",
+    "control_job": "c05_s2_control",
+    "score_change": -2.9464999999999986,
+    "internal_change_A": 0.5680413643807682,
+    "contact_qualified": true
+  },
+  {
+    "index": 5,
+    "shape": 3,
+    "parent_job": "c05_s3_alpha5_glycan_r0",
+    "control_job": "c05_s3_control",
+    "score_change": -2.855500000000003,
+    "internal_change_A": 0.49335972235475745,
+    "contact_qualified": true
+  },
+  {
+    "index": 5,
+    "shape": 4,
+    "parent_job": "c05_s4_beta1_glycan_r3",
+    "control_job": "c05_s4_control",
+    "score_change": -4.336399999999999,
+    "internal_change_A": 0.5134200319746176,
+    "contact_qualified": true
+  },
+  {
+    "index": 6,
+    "shape": 1,
+    "parent_job": "c06_s1_head_interface_r3",
+    "control_job": "c06_s1_control",
+    "score_change": -1.6487999999999996,
+    "internal_change_A": 0.25209137853385816,
+    "contact_qualified": true
+  },
+  {
+    "index": 6,
+    "shape": 2,
+    "parent_job": "c06_s2_alpha5_glycan_r0",
+    "control_job": "c06_s2_control",
+    "score_change": -0.6818999999999988,
+    "internal_change_A": 0.2920305597721601,
+    "contact_qualified": true
+  },
+  {
+    "index": 6,
+    "shape": 3,
+    "parent_job": "c06_s3_alpha5_glycan_r1",
+    "control_job": "c06_s3_control",
+    "score_change": 0.09030000000000271,
+    "internal_change_A": 0.23136299521151565,
+    "contact_qualified": true
+  },
+  {
+    "index": 6,
+    "shape": 4,
+    "parent_job": "c06_s4_alpha5_glycan_r2",
+    "control_job": "c06_s4_control",
+    "score_change": 0.14920000000000044,
+    "internal_change_A": 0.23813816734359783,
+    "contact_qualified": true
+  },
+  {
+    "index": 7,
+    "shape": 1,
+    "parent_job": "c07_s1_alpha5_glycan_r0",
+    "control_job": "c07_s1_control",
+    "score_change": -0.27860000000000085,
+    "internal_change_A": 0.5704261461286235,
+    "contact_qualified": true
+  },
+  {
+    "index": 7,
+    "shape": 2,
+    "parent_job": "c07_s2_alpha5_glycan_r1",
+    "control_job": "c07_s2_control",
+    "score_change": -0.15039999999999765,
+    "internal_change_A": 1.0787536257970103,
+    "contact_qualified": true
+  },
+  {
+    "index": 7,
+    "shape": 3,
+    "parent_job": "c07_s3_beta1_glycan_r0",
+    "control_job": "c07_s3_control",
+    "score_change": -0.7177000000000007,
+    "internal_change_A": 0.6071257868952096,
+    "contact_qualified": true
+  },
+  {
+    "index": 7,
+    "shape": 4,
+    "parent_job": "c07_s4_alpha5_glycan_r0",
+    "control_job": "c07_s4_control",
+    "score_change": -3.857400000000002,
+    "internal_change_A": 0.46898562304586944,
+    "contact_qualified": true
+  },
+  {
+    "index": 8,
+    "shape": 1,
+    "parent_job": "c08_s1_head_interface_r0",
+    "control_job": "c08_s1_control",
+    "score_change": -3.127599999999994,
+    "internal_change_A": 0.2068536341875116,
+    "contact_qualified": true
+  },
+  {
+    "index": 8,
+    "shape": 2,
+    "parent_job": "c08_s2_alpha5_glycan_r3",
+    "control_job": "c08_s2_control",
+    "score_change": -0.04659999999999975,
+    "internal_change_A": 0.17274250337128377,
+    "contact_qualified": true
+  },
+  {
+    "index": 8,
+    "shape": 3,
+    "parent_job": "c08_s3_alpha5_glycan_r1",
+    "control_job": "c08_s3_control",
+    "score_change": 5.212299999999999,
+    "internal_change_A": 0.5365466943869328,
+    "contact_qualified": true
+  },
+  {
+    "index": 8,
+    "shape": 4,
+    "parent_job": "c08_s4_alpha5_glycan_r3",
+    "control_job": "c08_s4_control",
+    "score_change": -5.4727,
+    "internal_change_A": 0.6696081849348915,
+    "contact_qualified": true
+  },
+  {
+    "index": 9,
+    "shape": 1,
+    "parent_job": "c09_s1_alpha5_glycan_r0",
+    "control_job": "c09_s1_control",
+    "score_change": -4.737299999999999,
+    "internal_change_A": 0.5479149190309623,
+    "contact_qualified": true
+  },
+  {
+    "index": 9,
+    "shape": 2,
+    "parent_job": "c09_s2_alpha5_glycan_r2",
+    "control_job": "c09_s2_control",
+    "score_change": -1.5276999999999994,
+    "internal_change_A": 0.22849420016204533,
+    "contact_qualified": true
+  },
+  {
+    "index": 9,
+    "shape": 3,
+    "parent_job": "c09_s3_alpha5_glycan_r0",
+    "control_job": "c09_s3_control",
+    "score_change": 0.8939000000000004,
+    "internal_change_A": 0.19339806683820088,
+    "contact_qualified": true
+  },
+  {
+    "index": 9,
+    "shape": 4,
+    "parent_job": "c09_s4_head_interface_r1",
+    "control_job": "c09_s4_control",
+    "score_change": 0.8669000000000011,
+    "internal_change_A": 0.4199586466327569,
+    "contact_qualified": true
+  }
+]

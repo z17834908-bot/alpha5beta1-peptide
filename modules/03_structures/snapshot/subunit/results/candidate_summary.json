@@ -1,0 +1,333 @@
+[
+  {
+    "candidate_id": "pep_ccbb059501c8721c54af644a2f42a5b22da795296ebe9ada7d2c34b1f58d002c",
+    "job_label": "a5_ecto_s0",
+    "source_arm": "a5_ecto",
+    "sequence": "RCRRDLKRGLQAACT",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 69.41140461215934,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 87.68020964360588,
+      "20261113": 51.1425995807128
+    },
+    "peptide_mean_plddt_median": 24.817666666666668,
+    "contact_pair_pae_median_A": 18.403320689655175,
+    "contact_site_jaccard": 0.13636363636363635,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "reviewable_local_fit"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_12802567b3167138c69794e73df22ea27e1fa1cf10eeaa79dfd172159811be70",
+    "job_label": "a5_ecto_s2",
+    "source_arm": "a5_ecto",
+    "sequence": "RCRDDLSAGLQAGCD",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 58.79508909853249,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 88.3711215932914,
+      "20261113": 29.219056603773584
+    },
+    "peptide_mean_plddt_median": 24.663666666666668,
+    "contact_pair_pae_median_A": 12.423999999999998,
+    "contact_site_jaccard": 0.0,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "few_or_no_peptide_contacts",
+        "uncertain_peptide_receptor_placement"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "contact_region_not_sufficiently_resolved"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_c1de7f16cf2ff2075a1773e455d07bf8f92765bfaf3f8a6755623c46964eb883",
+    "job_label": "a5_head_s2",
+    "source_arm": "a5_head",
+    "sequence": "GRRVSKLRERLAGDK",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 58.68123165618449,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 88.36233752620545,
+      "20261113": 29.000125786163522
+    },
+    "peptide_mean_plddt_median": 20.081000000000003,
+    "contact_pair_pae_median_A": 22.35430107526882,
+    "contact_site_jaccard": 0.044444444444444446,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "few_or_no_peptide_contacts",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "reviewable_local_fit"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_d1169b7b46f77f40628672c3e40601a75768d60924e7669041d670ba78cd3918",
+    "job_label": "a5_head_s6",
+    "source_arm": "a5_head",
+    "sequence": "ARRPSKLLEGLACKK",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 58.58527253668763,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 87.82636268343816,
+      "20261113": 29.344182389937107
+    },
+    "peptide_mean_plddt_median": 30.089000000000006,
+    "contact_pair_pae_median_A": 17.58777027027027,
+    "contact_site_jaccard": 0.02631578947368421,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "few_or_no_peptide_contacts",
+        "uncertain_peptide_receptor_placement"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "contact_region_not_sufficiently_resolved"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_9ad39287b2e0e39e697fe2adcb9fec42f025e1312b14c6227b41512ff774aae7",
+    "job_label": "a5_nonhead_ecto_s2",
+    "source_arm": "a5_nonhead_ecto",
+    "sequence": "AQHGLYSALLLAGCD",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 58.55026205450733,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 87.93986373165617,
+      "20261113": 29.160660377358486
+    },
+    "peptide_mean_plddt_median": 26.186333333333334,
+    "contact_pair_pae_median_A": 9.706249999999999,
+    "contact_site_jaccard": 0.0,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "few_or_no_peptide_contacts",
+        "uncertain_peptide_receptor_placement"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "contact_region_not_sufficiently_resolved"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_d4b9646786255ebe76be2a7f717a650eae8d38455727af3a620b2aa8a7fcc93c",
+    "job_label": "a5_nonhead_ecto_s4",
+    "source_arm": "a5_nonhead_ecto",
+    "sequence": "DDRKDYSAGLYAACK",
+    "full_subunit_length_aa": 954,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 62.68514675052411,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 88.37376310272536,
+      "20261113": 36.996530398322854
+    },
+    "peptide_mean_plddt_median": 31.631333333333334,
+    "contact_pair_pae_median_A": 17.01913888888889,
+    "contact_site_jaccard": 0.21212121212121213,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "contact_region_not_sufficiently_resolved"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_90e262b6e26a88597fa23cfb65aef4720ed3667afb827e98189e36dea65b6e22",
+    "job_label": "b1_ecto_s1",
+    "source_arm": "b1_ecto",
+    "sequence": "GGRPGYRARGHHGPC",
+    "full_subunit_length_aa": 708,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 86.4416384180791,
+    "receptor_mean_plddt_by_seed": {
+      "20261112": 86.85063559322033,
+      "20261113": 86.03264124293786
+    },
+    "peptide_mean_plddt_median": 23.467666666666666,
+    "contact_pair_pae_median_A": 14.841118111559137,
+    "contact_site_jaccard": 0.7446808510638298,
+    "review_flags_by_seed": {
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261113": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261112": "reviewable_local_fit",
+      "20261113": "reviewable_local_fit"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_1ad8ca05e6429b4ab49cd778f7ca5967b407026206fec553f2761080df5964d3",
+    "job_label": "b1_nonhead_ecto_s0",
+    "source_arm": "b1_nonhead_ecto",
+    "sequence": "AGVGVYKRARHACAT",
+    "full_subunit_length_aa": 708,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 87.0947175141243,
+    "receptor_mean_plddt_by_seed": {
+      "20261113": 87.19957627118644,
+      "20261112": 86.98985875706215
+    },
+    "peptide_mean_plddt_median": 22.810000000000002,
+    "contact_pair_pae_median_A": 13.77900457875458,
+    "contact_site_jaccard": 0.6341463414634146,
+    "review_flags_by_seed": {
+      "20261113": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261113": "reviewable_local_fit",
+      "20261112": "reviewable_local_fit"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  },
+  {
+    "candidate_id": "pep_6d8f2d31c876a9cd8efd551adaf3ffd25580d0c56cb6240e75b87dbb42b1fb0f",
+    "job_label": "b1_nonhead_ecto_s3",
+    "source_arm": "b1_nonhead_ecto",
+    "sequence": "AVTPEYKRRRQAHAC",
+    "full_subunit_length_aa": 708,
+    "valid_seed_count": 2,
+    "clear_review_seed_count": 0,
+    "receptor_mean_plddt_median": 86.74979519774011,
+    "receptor_mean_plddt_by_seed": {
+      "20261113": 86.47628531073447,
+      "20261112": 87.02330508474576
+    },
+    "peptide_mean_plddt_median": 24.439666666666668,
+    "contact_pair_pae_median_A": 14.590413993410785,
+    "contact_site_jaccard": 0.6136363636363636,
+    "review_flags_by_seed": {
+      "20261113": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ],
+      "20261112": [
+        "low_peptide_confidence",
+        "uncertain_peptide_receptor_placement",
+        "severe_heavy_atom_overlap"
+      ]
+    },
+    "experimental_context_status_by_seed": {
+      "20261113": "reviewable_local_fit",
+      "20261112": "reviewable_local_fit"
+    },
+    "status": "uncertain_local_pose_hold",
+    "full_heterodimer_prediction_status": "blocked_by_local_GPU_memory",
+    "binding_or_activity_validated": false,
+    "import_errors": []
+  }
+]

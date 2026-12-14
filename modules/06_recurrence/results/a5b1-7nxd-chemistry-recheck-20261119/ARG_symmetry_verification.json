@@ -1,0 +1,98 @@
+[
+  {
+    "cns_number": 261,
+    "source_improper_deg": -179.9803196218412,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.05067927954483553
+  },
+  {
+    "cns_number": 312,
+    "source_improper_deg": -179.97281433766298,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.07681992250276663
+  },
+  {
+    "cns_number": 488,
+    "source_improper_deg": -179.9647791209487,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.01670101307946048
+  },
+  {
+    "cns_number": 511,
+    "source_improper_deg": 179.94887618477134,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.009339594100475567
+  },
+  {
+    "cns_number": 581,
+    "source_improper_deg": -179.98668317578705,
+    "equal_types_and_charges": true,
+    "final_improper_deg": 0.042021235488660755
+  },
+  {
+    "cns_number": 634,
+    "source_improper_deg": -179.95868154452984,
+    "equal_types_and_charges": true,
+    "final_improper_deg": 0.01054363565146758
+  },
+  {
+    "cns_number": 1026,
+    "source_improper_deg": 179.97093561350988,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.002799168480429376
+  },
+  {
+    "cns_number": 1084,
+    "source_improper_deg": 179.9825775976833,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.10399762772551245
+  },
+  {
+    "cns_number": 1098,
+    "source_improper_deg": 179.96066358118068,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.6377280004292095
+  },
+  {
+    "cns_number": 1124,
+    "source_improper_deg": -179.98920998219458,
+    "equal_types_and_charges": true,
+    "final_improper_deg": 0.09734699293256752
+  },
+  {
+    "cns_number": 1268,
+    "source_improper_deg": -179.99056637637335,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.035843475468240814
+  },
+  {
+    "cns_number": 1495,
+    "source_improper_deg": -179.9913134875579,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.016323010343305747
+  },
+  {
+    "cns_number": 1498,
+    "source_improper_deg": 179.96054218280216,
+    "equal_types_and_charges": true,
+    "final_improper_deg": 0.033504845750141114
+  },
+  {
+    "cns_number": 1517,
+    "source_improper_deg": -179.98009624742923,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.05722800417298532
+  },
+  {
+    "cns_number": 1539,
+    "source_improper_deg": 179.9688060262348,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.03822519634193601
+  },
+  {
+    "cns_number": 1541,
+    "source_improper_deg": -179.90726908725534,
+    "equal_types_and_charges": true,
+    "final_improper_deg": -0.0047721068319745855
+  }
+]

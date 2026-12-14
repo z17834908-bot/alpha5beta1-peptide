@@ -1,0 +1,40 @@
+{
+  "id": "receptor_two_anchor_grid_v1",
+  "designed_after_old_64_recycling_failed": true,
+  "experimental_peptide_coordinates_used": false,
+  "native_error_used_for_selection": false,
+  "known_RGD_site_and_mechanism_priors": true,
+  "magnesium_radius_A": 2.1,
+  "Arg_N_to_alpha5_Asp_O_radius_A": 3.2,
+  "Mg_sphere_directions": 42,
+  "Arg_intersection_circle_samples": 24,
+  "anchor_axis_twist_samples": 24,
+  "anchor_atom_choices": {
+    "Asp": [
+      "OD1",
+      "OD2"
+    ],
+    "Arg": [
+      "NH1",
+      "NH2"
+    ],
+    "alpha5_Asp227": [
+      "OD1",
+      "OD2"
+    ]
+  },
+  "hard_geometry": {
+    "other_Asp_O_Mg_min_A": 3.0,
+    "other_peptide_O_Mg_min_A": 2.8,
+    "near_O_receptor_O_min_A": 2.2
+  },
+  "hard_receptor_heavy_overlap_min_A": 1.6,
+  "coarse_score": "20 * sum(max(2.4 - nearest_receptor_heavy_distance,0)^2) - count(peptide heavy atoms within 4.5 A of receptor)",
+  "coarse_score_is_not_physical_binding_energy": true,
+  "maximum_candidates_stored_per_conformer": 1024,
+  "maximum_exported_poses_per_conformer": 4,
+  "within_conformer_pose_core_separation_A": 1.5,
+  "max_possible_transforms": 3096576,
+  "maximum_exported_poses": 64,
+  "stop": "One fixed grid; no tuning or new conformers if the grid fails. Then at most 128 CNS scores and 8 local refinements using frozen v2 geometry."
+}

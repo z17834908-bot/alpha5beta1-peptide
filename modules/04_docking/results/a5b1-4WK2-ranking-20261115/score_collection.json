@@ -1,0 +1,8 @@
+{
+  "existing_result_records": 69,
+  "recovered_existing_outputs": 21,
+  "new_CNS_executions": 0,
+  "reason": "Six-significant-digit CNS printing needs a magnitude-dependent rounding check; ranking still uses the original CNS score",
+  "native_metrics_read": false,
+  "new_parameters_or_coordinates": false
+}

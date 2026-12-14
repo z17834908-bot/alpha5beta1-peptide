@@ -1,0 +1,15 @@
+{
+  "verified_utc": "2026-11-13T08:22:40.619449+00:00",
+  "pilots_checked": 13,
+  "validated_model_files_checked": 8,
+  "all_frozen_input_hashes_unchanged": true,
+  "all_adapter_snapshots_match_job_hashes": true,
+  "production_adapter_unchanged": true,
+  "archive_result_and_script_copies_match": true,
+  "full_three_chain_predictions_completed": 2,
+  "target_controls_computationally_completed": 1,
+  "generic_controls_completed": 5,
+  "scientific_gate": "not_passed_target_pose_and_seed_stability",
+  "candidate_biological_rejection_allowed": false,
+  "formal_54_prediction_batch_executed": false
+}

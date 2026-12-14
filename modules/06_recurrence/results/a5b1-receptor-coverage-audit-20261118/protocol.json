@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-18",
+  "frozen_UTC": "2026-11-18T11:11:57.002125+00:00",
+  "scope": "Read-only audit of all nine IDs and 18 historical poses; no new binding ranking or docking.",
+  "mapping": "Exact target sequence substring in canonical sequence; historical receptor must exactly equal target input. Current head mapping verified per residue against canonical sequence.",
+  "contact": "Original prediction heavy-atom residue pairs <=5 A; map both seeds without selecting by scores.",
+  "confidence": "Report peptide pLDDT and directional contact PAE, not global ipTM as binding validation.",
+  "structure_panel": [
+    "7NXD",
+    "7NWL",
+    "9P6S"
+  ],
+  "panel_scope": "Three verified human experimental entries, non-exhaustive. Construct sequence length is not observed coordinate coverage.",
+  "predicted_context": "Existing full ectodomain seed20261112 receptor only; companion seed20261113 inspected as uncertainty evidence, not silently substituted.",
+  "transfer": "Fit shared receptor CA anchors within 10 A of original contact-residue CA positions. Require >=8 anchors and local CA RMSD<=2 A before obstruction interpretation; this is a frame-quality diagnostic, not binding validation.",
+  "obstruction": "Transferred historical peptide: additional protein heavy atoms outside source target fragment within 2 A; count severe <1.6 A separately. Absence of overlap is not biological accessibility; glycans, membrane and missing coordinates remain limitations.",
+  "original_geometry": "Historical peptides have previously identified bad geometry; transfers are location diagnostics, never new docking-ready complexes.",
+  "method_validated": false,
+  "new_docking_runs": 0,
+  "new_MD_runs": 0
+}

@@ -1,0 +1,8 @@
+{
+  "protocol_id": "a5b1-haddock-bound-reference-20261114-v4",
+  "parent": "protocol_v3.json",
+  "frozen_before_any_native_pose_metrics": true,
+  "sequential_futility_rule": "First run both site-prior seeds on CD and their preselected top4 local refinements. If either seed has no refined top4 pose meeting the unchanged structural/context gate, the required all-seeds/all-copies calibration already fails; stop unneeded AB and blind-baseline production and report the partial planned matrix explicitly. This is a method-calibration futility decision, not a statistical test or a biological negative. Only if both CD seeds pass, continue AB site-prior runs. Blind baselines follow only if the site-prior setting passes both copies/seeds.",
+  "reason": "Measured initial 64-model CPU4 rigid-body run takes about 7 minutes. Avoid spending the remaining matrix on a method that has already failed its necessary calibration condition.",
+  "no_answer_based_parameter_tuning": true
+}

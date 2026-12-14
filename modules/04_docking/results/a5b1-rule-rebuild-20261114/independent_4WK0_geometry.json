@@ -1,0 +1,28 @@
+{
+  "PDB": "4WK0",
+  "source_sha256": "2fa91d4eaa08255cf55186980fc69cff16dd5e3093263a225473ae962cb75c42",
+  "ligand_auth_chain": "C",
+  "resolved_sequence": "RGD",
+  "resolved_residue_ids": [
+    1524,
+    1525,
+    1526
+  ],
+  "magnesium_auth_key": [
+    "B",
+    501,
+    "MG"
+  ],
+  "regional_heavy_core_effective_A": 1.553336501121521,
+  "Arg_anchor_effective_A": 2.33608341217041,
+  "Asp_Mg_effective_A": 2.0371482372283936,
+  "Asp_Mg_nearest_A": 2.041954278945923,
+  "minimum_resolved_ligand_oxygen_Mg_A": 2.041954278945923,
+  "heavy_core_geometric_control_passed": true,
+  "full_atom_CNS_energy_test_or_redocking_performed": false,
+  "limitations": [
+    "Only resolved RGD checked; not complete deposited GRGDSP.",
+    "Different four-domain construct and recorded mutation; not the full target receptor.",
+    "This is an additional geometric control, not independent docking validation."
+  ]
+}

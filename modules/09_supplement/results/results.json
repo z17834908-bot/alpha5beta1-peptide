@@ -1,0 +1,216 @@
+{
+  "a5_ecto": {
+    "elapsed_seconds": 24.52,
+    "table": {
+      "headers": [
+        "Input",
+        "Property",
+        "Prediction",
+        "Value",
+        "Unit"
+      ],
+      "data": [
+        [
+          "CC[C@H](C)[C@H](NC(C)=O)C(=O)N...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.334",
+          "pKd/pKi"
+        ],
+        [
+          "CC(=O)NCC(=O)N[C@H](C(=O)N[C@@...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "4.996",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](N)C(=O)N[C@@H]...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.218",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)[C@H](NC(=O)CN)C(=O)N[C@@...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "4.866",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.480",
+          "pKd/pKi"
+        ],
+        [
+          "CC(=O)N[C@@H](CCCNC(=N)N)C(=O)...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.232",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.956",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CO...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.289",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](N)C(=O)N[C@H](...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "4.934",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@@H](N...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.157",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)C[C@H](NC(=O)[C@H](CC(N)=...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.342",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.275",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)C[C@H](NC(=O)[C@H](CC(C)C...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "5.324",
+          "pKd/pKi"
+        ]
+      ],
+      "metadata": null
+    },
+    "message": "✅ Completed 13 rows (13 input(s), 1 selected properties)."
+  },
+  "b1_ecto": {
+    "elapsed_seconds": 32.6,
+    "table": {
+      "headers": [
+        "Input",
+        "Property",
+        "Prediction",
+        "Value",
+        "Unit"
+      ],
+      "data": [
+        [
+          "CC[C@H](C)[C@H](NC(C)=O)C(=O)N...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "7.396",
+          "pKd/pKi"
+        ],
+        [
+          "CC(=O)NCC(=O)N[C@H](C(=O)N[C@@...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "7.486",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](N)C(=O)N[C@@H]...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "7.208",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)[C@H](NC(=O)CN)C(=O)N[C@@...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.897",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Tight binding",
+          "9.000",
+          "pKd/pKi"
+        ],
+        [
+          "CC(=O)N[C@@H](CCCNC(=N)N)C(=O)...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "8.476",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "8.790",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CO...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.142",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](N)C(=O)N[C@H](...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.847",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@@H](N...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "7.639",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)C[C@H](NC(=O)[C@H](CC(N)=...",
+          "🔗 Binding Affinity",
+          "Medium binding",
+          "7.378",
+          "pKd/pKi"
+        ],
+        [
+          "CC[C@H](C)[C@H](NC(=O)[C@H](CC...",
+          "🔗 Binding Affinity",
+          "Tight binding",
+          "9.336",
+          "pKd/pKi"
+        ],
+        [
+          "CC(C)C[C@H](NC(=O)[C@H](CC(C)C...",
+          "🔗 Binding Affinity",
+          "Weak binding",
+          "6.955",
+          "pKd/pKi"
+        ]
+      ],
+      "metadata": null
+    },
+    "message": "✅ Completed 13 rows (13 input(s), 1 selected properties)."
+  }
+}

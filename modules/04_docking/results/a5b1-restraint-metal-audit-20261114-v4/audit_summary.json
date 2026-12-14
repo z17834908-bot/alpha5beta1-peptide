@@ -1,0 +1,10 @@
+{
+  "all_numeric_checks_passed": false,
+  "reference_completions": 3,
+  "archived_flexible_poses": 8,
+  "new_docking_or_annealing_runs": 0,
+  "new_candidate_runs": 0,
+  "retained_candidates": 9,
+  "candidate_rank_updated": false,
+  "diagnostic_native_completion_not_a_docking_success": true
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-19",
+  "frozen_UTC": "2026-11-19T01:21:48.047229+00:00",
+  "scope": "One new 7NXD-specific topology and one receptor-only constrained minimization; no candidate docking, no MD.",
+  "gaps": "No missing residues built. Preserve six observed fragments. Neutral incomplete termini per HADDOCK, not chemical ACE/NME caps; not an explicit-solvent MD-ready system.",
+  "boundary": "Freeze every observed heavy atom in any residue having a heavy atom within 8 A of a fragment endpoint CA. Exclude these residues from future site proposals; absence of other missing material is not accessibility.",
+  "fixed": "All protein N/CA/C/O, all metals, all declared metal donor heavy atoms, and boundary-near heavy atoms.",
+  "forcefield": "Installed HADDOCK protein-allhdg5-4, carbohydrate and ion parameters; charge/type/bond tables archived. No 4WK2 PSF reused. No automatic runtime ion covalent patches.",
+  "completion": "Restore all 12805 observed coordinates after topoaa, then minimize only model-added H for <=500 steps.",
+  "relaxation": "Same completed starting structure, all non-fixed observed heavy atoms under CNS harmonic restraint weight 10. <=2000 Powell steps; bonded, vdw and harmonic terms only, no electrostatics without solvent.",
+  "interpretation": "Steric and bonded geometry repair only, not a full free-energy minimization. Neutral termini are a boundary approximation.",
+  "gate": {
+    "backbone_and_fixed_max_A": 0.002,
+    "heavy_max_displacement_A": 1.5,
+    "crosslink_distance_change_A": 0.2,
+    "peptide_CN_min_A": 1.15,
+    "peptide_CN_max_A": 1.55,
+    "no_chirality_sign_flip": true,
+    "heavy_vdw_overlap_A": 0.4,
+    "nonincreasing_overlap_count": true
+  },
+  "topology_gate": "All 77 declared covalent/disulfide connections and 1589 peptide bonds; no other cross-residue covalent bonds. All observed heavy atoms retained.",
+  "resource_limits": {
+    "ncores": 2,
+    "topology_timeout_seconds": 1200,
+    "each_CNS_timeout_seconds": 900
+  },
+  "ranking_changed": false,
+  "method_validated": false,
+  "Gal3_function_proven": false
+}

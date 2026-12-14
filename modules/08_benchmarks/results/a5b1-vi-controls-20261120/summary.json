@@ -1,0 +1,226 @@
+{
+  "WT": {
+    "completed": 48,
+    "qualified": 38,
+    "shape_winners": [
+      {
+        "job": "WT_s1_alpha5_glycan_r0",
+        "score": -15.9445,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "WT_s2_alpha5_glycan_r3",
+        "score": -32.1483,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "WT_s3_alpha5_glycan_r1",
+        "score": -16.4021,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "WT_s4_head_interface_r3",
+        "score": -27.5399,
+        "region": "head_interface"
+      }
+    ],
+    "robust": true,
+    "score": -21.971
+  },
+  "T45A": {
+    "completed": 48,
+    "qualified": 45,
+    "shape_winners": [
+      {
+        "job": "T45A_s1_alpha5_glycan_r1",
+        "score": -15.4996,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "T45A_s2_alpha5_glycan_r3",
+        "score": -31.7299,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "T45A_s3_alpha5_glycan_r1",
+        "score": -24.2722,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "T45A_s4_head_interface_r3",
+        "score": -35.964,
+        "region": "head_interface"
+      }
+    ],
+    "robust": true,
+    "score": -28.00105
+  },
+  "H46A": {
+    "completed": 48,
+    "qualified": 36,
+    "shape_winners": [
+      {
+        "job": "H46A_s1_alpha5_glycan_r3",
+        "score": -21.3362,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "H46A_s2_alpha5_glycan_r3",
+        "score": -17.8741,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "H46A_s3_alpha5_glycan_r2",
+        "score": -15.5485,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "H46A_s4_head_interface_r1",
+        "score": -37.5551,
+        "region": "head_interface"
+      }
+    ],
+    "robust": false,
+    "score": -19.605150000000002
+  },
+  "G47A": {
+    "completed": 48,
+    "qualified": 38,
+    "shape_winners": [
+      {
+        "job": "G47A_s1_alpha5_glycan_r0",
+        "score": -16.2479,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G47A_s2_alpha5_glycan_r3",
+        "score": -34.8863,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G47A_s3_alpha5_glycan_r0",
+        "score": -17.7729,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G47A_s4_head_interface_r3",
+        "score": -46.8141,
+        "region": "head_interface"
+      }
+    ],
+    "robust": true,
+    "score": -26.3296
+  },
+  "R48A": {
+    "completed": 48,
+    "qualified": 42,
+    "shape_winners": [
+      {
+        "job": "R48A_s1_head_interface_r3",
+        "score": -19.9437,
+        "region": "head_interface"
+      },
+      {
+        "job": "R48A_s2_alpha5_glycan_r3",
+        "score": -32.0395,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "R48A_s3_alpha5_glycan_r1",
+        "score": -23.8267,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "R48A_s4_head_interface_r3",
+        "score": -27.8686,
+        "region": "head_interface"
+      }
+    ],
+    "robust": false,
+    "score": -25.84765
+  },
+  "G49A": {
+    "completed": 48,
+    "qualified": 44,
+    "shape_winners": [
+      {
+        "job": "G49A_s1_alpha5_glycan_r1",
+        "score": -16.1697,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G49A_s2_alpha5_glycan_r3",
+        "score": -32.9819,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G49A_s3_alpha5_glycan_r1",
+        "score": -22.0584,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "G49A_s4_head_interface_r3",
+        "score": -45.144,
+        "region": "head_interface"
+      }
+    ],
+    "robust": true,
+    "score": -27.52015
+  },
+  "F50A": {
+    "completed": 48,
+    "qualified": 45,
+    "shape_winners": [
+      {
+        "job": "F50A_s1_alpha5_glycan_r0",
+        "score": -13.4781,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "F50A_s2_alpha5_glycan_r3",
+        "score": -27.5413,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "F50A_s3_alpha5_glycan_r1",
+        "score": -22.1804,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "F50A_s4_head_interface_r3",
+        "score": -48.6391,
+        "region": "head_interface"
+      }
+    ],
+    "robust": false,
+    "score": -24.86085
+  },
+  "I51A": {
+    "completed": 48,
+    "qualified": 40,
+    "shape_winners": [
+      {
+        "job": "I51A_s1_alpha5_glycan_r0",
+        "score": -13.338,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "I51A_s2_alpha5_glycan_r3",
+        "score": -34.5321,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "I51A_s3_alpha5_glycan_r1",
+        "score": -20.1795,
+        "region": "alpha5_glycan"
+      },
+      {
+        "job": "I51A_s4_alpha5_glycan_r2",
+        "score": -10.5492,
+        "region": "alpha5_glycan"
+      }
+    ],
+    "robust": false,
+    "score": -16.75875
+  }
+}

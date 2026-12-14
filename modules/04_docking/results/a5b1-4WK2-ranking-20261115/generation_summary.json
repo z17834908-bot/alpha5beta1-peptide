@@ -1,0 +1,104 @@
+{
+  "statistics": [
+    {
+      "conformer": 1,
+      "transforms": 67968,
+      "clear": 486,
+      "exported": 4
+    },
+    {
+      "conformer": 2,
+      "transforms": 15552,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 3,
+      "transforms": 59904,
+      "clear": 39,
+      "exported": 4
+    },
+    {
+      "conformer": 4,
+      "transforms": 51840,
+      "clear": 779,
+      "exported": 4
+    },
+    {
+      "conformer": 5,
+      "transforms": 60480,
+      "clear": 1,
+      "exported": 1
+    },
+    {
+      "conformer": 6,
+      "transforms": 50112,
+      "clear": 168,
+      "exported": 4
+    },
+    {
+      "conformer": 7,
+      "transforms": 61056,
+      "clear": 531,
+      "exported": 4
+    },
+    {
+      "conformer": 8,
+      "transforms": 20736,
+      "clear": 763,
+      "exported": 4
+    },
+    {
+      "conformer": 9,
+      "transforms": 48384,
+      "clear": 239,
+      "exported": 4
+    },
+    {
+      "conformer": 10,
+      "transforms": 59328,
+      "clear": 267,
+      "exported": 4
+    },
+    {
+      "conformer": 11,
+      "transforms": 55296,
+      "clear": 453,
+      "exported": 4
+    },
+    {
+      "conformer": 12,
+      "transforms": 26496,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 13,
+      "transforms": 52992,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 14,
+      "transforms": 63936,
+      "clear": 46,
+      "exported": 4
+    },
+    {
+      "conformer": 15,
+      "transforms": 44352,
+      "clear": 0,
+      "exported": 0
+    },
+    {
+      "conformer": 16,
+      "transforms": 18432,
+      "clear": 844,
+      "exported": 4
+    }
+  ],
+  "exported": 45,
+  "transforms": 756864,
+  "shapes_exported": 12,
+  "native_peptide_used": false
+}

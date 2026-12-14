@@ -1,0 +1,350 @@
+{
+  "campaign_id": "a5b1_huvec_pepmlm_20261112",
+  "mode": "run",
+  "manifest_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\campaign_manifest.json",
+  "passed": 11,
+  "failed": 0,
+  "results": [
+    {
+      "arm_id": "__demo__",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 110.14100000000326,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\method_demo.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run___demo__.log",
+      "result": {
+        "generation": {
+          "signature": "9dcb37f2977f31c612cdec4700ca89f746c75586eae3a0fff485782af14e1e9a",
+          "project_mode": "method_demo",
+          "sample_count": 5,
+          "generated_count": 5,
+          "unique_candidate_count": 5,
+          "executed_samples": 5,
+          "elapsed_seconds": 7.76600000000326,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2693628416
+        },
+        "basic_filter": {
+          "attempts": 5,
+          "retained": 5,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "a5_cytotail",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 27.54700000002049,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_cytotail.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_a5_cytotail.log",
+      "result": {
+        "generation": {
+          "signature": "05113adea68627b2f37085ce01d001b90ff07965c05be7fe938e0bd97a60336a",
+          "project_mode": "research",
+          "sample_count": 5,
+          "generated_count": 5,
+          "unique_candidate_count": 5,
+          "executed_samples": 5,
+          "elapsed_seconds": 3.75,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2687319552
+        },
+        "basic_filter": {
+          "attempts": 5,
+          "retained": 5,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "b1_cytotail",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 27.48399999999674,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_cytotail.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_b1_cytotail.log",
+      "result": {
+        "generation": {
+          "signature": "bf1d9ba040fe609ae522b4122ae0ffbabf97a11485d86880b484b44ba95c6de1",
+          "project_mode": "research",
+          "sample_count": 5,
+          "generated_count": 5,
+          "unique_candidate_count": 5,
+          "executed_samples": 5,
+          "elapsed_seconds": 4.23499999998603,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2689569280
+        },
+        "basic_filter": {
+          "attempts": 5,
+          "retained": 5,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "b1_nonhead_ecto",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 32.81299999996554,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_nonhead_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_b1_nonhead_ecto.log",
+      "result": {
+        "generation": {
+          "signature": "e36e55d3ecc15fa5935493feef4a28c2a003af84a268eaf67a4f69bd066f1898",
+          "project_mode": "research",
+          "sample_count": 5,
+          "generated_count": 4,
+          "unique_candidate_count": 4,
+          "executed_samples": 5,
+          "elapsed_seconds": 9.125,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2716415488
+        },
+        "basic_filter": {
+          "attempts": 4,
+          "retained": 4,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "a5_nonhead_ecto",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 35.48399999999674,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_nonhead_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_a5_nonhead_ecto.log",
+      "result": {
+        "generation": {
+          "signature": "7304155e9ae3b06e8e4c4039b77b55632efbe3c29f3aaef36e3516a3553adbfe",
+          "project_mode": "research",
+          "sample_count": 5,
+          "generated_count": 5,
+          "unique_candidate_count": 5,
+          "executed_samples": 5,
+          "elapsed_seconds": 12.28100000001723,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2723629568
+        },
+        "basic_filter": {
+          "attempts": 5,
+          "retained": 5,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "b1_head",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 35.76600000000326,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_head.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_b1_head.log",
+      "result": {
+        "generation": {
+          "signature": "567504b00fcf1d642f91a30d7841630024d0f206fd6a2aa44192432233f00a99",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 3,
+          "unique_candidate_count": 3,
+          "executed_samples": 10,
+          "elapsed_seconds": 11.01600000000326,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2737696768
+        },
+        "basic_filter": {
+          "attempts": 3,
+          "retained": 3,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "a5_head",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 67.42200000002049,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_head.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_a5_head.log",
+      "result": {
+        "generation": {
+          "signature": "91cdcd359605de0c06ca0bf7a135f0bc2970365d118ffd8ee387f4abfdc39226",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 8,
+          "unique_candidate_count": 8,
+          "executed_samples": 10,
+          "elapsed_seconds": 43.98399999999674,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2758313472
+        },
+        "basic_filter": {
+          "attempts": 8,
+          "retained": 8,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "b1_ecto",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 59.31199999997625,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_b1_ecto.log",
+      "result": {
+        "generation": {
+          "signature": "d8074e024227fd54aa731dc8e8356fb8c0c38ca9b00400b4d30af8be5090f54d",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 5,
+          "unique_candidate_count": 5,
+          "executed_samples": 10,
+          "elapsed_seconds": 34.45300000003772,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2768477184
+        },
+        "basic_filter": {
+          "attempts": 5,
+          "retained": 5,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "b1_mature",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 91.81300000002375,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\b1_mature.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_b1_mature.log",
+      "result": {
+        "generation": {
+          "signature": "9c08938cb28e89512c4373ca420c1dba1a6440d7e9ac097a7ee7466a3611860a",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 10,
+          "unique_candidate_count": 10,
+          "executed_samples": 10,
+          "elapsed_seconds": 68.26500000001397,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2779054592
+        },
+        "basic_filter": {
+          "attempts": 10,
+          "retained": 10,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "a5_ecto",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 107.98399999999674,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_ecto.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_a5_ecto.log",
+      "result": {
+        "generation": {
+          "signature": "75d058ede4cf24eb6b6679e74a10f87693108a040a1aaeae97c958ccfd46f20f",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 10,
+          "unique_candidate_count": 10,
+          "executed_samples": 10,
+          "elapsed_seconds": 84.09400000004098,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2798764032
+        },
+        "basic_filter": {
+          "attempts": 10,
+          "retained": 10,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    },
+    {
+      "arm_id": "a5_mature",
+      "mode": "run",
+      "status": "passed",
+      "exit_code": 0,
+      "elapsed_seconds": 111.82799999997951,
+      "config_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\runtime_configs\\a5_mature.json",
+      "log_path": "E:\\生物信息学\\peptide_runs\\a5b1-20261112\\command_logs\\run_a5_mature.log",
+      "result": {
+        "generation": {
+          "signature": "ae1343e8bb5b322a3fafe65da34d7a965b6880590cf21e838289990a937f6a87",
+          "project_mode": "research",
+          "sample_count": 10,
+          "generated_count": 10,
+          "unique_candidate_count": 10,
+          "executed_samples": 10,
+          "elapsed_seconds": 88.98499999998603,
+          "inference_verified": true,
+          "peak_cuda_memory_bytes": 2804933120
+        },
+        "basic_filter": {
+          "attempts": 10,
+          "retained": 10,
+          "excluded": 0,
+          "error": 0,
+          "duplicate_count": 0,
+          "duplicate_fraction": 0.0,
+          "stop_reason": "input_exhausted"
+        }
+      }
+    }
+  ]
+}

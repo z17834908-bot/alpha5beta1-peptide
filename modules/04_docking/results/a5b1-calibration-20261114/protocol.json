@@ -1,0 +1,36 @@
+{
+  "protocol_id": "a5b1-calibration-diagnostics-20261114-v1",
+  "purpose": "Investigate numerical-path differences and short-peptide reference-pose failure before candidate expansion.",
+  "frozen_before_new_inference": true,
+  "inputs": {
+    "target": "a5b1-stage3-20261112/quality_control/target_RGDNP_headpiece/reference_control.a3m",
+    "target_sha256": "56b4444ca120790d24b1386fc52242f3b8e338d11f45c0d9a474f2cbcb218896",
+    "full": "a5b1-stage3-20261112/full_size_calibrated/a5_head_s2.a3m"
+  },
+  "initial_comparisons": [
+    "Original adapter target reference, seed 20261112, compared with archived compact adapter using identical input and settings.",
+    "Trace each recycle of original and compact complete three-chain input, seed 20261113; preserve intermediate structures and peptide-specific confidence.",
+    "If target original path also fails, test at most two explicit diagnostic changes such as disabling BF16 or using a second seed; no best-recycle cherry-picking."
+  ],
+  "execution": {
+    "gpu_predictions_parallel": 1,
+    "model_order": 1,
+    "max_msa": "64:128",
+    "num_recycle": 3,
+    "unfused_weights": true,
+    "fast_kernels": false,
+    "allocator": "cuda_async",
+    "unified_memory_oversubscription": false,
+    "max_single_pilot_minutes": 35
+  },
+  "review": {
+    "compare_exact_sequences_and_input_hashes": true,
+    "preserve_failed_and_timed_out_trials": true,
+    "native_reference": "3VI4, both resolved ASU receptor-peptide pairs",
+    "reference_pose_gate": "Use existing local-fit and contact review, report continuous values; criteria are exploratory, not an activity classifier.",
+    "calibration_success_requires": "No unexplained receptor collapse; a reproducible native-like peptide-reference pose in the documented construct background before expansion. One favorable pose alone is insufficient.",
+    "candidate_expansion_allowed_now": false,
+    "no_biological_rejection_from_prediction_failure": true,
+    "no_claims_of_binding_activation_or_Gal3_mimicry": true
+  }
+}

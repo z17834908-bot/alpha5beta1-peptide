@@ -1,0 +1,7 @@
+{
+  "design": "Follow-up prospectively specified after the initial three-seed result. The new seeds test repeatability of joint sampling on the same positive peptide and same structural reference.",
+  "seeds": [6113, 7121, 8123, 9137, 10141, 11149],
+  "sequence": "GRGDSP",
+  "generation": "Reuse the identical generation, filtering and coarse selection code. Freeze all pools before importing reference coordinates. Count original strict joint hits per seed. Also report which hits meet minimum salt N-O >=2.6 A and minimum nonmetal inter-heavy distance >=2.2 A as an additional descriptive check.",
+  "diagnostic": "For each new seed with a strict hit, choose the best coarse-ranked strict hit with the additional contact checks when available, else the best coarse-ranked strict hit. For these poses and the initial seed 2819 retrospective hit, compare parent refinement with identical refinement fixing just the closest ligand acid oxygen at its sampled position together with the receptor. The positional lock tests sensitivity to metal collapse, not free stability. The ref-selected diagnostic never enters the prospective ranking."
+}
