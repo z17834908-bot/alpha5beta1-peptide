@@ -1,0 +1,8 @@
+# Preserve the original bytes of scientific inputs and receipts.
+* -text
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.npz binary
+*.gz binary
+*.zst binary
