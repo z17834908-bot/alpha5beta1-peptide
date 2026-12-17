@@ -25,7 +25,7 @@
 | [generation](https://github.com/z17834908-bot/alpha5beta1-peptide/releases/download/archive-20261215/01_pepmlm-generation.tar.zst) · [清单](manifest/generation.csv) | 逐样本、分支配置、生成事件与报告 | 206 | 0.05 MiB |
 | [snapshot](https://github.com/z17834908-bot/alpha5beta1-peptide/releases/download/archive-20261215/01_pepmlm-snapshot.tar.zst) · [清单](manifest/snapshot.csv) | 保留的原始阶段代码包与参考结果 | 53 | 0.10 MiB |
 
-上述包在私有 GitHub Release 中，需用有权限的账号下载。本机整理目录已备好相应的 `archive/`，普通 Git 克隆不包含压缩包。
+上述压缩包可从公开的 GitHub Release 下载。普通 Git 克隆不含附件。下载后放入本模块的 `archive/`，或按[恢复说明](../../MAINTENANCE.md)指定下载目录。
 
 在仓库根目录运行以下命令，目标须为新目录。单模块按原路径恢复该组文件，运行依赖其他阶段的历史脚本时参见[维护说明](../../MAINTENANCE.md)。
 

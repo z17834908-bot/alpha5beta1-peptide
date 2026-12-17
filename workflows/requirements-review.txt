@@ -1,0 +1,2 @@
+biopython==1.85
+jsonschema==4.24.0

@@ -1,0 +1,6 @@
+{
+  "protocol": "rules.json",
+  "runs": {
+    "domain_a": "runs/domain_a"
+  }
+}

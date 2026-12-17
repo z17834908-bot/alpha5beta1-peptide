@@ -1,0 +1,20 @@
+{
+  "project_mode": "research",
+  "member_id": "A",
+  "target_version": "REPLACE_target_and_version",
+  "target_fasta": "target.fasta",
+  "target_sha256": "REPLACE_sequence_sha256",
+  "model_dir": "REPLACE_local_PepMLM_directory",
+  "output_dir": "runs/domain_a",
+  "input_status": "draft",
+  "protocol_version": "plan-v1",
+  "approved_by": "",
+  "approved_date": "",
+  "approval_record": "decision.md",
+  "device": "cuda",
+  "round_id": "round_001",
+  "length_aa": 15,
+  "count": 10,
+  "top_k": 3,
+  "seed": 31000
+}

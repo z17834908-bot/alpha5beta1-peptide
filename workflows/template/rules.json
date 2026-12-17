@@ -1,0 +1,35 @@
+{
+  "protocol_id": "plan-v1",
+  "expected_peptide_length": 15,
+  "rules": {
+    "entropy_min": 2.5,
+    "max_residue_fraction": 0.4,
+    "homopolymer_min": 4,
+    "hydrophobic_fraction_max": 0.6,
+    "gravy_max": 1.0,
+    "absolute_charge_max": 5.0
+  },
+  "sensitivity_rules": {
+    "more_permissive": {
+      "entropy_min": 2.2,
+      "max_residue_fraction": 0.5,
+      "homopolymer_min": 5,
+      "hydrophobic_fraction_max": 0.7,
+      "gravy_max": 1.5,
+      "absolute_charge_max": 6.0
+    },
+    "more_conservative": {
+      "entropy_min": 2.8,
+      "max_residue_fraction": 0.35,
+      "homopolymer_min": 3,
+      "hydrophobic_fraction_max": 0.5,
+      "gravy_max": 0.5,
+      "absolute_charge_max": 4.0
+    }
+  },
+  "max_representatives_per_arm": 2,
+  "position_identity_threshold": 0.8,
+  "arm_scopes": {
+    "domain_a": "primary"
+  }
+}

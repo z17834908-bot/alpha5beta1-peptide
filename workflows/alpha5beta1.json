@@ -1,0 +1,15 @@
+{
+  "protocol": "../modules/02_triage/config/a5b1_stage2_review_20261112.json",
+  "runs": {
+    "a5_cytotail": "../modules/01_pepmlm/results/a5b1-20261112/arms/a5_cytotail/pilot",
+    "a5_ecto": "../modules/01_pepmlm/results/a5b1-20261112/arms/a5_ecto/pilot",
+    "a5_head": "../modules/01_pepmlm/results/a5b1-20261112/arms/a5_head/pilot",
+    "a5_mature": "../modules/01_pepmlm/results/a5b1-20261112/arms/a5_mature/pilot",
+    "a5_nonhead_ecto": "../modules/01_pepmlm/results/a5b1-20261112/arms/a5_nonhead_ecto/pilot",
+    "b1_cytotail": "../modules/01_pepmlm/results/a5b1-20261112/arms/b1_cytotail/pilot",
+    "b1_ecto": "../modules/01_pepmlm/results/a5b1-20261112/arms/b1_ecto/pilot",
+    "b1_head": "../modules/01_pepmlm/results/a5b1-20261112/arms/b1_head/pilot",
+    "b1_mature": "../modules/01_pepmlm/results/a5b1-20261112/arms/b1_mature/pilot",
+    "b1_nonhead_ecto": "../modules/01_pepmlm/results/a5b1-20261112/arms/b1_nonhead_ecto/pilot"
+  }
+}

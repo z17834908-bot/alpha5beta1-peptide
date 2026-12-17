@@ -6,6 +6,24 @@
 
 [设计与筛选流程](docs/01_α5β1候选1_干实验设计与筛选流程.md) · [核心代码与结合图表](docs/02_α5β1候选1_核心代码与结合模拟图表.md) · [完整数据包](https://github.com/z17834908-bot/alpha5beta1-peptide/releases/tag/archive-20261215) · [恢复与维护](MAINTENANCE.md)
 
+## 怎样使用这个工作流
+
+| 需要做什么 | 从这里开始 |
+| --- | --- |
+| 查看本次如何生成、如何筛选 | [案例参数速查与逐步判据](docs/01_α5β1候选1_干实验设计与筛选流程.md) |
+| 给另一个靶蛋白设计候选肽 | [通用候选肽生成与筛选工作流](docs/03_通用候选肽生成与筛选工作流.md) · [可复制的配置和决策表](workflows/template/) |
+| 对照不同参数复算已有样本 | [分流程序](tools/review_batch.py) · [案例配置](workflows/alpha5beta1.json) · [回归测试](tools/test_review_batch.py) |
+| 只看整体思路和汇总图 | [公开展示仓库](https://github.com/z17834908-bot/alpha5beta1-peptide-showcase) |
+
+在已安装 Python 3.11 的独立环境中，从仓库根目录运行以下两条命令，即可复算已保存的生成结果，无需 GPU。输出目录必须是新目录。
+
+```shell
+python -m pip install -r workflows/requirements-review.txt
+python tools/review_batch.py --config workflows/alpha5beta1.json --out work/replay
+```
+
+打开 `work/replay/representatives.csv` 查看首批代表，打开 `sensitivity.csv` 比较不同规则。此步骤不重新生成序列、预测结构或执行对接。
+
 ## 从研究问题进入
 
 | 想看什么 | 文件 |
@@ -47,4 +65,4 @@ python tools/archive.py check
 
 ## 权限与引用
 
-本仓库仅供项目内部使用。原项目代码的许可见 [Script 许可](licenses/Script-LICENSE.txt)，BindCraft 原始工具函数的许可见 [BindCraft 许可](licenses/BindCraft-LICENSE.txt)。第三方结构、文献、软件和数据沿用各自的权利与引用要求。代码许可不代表未公开的候选序列和研究数据已获得对外发布授权。
+本仓库公开提供本批研究代码、候选序列、结果与归档。第三方模型、结构和软件的许可各有适用范围，详见[来源与许可](licenses/README.md)。新项目的未公开输入、内部记录及凭据请放在受控目录，避免随提交公开。

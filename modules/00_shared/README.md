@@ -24,7 +24,7 @@
 | [source](https://github.com/z17834908-bot/alpha5beta1-peptide/releases/download/archive-20261215/00_shared-source.tar.zst) · [清单](manifest/source.csv) | 原 Script 源码、报告、测试与环境文件 | 290 | 0.66 MiB |
 | [support](https://github.com/z17834908-bot/alpha5beta1-peptide/releases/download/archive-20261215/00_shared-support.tar.zst) · [清单](manifest/support.csv) | 两个机器清单及 10 个原整理脚本 | 12 | 0.03 MiB |
 
-上述包在私有 GitHub Release 中，需用有权限的账号下载。本机整理目录已备好相应的 `archive/`，普通 Git 克隆不包含压缩包。
+上述压缩包可从公开的 GitHub Release 下载。普通 Git 克隆不含附件。下载后放入本模块的 `archive/`，或按[恢复说明](../../MAINTENANCE.md)指定下载目录。
 
 在仓库根目录运行以下命令，目标须为新目录。单模块按原路径恢复该组文件，运行依赖其他阶段的历史脚本时参见[维护说明](../../MAINTENANCE.md)。
 
